@@ -23,19 +23,19 @@ import {
 import Logo from '@/components/ui/Logo';
 
 const steps = [
-  { num: "01", title: "Client Onboarding", icon: UserPlus },
-  { num: "02", title: "Audit & Research", icon: Search },
-  { num: "03", title: "Strategy & Roadmap", icon: Lightbulb },
-  { num: "04", title: "Web Design & Development", icon: Layout },
-  { num: "05", title: "Technical SEO & Structured Data", icon: Globe },
-  { num: "06", title: "Educational Social & Video", icon: Share2 },
-  { num: "07", title: "Accurate Local Profiles", icon: MapPin },
-  { num: "08", title: "Content & Citation Accuracy", icon: Link2 },
-  { num: "09", title: "Campaign Launch", icon: Rocket },
-  { num: "10", title: "Usability & Accessibility Review", icon: Activity },
-  { num: "11", title: "Analytics & Reporting", icon: PieChart },
-  { num: "12", title: "Quarterly Review", icon: ClipboardCheck },
-  { num: "13", title: "Long-term Maintenance", icon: TrendingUp }
+  { num: "01", title: "Understand the Business", icon: UserPlus },
+  { num: "02", title: "Audit Current Presence", icon: Search },
+  { num: "03", title: "Plan Priorities & Scope", icon: Lightbulb },
+  { num: "04", title: "Website & Technology Build", icon: Layout },
+  { num: "05", title: "SEO Implementation", icon: Globe },
+  { num: "06", title: "Video & Content Creation", icon: Share2 },
+  { num: "07", title: "Social Publishing", icon: MapPin },
+  { num: "08", title: "Brand & Creative Assets", icon: Link2 },
+  { num: "09", title: "Campaign Activation", icon: Rocket },
+  { num: "10", title: "Testing Before Launch", icon: Activity },
+  { num: "11", title: "Reporting", icon: PieChart },
+  { num: "12", title: "Review & Improve", icon: ClipboardCheck },
+  { num: "13", title: "Ongoing Support", icon: TrendingUp }
 ];
 
 /**
@@ -209,8 +209,8 @@ export default function ProcessSection() {
             </div>
             <div>
               <div className="flex items-center gap-1.5 mb-0.5">
-                <span className="text-lg font-bold text-slate-800 leading-none">Educational</span>
-                <span className="text-[10px] font-bold text-emerald-600 bg-emerald-50 px-1.5 py-0.5 rounded-lg border border-emerald-200/60">AI-labelled</span>
+                <span className="text-lg font-bold text-slate-800 leading-none">Creative</span>
+                <span className="text-[10px] font-bold text-emerald-600 bg-emerald-50 px-1.5 py-0.5 rounded-lg border border-emerald-200/60">Platform-ready</span>
               </div>
               <p className="text-[11px] font-medium text-slate-500 uppercase tracking-wider">Video & Social Content</p>
             </div>
@@ -235,10 +235,10 @@ export default function ProcessSection() {
             </div>
             <div>
               <div className="flex items-center gap-1.5 mb-0.5">
-                <span className="text-base font-bold text-slate-800 leading-none">No Fake Reviews</span>
-                <span className="text-[10px] font-bold text-amber-700 bg-amber-50 px-1.5 py-0.5 rounded-lg border border-amber-200/60">Disclosed</span>
+                <span className="text-base font-bold text-slate-800 leading-none">No Fabricated Proof</span>
+                <span className="text-[10px] font-bold text-amber-700 bg-amber-50 px-1.5 py-0.5 rounded-lg border border-amber-200/60">Integrity</span>
               </div>
-              <p className="text-[11px] font-medium text-slate-500 uppercase tracking-wider">Authenticity &amp; AI Transparency</p>
+              <p className="text-[11px] font-medium text-slate-500 uppercase tracking-wider">Honest Reporting</p>
             </div>
           </motion.div>
         </motion.div>
@@ -261,10 +261,10 @@ export default function ProcessSection() {
             </div>
             <div>
               <div className="flex items-center gap-1.5 mb-0.5">
-                <span className="text-lg font-bold text-slate-800 leading-none">Factual</span>
-                <span className="text-[10px] font-bold text-indigo-700 bg-indigo-50 px-1.5 py-0.5 rounded-lg border border-indigo-200/60">Reviewed</span>
+                <span className="text-lg font-bold text-slate-800 leading-none">Clear</span>
+                <span className="text-[10px] font-bold text-indigo-700 bg-indigo-50 px-1.5 py-0.5 rounded-lg border border-indigo-200/60">Scoped</span>
               </div>
-              <p className="text-[11px] font-medium text-slate-500 uppercase tracking-wider">Pre-publication Review</p>
+              <p className="text-[11px] font-medium text-slate-500 uppercase tracking-wider">Defined Deliverables</p>
             </div>
           </motion.div>
         </motion.div>
@@ -287,10 +287,10 @@ export default function ProcessSection() {
             </div>
             <div>
               <div className="flex items-center gap-1.5 mb-0.5">
-                <span className="text-base font-bold text-slate-800 leading-none">Data Protection</span>
-                <span className="text-[10px] font-bold text-emerald-700 bg-emerald-50 px-1.5 py-0.5 rounded-lg border border-emerald-200/60">DPDP</span>
+                <span className="text-base font-bold text-slate-800 leading-none">Privacy Aware</span>
+                <span className="text-[10px] font-bold text-emerald-700 bg-emerald-50 px-1.5 py-0.5 rounded-lg border border-emerald-200/60">Consent</span>
               </div>
-              <p className="text-[11px] font-medium text-slate-500 uppercase tracking-wider">IT Act &amp; DPDP Act aligned</p>
+              <p className="text-[11px] font-medium text-slate-500 uppercase tracking-wider">Forms, tracking &amp; notices</p>
             </div>
           </motion.div>
         </motion.div>
@@ -356,16 +356,16 @@ transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2 w-2 bg-blue-600"></span>
             </span>
-            <span>Continuous Improvement Cycle</span>
+            <span>How We Work</span>
           </div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#1a1053] leading-[1.15] tracking-tight mb-3.5">
-            A Clear Process for <br className="hidden md:block" />
+            A Practical Process for <br className="hidden md:block" />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">
-              Responsible Healthcare Communication.
+              Digital Business Growth.
             </span>
           </h2>
           <p className="text-slate-600 font-light text-base sm:text-lg leading-relaxed max-w-2xl px-4">
-            We follow a transparent, continuous lifecycle that includes internal pre-publication review for factual accuracy, credential and registration disclosures, privacy safeguards, and AI-content labelling.
+            Understand, audit, plan, create, launch and improve: a practical lifecycle with clear scope, timelines, deliverables and reporting, adapted to each business and sector.
           </p>
         </motion.div>
 

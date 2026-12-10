@@ -15,7 +15,10 @@ import {
   Share2,
   Instagram,
   ShoppingCart,
-  FileText,
+  Palette,
+  Video,
+  Cpu,
+  HeartPulse,
   Code2,
   ArrowRight,
   Sparkles,
@@ -32,46 +35,58 @@ interface NavItem {
 
 const serviceItems = [
   {
-    title: "SEO Search Engine Optimization",
-    desc: "Technical SEO, structured data & accurate local profiles.",
+    title: "Search Engine Optimization (SEO)",
     href: "/best-seo-services-in-pcmc",
     icon: Search,
     color: "text-emerald-600 bg-emerald-50 border-emerald-200/60"
   },
   {
-    title: "Paid Advertisements (PPC)",
-    desc: "Policy-compliant, truthful search & social campaigns.",
+    title: "Paid Advertising / Performance Marketing (PPC)",
     href: "/paid-advertisements-ppc",
     icon: Zap,
     color: "text-amber-600 bg-amber-50 border-amber-200/60"
   },
   {
-    title: "Social Media Marketing",
-    desc: "Educational video & public-health awareness content.",
+    title: "Social Media Marketing & Management",
     href: "/social-media-marketing",
     icon: Instagram,
     color: "text-pink-600 bg-pink-50 border-pink-200/60"
   },
   {
-    title: "E-Commerce Marketing",
-    desc: "Catalog architecture & storefront performance for retail.",
+    title: "Branding, Creative Design & Content Production",
+    href: "/branding-creative-design",
+    icon: Palette,
+    color: "text-rose-600 bg-rose-50 border-rose-200/60"
+  },
+  {
+    title: "Website Design & Development",
+    href: "/web-design-development",
+    icon: Code2,
+    color: "text-indigo-600 bg-indigo-50 border-indigo-200/60"
+  },
+  {
+    title: "E-commerce Marketing & Store Solutions",
     href: "/ecommerce-marketing",
     icon: ShoppingCart,
     color: "text-blue-600 bg-blue-50 border-blue-200/60"
   },
   {
-    title: "Medical Content Marketing",
-    desc: "Accurate public-health articles & department guides.",
-    href: "/medical-content-marketing",
-    icon: FileText,
-    color: "text-purple-600 bg-purple-50 border-purple-200/60"
+    title: "Video Production & Marketing Content",
+    href: "/video-production",
+    icon: Video,
+    color: "text-orange-600 bg-orange-50 border-orange-200/60"
   },
   {
-    title: "Web Design & Development",
-    desc: "Accessible, mobile-first, DPDP-aligned websites.",
-    href: "/web-design-development",
-    icon: Code2,
-    color: "text-indigo-600 bg-indigo-50 border-indigo-200/60"
+    title: "Technology, Automation & Digital Solutions",
+    href: "/technology-automation",
+    icon: Cpu,
+    color: "text-cyan-600 bg-cyan-50 border-cyan-200/60"
+  },
+  {
+    title: "Healthcare Communication (specialist)",
+    href: "/medical-content-marketing",
+    icon: HeartPulse,
+    color: "text-purple-600 bg-purple-50 border-purple-200/60"
   }
 ];
 
@@ -123,9 +138,10 @@ export default function Navbar() {
         pathname.startsWith('/paid-advertisements-ppc') ||
         pathname.startsWith('/social-media-marketing') ||
         pathname.startsWith('/ecommerce-marketing') ||
-        pathname.startsWith('/ecommerce-seo-services-in-pcmc') ||
+        pathname.startsWith('/branding-creative-design') ||
+        pathname.startsWith('/video-production') ||
+        pathname.startsWith('/technology-automation') ||
         pathname.startsWith('/medical-content-marketing') ||
-        pathname.startsWith('/content-marketing') ||
         pathname.startsWith('/web-design-development') ||
         pathname.startsWith('/website-design-development')
       );
@@ -137,9 +153,11 @@ export default function Navbar() {
     { label: "Home", href: "/" },
     { label: "About Us", href: "/about" },
     { label: "Services", href: "/services", hasDropdown: true },
-    { label: "Blog", href: "/blog" },
-    { label: "Career", href: "/careers" },
-    { label: "Contact Us", href: "/contact" },
+    { label: "Industries", href: "/industries" },
+    { label: "Our Work", href: "/work" },
+    { label: "Insights", href: "/blog" },
+    { label: "Careers", href: "/careers" },
+    { label: "Contact", href: "/contact" },
   ];
 
   return (
@@ -235,7 +253,7 @@ export default function Navbar() {
               href="/contact"
               className="hidden sm:inline-flex items-center justify-center gap-2 px-6 h-11 bg-gradient-to-r from-[#1a1053] to-[#2b1b80] text-white rounded-full font-medium text-[13.5px] shadow-[0_4px_16px_rgba(26,16,83,0.15)] hover:shadow-[0_6px_20px_rgba(26,16,83,0.25)] hover:-translate-y-0.5 transition-all duration-300 group"
             >
-              <span>Let's Talk</span>
+              <span>Discuss Your Business Goals</span>
               <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
             </Link>
 
@@ -382,10 +400,10 @@ export default function Navbar() {
                   className="w-full flex items-center justify-center gap-2 py-3.5 bg-[#1a1053] text-white rounded-full font-medium text-sm shadow-md"
                 >
                   <PhoneCall size={16} />
-                  <span>Get in Touch</span>
+                  <span>Discuss Your Business Goals</span>
                 </Link>
                 <p className="text-center text-[11px] text-slate-400 font-light">
-                  Pune, Maharashtra • Digital Infrastructure & Ethical Communication
+                  Pune, Maharashtra • Digital Marketing + Technology for Business Growth
                 </p>
               </div>
 

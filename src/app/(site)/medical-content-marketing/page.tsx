@@ -3,7 +3,6 @@
 import React, { useState, useRef, useEffect } from 'react';
 import Link from 'next/link';
 import { motion, AnimatePresence, useInView } from 'framer-motion';
-import ClientShowcaseSection from '@/components/services/ClientShowcaseSection';
 import {
   FileText,
   BookOpen,
@@ -48,63 +47,63 @@ import {
 const whatWeDoList = [
   {
     num: "01",
-    title: "Department & Service Information Pages",
-    desc: "Clear, factual descriptions of departments, facilities, general care pathways, and visiting and contact details."
+    title: "Institutional Website & Department Information Architecture",
+    desc: "A clear structure for departments, services and facilities, so visitors can find what they need."
   },
   {
     num: "02",
-    title: "Public Health & Awareness Articles",
-    desc: "Plain-language educational content grounded in established medical information and reviewed for clarity before publishing."
+    title: "Factual Service, Facility & Practitioner Information",
+    desc: "Details are published only after verification with your team, written factually and without superlatives."
   },
   {
     num: "03",
-    title: "Journal-Grounded Case References",
-    desc: "Where clinical cases are referenced in educational contexts, discussion is restricted to properly de-identified, published medical journal literature."
+    title: "Educational Content Research & Review Coordination",
+    desc: "General public-health information researched from established sources and routed to your qualified reviewers."
   },
   {
     num: "04",
-    title: "Educational video scripts",
-    desc: "Clear scripts for public-health explainers and institutional introductions, with practitioner credentials disclosed and AI-assisted media labelled."
+    title: "Credential & Registration Information Checks",
+    desc: "We check the qualification and registration details you supply against what appears on the site. Verification stays with the practitioner."
   },
   {
     num: "05",
-    title: "Search-structured informational content",
-    desc: "Well-organized informational content with clear headings and structured data, so accurate information is easy for people and search engines to find."
+    title: "Privacy-Conscious Enquiry Pathways & Forms",
+    desc: "Enquiry forms collect only what is needed, with a clear privacy notice and a reminder not to send medical records."
   },
   {
     num: "06",
-    title: "Practitioner profile writing",
-    desc: "Accurate practitioner profiles listing qualifications, registration numbers, and experience, written factually and without superlatives."
+    title: "Pre-Publication Review",
+    desc: "Claims, patient information, images and permissions are checked before anything goes live."
   }
 ];
 
 const whatYouGet = [
   {
     icon: ShieldCheck,
-    title: "Accurate, Reviewed Content",
-    desc: "Content written from established consensus and referenced sources, reviewed for factual accuracy before publication.",
+    title: "Factual Information",
+    desc: "Departments, services, facilities and practitioner details published after verification with your team.",
     badge: "Accuracy",
     color: "from-blue-600 to-indigo-600"
   },
   {
     icon: Search,
     title: "Clear Information Structure",
-    desc: "Logical headings, structured data, and internal linking that make accurate information easy to find, without any ranking guarantees.",
+    desc: "Logical navigation, headings and structured pages that make accurate information easy to find, with no ranking guarantees.",
     badge: "Structure",
     color: "from-emerald-600 to-teal-600"
   },
   {
     icon: Eye,
     title: "Public-Health Education",
-    desc: "Educational material that helps the public understand general health topics before speaking to a qualified practitioner.",
+    desc: "General educational content with source notes. It does not replace individual professional advice.",
     badge: "Education",
     color: "from-purple-600 to-pink-600"
   },
   {
     icon: TrendingUp,
-    title: "Compliance Review",
-    desc: "Credential and registration disclosures, source notes, and AI-assistance labelling reviewed before each piece goes live.",
-    badge: "Disclosures",
+    title: "Pre-Publication Review",
+    desc: "Claims, patient information, images, permissions and AI labelling are checked before publication.",
+    badge: "Review",
     color: "from-amber-600 to-orange-600"
   }
 ];
@@ -112,33 +111,33 @@ const whatYouGet = [
 const contentTypes = [
   {
     icon: Layout,
-    title: "Web Pages",
-    subtitle: "Department & Service Pages",
-    desc: "Factual department pages, service descriptions, and institutional overview content that explain what is offered and who provides it."
-  },
-  {
-    icon: Globe,
-    title: "Website Content",
-    subtitle: "Complete Institutional Websites",
-    desc: "Clear, professional web pages with accurate institutional details, credentials, and privacy notices."
-  },
-  {
-    icon: FolderPlus,
-    title: "Institutional Profiles",
-    subtitle: "Accurate Organizational Information",
-    desc: "Accurate profiles of departments, facilities, and practitioners, based on verified information. No patient stories or testimonials."
-  },
-  {
-    icon: HelpCircle,
-    title: "Public Health Guides & FAQs",
-    subtitle: "Comprehensive Guides",
-    desc: "Step-by-step general guides on common health topics, with a clear note that they do not replace advice from a qualified practitioner."
+    title: "Institutional Websites",
+    subtitle: "Departments & Facilities",
+    desc: "Website and department information architecture that explains what is offered, where and by whom."
   },
   {
     icon: Award,
-    title: "Practitioner Articles & Interviews",
-    subtitle: "Educational Features",
-    desc: "Educational articles and interviews by practitioners, with credentials and registration disclosed."
+    title: "Practitioner Information",
+    subtitle: "Factual Profiles",
+    desc: "Qualifications and registration details as supplied and confirmed by the practitioner. No superlatives or testimonials."
+  },
+  {
+    icon: HelpCircle,
+    title: "Educational Content",
+    subtitle: "General Public-Health Information",
+    desc: "Plain-language guides and FAQs with source notes, clearly separated from promotion."
+  },
+  {
+    icon: FolderPlus,
+    title: "Enquiry Pathways",
+    subtitle: "Privacy-Conscious Forms",
+    desc: "Contact forms and notices that collect only what is needed and do not invite medical records."
+  },
+  {
+    icon: ShieldCheck,
+    title: "Review Workflows",
+    subtitle: "Claims & Permissions",
+    desc: "A checklist covering claims, patient information, images, permissions and AI use before each release."
   }
 ];
 
@@ -146,206 +145,159 @@ const frameworkSteps = [
   {
     step: "01",
     phase: "Phase 01",
-    title: "Topic Research & Source Mapping",
-    tagline: "Established Consensus & Reliable Sources",
-    desc: "We identify the public-health topics your audience asks about and map reliable, established sources and published literature for each.",
-    deliverable: "Topic List & Source Map",
+    title: "Discovery & Verification",
+    tagline: "Facts, Scope & Applicable Rules",
+    desc: "We confirm the organisation's services, facilities and practitioners, and which rules apply to its communication.",
+    deliverable: "Verified Information Brief",
     points: [
-      "Identify frequently asked general health questions",
-      "Map established guidelines and published literature",
-      "Review existing site content for accuracy gaps",
-      "Confirm the applicable NMC, NDC, or AYUSH framework"
+      "Collect details supplied by your team",
+      "Confirm practitioner names, qualifications and registration as supplied",
+      "Identify the applicable regulator and state requirements with your advisers",
+      "Agree what will and will not be published"
     ]
   },
   {
     step: "02",
     phase: "Phase 02",
-    title: "Content Planning & Topic Structure",
-    tagline: "Quarterly Editorial Roadmap",
-    desc: "Structuring topic clusters, seasonal public-health awareness themes, and practitioner review schedules.",
-    deliverable: "Quarterly Editorial Calendar",
+    title: "Information Architecture",
+    tagline: "Structure & Navigation",
+    desc: "We plan how departments, services, facilities and contact details are organised so visitors can find them.",
+    deliverable: "Site & Department Structure",
     points: [
-      "3-month content roadmap",
-      "Seasonal public-health awareness integration",
-      "Topic clustering for clear site structure",
-      "Practitioner review & approval calendar"
+      "Department and service page structure",
+      "Clear location and contact pages",
+      "Accessible navigation",
+      "Placement of privacy notices and consent text"
     ]
   },
   {
     step: "03",
     phase: "Phase 03",
-    title: "Content Creation",
-    tagline: "Referenced & Practitioner-Reviewed",
-    desc: "Drafted by healthcare writers with attention to clinical accuracy and plain language, and reviewed by your clinical team before publication.",
-    deliverable: "Reviewed, Source-Referenced Copy",
+    title: "Content Preparation",
+    tagline: "Plain Language & Sources",
+    desc: "Content is drafted in plain, factual wording, with source notes for any educational material.",
+    deliverable: "Source-Referenced Draft",
     points: [
-      "Written by experienced healthcare writers",
-      "References to established sources and published literature",
-      "Plain, easy-to-read language",
-      "No cure promises, superlatives, or outcome claims"
+      "Plain, factual wording",
+      "Source notes for educational content",
+      "No cure promises, superlatives or outcome claims",
+      "No testimonials or before-and-after material"
     ]
   },
   {
     step: "04",
     phase: "Phase 04",
-    title: "Practitioner Profiles & Educational Video",
-    tagline: "Credentials Disclosed",
-    desc: "Accurate practitioner profiles, educational articles, and video scripts, with credentials and registration disclosed and AI assistance labelled.",
-    deliverable: "Practitioner Profiles & Video Scripts",
+    title: "Enquiry Pathway Design",
+    tagline: "Forms & Privacy Notices",
+    desc: "Enquiry forms and notices are designed to collect only what is necessary.",
+    deliverable: "Enquiry Form & Privacy Notice",
     points: [
-      "Factual practitioner profile pages",
-      "Qualification and registration disclosure",
-      "Clear educational video scripts",
-      "Informational graphics with source notes"
+      "Collect only necessary details",
+      "Clear privacy and consent notice",
+      "Reminder not to submit records through general forms",
+      "Patient communication handled in your own secure systems"
     ]
   },
   {
     step: "05",
     phase: "Phase 05",
-    title: "Structured Data & Compliance Review",
-    tagline: "Schema & Pre-Publication Review",
-    desc: "Adding appropriate schema markup, accurate metadata, and internal linking, then completing a pre-publication review for accuracy, disclosures, privacy, and AI labelling.",
-    deliverable: "Structured Data & Review Sign-Off",
+    title: "Pre-Publication Review",
+    tagline: "Claims, Permissions & AI Use",
+    desc: "Each page is checked before release, and your qualified team gives the final approval.",
+    deliverable: "Review Checklist Sign-Off",
     points: [
-      "Structured data and metadata",
-      "Internal linking architecture",
-      "Pre-publication accuracy review",
-      "AI-assistance labelling check"
+      "Claims and comparisons checked",
+      "Patient information, images and permissions checked",
+      "AI-assisted material escalated for specialist review",
+      "Client-side professional or legal review obtained"
     ]
   },
   {
     step: "06",
     phase: "Phase 06",
-    title: "Publication & Ongoing Maintenance",
-    tagline: "Publication Details & Updates",
-    desc: "Publishing with date, author, reviewer, and reference notes, and keeping content up to date as guidance changes.",
-    deliverable: "Published Content with Review Notes",
+    title: "Publication & Maintenance",
+    tagline: "Approval & Updates",
+    desc: "Content goes live only after your approval and is revisited when facts or applicable rules change.",
+    deliverable: "Published Pages with Review Notes",
     points: [
-      "Publication date, author, and reviewer notes",
-      "Reference list on educational articles",
-      "Scheduled content accuracy reviews",
-      "Updates when guidance changes"
+      "Publish only after your approval",
+      "Record of review and approval",
+      "Updates when facts or rules change",
+      "Periodic accuracy checks"
     ]
   }
 ];
 
-const whoWeWorkWith = [
-  { role: "Individual Doctors & Surgeons", icon: Stethoscope, focus: "Accurate practitioner profiles & educational articles" },
-  { role: "Multi-Speciality Hospitals", icon: Activity, focus: "Department guides & public-health information" },
-  { role: "Dental Clinics (NDC framework)", icon: Sparkles, focus: "Procedure explainers & oral-health education" },
-  { role: "Diagnostic & Pathology Labs", icon: Cpu, focus: "General test information & preparation guides" },
-  { role: "Organizations & Enterprises", icon: ShieldCheck, focus: "Clear informational content for non-clinical audiences" },
-  { role: "Ayurveda Practices (AYUSH framework)", icon: HeartPulse, focus: "Informational wellness articles under AYUSH principles" }
-];
-
 const whyChooseUs = [
   {
-    title: "Healthcare Communication Experience",
-    desc: "Our writers understand medical terminology, plain-language communication, and healthcare communication ethics.",
+    title: "A Separate Healthcare Workflow",
+    desc: "Healthcare is one of several sectors we serve, and it runs on its own review process.",
     icon: Stethoscope
   },
   {
-    title: "Accuracy & Source Notes",
-    desc: "Every article is researched from established sources and published literature, then reviewed for clinical accuracy and compliance.",
+    title: "Verification Before Publishing",
+    desc: "Facts, credentials and permissions are confirmed with your team before they appear on the site.",
     icon: ShieldCheck
   },
   {
-    title: "Consistent Multi-Format Content",
-    desc: "From long-form articles to video scripts and brochures, we keep information consistent across formats.",
-    icon: Share2
+    title: "Privacy-Conscious Design",
+    desc: "Forms and notices collect only what is needed and do not invite sensitive health information.",
+    icon: Globe
   },
   {
-    title: "Clear, Calm Communication",
-    desc: "We write with clarity, turning complex medical terms into plain, easy-to-understand information.",
+    title: "Clear, Plain Language",
+    desc: "We write complex information in understandable terms, without promotional claims.",
     icon: HeartPulse
   },
   {
-    title: "Local Understanding",
-    desc: "Familiarity with Pune & PCMC languages and community health topics, used to keep content clear and relevant.",
-    icon: Globe
+    title: "Defined Responsibilities",
+    desc: "Codigix provides marketing and technology services, not legal, medical or regulatory certification. Your organisation approves regulated claims.",
+    icon: BookmarkCheck
   }
 ];
 
-const toolsList = [
-  "Grammarly Premium",
-  "Google Search Console",
-  "Copyscape Plagiarism Checker",
-  "PubMed & NCBI Medical Journals",
-  "Google Analytics 4",
-  "Schema Markup Validators",
-  "Accessibility Checkers",
-  "Editorial Review Workflow"
+const workRules = [
+  "Information limited to verified facts about services, facilities and practitioners",
+  "Credentials and registration details confirmed with the practitioner before publishing",
+  "Educational content sourced and kept separate from promotion",
+  "Privacy-conscious forms that do not request patient records",
+  "AI-assisted material escalated for specialist review",
+  "Client-side professional or legal review before publication"
 ];
 
-const kpisList = [
-  "Content Accuracy Review Status",
-  "Credential & Registration Disclosure Status",
-  "Source & Reference Coverage",
-  "AI-Assistance Labelling Status",
-  "Readability & Accessibility Checks",
-  "Structured Data Validity",
-  "Content Freshness & Update Schedule"
-];
-
-const clientShowcase = [
-  {
-    name: "Dr. Sheetal's Glow Clinic",
-    tag: "Dermatology (NMC scope)",
-    location: "Kothrud, Pune",
-    duration: "Ongoing engagement",
-    services: "Website development, technical SEO, factual service pages",
-    result: "Website & Information Architecture",
-    highlight: "Factual service pages"
-  },
-  {
-    name: "Canopy Dental Care",
-    tag: "Dental (NDC scope)",
-    location: "Baner, Pune",
-    duration: "Ongoing engagement",
-    services: "Website development, accurate local listings",
-    result: "Website & Accessibility Work",
-    highlight: "Accurate listings"
-  },
-  {
-    name: "CorpLegal Solutions & Co",
-    tag: "Corporate Law & B2B (non-medical)",
-    location: "Bavdhan, Pune",
-    duration: "Ongoing engagement",
-    services: "Web development, content writing, technical SEO",
-    result: "Structured Web Content",
-    highlight: "Technical SEO hygiene"
-  },
-  {
-    name: "Bakul Hospitality & Catering",
-    tag: "Hospitality & Events (non-medical)",
-    location: "Pune Metro",
-    duration: "Ongoing engagement",
-    services: "Web pages, accurate local listings",
-    result: "Responsive Website Refresh",
-    highlight: "Clear service pages"
-  }
+const neverList = [
+  "Promise patient acquisition, appointments or revenue",
+  "Structure fees around patient referrals or procurement",
+  "Publish patient testimonials, before-and-after images or outcome stories",
+  "Use claims such as “best”, “No. 1”, “painless” or “guaranteed”",
+  "Create fake or paid reviews, ratings or followers",
+  "Use AI-generated promotional campaigns or synthetic patient imagery"
 ];
 
 const faqs = [
   {
-    q: "What is health and institutional content architecture?",
-    a: "It is the planning, writing, and organization of accurate, plain-language health information, such as department guides, public-health articles, practitioner profiles, and video scripts, written for clarity and reviewed for compliance before publication."
+    q: "What do you do for healthcare organisations?",
+    a: "We support website structure, factual institutional information, educational content workflows and enquiry forms, and we review them against applicable professional, privacy and platform requirements before publication."
   },
   {
-    q: "Why is clear content important for healthcare organizations?",
-    a: "Many people look up health information online. Accurate, well-organized content helps the public understand general health topics and helps organizations present their facilities, departments, and practitioners factually."
+    q: "Do you promise patient enquiries or appointments?",
+    a: "No. We do not promise patient acquisition, appointments or revenue, and we do not structure fees around patient referrals, procurement or individual patient lead generation."
   },
   {
-    q: "Is the content reviewed and accurate?",
-    a: "Our writers use established consensus, published literature, and recognised health authorities as sources. We coordinate with your clinical team to review and approve descriptions before publication. We do not make cure promises or outcome claims."
+    q: "Do you publish testimonials or before-and-after content?",
+    a: "No. We do not publish patient testimonials, before-and-after images, outcome stories or review ratings as marketing."
   },
   {
-    q: "Do you publish patient stories or testimonials?",
-    a: "No. For medical engagements we do not publish patient testimonials, before-and-after content, or review ratings as marketing. Any case examples are anonymised, drawn from published literature, and used only for education."
+    q: "Who approves healthcare content?",
+    a: "Your organisation's qualified team approves the final content, and legal review is advisable where regulated claims are involved. Codigix provides marketing and technology services, not legal, medical or regulatory certification."
   },
   {
-    q: "What makes Codigix Infotech different from general writing agencies?",
-    a: "We apply an internal pre-publication review covering factual accuracy, credential and registration disclosures, privacy safeguards, and AI labelling, and we follow NMC (allopathic/hospital), NDC (dental), and AYUSH (Ayurvedic) communication principles for healthcare engagements."
+    q: "Can patients send medical records through the website forms?",
+    a: "We advise against it. General enquiry forms should not be used for patient records, reports or clinical photographs. Patient communication should use your own lawful and secure systems."
+  },
+  {
+    q: "Do you use AI for healthcare content?",
+    a: "AI-assisted material is escalated for specialist review before use, and we do not produce AI-generated promotional campaigns or synthetic patient imagery for healthcare."
   }
 ];
 
@@ -455,7 +407,7 @@ export default function MedicalContentMarketingPage() {
             </div>
             <div>
               <p className="text-[10px] text-slate-500 font-bold uppercase tracking-wider leading-none mb-1 text-left">Review</p>
-              <p className="text-sm text-[#1a1053] font-extrabold leading-none text-left">Practitioner-Reviewed</p>
+              <p className="text-sm text-[#1a1053] font-extrabold leading-none text-left">Pre-Publication Checks</p>
             </div>
           </motion.div>
 
@@ -470,7 +422,7 @@ export default function MedicalContentMarketingPage() {
             </div>
             <div>
               <p className="text-[10px] text-slate-500 font-bold uppercase tracking-wider leading-none mb-1 text-left">Ethics</p>
-              <p className="text-sm text-[#1a1053] font-extrabold leading-none text-left">NMC, NDC & AYUSH Principles</p>
+              <p className="text-sm text-[#1a1053] font-extrabold leading-none text-left">No Patient-Lead Promises</p>
             </div>
           </motion.div>
         </div>
@@ -482,21 +434,21 @@ export default function MedicalContentMarketingPage() {
             <span className="relative inline-flex rounded-full h-2 w-2 bg-purple-500"></span>
           </span>
           <span className="text-xs sm:text-sm font-semibold text-[#1a1053] tracking-wide">
-            Health & Institutional Content Architecture
+            Healthcare Communication — A Specialist Service
           </span>
         </div>
 
         {/* Main Title */}
         <h1 className="text-4xl sm:text-5xl lg:text-[64px] font-extrabold text-[#1a1053] tracking-tight leading-[1.1] mb-6 max-w-4xl relative z-20">
-          Health Education & <br className="hidden lg:block" /> Institutional Content
+          Clear, Factual Digital <br className="hidden lg:block" /> Communication for
           <span className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27] mt-3">
-            Architecture.
+            Healthcare Organisations.
           </span>
         </h1>
 
         {/* Hero Subtitle */}
         <p className="text-base sm:text-lg lg:text-xl text-slate-600 font-light leading-relaxed max-w-2xl mx-auto mb-10 relative z-20">
-          We help hospitals, clinics, and health organizations publish clear, well-structured informational pages and public-health educational guides.
+          Healthcare communication requires additional care. We support healthcare organisations with website structure, factual institutional information, educational content workflows and digital assets that are reviewed against applicable professional, privacy and platform requirements.
         </p>
 
         {/* CTA Buttons */}
@@ -505,14 +457,14 @@ export default function MedicalContentMarketingPage() {
             href="/contact"
             className="inline-flex items-center justify-center gap-3 px-8 py-4 bg-[#1a1053] hover:bg-[#281878] text-white rounded-full font-semibold text-base transition-all shadow-[0_10px_25px_-5px_rgba(26,16,83,0.25)] hover:shadow-[0_15px_30px_-5px_rgba(26,16,83,0.35)] transform hover:-translate-y-0.5"
           >
-            <span>Schedule a Discovery Call</span>
+            <span>Let’s Discuss Your Goals</span>
             <ArrowRight size={18} />
           </Link>
           <a
             href="#what-we-do"
             className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white border border-slate-200 hover:bg-slate-50 text-[#1a1053] rounded-full font-semibold text-base shadow-xs transition-all"
           >
-            <span>Explore What We Write</span>
+            <span>Explore What We Support</span>
             <ChevronDown size={18} />
           </a>
         </div>
@@ -532,13 +484,13 @@ export default function MedicalContentMarketingPage() {
               Core Capabilities
             </div>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#1a1053] tracking-tight leading-[1.15]">
-              Comprehensive <br className="hidden sm:block" />
+              Healthcare Website & <br className="hidden sm:block" />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">
-                Health & Institutional Content Solutions
+                Communication Support
               </span>
             </h2>
             <p className="mt-3 text-slate-600 text-base">
-              End-to-end content creation crafted to educate the public, present institutions accurately, and keep information easy to find.
+              Factual, privacy-conscious digital communication for hospitals, clinics and other healthcare organisations.
             </p>
           </div>
 
@@ -577,19 +529,19 @@ export default function MedicalContentMarketingPage() {
                   </div>
 
                   <h3 className="text-2xl font-extrabold tracking-tight text-white">
-                    Specialized Medical Writers & Clinical Reviewers
+                    A Separate Review Workflow
                   </h3>
 
                   <p className="text-sm text-purple-200/80 leading-relaxed">
-                    We work with healthcare communicators who understand anatomy, treatments, and pharmacology, and who write for clarity and accuracy.
+                    Healthcare is one of the sectors Codigix serves. It follows its own review workflow, and final approval rests with your qualified team.
                   </p>
 
                   <div className="space-y-3 pt-2">
                     {[
-                      "Plagiarism-Checked & Fact-Checked",
-                      "Evidence-Based Medical Research",
-                      "Structured for Clear Search Discoverability",
-                      "Plain-Language Reading Level"
+                      "Facts and credentials verified with your team",
+                      "Source-referenced educational content",
+                      "Patient information and permissions checked",
+                      "Client-side professional or legal review"
                     ].map((bullet, i) => (
                       <div key={i} className="flex items-center gap-3 text-xs sm:text-sm text-slate-200">
                         <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
@@ -603,7 +555,7 @@ export default function MedicalContentMarketingPage() {
                       href="/contact"
                       className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-full bg-white text-[#1a1053] hover:bg-purple-50 font-bold text-sm shadow-md transition-all"
                     >
-                      <span>Request a Sample Content Outline</span>
+                      <span>Discuss Your Requirements</span>
                       <ArrowRight className="w-4 h-4" />
                     </Link>
                   </div>
@@ -629,46 +581,52 @@ export default function MedicalContentMarketingPage() {
               <div className="lg:col-span-7 space-y-6">
                 <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-rose-50 border border-rose-200 text-rose-700 text-xs font-semibold uppercase tracking-wider">
                   <HeartPulse className="w-3.5 h-3.5" />
-                  Accuracy-First Philosophy
+                  Our Approach
                 </div>
 
                 <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1a1053] tracking-tight leading-tight">
-                  Content That Informs & <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Stays Accurate</span>
+                  Healthcare Communication <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Needs Additional Care</span>
                 </h2>
 
                 <div className="space-y-4 text-slate-600 text-sm sm:text-base leading-relaxed">
                   <p className="font-semibold text-slate-900">
-                    Many people look up health information online, so our content standards matter:
+                    Information published by healthcare organisations should be accurate, verifiable and clearly separated from promotion:
                   </p>
 
                   <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                     <div className="bg-[#fafcff] p-4 rounded-xl border border-slate-200">
-                      <div className="text-2xl font-black text-purple-700">Sourced</div>
-                      <div className="text-xs text-slate-600 mt-1">every educational claim traced to an established source</div>
+                      <div className="text-2xl font-black text-purple-700">Verified</div>
+                      <div className="text-xs text-slate-600 mt-1">facts and credentials confirmed with your team</div>
                     </div>
                     <div className="bg-[#fafcff] p-4 rounded-xl border border-slate-200">
                       <div className="text-2xl font-black text-rose-600">Reviewed</div>
-                      <div className="text-xs text-slate-600 mt-1">by your clinical team before publication</div>
+                      <div className="text-xs text-slate-600 mt-1">by your qualified team, with legal review where needed</div>
                     </div>
                     <div className="bg-[#fafcff] p-4 rounded-xl border border-slate-200">
                       <div className="text-2xl font-black text-emerald-600">Disclosed</div>
-                      <div className="text-xs text-slate-600 mt-1">credentials, registration, and AI assistance</div>
+                      <div className="text-xs text-slate-600 mt-1">credentials, registration and any AI assistance</div>
                     </div>
                   </div>
 
                   <p className="pt-2">
-                    At Codigix Infotech, we ensure your healthcare content is written with medical precision, verified by clinical reviewers, and crafted in plain, easy-to-understand language. We turn complex medical topics into clear general information, without promotional claims or cure promises.
+                    We write in plain, factual language, without promotional claims or cure promises, and check each page against applicable professional, privacy and platform requirements before it is published.
                   </p>
 
-                  <p className="text-xs sm:text-sm text-slate-500">
-                    Compliance Note: Educational content is designed to inform the public rather than solicit patients, guarantee cures, or replace individualized medical consultation.
-                  </p>
+                  <div className="rounded-2xl border border-amber-200 bg-amber-50 p-4 sm:p-5 text-sm leading-relaxed text-amber-950">
+                    <p className="font-bold mb-1 flex items-center gap-2">
+                      <ShieldCheck className="w-4 h-4 text-amber-700" />
+                      Healthcare limitation
+                    </p>
+                    <p className="text-xs sm:text-sm text-amber-900/90">
+                      We do not promise patient acquisition, appointments or revenue, and we do not structure remuneration around patient referrals, procurement or individual patient lead generation. Communications by registered medical practitioners and hospitals must be assessed against current NMC rules and applicable state or clinical-establishment requirements. Obtain client-side professional or legal review before publication.
+                    </p>
+                  </div>
                 </div>
 
                 <div className="flex flex-wrap gap-4 pt-2">
                   <div className="flex items-center gap-2 text-xs font-semibold text-purple-900 bg-purple-100/70 px-3 py-1.5 rounded-lg">
                     <Check className="w-4 h-4 text-purple-700" />
-                    Practitioner-Reviewed
+                    Client-Side Review
                   </div>
                   <div className="flex items-center gap-2 text-xs font-semibold text-emerald-900 bg-emerald-100/70 px-3 py-1.5 rounded-lg">
                     <Check className="w-4 h-4 text-emerald-700" />
@@ -686,7 +644,7 @@ export default function MedicalContentMarketingPage() {
                 <div className="bg-gradient-to-br from-[#1a1053] to-[#2d1b69] rounded-2xl p-6 text-white shadow-xl space-y-4">
                   <div className="flex items-center justify-between border-b border-white/10 pb-3">
                     <span className="text-xs font-bold uppercase tracking-wider text-purple-300">
-                      Content Review Journey
+                      Review Workflow
                     </span>
                     <span className="text-[10px] bg-white/10 px-2 py-0.5 rounded text-slate-300">
                       Review Steps
@@ -695,26 +653,26 @@ export default function MedicalContentMarketingPage() {
 
                   <div className="space-y-3">
                     <div className="p-3 rounded-xl bg-white/5 border border-white/10">
-                      <div className="text-xs font-bold text-purple-300">1. Topic & Source Research</div>
-                      <p className="text-[11px] text-slate-300 mt-0.5">We identify a general health topic and gather established sources and guidelines.</p>
+                      <div className="text-xs font-bold text-purple-300">1. Brief & Verification</div>
+                      <p className="text-[11px] text-slate-300 mt-0.5">We confirm facts, credentials and registration details supplied by your team.</p>
                     </div>
 
                     <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                       <div className="text-xs font-bold text-pink-300">2. Plain-Language Draft</div>
-                      <p className="text-[11px] text-slate-300 mt-0.5">A writer drafts a clear, balanced general explainer with source notes.</p>
+                      <p className="text-[11px] text-slate-300 mt-0.5">We draft factual copy, with source notes for any educational material.</p>
                     </div>
 
                     <div className="p-3 rounded-xl bg-white/5 border border-white/10">
-                      <div className="text-xs font-bold text-amber-300">3. Practitioner Review</div>
-                      <p className="text-[11px] text-slate-300 mt-0.5">Your clinical team reviews the draft and credentials and registration details are added.</p>
+                      <div className="text-xs font-bold text-amber-300">3. Client-Side Review</div>
+                      <p className="text-[11px] text-slate-300 mt-0.5">Your qualified practitioners, and legal advisers where needed, review the draft.</p>
                     </div>
 
                     <div className="p-3 rounded-xl bg-emerald-500/10 border border-emerald-500/30">
                       <div className="text-xs font-bold text-emerald-300 flex items-center gap-1.5">
                         <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
-                        4. Compliance Review & Publication
+                        4. Pre-Publication Check
                       </div>
-                      <p className="text-[11px] text-slate-300 mt-0.5">Pre-publication check for accuracy, privacy, and AI labelling, then publication with date and reviewer notes.</p>
+                      <p className="text-[11px] text-slate-300 mt-0.5">Claims, patient information, images, permissions and AI use are checked. Content is published only after your approval.</p>
                     </div>
                   </div>
                 </div>
@@ -728,7 +686,7 @@ export default function MedicalContentMarketingPage() {
 
 
       {/* ============================================================ */}
-      {/* 4. SECTION: What You Get With Our Medical Content Marketing */}
+      {/* 4. SECTION: What You Get With Our Healthcare Communication Service */}
       {/* ============================================================ */}
       <section className="py-20 lg:py-28 bg-white relative">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-[1360px]">
@@ -739,10 +697,10 @@ export default function MedicalContentMarketingPage() {
               What You Get
             </div>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1a1053] tracking-tight">
-              What You Get With Our <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Health & Institutional Content</span>
+              What You Get With Our <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Healthcare Communication Support</span>
             </h2>
             <p className="mt-3 text-slate-600 text-base">
-              Every content piece is a durable, accurate reference for your organization that is kept up to date.
+              Clear, factual information that your own reviewers approve before it goes live.
             </p>
           </div>
 
@@ -795,13 +753,13 @@ export default function MedicalContentMarketingPage() {
           <div className="text-center max-w-3xl mx-auto mb-16">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-purple-50 border border-purple-200 text-purple-700 text-xs font-semibold uppercase tracking-wider mb-4">
               <FolderPlus className="w-3.5 h-3.5" />
-              Content Formats
+              Service Areas
             </div>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1a1053] tracking-tight">
-              Types of Content <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">We Specialize In</span>
+              Areas of Support <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">We Provide</span>
             </h2>
             <p className="mt-3 text-slate-600 text-base">
-              From department web pages to public-health brochures and practitioner articles — we cover the main formats an institution needs.
+              From department pages and practitioner information to educational content and enquiry forms, with a review step for each.
             </p>
           </div>
 
@@ -859,10 +817,10 @@ export default function MedicalContentMarketingPage() {
               Our Process
             </div>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#1a1053] tracking-tight">
-              Our 6-Phase <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Content Process</span>
+              Our 6-Phase <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Healthcare Workflow</span>
             </h2>
             <p className="mt-3 text-slate-600 text-base max-w-2xl mx-auto">
-              A systematic process ensuring clinical accuracy, credential disclosure, privacy safeguards, and clear source notes.
+              A defined review workflow covering accuracy, credentials, privacy, permissions and AI use.
             </p>
           </div>
 
@@ -1052,21 +1010,6 @@ export default function MedicalContentMarketingPage() {
 
 
       {/* ============================================================ */}
-      {/* 7. SECTION: CLIENT SUCCESS SHOWCASE (SAME AS SEO PAGE) */}
-      {/* ============================================================ */}
-      <ClientShowcaseSection
-        badgeText="Selected Work by Regulatory Scope"
-        headingPrefix="Organizations Across Pune & PCMC"
-        headingGradient="Work With Codigix Infotech"
-        subtitle="Website architecture, factual service pages, and technical hygiene for healthcare organizations (NMC and NDC frameworks) and non-medical businesses, which sit outside NMC scope."
-        strategicAdvantageTitle="How We Write"
-        strategicAdvantageSubtitle="Written by healthcare communicators and reviewed for clinical accuracy before publication."
-        guaranteeTitle="Ethical Communication Commitment"
-        guaranteeQuote='"Every piece of healthcare content is reviewed for accuracy, credential disclosure, privacy safeguards, and AI labelling before it is published."'
-      />
-
-
-      {/* ============================================================ */}
       {/* 8. SECTION: Why Choose Codigix Infotech */}
       {/* ============================================================ */}
       <section className="py-20 lg:py-28 bg-white relative">
@@ -1081,7 +1024,7 @@ export default function MedicalContentMarketingPage() {
               Why Choose <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Codigix Infotech</span>
             </h2>
             <p className="mt-3 text-slate-600 text-base">
-              We bridge medical science and plain-language public communication.
+              A careful, plain-language approach to a sector that needs additional review.
             </p>
           </div>
 
@@ -1112,40 +1055,39 @@ export default function MedicalContentMarketingPage() {
 
 
       {/* ============================================================ */}
-      {/* ============================================================ */}
-      {/* 9. SECTION: Tools & Technologies We Use & KPIs We Track (SIDE-BY-SIDE BENTO - NO CLICKS NEEDED) */}
+      {/* 9. SECTION: How We Work on Healthcare Projects */}
       {/* ============================================================ */}
       <section className="py-20 lg:py-24 bg-gradient-to-br from-[#0f0728] via-[#1a1053] to-[#120a3d] text-white relative overflow-hidden">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-[1360px] relative z-10">
 
           <div className="text-center max-w-3xl mx-auto mb-14">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-purple-200 text-xs font-semibold uppercase tracking-wider mb-4">
-              <BarChart3 className="w-3.5 h-3.5 text-purple-400" />
-              Data & Technology Stack
+              <ShieldCheck className="w-3.5 h-3.5 text-purple-400" />
+              Working Principles
             </div>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight">
-              Tools & Review Indicators
+              How We Work on Healthcare Projects
             </h2>
             <p className="text-sm sm:text-base text-slate-300 font-light leading-relaxed mt-4">
-              We combine editorial and search tools with clinical research sources and report on review and accuracy indicators.
+              What we do, and what we will not do, on every healthcare engagement.
             </p>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-            {/* Left Card: Tools & Technologies */}
+            {/* Left Card: What we do */}
             <div className="rounded-3xl bg-white/5 backdrop-blur-xl border border-white/10 p-8 sm:p-10 shadow-2xl relative overflow-hidden space-y-6">
               <div className="flex items-center gap-3 border-b border-white/10 pb-4">
                 <div className="w-10 h-10 rounded-xl bg-purple-500/20 border border-purple-400/30 flex items-center justify-center text-purple-300">
                   <CheckCircle2 className="w-5 h-5" />
                 </div>
                 <div>
-                  <h3 className="text-xl sm:text-2xl font-bold text-white">Tools & Technologies</h3>
-                  <p className="text-xs text-slate-300">Content, research & structured-data stack</p>
+                  <h3 className="text-xl sm:text-2xl font-bold text-white">What We Do</h3>
+                  <p className="text-xs text-slate-300">Our standard on every healthcare project</p>
                 </div>
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
-                {toolsList.map((tool, i) => (
+              <div className="grid grid-cols-1 gap-3 pt-2">
+                {workRules.map((rule, i) => (
                   <div
                     key={i}
                     className="p-3.5 rounded-xl bg-white/5 border border-white/10 hover:border-purple-400/50 hover:bg-white/10 transition-all flex items-center gap-3"
@@ -1153,34 +1095,34 @@ export default function MedicalContentMarketingPage() {
                     <div className="w-7 h-7 rounded-lg bg-purple-500/20 text-purple-300 flex items-center justify-center shrink-0">
                       <CheckCircle2 className="w-4 h-4" />
                     </div>
-                    <span className="text-xs sm:text-sm font-semibold text-slate-200">{tool}</span>
+                    <span className="text-xs sm:text-sm font-semibold text-slate-200">{rule}</span>
                   </div>
                 ))}
               </div>
             </div>
 
-            {/* Right Card: KPIs We Track */}
+            {/* Right Card: What we do not do */}
             <div className="rounded-3xl bg-white/5 backdrop-blur-xl border border-white/10 p-8 sm:p-10 shadow-2xl relative overflow-hidden space-y-6">
               <div className="flex items-center gap-3 border-b border-white/10 pb-4">
                 <div className="w-10 h-10 rounded-xl bg-rose-500/20 border border-rose-400/30 flex items-center justify-center text-rose-300">
-                  <TrendingUp className="w-5 h-5" />
+                  <ShieldCheck className="w-5 h-5" />
                 </div>
                 <div>
-                  <h3 className="text-xl sm:text-2xl font-bold text-white">KPIs We Track</h3>
-                  <p className="text-xs text-slate-300">Accuracy, disclosure, and review indicators</p>
+                  <h3 className="text-xl sm:text-2xl font-bold text-white">What We Do Not Do</h3>
+                  <p className="text-xs text-slate-300">Boundaries for healthcare communication</p>
                 </div>
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
-                {kpisList.map((kpi, i) => (
+              <div className="grid grid-cols-1 gap-3 pt-2">
+                {neverList.map((item, i) => (
                   <div
                     key={i}
                     className="p-3.5 rounded-xl bg-white/5 border border-white/10 hover:border-rose-400/50 hover:bg-white/10 transition-all flex items-center gap-3"
                   >
                     <div className="w-7 h-7 rounded-lg bg-rose-500/20 text-rose-300 flex items-center justify-center shrink-0">
-                      <TrendingUp className="w-4 h-4" />
+                      <Check className="w-4 h-4" />
                     </div>
-                    <span className="text-xs sm:text-sm font-semibold text-slate-200">{kpi}</span>
+                    <span className="text-xs sm:text-sm font-semibold text-slate-200">{item}</span>
                   </div>
                 ))}
               </div>
@@ -1206,7 +1148,7 @@ export default function MedicalContentMarketingPage() {
               Frequently Asked <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Questions</span>
             </h2>
             <p className="mt-3 text-slate-600 text-base max-w-2xl mx-auto">
-              Everything you need to know about our content process and clinical accuracy protocols.
+              Common questions about our healthcare communication work.
             </p>
           </div>
 
@@ -1262,8 +1204,8 @@ export default function MedicalContentMarketingPage() {
                 <HelpCircle className="w-6 h-6" />
               </div>
               <div>
-                <h3 className="text-base sm:text-lg font-bold text-white">Have a specific medical specialty in mind?</h3>
-                <p className="text-xs sm:text-sm text-purple-200/80">We plan content across medical and surgical specialties under the relevant NMC, NDC, or AYUSH framework.</p>
+                <h3 className="text-base sm:text-lg font-bold text-white">Have a specific healthcare area in mind?</h3>
+                <p className="text-xs sm:text-sm text-purple-200/80">We plan the work for your area and review it against the rules that apply to it.</p>
               </div>
             </div>
 
@@ -1292,10 +1234,10 @@ export default function MedicalContentMarketingPage() {
 
             <div className="relative z-10 max-w-2xl space-y-3 text-center lg:text-left">
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-white">
-                Ready to Plan Accurate, Reviewed Content?
+                Ready to Discuss Healthcare Communication?
               </h2>
               <p className="text-sm sm:text-base text-purple-200/90 font-light">
-                Connect with our team to discuss your content needs and review process.
+                Connect with our team to discuss your requirements and the review process.
               </p>
             </div>
 
@@ -1304,7 +1246,7 @@ export default function MedicalContentMarketingPage() {
                 href="/contact"
                 className="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-gradient-to-r from-[#e20b27] to-[#b8061e] hover:from-[#c20920] hover:to-[#e20b27] text-white font-bold text-sm shadow-xl shadow-red-500/25 hover:shadow-red-500/40 hover:scale-105 transition-all"
               >
-                <span>Schedule a Discovery Call</span>
+                <span>Let’s Discuss Your Goals</span>
                 <ArrowRight className="w-4 h-4 text-white" />
               </Link>
             </div>

@@ -48,7 +48,7 @@ export default async function TermsPage() {
           body: (
             <p>
               Articles and resources on this site are for general organizational and informational purposes only. They do not constitute
-              medical, legal or financial advice, do not guarantee specific search rankings or clinical or business outcomes, and
+              medical, legal or financial advice, do not guarantee specific search rankings, leads, sales or business outcomes, and
               descriptions of past projects are not a guarantee of future results. Healthcare-related content is not a substitute for
               consultation with a qualified, registered practitioner.
             </p>
@@ -75,9 +75,9 @@ export default async function TermsPage() {
           heading: 'Privacy',
           body: (
             <p>
-              Personal information you submit is handled as described in our <Link href="/privacy">Privacy Policy</Link>, in accordance with
-              the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023 (and 2025 Rules). Please do not
-              submit confidential patient medical records or sensitive personal health information through this website.
+              Personal information you submit is handled as described in our <Link href="/privacy">Privacy Policy</Link>, with reference to
+              applicable Indian law, including the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023.
+              Please do not submit confidential, sensitive or unnecessary personal information, including patient records, through this website.
             </p>
           ),
         },

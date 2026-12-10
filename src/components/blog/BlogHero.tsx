@@ -13,9 +13,12 @@ import {
   ArrowRight,
   ArrowLeft,
   ShieldCheck,
-  Stethoscope,
   MapPin,
   Tag,
+  ShoppingCart,
+  Video,
+  Cpu,
+  Globe,
 } from 'lucide-react';
 import type { BlogCategory } from '@/lib/types';
 
@@ -33,11 +36,13 @@ interface BlogHeroProps {
 }
 
 const focusTopics = [
-  { name: 'Accurate Local Listings', tag: 'Local SEO', icon: MapPin },
-  { name: 'Responsible Health Content', tag: 'Healthcare Marketing', icon: Stethoscope },
-  { name: 'AI Search & Structured Data', tag: 'AI Search', icon: Sparkles },
-  { name: 'Policy-Compliant Campaigns', tag: 'PPC', icon: TrendingUp },
-  { name: 'E-commerce Experience', tag: 'CRO', icon: Flame },
+  { name: 'SEO & Local SEO', tag: 'Local SEO', icon: MapPin },
+  { name: 'Google Ads & Performance Marketing', tag: 'PPC', icon: TrendingUp },
+  { name: 'Meta Ads & Social Media', tag: 'Social Media', icon: Sparkles },
+  { name: 'Website Design', tag: 'Web Design', icon: Globe },
+  { name: 'E-commerce', tag: 'E-commerce', icon: ShoppingCart },
+  { name: 'Video Marketing', tag: 'Video Marketing', icon: Video },
+  { name: 'Technology & Analytics', tag: 'Analytics', icon: Cpu },
 ];
 
 export default function BlogHero({
@@ -107,7 +112,7 @@ export default function BlogHero({
               <span className="relative inline-flex rounded-full h-2 w-2 bg-[#e20b27]" />
             </span>
             <span className="text-xs font-bold tracking-wider uppercase text-slate-200">
-              {badgeLabel || (isCategory ? `Category • ${categoryName}` : 'Codigix Insights & Public-Health Communication')}
+              {badgeLabel || (isCategory ? `Category • ${categoryName}` : 'Codigix Insights')}
             </span>
           </motion.div>
 
@@ -136,9 +141,9 @@ export default function BlogHero({
               </>
             ) : (
               <>
-                Clear Information &{' '}
+                Ideas, Guides and Insights for the{' '}
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-300 via-indigo-200 to-[#ff7585]">
-                  Responsible Communication.
+                  Digital Business World.
                 </span>
               </>
             )}
@@ -154,7 +159,7 @@ export default function BlogHero({
             {subtitle ||
               (isCategory
                 ? `Explore articles and guidance dedicated to ${categoryName?.toLowerCase()}.`
-                : 'Practical guidance on structured information, accurate listings, responsible public-health content and privacy-aware web systems. Articles carry author, reviewer, reference and AI-assistance notes.')}
+                : "Explore practical information on digital marketing, websites, technology, brand communication and online business. Our articles aim to explain concepts clearly and help readers ask better questions about their digital priorities.")}
           </motion.p>
 
           {/* Direct Search Bar */}
@@ -176,7 +181,7 @@ export default function BlogHero({
                 id="hero-blog-search"
                 name="q"
                 defaultValue={searchQuery}
-                placeholder="Search SEO guides, PPC tactics, healthcare playbooks…"
+                placeholder="Search SEO guides, ad strategy, websites, e-commerce…"
                 className="w-full bg-white/10 backdrop-blur-xl border border-white/20 rounded-full pl-12 pr-28 sm:pr-32 py-3.5 sm:py-4 text-sm sm:text-base text-white placeholder-indigo-200/50 focus:outline-none focus:ring-2 focus:ring-[#e20b27] focus:bg-white/15 transition-all shadow-inner"
               />
               <button
@@ -248,7 +253,7 @@ export default function BlogHero({
             </div>
             <div className="text-left">
               <div className="text-lg font-bold text-white leading-tight">Reviewed</div>
-              <div className="text-[11px] text-indigo-200/70">Pre-Publication Review</div>
+              <div className="text-[11px] text-indigo-200/70">Specialist Review Where Needed</div>
             </div>
           </div>
 

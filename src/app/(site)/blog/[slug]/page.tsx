@@ -395,10 +395,10 @@ export default async function BlogPostPage({ params }: Props) {
             {/* Editorial, AI-assistance & reference-sources note */}
             <details aria-label="Editorial notes" className="mt-8 rounded-2xl border border-slate-200 bg-slate-50/70 px-5 py-4 text-[14px] text-slate-600 leading-relaxed [&>p]:mt-3">
               <summary className="cursor-pointer text-[12px] font-bold uppercase tracking-widest text-slate-500">Editorial notes &amp; disclaimer</summary>
-              <p><strong className="font-semibold text-slate-800">Publication &amp; review:</strong> Publication date, author and reviewer details are shown above. Articles undergo internal pre-publication review for factual accuracy, credential and registration disclosures, privacy safeguards and AI labelling.</p>
-              <p><strong className="font-semibold text-slate-800">AI assistance:</strong> AI tools may assist with drafting, research or media preparation. Where they do, content is checked and edited by our team before publication.</p>
-              <p><strong className="font-semibold text-slate-800">Reference sources:</strong> Sources and references are cited within the article text where applicable. Public-health education draws on established consensus and published literature.</p>
-              <p><strong className="font-semibold text-slate-800">Not medical advice:</strong> This article is for general informational purposes only. It does not constitute medical advice, diagnosis or treatment, and does not guarantee specific search rankings or clinical or business outcomes.</p>
+              <p><strong className="font-semibold text-slate-800">Author &amp; dates:</strong> The author name, publication date and updated date (where relevant) are shown above. Where an article covers a specialist topic, a qualified reviewer may be named.</p>
+              <p><strong className="font-semibold text-slate-800">Sources:</strong> We cite reliable sources for factual, legal, medical, financial or technical claims. Please check publication dates and sources, as platform features, laws and technical practices may change.</p>
+              <p><strong className="font-semibold text-slate-800">AI assistance &amp; commercial relationships:</strong> We disclose material commercial relationships and AI assistance where required or material.</p>
+              <p><strong className="font-semibold text-slate-800">Disclaimer:</strong> Articles are provided for general informational purposes. They do not constitute legal, medical, financial or other professional advice. Readers should assess information in the context of their own circumstances and consult an appropriately qualified professional where necessary.</p>
             </details>
 
             {/* Prev / next */}
@@ -429,7 +429,7 @@ export default async function BlogPostPage({ params }: Props) {
                 <div aria-hidden="true" className="absolute -right-10 -top-10 w-36 h-36 rounded-full bg-[#e20b27]/25 blur-2xl" />
                 <p className="relative text-[11px] font-bold uppercase tracking-widest text-white/60 mb-3">Editorial standards</p>
                 <p className="relative text-xl font-bold leading-snug text-white mb-2">Questions about this article?</p>
-                <p className="relative text-sm text-white/75 leading-relaxed mb-5">Our content is for general information only and is reviewed before publication. Get in touch with our team to discuss our content workflow.</p>
+                <p className="relative text-sm text-white/75 leading-relaxed mb-5">Our content is for general information only. We cite sources and disclose AI assistance and commercial relationships where required. Get in touch with our team to discuss your digital priorities.</p>
                 <Link href="/contact" className="relative inline-flex w-full items-center justify-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-semibold text-[#1a1053] hover:bg-[#e20b27] hover:text-white transition-colors">
                   Contact our team <ArrowRight size={15} />
                 </Link>

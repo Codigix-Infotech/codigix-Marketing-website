@@ -5,26 +5,26 @@ import { pageMetadata } from '@/lib/page-seo';
 
 export const generateMetadata = () =>
   pageMetadata({
-    title: 'Newsletter | Codigix Infotech',
-    description: 'Practical updates on web engineering, accurate digital information and responsible health communication from Codigix Infotech.',
+    title: 'Ideas for Better Digital Business | Codigix Infotech Newsletter',
+    description: 'Practical insights on digital marketing, websites, technology and online business growth from Codigix Infotech. Occasional updates only.',
     path: '/newsletter',
   });
 
 const points = [
   {
     icon: BookOpen,
-    title: 'Practical, factual updates',
-    text: 'Short articles on web engineering, structured information, accessibility and clear public-health communication.',
+    title: 'Practical, useful updates',
+    text: 'Short articles on digital marketing, websites, technology, branding and online business.',
   },
   {
     icon: ShieldCheck,
     title: 'Privacy first',
-    text: 'We collect only your email address, handle it under the IT Act, 2000 and the DPDP Act, 2023, and never sell it.',
+    text: 'We collect only your email address, use it to send you updates in line with our Privacy Policy, and never sell it.',
   },
   {
     icon: Mail,
     title: 'Easy to leave',
-    text: 'Every email has a one-click unsubscribe link. No patient information is ever needed to subscribe.',
+    text: 'Occasional updates only. Every email has an unsubscribe link, so you can leave whenever you wish.',
   },
 ];
 
@@ -36,18 +36,18 @@ export default function NewsletterPage() {
           <Mail size={13} className="text-blue-600" /> Newsletter
         </span>
         <h1 className="mt-4 text-3xl font-semibold leading-[1.15] tracking-tight text-[#1a1053] sm:text-4xl lg:text-5xl">
-          Updates from{' '}
-          <span className="bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27] bg-clip-text text-transparent">Codigix Infotech</span>
+          Ideas for Better{' '}
+          <span className="bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27] bg-clip-text text-transparent">Digital Business</span>
         </h1>
         <p className="mx-auto mt-4 max-w-xl text-base font-light leading-relaxed text-slate-600 sm:text-lg">
-          Practical updates on web engineering, accurate digital information and responsible health communication, delivered to your inbox.
+          Get practical insights on digital marketing, websites, technology and online business growth.
         </p>
 
         <div className="mx-auto mt-8 max-w-lg">
           <NewsletterSignup source="newsletter-page" />
           <p className="mt-3 text-xs font-light text-slate-500">
             By subscribing you agree to receive our emails. Read our{' '}
-            <Link href="/privacy" className="underline hover:text-[#1a1053]">Privacy Policy</Link>. Unsubscribe anytime.
+            <Link href="/privacy" className="underline hover:text-[#1a1053]">Privacy Policy</Link>. Unsubscribe whenever you wish.
           </p>
         </div>
       </div>

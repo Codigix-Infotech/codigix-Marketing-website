@@ -14,8 +14,8 @@ import { pageMetadata } from "@/lib/page-seo";
 export async function generateMetadata() {
   const { seo } = await getSettings();
   return pageMetadata({
-    title: seo.default_title || "Web Engineering & Digital Communication | Codigix Infotech",
-    description: seo.default_description || "",
+    title: "Codigix Infotech | Digital Marketing & Technology Services",
+    description: "Codigix Infotech helps businesses build digital visibility and better online experiences through SEO, paid advertising, social media, branding, websites, e-commerce and technology solutions.",
     path: "/",
   });
 }

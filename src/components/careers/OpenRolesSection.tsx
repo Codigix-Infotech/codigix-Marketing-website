@@ -19,114 +19,12 @@ interface OpenRolesSectionProps {
   jobs: JobSummary[];
 }
 
-const defaultRoles: JobSummary[] = [
-  {
-    id: 1,
-    title: 'SEO Executive & Local Search Specialist',
-    slug: 'seo-executive',
-    department: 'SEO & Search',
-    location: 'Pune, Maharashtra',
-    employment_type: 'Full-time',
-    work_mode: 'Hybrid',
-    experience: '1–3 yrs',
-    salary_range: '₹3.5L – ₹6L + Bonus',
-    openings: 2,
-    summary: 'Lead on-page and technical SEO, structured data, and accurate business listing management for healthcare and business clients, without ranking manipulation.',
-    created_at: new Date().toISOString(),
-    updated_at: new Date().toISOString(),
-  },
-  {
-    id: 2,
-    title: 'Performance Marketing & Google Ads Specialist',
-    slug: 'performance-marketing-specialist',
-    department: 'Paid Digital Campaigns',
-    location: 'Pune, Maharashtra',
-    employment_type: 'Full-time',
-    work_mode: 'Hybrid',
-    experience: '2–4 yrs',
-    salary_range: '₹5.5L – ₹9.5L + Bonus',
-    openings: 2,
-    summary: 'Plan and manage policy-compliant Google Ads and Meta campaigns with clear, truthful messaging and transparent audience disclosures.',
-    created_at: new Date().toISOString(),
-    updated_at: new Date().toISOString(),
-  },
-  {
-    id: 3,
-    title: 'Social Media & Short-Form Video Creator',
-    slug: 'social-media-and-video-content-creator',
-    department: 'Creative & Video',
-    location: 'Pune, Maharashtra',
-    employment_type: 'Full-time',
-    work_mode: 'On-site',
-    experience: '1–3 yrs',
-    salary_range: '₹3.5L – ₹6L',
-    openings: 1,
-    summary: 'Script, shoot, and edit educational videos and social content for public-health awareness, with practitioner credential disclosures and AI labels where applicable.',
-    created_at: new Date().toISOString(),
-    updated_at: new Date().toISOString(),
-  },
-  {
-    id: 4,
-    title: 'Medical Content Strategist & Copywriter',
-    slug: 'medical-content-strategist',
-    department: 'Content & Strategy',
-    location: 'Pune, Maharashtra',
-    employment_type: 'Full-time',
-    work_mode: 'Hybrid',
-    experience: '1–4 yrs',
-    salary_range: '₹4.5L – ₹7.5L',
-    openings: 2,
-    summary: 'Write accurate, source-referenced public-health education and institutional content, reviewed for clarity, credential disclosure and compliance before publication.',
-    created_at: new Date().toISOString(),
-    updated_at: new Date().toISOString(),
-  },
-  {
-    id: 5,
-    title: 'UI/UX & Web Designer',
-    slug: 'ui-ux-conversion-designer',
-    department: 'Design & Tech',
-    location: 'Pune, Maharashtra',
-    employment_type: 'Full-time',
-    work_mode: 'Hybrid',
-    experience: '2–4 yrs',
-    salary_range: '₹5L – ₹8.5L',
-    openings: 1,
-    summary: 'Design accessible, privacy-aware web interfaces, department and service pages, and Figma design systems with minimal data collection.',
-    created_at: new Date().toISOString(),
-    updated_at: new Date().toISOString(),
-  },
-  {
-    id: 6,
-    title: 'Healthcare Client Partnerships & Account Manager',
-    slug: 'healthcare-client-growth-manager',
-    department: 'Client Partnerships',
-    location: 'Pune, Maharashtra',
-    employment_type: 'Full-time',
-    work_mode: 'On-site',
-    experience: '2–5 yrs',
-    salary_range: '₹6L – ₹10L + Bonus',
-    openings: 1,
-    summary: 'Serve as the day-to-day partner for hospital administrators and clinics, keeping engagements service-based and aligned with applicable communication guidelines.',
-    created_at: new Date().toISOString(),
-    updated_at: new Date().toISOString(),
-  },
-];
+const defaultRoles: JobSummary[] = [];
 
-const roleSkills: Record<string, string[]> = {
-  'SEO Executive & Local Search Specialist': ['Local Profiles', 'Ahrefs', 'Technical SEO'],
-  'SEO Executive': ['Ahrefs', 'Business Listings', 'Technical SEO'],
-  'Performance Marketing & Google Ads Specialist': ['Google Ads', 'Meta Ads', 'GA4 & Reporting'],
-  'Social Media & Short-Form Video Creator': ['Educational Video', 'Premiere Pro', 'CapCut'],
-  'Social Media & Video Content Creator': ['Video Production', 'CapCut', 'Scripting'],
-  'Medical Content Strategist & Copywriter': ['Source Referencing', 'Health Education', 'AEO Search'],
-  'UI/UX & Web Designer': ['Figma', 'Next.js UX', 'Accessibility'],
-  'UI/UX & Web Conversion Designer': ['Figma', 'Next.js UX', 'Accessibility'],
-  'Healthcare Client Partnerships & Account Manager': ['Client Partnerships', 'GA4 Insights', 'Delivery Reviews'],
-  'Healthcare Client Growth & Account Manager': ['Client Partnerships', 'GA4 Insights', 'Delivery Reviews'],
-};
+const roleSkills: Record<string, string[]> = {};
 
 export default function OpenRolesSection({ jobs }: OpenRolesSectionProps) {
-  const mergedJobs = jobs.length >= 4 ? jobs : defaultRoles;
+  const mergedJobs = jobs.length > 0 ? jobs : defaultRoles;
 
   const [selectedDept, setSelectedDept] = useState<string>('all');
   const [searchQuery, setSearchQuery] = useState<string>('');
@@ -156,7 +54,7 @@ export default function OpenRolesSection({ jobs }: OpenRolesSectionProps) {
               </h2>
             </div>
             <p className="text-xs sm:text-sm text-slate-500">
-              Pune Office & Hybrid Positions
+              Verified, currently open positions
             </p>
           </div>
 
@@ -197,7 +95,7 @@ export default function OpenRolesSection({ jobs }: OpenRolesSectionProps) {
         {filteredJobs.length > 0 ? (
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {filteredJobs.map((job) => {
-              const skills = roleSkills[job.title] || ['Growth', 'Strategy', 'Analytics'];
+              const skills = roleSkills[job.title] || [];
               return (
                 <div
                   key={job.id}
@@ -292,7 +190,7 @@ export default function OpenRolesSection({ jobs }: OpenRolesSectionProps) {
           </div>
         ) : (
           <div className="text-center bg-white rounded-2xl p-8 border border-slate-200">
-            <p className="text-slate-600 text-sm font-semibold mb-3">No positions match your filter criteria.</p>
+            <p className="text-slate-600 text-sm font-semibold mb-3">{mergedJobs.length === 0 ? 'No verified vacancies are listed right now. Send us your profile below.' : 'No positions match your filter criteria.'}</p>
             <button
               onClick={() => {
                 setSelectedDept('all');

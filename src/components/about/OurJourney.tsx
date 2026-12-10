@@ -6,45 +6,45 @@ import { Rocket, Eye, Heart, Target, Award, HeartHandshake, Building2, TrendingU
 const journeySteps = [
   {
     id: 1,
-    title: "The Vision",
-    headline: "Beyond Just Websites",
-    description: "Codigix Infotech Pvt. Ltd. began with a mission to build dependable digital systems and clear, accurate information for organizations that serve the public.",
+    title: "The Beginning",
+    headline: "Marketing + Technology",
+    description: "Codigix Infotech started with a simple idea: effective digital work begins with understanding the business, not simply choosing a platform or posting content.",
     color: "#3b82f6", // blue
     icon: Rocket,
     gradient: "from-blue-600/10 via-blue-400/5 to-transparent"
   },
   {
     id: 2,
-    title: "The Discovery",
-    headline: "The Information Gap",
-    description: "Working with healthcare institutions and enterprises, we saw how often accurate institutional details, practitioner information and public-health education were hard to find, outdated or inconsistent online.",
+    title: "Building Capabilities",
+    headline: "Strategy, Creative & Technology",
+    description: "We built capabilities across search, advertising, social content, design and websites so that connected digital activity could be planned together.",
     color: "#6366f1", // indigo
     icon: Eye,
     gradient: "from-indigo-600/10 via-indigo-400/5 to-transparent"
   },
   {
     id: 3,
-    title: "The Pivot",
-    headline: "Care for Healthcare Sensitivities",
-    description: "That insight shaped our purpose. We work with hospitals, clinics and enterprises to build accurate, accessible and privacy-aware digital presences, following NMC ethical communication principles for allopathic and hospital work, NDC norms for dental work and AYUSH guidelines for Ayurvedic work.",
+    title: "Expanding Services",
+    headline: "A Broader Service Mix",
+    description: "Services grew to include branding, e-commerce, video production and technology and automation support, scoped around each business's requirements.",
     color: "#8b5cf6", // purple
     icon: Heart,
     gradient: "from-purple-600/10 via-purple-400/5 to-transparent"
   },
   {
     id: 4,
-    title: "The Strategy",
-    headline: "Responsible Execution",
-    description: "From technical site optimization and accurate business listings to policy-compliant campaigns and educational content, our services are service-based, never tied to patient procurement, and reviewed internally for accuracy, disclosures, privacy safeguards and AI labelling.",
+    title: "Working Across Industries",
+    headline: "Adapted to Each Sector",
+    description: "We adapt strategy, content and technology to each organisation's audience, operating model and regulatory environment, with specialist review processes for regulated sectors such as healthcare.",
     color: "#d946ef", // fuchsia
     icon: Target,
     gradient: "from-fuchsia-600/10 via-fuchsia-400/5 to-transparent"
   },
   {
     id: 5,
-    title: "Today",
-    headline: "A Dependable Digital Partner",
-    description: "Today, Codigix Infotech Pvt. Ltd. is a Pune-based technology and digital communication firm, working across healthcare institutions, enterprises and commercial businesses on web engineering, structured information design and clear educational communication.",
+    title: "The Next Phase",
+    headline: "Digital Growth",
+    description: "We continue to review performance and adapt as platforms, customer behaviour and technology evolve, helping businesses use digital marketing and technology more effectively.",
     color: "#ec4899", // pink
     icon: Award,
     gradient: "from-pink-600/10 via-pink-400/5 to-transparent"
@@ -137,7 +137,7 @@ export default function OurJourney() {
             <h2 className="text-2xl sm:text-4xl lg:text-5xl font-semibold text-[#1a1053] tracking-tight leading-[1.15]">
               Building Clear, Reliable <br className="hidden md:block" />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">
-                Digital Foundations
+                Digital Growth
               </span>
             </h2>
 
@@ -220,8 +220,8 @@ export default function OurJourney() {
                   <HeartHandshake size={18} />
                 </div>
                 <div className="flex flex-col">
-                  <span className="text-sm font-bold text-[#1a1053] leading-none">DPDP</span>
-                  <span className="text-[10px] font-medium text-slate-500 mt-0.5 whitespace-nowrap">Aligned Forms</span>
+                  <span className="text-sm font-bold text-[#1a1053] leading-none">Strategy</span>
+                  <span className="text-[10px] font-medium text-slate-500 mt-0.5 whitespace-nowrap">Business-first</span>
                 </div>
               </div>
 
@@ -231,8 +231,8 @@ export default function OurJourney() {
                   <Building2 size={18} />
                 </div>
                 <div className="flex flex-col">
-                  <span className="text-sm font-bold text-[#1a1053] leading-none">WCAG</span>
-                  <span className="text-[10px] font-medium text-slate-500 mt-0.5 whitespace-nowrap">2.1 AA Aligned</span>
+                  <span className="text-sm font-bold text-[#1a1053] leading-none">Creative</span>
+                  <span className="text-[10px] font-medium text-slate-500 mt-0.5 whitespace-nowrap">Clear Communication</span>
                 </div>
               </div>
             </div>
@@ -296,8 +296,8 @@ export default function OurJourney() {
                   <TrendingUp size={18} />
                 </div>
                 <div className="flex flex-col">
-                  <span className="text-sm font-bold text-[#1a1053] leading-none">CWV</span>
-                  <span className="text-[10px] font-medium text-slate-500 mt-0.5 whitespace-nowrap">Performance Focus</span>
+                  <span className="text-sm font-bold text-[#1a1053] leading-none">Websites</span>
+                  <span className="text-[10px] font-medium text-slate-500 mt-0.5 whitespace-nowrap">Built for You</span>
                 </div>
               </div>
 
@@ -307,8 +307,8 @@ export default function OurJourney() {
                   <Award size={18} />
                 </div>
                 <div className="flex flex-col">
-                  <span className="text-sm font-bold text-[#1a1053] leading-none">Schema</span>
-                  <span className="text-[10px] font-medium text-slate-500 mt-0.5 whitespace-nowrap">Structured Data</span>
+                  <span className="text-sm font-bold text-[#1a1053] leading-none">Technology</span>
+                  <span className="text-[10px] font-medium text-slate-500 mt-0.5 whitespace-nowrap">Practical Delivery</span>
                 </div>
               </div>
             </div>

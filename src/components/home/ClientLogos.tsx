@@ -86,13 +86,13 @@ export default function ClientLogos({ clients = defaultClients }: { clients?: Cl
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
             <span className="relative inline-flex rounded-full h-2 w-2 bg-blue-600"></span>
           </span>
-          <span>The Codigix Network</span>
+          <span>Selected Work</span>
         </div>
         <h2 className="text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#1a1053] leading-[1.15] tracking-tight mb-3.5">
-          Our Clients in <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Pune & Beyond</span>
+          Work Across <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Industries</span>
         </h2>
         <p className="text-slate-600 font-light text-base sm:text-lg leading-relaxed max-w-2xl">
-          Web engineering and clear digital communication for healthcare institutions, enterprises, and commercial businesses across Pune and beyond.
+          Client names and logos are shown only where written permission has been given.
         </p>
       </div>
 

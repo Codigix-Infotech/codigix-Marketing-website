@@ -1,0 +1,59 @@
+import ServicePageTemplate, { type ServiceItem } from '@/components/services/ServicePageTemplate';
+import { pageMetadata, serviceJsonLd } from '@/lib/page-seo';
+
+const PATH = '/branding-creative-design';
+const TITLE = 'Branding, Creative Design & Content Services | Codigix Infotech';
+const DESCRIPTION = 'We support visual and written brand communication across digital touchpoints, from brand direction to campaign creative and content.';
+
+export const generateMetadata = () => pageMetadata({ title: TITLE, description: DESCRIPTION, path: PATH });
+
+const items: ServiceItem[] = [
+  { icon: 'compass', title: 'Brand discovery and communication direction', desc: "Start from the brand's positioning, audience and objectives." },
+  { icon: 'palette', title: 'Visual identity support and brand asset development', desc: 'Build and organise the assets that make the brand recognisable.' },
+  { icon: 'share', title: 'Social media and campaign creative design', desc: 'Creative for posts, carousels and campaigns across channels.' },
+  { icon: 'layout', title: 'Brochures, presentations, catalogues and digital collateral', desc: 'Clear collateral for sales, events and everyday communication.' },
+  { icon: 'file', title: 'Website copy, product descriptions and business profiles', desc: 'Written communication that explains what the business offers.' },
+  { icon: 'calendar', title: 'Content calendars, scripts and editorial planning', desc: 'Plan what to publish and when, in line with agreed objectives.' },
+  { icon: 'layers', title: 'Creative adaptation for relevant platforms and formats', desc: 'Adapt approved creative to the formats each platform needs.' },
+];
+
+export default function Page() {
+  const schema = serviceJsonLd({ name: 'Branding, Creative Design & Content', serviceType: 'Branding and creative design', description: DESCRIPTION, path: PATH });
+  return (
+    <ServicePageTemplate
+      eyebrow="Branding, Creative Design & Content"
+      headline="Give Your Brand a Clear and Consistent Voice"
+      accent="Clear and Consistent Voice"
+      intro="A consistent brand experience helps customers recognise and understand a business. We support visual and written communication across digital touchpoints, using the brand's positioning, audience and objectives as the starting point."
+      badges={[
+        { icon: 'compass', label: 'Direction', value: 'Brand Discovery' },
+        { icon: 'palette', label: 'Identity', value: 'Visual Assets' },
+        { icon: 'share', label: 'Creative', value: 'Campaign Design' },
+        { icon: 'pen', label: 'Content', value: 'Copy & Planning' },
+      ]}
+      whatWeDoTitle="Branding, Creative Design & Content Services"
+      items={items}
+      stageFocus={[
+        'Understand the brand, audience, offer and objectives.',
+        'Agree communication direction, channels and deliverables.',
+        'Develop copy, design and creative assets.',
+        'Prepare collateral, templates and digital assets for use.',
+        'Publish and adapt creative across the relevant platforms.',
+        'Review the work against agreed objectives and refine.',
+      ]}
+      note={{ title: 'Content standard', body: 'We use authentic visuals and approved assets, and obtain permission for people, locations, music, footage, trademarks and user-generated content where needed. We do not fabricate testimonials, reviews or engagement.' }}
+      faqs={[
+        { q: 'What do you need from us to start?', a: 'A brief overview of your business, audience and objectives, plus any existing brand assets you want us to work with.' },
+        { q: 'Can you work with our existing brand?', a: 'Yes. We can build on existing brand assets and guidelines, or support the development of new ones, depending on your requirements.' },
+        { q: 'Do you handle both design and copy?', a: 'Yes. We support visual design as well as written content such as website copy, product descriptions and business profiles.' },
+        { q: 'Can the creative be adapted for different platforms?', a: 'Yes. We adapt approved creative to the formats and requirements of the relevant platforms.' },
+      ]}
+      related={[
+        { href: '/social-media-marketing', label: 'Social Media Marketing' },
+        { href: '/web-design-development', label: 'Website Design & Development' },
+        { href: '/video-production', label: 'Video Production' },
+      ]}
+      schema={schema}
+    />
+  );
+}

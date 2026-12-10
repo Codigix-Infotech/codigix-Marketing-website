@@ -16,9 +16,9 @@ import { pageMetadata } from '@/lib/page-seo';
 
 export const generateMetadata = () =>
   pageMetadata({
-    title: 'Careers in Pune | Codigix Infotech',
+    title: 'Careers | Build, Create and Grow with Codigix Infotech',
     description:
-      'Join Codigix Infotech, a Pune-based technology and digital communication firm. We hire engineers, SEO specialists, content writers and designers who value ethical communication and data protection.',
+      'Explore opportunities at Codigix Infotech, a Pune-based digital marketing and technology company, and find out how your skills could contribute to our marketing and technology work.',
     path: '/careers',
   });
 
@@ -63,13 +63,13 @@ export default async function CareersPage() {
             <div className="text-center max-w-2xl mx-auto mb-10">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 text-xs font-bold uppercase tracking-wider text-[#1a1053] mb-3">
                 <Sparkles size={13} className="text-[#e20b27]" />
-                Fast-Track Application
+                Send Your Profile
               </div>
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#1a1053] tracking-tight mb-3">
-                Don&apos;t See the Exact Role? Let&apos;s Talk Anyway.
+                Interested in Working With Us?
               </h2>
               <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
-                We are always glad to hear from strong candidates. Send us your resume and examples of your work, or reach out directly to our hiring team.
+                Send us your resume and examples of your work. We only publish verified, open vacancies, but we are glad to hear from people whose skills match our work.
               </p>
 
               {/* Direct Contact Pills */}

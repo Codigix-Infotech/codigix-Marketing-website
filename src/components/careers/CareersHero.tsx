@@ -51,7 +51,7 @@ export default function CareersHero() {
               <span className="relative inline-flex rounded-full h-2 w-2 bg-[#e20b27]" />
             </span>
             <span className="text-xs font-bold tracking-wider uppercase text-slate-200">
-              We&apos;re Hiring Across Engineering, Search & Content
+              Careers at Codigix Infotech
             </span>
           </motion.div>
 
@@ -62,9 +62,9 @@ export default function CareersHero() {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.12] mb-6 text-white"
           >
-            Build Reliable Digital Systems.{' '}
+            Build, Create and Grow{' '}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-300 via-indigo-200 to-[#ff7582]">
-              Grow Your Career with Ethical Communication.
+              with Codigix Infotech
             </span>
           </motion.h1>
 
@@ -75,7 +75,7 @@ export default function CareersHero() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-base sm:text-lg text-indigo-100/80 leading-relaxed max-w-2xl mb-10"
           >
-            Join a Pune-based technology and digital communication firm. Work on web engineering, technical SEO, structured information and educational content, with clear expectations around ethical communication, accuracy and data protection.
+            We value people who enjoy solving problems, learning new tools and creating useful digital experiences. Explore current opportunities and find out how your skills could contribute to our marketing and technology work.
           </motion.p>
 
           {/* Action CTAs */}
@@ -113,8 +113,8 @@ export default function CareersHero() {
               <TrendingUp size={22} />
             </div>
             <div className="text-left">
-              <div className="text-xl font-extrabold text-white leading-tight">Web</div>
-              <div className="text-xs text-indigo-200/70">Engineering &amp; Content</div>
+              <div className="text-xl font-extrabold text-white leading-tight">SEO</div>
+              <div className="text-xs text-indigo-200/70">&amp; Content</div>
             </div>
           </div>
 
@@ -123,8 +123,8 @@ export default function CareersHero() {
               <Trophy size={22} />
             </div>
             <div className="text-left">
-              <div className="text-xl font-extrabold text-white leading-tight">Ethics</div>
-              <div className="text-xs text-indigo-200/70">Communication Standards</div>
+              <div className="text-xl font-extrabold text-white leading-tight">Performance</div>
+              <div className="text-xs text-indigo-200/70">Marketing</div>
             </div>
           </div>
 
@@ -133,8 +133,8 @@ export default function CareersHero() {
               <Award size={22} />
             </div>
             <div className="text-left">
-              <div className="text-xl font-extrabold text-white leading-tight">Learning</div>
-              <div className="text-xs text-indigo-200/70">Support for Certifications</div>
+              <div className="text-xl font-extrabold text-white leading-tight">Social</div>
+              <div className="text-xs text-indigo-200/70">Media &amp; Creative</div>
             </div>
           </div>
 
@@ -143,8 +143,8 @@ export default function CareersHero() {
               <Zap size={22} />
             </div>
             <div className="text-left">
-              <div className="text-xl font-extrabold text-white leading-tight">Reviews</div>
-              <div className="text-xs text-indigo-200/70">Regular Performance Reviews</div>
+              <div className="text-xl font-extrabold text-white leading-tight">Web</div>
+              <div className="text-xs text-indigo-200/70">&amp; Technology</div>
             </div>
           </div>
         </motion.div>

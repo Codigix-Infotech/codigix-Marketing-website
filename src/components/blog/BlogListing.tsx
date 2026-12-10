@@ -338,10 +338,10 @@ export default function BlogListing({
                     Editorial Standards
                   </div>
                   <h3 className="text-2xl font-bold tracking-tight mb-3 text-white leading-snug">
-                    Accurate, Responsible Health Information
+                    Clear, Sourced, Responsibly Published
                   </h3>
                   <p className="text-indigo-100/80 text-sm leading-relaxed mb-6">
-                    Our articles are for general informational purposes only, are not medical advice, and are reviewed before publication. Questions about our content workflow? Get in touch.
+                    We show author names and publication dates, cite reliable sources for factual claims, and disclose material commercial relationships and AI assistance. Articles are general information, not legal, medical, financial or other professional advice. Questions about our content? Get in touch.
                   </p>
                 </div>
 

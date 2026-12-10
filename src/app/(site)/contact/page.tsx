@@ -7,9 +7,9 @@ import { jsonLd } from '@/lib/seo';
 
 export const generateMetadata = () =>
   pageMetadata({
-    title: 'Contact Codigix Infotech | Digital Engineering & Communication, Pune',
+    title: 'Contact Codigix Infotech | Digital Marketing & Technology, Pune',
     description:
-      'Contact Codigix Infotech in Pune to discuss website development, digital infrastructure or educational content services. Please do not share patient medical records through general enquiries.',
+      'Tell Codigix Infotech about your business goals. Our Pune team can discuss SEO, paid advertising, social media, websites, e-commerce and technology support. Please do not send patient records through general enquiries.',
     path: '/contact',
   });
 

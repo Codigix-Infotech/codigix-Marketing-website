@@ -17,8 +17,8 @@ const perks = [
     color: 'from-blue-500/10 to-indigo-500/10 border-blue-200/60 text-blue-600',
     title: 'Meaningful Work & Clear Ownership',
     description:
-      'Work on real web engineering, technical SEO and content projects for hospitals, clinics and enterprises, with clear ownership of your deliverables.',
-    bullets: ['Clear ownership', 'Quality & accuracy focus', 'Real client projects'],
+      'Work on web engineering, SEO, content, creative and campaign projects for businesses across industries, with clear ownership of your deliverables.',
+    bullets: ['Clear ownership', 'Quality & accuracy focus', 'Client projects across industries'],
   },
   {
     icon: Wrench,
@@ -33,19 +33,19 @@ const perks = [
     icon: Stethoscope,
     badge: 'Ethical Practice',
     color: 'from-emerald-500/10 to-teal-500/10 border-emerald-200/60 text-emerald-600',
-    title: 'Learn Ethical Healthcare Communication',
+    title: 'Responsible Communication Practice',
     description:
-      'Learn how to communicate responsibly in healthcare: factual framing, practitioner credential disclosure, NMC, NDC and AYUSH communication principles, and data protection under the IT Act, 2000 and DPDP Act, 2023 (and 2025 Rules).',
-    bullets: ['No patient solicitation', 'Factual, non-promotional content', 'Data protection first'],
+      'Learn how to communicate responsibly: accurate claims, permissions for assets and testimonials, privacy-aware data handling and, for healthcare assignments, a separate compliance review process.',
+    bullets: ['Accurate, supportable claims', 'Permissions for assets', 'Privacy-aware practice'],
   },
   {
     icon: GraduationCap,
     badge: 'Learning',
     color: 'from-amber-500/10 to-orange-500/10 border-amber-200/60 text-amber-600',
-    title: 'Learning & Certification Support',
+    title: 'Learning & Development',
     description:
-      'We support your professional development with role-relevant certifications and a course and book allowance. Details are shared during the interview process.',
-    bullets: ['Role-relevant certifications', 'Course & book allowance', 'Dedicated learning hours'],
+      'Digital marketing and technology change quickly. Learning and development arrangements, where available for a role, are shared during the conversation.',
+    bullets: ['Learning on real work', 'Peer review', 'Shared knowledge'],
   },
   {
     icon: Laptop,
@@ -53,17 +53,17 @@ const perks = [
     color: 'from-rose-500/10 to-red-500/10 border-rose-200/60 text-[#e20b27]',
     title: 'Flexible Hybrid Work',
     description:
-      'Work from our Pune office or take advantage of our hybrid policy. We focus on quality of work rather than micro-managing hours.',
-    bullets: ['Flexible hybrid model', 'Ergonomic workstations', 'Reliable connectivity'],
+      'Work arrangements, including location and hybrid or remote expectations, are stated on each vacancy.',
+    bullets: ['Stated per vacancy', 'Pune-based team', 'Clear expectations'],
   },
   {
     icon: Users2,
     badge: 'Merit Culture',
     color: 'from-indigo-500/10 to-cyan-500/10 border-indigo-200/60 text-indigo-600',
-    title: 'Transparent Merit-Based Growth',
+    title: 'Growth Through Good Work',
     description:
-      'Roles are reviewed regularly. Strong, accurate and compliant work, and initiative in leading improvements, is recognised through progression and compensation.',
-    bullets: ['Regular performance reviews', 'Quality & compliance recognition', 'Clear progression roadmap'],
+      'We review work against agreed objectives. Compensation, where published, is stated on the vacancy.',
+    bullets: ['Agreed objectives', 'Quality focus', 'Clear feedback'],
   },
 ];
 

@@ -7,7 +7,7 @@ import { pageMetadata } from '@/lib/page-seo';
 export const generateMetadata = () =>
   pageMetadata({
     title: 'Privacy Policy | Codigix Infotech',
-    description: 'How Codigix Infotech collects, uses and protects personal information under the IT Act, 2000 and the DPDP Act, 2023 (and 2025 Rules).',
+    description: 'How Codigix Infotech collects, uses and protects personal information collected through this website, with reference to applicable Indian law.',
     path: '/privacy',
   });
 
@@ -28,9 +28,9 @@ export default async function PrivacyPage() {
           heading: 'Legal framework',
           body: (
             <p>
-              We handle personal data in accordance with the Information Technology Act, 2000 and the Digital Personal Data Protection (DPDP)
-              Act, 2023 (and the 2025 Rules made under it). Our healthcare-related work also follows applicable ethical communication
-              principles, but this website is not a medical service and we do not want to receive patient medical information.
+              We handle personal data with reference to the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023
+              and its Rules, whose provisions commence in phases. We map each obligation to our processing activities rather than claiming
+              full compliance or certification. This website is not a medical service and we do not want to receive patient medical information.
             </p>
           ),
         },
@@ -44,7 +44,7 @@ export default async function PrivacyPage() {
                 <li><strong>Job applications:</strong> your name, contact details, experience, current company, LinkedIn or portfolio links, cover letter and the résumé you upload.</li>
                 <li><strong>Newsletter:</strong> your email address if you subscribe through the form in our website footer.</li>
               </ul>
-              <p>Please do not share confidential patient medical records, diagnostic reports, or sensitive personal health information through our forms or email. We collect only the minimum data needed for each purpose. Like most websites, our servers also record basic technical data (IP address, browser type, pages requested and time of visit) to keep the site secure and working.</p>
+              <p>Please do not share confidential, sensitive or unnecessary personal information, including patient records, diagnostic reports or sensitive health information, through our forms or email. We collect only the minimum data needed for each purpose. Like most websites, our servers also record basic technical data (IP address, browser type, pages requested and time of visit) to keep the site secure and working.</p>
             </>
           ),
         },

@@ -51,11 +51,11 @@ export default function CtaSection() {
         transition={{ delay: 0.35, duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
         className="absolute right-0 top-1/4 -rotate-12"
       >
-        <div className="text-2xl font-serif italic text-primary-text mb-1">Higher</div>
+        <div className="text-2xl font-serif italic text-primary-text mb-1">Clear</div>
         <div className="text-2xl font-serif italic text-primary-text mb-1">Goals</div>
-        <div className="text-2xl font-serif italic text-primary-text mb-1">Brighter</div>
+        <div className="text-2xl font-serif italic text-primary-text mb-1">Practical</div>
         <div className="text-2xl font-serif italic text-primary-text relative">
-          Tomorrow
+          Steps
           <svg className="absolute -bottom-4 left-0 w-full text-highlight" viewBox="0 0 100 20">
             <path d="M0 10 Q 50 20 100 0" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
             <path d="M90 0 L100 0 L100 10" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
@@ -115,24 +115,24 @@ export default function CtaSection() {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-blue-600"></span>
               </span>
-              <span>Let's Build What's Next</span>
+              <span>Plan Your Next Digital Step</span>
             </div>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#1a1053] leading-[1.15] tracking-tight mb-4">
-              Build Clear, Reliable <br />
+              Let&apos;s Talk About <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">
-                Digital Foundations
+                Your Business Goals
               </span>
             </h2>
             <p className="text-slate-600 font-light text-base sm:text-lg leading-relaxed max-w-md mb-8">
-              Connect with our team to discuss website engineering, factual information architecture, or public-health content workflows aligned with applicable Indian digital and medical communication guidelines.
+              Tell us a little about your business, what you want to improve and the kind of support you are looking for. Our team can review your enquiry and discuss a suitable next step.
             </p>
 
             <div className="flex flex-wrap items-center gap-5">
               <Link href="/contact" className="inline-flex items-center gap-2 px-8 py-3.5 bg-[#1a1053] hover:bg-[#25186f] text-white rounded-full font-medium text-sm transition-all shadow-[0_8px_20px_rgba(26,16,83,0.18)] hover:-translate-y-0.5">
-                <span>Schedule a Discovery Call</span>
+                <span>Let&apos;s Discuss Your Goals</span>
                 <ArrowRight size={15} />
               </Link>
-              <Link href="/contact" className="text-sm font-medium text-[#1a1053] hover:text-[#e20b27] transition-colors">
+              <Link href="/services" className="text-sm font-medium text-[#1a1053] hover:text-[#e20b27] transition-colors">
                 Explore Our Services →
               </Link>
             </div>

@@ -19,60 +19,60 @@ const chapters = [
     label: "The Foundation",
     title: "Overview",
     subtitle: "Why Codigix Was Founded",
-    domain: "Pune-Based Firm",
-    subdomain: "Web & Information Design",
-    desc: "Codigix Infotech is a technology and digital communication firm based in Pune, working across healthcare institutions, enterprises, and commercial businesses. Our work centers on dependable web engineering, structured information design, search discoverability, and clear educational communication.",
+    domain: "Pune-Based Company",
+    subdomain: "Marketing + Technology",
+    desc: "Codigix Infotech is a Pune-based digital marketing and technology company supporting businesses with online visibility, brand communication, websites, campaigns and digital solutions.",
     icon: Sparkles,
     color: "#2563eb",
     lightBg: "bg-blue-50 text-blue-600 border-blue-100",
     badgeBg: "bg-blue-50 text-blue-700",
     glowColor: "rgba(37, 99, 235, 0.12)",
-    tags: ["Web Engineering", "Structured Information Design"]
+    tags: ["Digital Marketing", "Technology"]
   },
   {
     id: "02",
     label: "The Responsibility",
     title: "Core Values",
-    subtitle: "Our Ethical Commitment",
-    domain: "Ethics & Compliance",
-    subdomain: "Healthcare Ethics & Compliance Commitments",
-    desc: "Our commitments: (1) No patient solicitation or referral incentives. Engagements are strictly service-based and never tied to acquiring individual patients or paying or receiving referral incentives. (2) Factual and non-promotional framing, with accurate institutional details, verified practitioner credentials and registration information, and no unsubstantiated claims or cure promises. (3) Authenticity and AI transparency: no fabricated reviews or deceptive synthetic personas, and clear source disclosures when AI tools assist content or media. (4) Data protection first, aligned with the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023 (and 2025 Rules). All content undergoes internal pre-publication review, and agency fees are never linked to patient procurement.",
+    subtitle: "Our Values",
+    domain: "Clarity & Integrity",
+    subdomain: "How We Work",
+    desc: "Our values: Clarity, so we explain strategy, scope, deliverables and reporting in understandable terms. Accountability, so we define responsibilities and review work against agreed objectives. Creativity and learning, so communication fits the brand, audience and platform and adapts as technology evolves. Integrity, so we avoid fabricated proof, misleading claims and undisclosed commercial relationships.",
     icon: ShieldCheck,
     color: "#7c3aed",
     lightBg: "bg-purple-50 text-purple-600 border-purple-100",
     badgeBg: "bg-purple-50 text-purple-700",
     glowColor: "rgba(124, 58, 237, 0.12)",
-    tags: ["No Patient Solicitation", "AI Transparency", "Data Protection First"]
+    tags: ["Clarity", "Accountability", "Integrity"]
   },
   {
     id: "03",
     label: "The Future Horizon",
     title: "Our Vision",
     subtitle: "Where We Are Heading",
-    domain: "Accurate, Accessible Information",
-    subdomain: "Responsible Digital Presence",
-    desc: "To be a dependable digital partner for healthcare institutions and enterprises, helping them present accurate, accessible and privacy-aware information that supports public understanding.",
+    domain: "Practical, Responsible Solutions",
+    subdomain: "Trusted Digital Partner",
+    desc: "To become a trusted digital partner for businesses seeking practical, responsible and adaptable digital solutions.",
     icon: Eye,
     color: "#059669",
     lightBg: "bg-emerald-50 text-emerald-600 border-emerald-100",
     badgeBg: "bg-emerald-50 text-emerald-700",
     glowColor: "rgba(5, 150, 105, 0.12)",
-    tags: ["Public-Health Education", "Accessibility"]
+    tags: ["Trusted Partner", "Adaptable"]
   },
   {
     id: "04",
     label: "The Core Purpose",
     title: "Our Mission",
-    subtitle: "Clear, Factual Digital Communication",
-    domain: "Information Clarity",
-    subdomain: "Regulatory Alignment",
-    desc: "Our mission is to build reliable websites, accurate institutional profiles and structured public-health content for hospitals, clinics and enterprises, designed around transparency, accessibility and regulatory alignment (NMC for allopathic and hospital work, NDC for dental, AYUSH for Ayurvedic).",
+    subtitle: "Clear Digital Communication",
+    domain: "Strategy & Execution",
+    subdomain: "Marketing + Technology",
+    desc: "To help businesses use digital marketing and technology more effectively through thoughtful strategy, clear communication and dependable execution.",
     icon: Target,
     color: "#e20b27",
     lightBg: "bg-rose-50 text-[#e20b27] border-rose-100",
     badgeBg: "bg-rose-50 text-rose-700",
     glowColor: "rgba(226, 11, 39, 0.12)",
-    tags: ["Transparent Information", "Regulatory Alignment"]
+    tags: ["Thoughtful Strategy", "Dependable Execution"]
   }
 ];
 
@@ -129,7 +129,7 @@ export default function WhyChooseUs() {
           >
             Our Purpose, Values & <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">
-              Ethical Healthcare Communication
+              Responsible Communication
             </span>
           </motion.h2>
 
@@ -140,7 +140,7 @@ export default function WhyChooseUs() {
             transition={{ duration: 0.5, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
             className="text-slate-600 font-light text-base sm:text-lg leading-relaxed mt-3.5 max-w-xl mx-auto"
           >
-            The principles that guide every healthcare engagement we take on.
+            The principles that guide the work we take on across industries.
           </motion.p>
         </div>
 

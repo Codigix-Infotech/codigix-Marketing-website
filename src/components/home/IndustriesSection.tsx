@@ -39,26 +39,20 @@ function AnimatedCounter({ to }: { to: number }) {
 
 export default function IndustriesSection() {
   const specialities = [
-    { name: "Hospital", Icon: Building2, color: "text-blue-500", bg: "bg-blue-50" },
-    { name: "Clinic", Icon: Stethoscope, color: "text-pink-500", bg: "bg-pink-50" },
-    { name: "ENT Specialists", Icon: Ear, color: "text-emerald-500", bg: "bg-emerald-50" },
-    { name: "Dentist", Icon: Smile, color: "text-purple-500", bg: "bg-purple-50" },
-    { name: "Dermatologists", Icon: Sparkles, color: "text-orange-500", bg: "bg-orange-50" },
-    { name: "Neurologist", Icon: Brain, color: "text-blue-500", bg: "bg-blue-50" },
-    { name: "Oncologist", Icon: Activity, color: "text-pink-500", bg: "bg-pink-50" },
-    { name: "Ophthalmologist", Icon: Eye, color: "text-primary-accent", bg: "bg-slate-50" },
-    { name: "Gastroenterologist", Icon: Pill, color: "text-orange-500", bg: "bg-orange-50" },
-    { name: "Cardiologist", Icon: HeartPulse, color: "text-emerald-500", bg: "bg-emerald-50" },
-    { name: "Ayurveda", Icon: Leaf, color: "text-purple-500", bg: "bg-purple-50" },
-    { name: "Surgeons", Icon: Syringe, color: "text-pink-500", bg: "bg-pink-50" },
-    { name: "Gynecologist", Icon: Heart, color: "text-rose-500", bg: "bg-rose-50" },
-    { name: "IVF & Fertility", Icon: Baby, color: "text-indigo-500", bg: "bg-indigo-50" },
+    { name: "Healthcare", Icon: Stethoscope, color: "text-pink-500", bg: "bg-pink-50" },
+    { name: "Retail & E-commerce", Icon: Sparkles, color: "text-orange-500", bg: "bg-orange-50" },
+    { name: "Education & Training", Icon: Brain, color: "text-blue-500", bg: "bg-blue-50" },
+    { name: "Real Estate & Infrastructure", Icon: Building2, color: "text-emerald-500", bg: "bg-emerald-50" },
+    { name: "Hospitality, Catering & Events", Icon: Utensils, color: "text-orange-500", bg: "bg-orange-50" },
+    { name: "Professional Services", Icon: Scale, color: "text-purple-500", bg: "bg-purple-50" },
+    { name: "Manufacturing, B2B & Technology", Icon: Activity, color: "text-blue-500", bg: "bg-blue-50" },
+    { name: "Agro, Tourism & Lifestyle", Icon: Leaf, color: "text-emerald-500", bg: "bg-emerald-50" },
   ];
 
   const otherIndustries = [
-    { name: "Advocate / Legal", Icon: Scale, color: "text-slate-700", bg: "bg-slate-50", border: "border-slate-200" },
-    { name: "Agrotourism", Icon: Tractor, color: "text-emerald-600", bg: "bg-emerald-50", border: "border-emerald-100" },
-    { name: "Catering & Events", Icon: Utensils, color: "text-orange-500", bg: "bg-orange-50", border: "border-orange-100" },
+    { name: "Professional Services", Icon: Scale, color: "text-slate-700", bg: "bg-slate-50", border: "border-slate-200" },
+    { name: "Agro, Tourism & Lifestyle", Icon: Tractor, color: "text-emerald-600", bg: "bg-emerald-50", border: "border-emerald-100" },
+    { name: "Hospitality & Events", Icon: Utensils, color: "text-orange-500", bg: "bg-orange-50", border: "border-orange-100" },
     { name: "More Industries", Icon: Plus, color: "text-primary-accent", bg: "bg-slate-50", border: "border-slate-200" },
   ];
 
@@ -118,21 +112,21 @@ export default function IndustriesSection() {
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-blue-600"></span>
               </span>
               <span className="text-xs font-semibold text-[#1a1053] tracking-wide">
-                Healthcare Specialities · Digital Systems
+                Industries · Digital Solutions
               </span>
             </div>
 
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#1a1053] tracking-tight leading-[1.15] mb-4">
-              Healthcare Specialities. <br className="hidden md:block" />
-              Clear, Accurate <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Digital Information.</span>
+              Digital Solutions for <br className="hidden md:block" />
+              Different <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Business Needs.</span>
             </h2>
 
             <p className="text-slate-600 font-light text-base sm:text-lg leading-relaxed max-w-lg">
-              We build websites, structured information, technical SEO and educational content across medical specialities, with accurate institutional details and verified practitioner credentials, aligned with applicable NMC, NDC and AYUSH communication guidelines.
+              We work with businesses across sectors. The strategy, content and technology mix is adapted to each organisation's audience, operating model and regulatory environment.
             </p>
           </motion.div>
 
-          {/* Healthcare Digital Hub Showcase */}
+          {/* Digital Growth Hub Showcase */}
           <motion.div
             initial={{ opacity: 0, transform: "translate(20px, 0px)" }}
             whileInView={{ opacity: 1, transform: "translate(0px, 0px)" }}
@@ -152,14 +146,14 @@ export default function IndustriesSection() {
                     <Building2 size={22} className="text-white" />
                   </div>
                   <div>
-                    <h4 className="text-[15px] font-semibold text-[#1a1053] leading-tight">Healthcare Digital Hub</h4>
-                    <p className="text-xs text-slate-400 font-light">Clear, Accurate Digital Information</p>
+                    <h4 className="text-[15px] font-semibold text-[#1a1053] leading-tight">Digital Growth Hub</h4>
+                    <p className="text-xs text-slate-400 font-light">Marketing + Technology</p>
                   </div>
                 </div>
 
                 <div className="flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50/80 border border-emerald-200/60 text-emerald-700 text-[11px] font-medium">
                   <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-ping" />
-                  <span>Standards-aligned</span>
+                  <span>Business-first</span>
                 </div>
               </div>
 
@@ -167,18 +161,18 @@ export default function IndustriesSection() {
               <div className="p-4 rounded-2xl bg-gradient-to-br from-[#f8fafe] to-[#eef2f9] border border-slate-200/50 mb-5 relative z-10">
                 <div className="flex items-center justify-between">
                   <div className="flex flex-col">
-                    <span className="text-2xl font-semibold text-[#1a1053] tracking-tight">WCAG</span>
-                    <span className="text-[10px] font-light text-slate-500 uppercase tracking-wider">2.1 AA aligned</span>
+                    <span className="text-2xl font-semibold text-[#1a1053] tracking-tight">Strategy</span>
+                    <span className="text-[10px] font-light text-slate-500 uppercase tracking-wider">Business-first</span>
                   </div>
                   <div className="h-7 w-[1px] bg-slate-200" />
                   <div className="flex flex-col">
-                    <span className="text-2xl font-semibold text-[#e20b27] tracking-tight">Schema</span>
-                    <span className="text-[10px] font-light text-slate-500 uppercase tracking-wider">Structured data</span>
+                    <span className="text-2xl font-semibold text-[#e20b27] tracking-tight">Creative</span>
+                    <span className="text-[10px] font-light text-slate-500 uppercase tracking-wider">Clear communication</span>
                   </div>
                   <div className="h-7 w-[1px] bg-slate-200" />
                   <div className="flex flex-col">
-                    <span className="text-2xl font-semibold text-emerald-600 tracking-tight">DPDP</span>
-                    <span className="text-[10px] font-light text-slate-500 uppercase tracking-wider">Aligned forms</span>
+                    <span className="text-2xl font-semibold text-emerald-600 tracking-tight">Technology</span>
+                    <span className="text-[10px] font-light text-slate-500 uppercase tracking-wider">Built for you</span>
                   </div>
                 </div>
               </div>
@@ -186,16 +180,16 @@ export default function IndustriesSection() {
               {/* Managed Specialties Floating Tag Cloud */}
               <div className="flex flex-wrap items-center gap-2 relative z-10">
                 <span className="px-3 py-1 rounded-xl bg-blue-50/80 text-blue-700 border border-blue-100/80 text-xs font-light flex items-center gap-1.5">
-                  <Building2 size={13} className="text-blue-500" /> Hospitals
+                  <Building2 size={13} className="text-blue-500" /> Retail & E-commerce
                 </span>
                 <span className="px-3 py-1 rounded-xl bg-purple-50/80 text-purple-700 border border-purple-100/80 text-xs font-light flex items-center gap-1.5">
-                  <Smile size={13} className="text-purple-500" /> Dental Clinics
+                  <Smile size={13} className="text-purple-500" /> Education & Training
                 </span>
                 <span className="px-3 py-1 rounded-xl bg-rose-50/80 text-[#e20b27] border border-rose-100/80 text-xs font-light flex items-center gap-1.5">
-                  <Baby size={13} className="text-[#e20b27]" /> IVF & Fertility
+                  <Baby size={13} className="text-[#e20b27]" /> Real Estate
                 </span>
                 <span className="px-3 py-1 rounded-xl bg-emerald-50/80 text-emerald-700 border border-emerald-100/80 text-xs font-light flex items-center gap-1.5">
-                  <HeartPulse size={13} className="text-emerald-500" /> Specialist Departments
+                  <HeartPulse size={13} className="text-emerald-500" /> Professional Services
                 </span>
               </div>
             </div>
@@ -206,12 +200,12 @@ export default function IndustriesSection() {
         <div className="mb-6 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <div className="bg-gradient-to-r from-[#1a1053] to-[#382f7c] text-white text-[11px] font-medium uppercase tracking-wider py-1 px-3.5 rounded-full flex items-center gap-1.5 shadow-sm">
-              <Star size={11} className="text-amber-400 fill-amber-400" /> Primary Specialities
+              <Star size={11} className="text-amber-400 fill-amber-400" /> Industries
             </div>
-            <h3 className="text-xl font-semibold text-[#1a1053]">Medical Disciplines We Support</h3>
+            <h3 className="text-xl font-semibold text-[#1a1053]">Industries We Work With</h3>
           </div>
           <span className="text-xs font-light text-slate-400 hidden sm:inline-block">
-            Continuous medical category coverage
+            Strategy adapted to each sector
           </span>
         </div>
 
@@ -245,10 +239,10 @@ export default function IndustriesSection() {
             <div className="bg-slate-100 text-slate-600 text-[11px] font-medium uppercase tracking-wider py-1 px-3 rounded-full shadow-xs border border-slate-200/60">
               Cross-Industry Work
             </div>
-            <h3 className="text-xl font-semibold text-[#1a1053]">Other Industries We Cater To</h3>
+            <h3 className="text-xl font-semibold text-[#1a1053]">More Ways We Support Businesses</h3>
           </div>
           <p className="text-xs font-light text-slate-400 hidden sm:inline-block">
-            Dependable web engineering applied to diverse business sectors
+            Marketing and technology applied to diverse business sectors
           </p>
         </div>
 
@@ -304,9 +298,9 @@ export default function IndustriesSection() {
             </div>
             <div>
               <h4 className="font-semibold text-white text-[14px] leading-tight mb-1">
-                Have a specialized practice?
+                Have a specialised business?
               </h4>
-              <p className="text-slate-300 text-[11px] font-light leading-snug">Let's discuss website engineering and clear information design for your domain.</p>
+              <p className="text-slate-300 text-[11px] font-light leading-snug">Tell us about your audience and objectives and we will suggest a suitable mix of services.</p>
             </div>
           </motion.div>
         </div>
@@ -319,7 +313,7 @@ export default function IndustriesSection() {
             </div>
             <div>
               <h4 className="font-semibold text-[#1a1053] text-lg leading-none mb-1">
-                Healthcare &amp; Enterprise
+                Businesses Across Sectors
               </h4>
               <p className="text-[11px] font-light text-slate-500 uppercase tracking-wider">Sectors We Work With</p>
             </div>
@@ -328,13 +322,13 @@ export default function IndustriesSection() {
           <div className="flex-1 hidden md:flex items-center justify-center px-8">
             <div className="h-[1px] w-full bg-slate-200 relative">
               <span className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 bg-[#fafbfe] px-4 text-[10px] font-light text-slate-400 tracking-[0.2em] uppercase whitespace-nowrap">
-                Reliable Digital Foundations For Healthcare
+                Marketing + Technology For Business Growth
               </span>
             </div>
           </div>
 
           <Link href="/services" className="group flex items-center gap-2 text-sm font-semibold text-[#1a1053] hover:text-[#e20b27] transition-colors shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-accent rounded-lg px-2 py-1 relative">
-            <span>Explore All Specialities</span>
+            <span>Explore All Industries</span>
             <ChevronRight size={16} className="transition-transform duration-300 group-hover:translate-x-1" />
             <span className="absolute -bottom-1 left-2 right-8 h-[2px] bg-[#e20b27] scale-x-0 origin-left transition-transform duration-300 group-hover:scale-x-100" />
           </Link>

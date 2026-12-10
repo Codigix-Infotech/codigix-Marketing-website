@@ -11,8 +11,10 @@ type SearchParams = { page?: string; tag?: string; q?: string };
 export async function generateMetadata({ searchParams }: { searchParams: SearchParams }): Promise<Metadata> {
   const { seo } = await getSettings();
   const page = Number(searchParams.page) || 1;
-  const title = page > 1 ? `${seo.blog_title} – Page ${page}` : seo.blog_title || 'Insights & Blog';
-  const description = seo.blog_description;
+  const title = page > 1 ? `${seo.blog_title} – Page ${page}` : seo.blog_title || 'Insights & Blog | Digital Marketing & Technology';
+  const description =
+    seo.blog_description ||
+    'Practical guides and insights on digital marketing, SEO, websites, e-commerce, video and technology for businesses across industries.';
   // Search and tag result pages are thin/duplicate content: keep them out of the index.
   const filtered = Boolean(searchParams.q || searchParams.tag);
   const image = absoluteUrl(seo.default_og_image || '/logo.png');

@@ -3,24 +3,20 @@ import { HelpCircle } from 'lucide-react';
 
 const faqs = [
   {
-    q: 'Do I need previous healthcare experience to apply?',
-    a: 'Not necessarily. If you have strong fundamentals in web development, technical SEO, content, video or UX, we will train you on our internal review practices, including ethical healthcare communication principles (NMC, NDC and AYUSH frameworks where relevant), the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023 (and 2025 Rules).',
+    q: 'How do I apply?',
+    a: 'Use the application form on this page, or write to the careers email shown above with your resume and examples of your work. We only list roles that are actively open; if none matches, you can still send your profile.',
   },
   {
-    q: 'What does your hybrid work policy look like?',
-    a: 'We operate with high trust. Most roles are hybrid (2–3 days in our Pune creative studio for team jams and client strategy huddles, and the rest from home). Fully remote options are also available for select senior content and technical roles.',
+    q: 'Are all roles listed here currently open?',
+    a: 'Only verified, currently open vacancies are published in the Current Openings section. If none is shown, there is no published vacancy at the moment.',
   },
   {
-    q: 'How are performance reviews and incentives handled?',
-    a: 'Roles are reviewed regularly against agreed delivery, quality and compliance goals. Incentives are never tied to acquiring individual patients or to patient referrals; details for each role are shared during the interview process.',
+    q: 'What happens after I apply?',
+    a: 'Our team reviews applications against the role requirements and contacts shortlisted candidates. Role-specific details such as location, work mode and selection steps are shared on the vacancy or during the conversation.',
   },
   {
-    q: 'What tools and equipment will I have access to?',
-    a: 'Every team member gets modern workstation hardware plus licensed access to the professional tools your role needs, such as SEO, design, video and development tools. Where AI tools are used, outputs are reviewed and labelled in line with our AI-transparency practice.',
-  },
-  {
-    q: 'How fast is the interview and offer timeline?',
-    a: 'We respect your schedule and move quickly. From your initial application to a formal offer, our process typically takes between 4 to 8 business days.',
+    q: 'How is my personal data handled?',
+    a: 'We use the details you submit only to consider your application, in accordance with our Privacy Policy. Please do not include unnecessary sensitive personal information in your application.',
   },
 ];
 
@@ -37,7 +33,7 @@ export default function CareersFaq() {
             Frequently Asked <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Questions</span>
           </h2>
           <p className="text-slate-500 mt-2 text-sm sm:text-base">
-            Everything you need to know about working and growing at Codigix.
+            Answers about applying to Codigix Infotech.
           </p>
         </div>
 

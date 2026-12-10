@@ -153,27 +153,27 @@ export default function ClientVisuals({ videos = defaultVideos }: { videos?: Vid
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200/90 shadow-2xs mb-3.5">
                 <Video size={13} className="text-[#e20b27] animate-pulse" />
                 <span className="text-xs font-semibold text-[#1a1053] tracking-wide">
-                  Educational Video Production
+                  Video &amp; Content Production
                 </span>
               </div>
 
               <h2 className="text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#1a1053] tracking-tight leading-[1.15] mb-4">
-                Public-Health Education <br />
+                Clear, Engaging <br />
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">
-                  in Video
+                  Business Video
                 </span>
               </h2>
 
               <p className="text-slate-600 font-light text-base sm:text-lg leading-relaxed mb-4 max-w-md">
-                Structured video and social content focused on public-health awareness, institutional updates, and clear educational explanations.
+                Video can help explain a product, introduce a service, document an event or communicate a business update. We support planning and production of platform-appropriate video content.
               </p>
 
               <p className="text-slate-500 font-light text-xs sm:text-sm leading-relaxed mb-8 max-w-md">
-                Practitioner credential disclosures are included, and AI-assisted media is clearly labelled where applicable.
+                Interview and founder-led content is produced with consent, and AI-assisted media is disclosed where required.
               </p>
 
               <div className="flex items-center gap-4">
-                <Link href="/social-media-marketing" className="inline-flex items-center gap-2 px-7 py-3.5 bg-[#1a1053] hover:bg-[#25186f] text-white rounded-full font-medium text-sm transition-all shadow-md">
+                <Link href="/video-production" className="inline-flex items-center gap-2 px-7 py-3.5 bg-[#1a1053] hover:bg-[#25186f] text-white rounded-full font-medium text-sm transition-all shadow-md">
                   <span>Explore Video Services</span> <ArrowRight size={15} />
                 </Link>
               </div>
@@ -230,7 +230,7 @@ export default function ClientVisuals({ videos = defaultVideos }: { videos?: Vid
 
               <div className="flex items-center gap-2 text-xs font-medium text-blue-600 hover:text-blue-800 transition-colors">
                 <Youtube size={15} />
-                <span>Educational video &amp; social content</span>
+                <span>Video &amp; marketing content</span>
               </div>
             </div>
 

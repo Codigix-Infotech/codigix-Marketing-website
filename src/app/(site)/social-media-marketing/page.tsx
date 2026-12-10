@@ -45,48 +45,48 @@ import {
 const whatWeDoList = [
   {
     num: "01",
-    title: "Platform Strategy for Instagram, Facebook & LinkedIn",
-    desc: "A structured content roadmap tailored to your organization, audience, and geographic area in Pune/PCMC, with clear editorial standards.",
+    title: "Platform & Audience Planning",
+    desc: "Identify the platforms and audiences that suit your business, and plan how your brand should appear on each.",
     icon: Share2,
     color: "from-pink-600 to-rose-600",
     bg: "bg-pink-50 text-pink-600 border-pink-200"
   },
   {
     num: "02",
-    title: "AI & Media Transparency",
-    desc: "Any AI-assisted visuals, voiceovers, or edits used in permitted content are explicitly marked with source disclosures.",
+    title: "Content Pillars, Calendars & Campaign Themes",
+    desc: "A content calendar built around clear pillars and campaign themes that reflect your brand, offers and audience.",
     icon: Sparkles,
     color: "from-purple-600 to-indigo-600",
     bg: "bg-purple-50 text-purple-600 border-purple-200"
   },
   {
     num: "03",
-    title: "Public-Health & Explainer Formats",
-    desc: "Clear educational segments, facility/service overviews, and structured Q&A formats reviewed prior to publication.",
+    title: "Post, Carousel, Story & Short-Form Video Creative",
+    desc: "Creative assets adapted to each platform and format, using authentic visuals and approved brand assets.",
     icon: Play,
     color: "from-rose-600 to-red-600",
     bg: "bg-rose-50 text-rose-600 border-rose-200"
   },
   {
     num: "04",
-    title: "Community Management & Responsible Engagement",
-    desc: "Professional responses to general comments and questions, directing personal medical queries to appropriate channels and never discussing individual patient information publicly.",
+    title: "Captions, Adaptation & Publishing Coordination",
+    desc: "Caption writing, content adaptation and coordinated publishing so your channels stay consistent.",
     icon: MessageCircle,
     color: "from-blue-600 to-cyan-600",
     bg: "bg-blue-50 text-blue-600 border-blue-200"
   },
   {
     num: "05",
-    title: "Practitioner & Regulatory Alignment",
-    desc: "Where medical professionals participate in public educational communication, we include accurate qualification, specialty, and registration disclosures as required.",
+    title: "Community Management Guidelines & Escalation Workflows",
+    desc: "Agreed guidelines for responding to comments and messages, with clear escalation workflows for anything that needs your team.",
     icon: Users,
     color: "from-amber-600 to-orange-600",
     bg: "bg-amber-50 text-amber-600 border-amber-200"
   },
   {
     num: "06",
-    title: "Monthly Content & Compliance Reporting",
-    desc: "Transparent monthly reporting on content published, review status, disclosures applied, and platform insights.",
+    title: "Monthly Content & Performance Reviews",
+    desc: "A regular review of content published and platform performance, with recommended next steps.",
     icon: BarChart3,
     color: "from-emerald-600 to-teal-600",
     bg: "bg-emerald-50 text-emerald-600 border-emerald-200"
@@ -96,27 +96,27 @@ const whatWeDoList = [
 const whatYouGetCards = [
   {
     icon: Award,
-    title: "Clear Institutional Presence",
-    desc: "Accurate, consistent institutional and practitioner profiles across your social channels, with credentials and registration disclosed.",
-    stat: "Accurate",
-    statLabel: "Profile Information",
+    title: "Clear Brand Presence",
+    desc: "Consistent, accurate profiles and visuals across the platforms that matter to your audience.",
+    stat: "Consistent",
+    statLabel: "Brand Presence",
     color: "from-blue-600 to-indigo-600",
     bg: "bg-blue-50/80 border-blue-200/70"
   },
   {
     icon: Flame,
-    title: "Educational Content",
-    desc: "Valuable public-health education through clear explainers, awareness posts, and general Q&A stories.",
-    stat: "Educational",
+    title: "Relevant Content",
+    desc: "Posts, carousels, stories and short-form video planned around your audience and business objectives.",
+    stat: "Relevant",
     statLabel: "Content Focus",
     color: "from-rose-600 to-pink-600",
     bg: "bg-rose-50/80 border-rose-200/70"
   },
   {
     icon: MessageCircle,
-    title: "Responsible Engagement",
-    desc: "Professional handling of general queries, with privacy-aware guidance and no discussion of individual medical cases.",
-    stat: "Privacy-Aware",
+    title: "Responsible Community Handling",
+    desc: "Agreed guidelines and escalation workflows for comments and messages.",
+    stat: "Guided",
     statLabel: "Community Handling",
     color: "from-emerald-600 to-teal-600",
     bg: "bg-emerald-50/80 border-emerald-200/70"
@@ -124,9 +124,9 @@ const whatYouGetCards = [
   {
     icon: Share2,
     title: "Multi-Platform Consistency",
-    desc: "Consistent messaging across Instagram, Facebook, YouTube, and LinkedIn, with AI-assisted media labelled.",
-    stat: "Consistent",
-    statLabel: "Cross-Platform Messaging",
+    desc: "Content adapted to each platform's formats while keeping your brand voice consistent.",
+    stat: "Adapted",
+    statLabel: "Platform Formats",
     color: "from-purple-600 to-indigo-600",
     bg: "bg-purple-50/80 border-purple-200/70"
   }
@@ -135,57 +135,57 @@ const whatYouGetCards = [
 const socialServicesIncluded = [
   {
     title: "Social Media Management",
-    subtitle: "Complete Platform Handling",
-    desc: "End-to-end management of your organization's Instagram, Facebook & LinkedIn pages with planned, reviewed posting.",
+    subtitle: "Planning & Publishing",
+    desc: "Platform and audience planning, content calendars and publishing coordination for your social channels.",
     icon: Share2,
     color: "text-blue-600 bg-blue-50 border-blue-200/70",
-    pill: "Full Management",
-    points: ["Planned story updates & regular feed posts", "Profile consistency & bio accuracy", "Hashtag curation for accurate discoverability"]
+    pill: "Management",
+    points: ["Platform and audience planning", "Content pillars, calendars and campaign themes", "Publishing coordination"]
   },
   {
-    title: "Paid Social Awareness",
-    subtitle: "Policy-Compliant Campaigns",
-    desc: "Targeted, policy-compliant social campaigns with clear, truthful messaging and transparent audience disclosures.",
+    title: "Paid Social Coordination",
+    subtitle: "Where Appropriate",
+    desc: "Coordination of paid social campaigns with your organic content, where appropriate for your objectives.",
     icon: Target,
     color: "text-emerald-600 bg-emerald-50 border-emerald-200/70",
-    pill: "Transparent Targeting",
-    points: ["Truthful, non-soliciting ad copy", "Transparent audience disclosures", "No inducements or cure promises"]
+    pill: "Paid Social",
+    points: ["Objectives and audience criteria agreed in advance", "Creative aligned with organic content", "Clear reporting on spend and results"]
   },
   {
-    title: "Educational Video Production",
-    subtitle: "Public-Health Explainers",
-    desc: "Educational videos on public-health topics, department introductions, and facility overviews, with practitioner credentials disclosed.",
+    title: "Short-Form Video Creative",
+    subtitle: "Reels, Shorts & Stories",
+    desc: "Short-form vertical video and story creative adapted to each platform's format.",
     icon: Video,
     color: "text-pink-600 bg-pink-50 border-pink-200/70",
-    pill: "Educational Video",
-    points: ["Script writing with practitioner review", "Professional video editing & captions", "AI-assisted media clearly labelled"]
+    pill: "Video Creative",
+    points: ["Concepts and scripts for short-form video", "Editing, captions and graphics", "Format adaptation for each platform"]
   },
   {
-    title: "WhatsApp Business Communication",
-    subtitle: "Structured Communication",
-    desc: "Set up business communication flows for general information, with clear privacy notices and no collection of medical records.",
-    icon: Smartphone,
+    title: "Post & Carousel Creative",
+    subtitle: "Design & Copy",
+    desc: "Post, carousel and story design with caption writing that reflects your brand and audience.",
+    icon: Layout,
     color: "text-teal-600 bg-teal-50 border-teal-200/70",
-    pill: "Business Messaging",
-    points: ["Clear greeting & information menu", "Privacy notice on first contact", "Guidance not to share medical records"]
+    pill: "Creative",
+    points: ["Post, carousel and story design", "Caption writing and content adaptation", "Authentic visuals and approved assets"]
   },
   {
-    title: "Practitioner Profile Content",
-    subtitle: "Credential Disclosure",
-    desc: "Accurate practitioner profile content that discloses qualifications and registration details, built around medical ethics and patient education.",
+    title: "Community Management Guidelines",
+    subtitle: "Responses & Escalation",
+    desc: "Guidelines and escalation workflows for responding to comments and messages in a consistent way.",
     icon: Activity,
     color: "text-indigo-600 bg-indigo-50 border-indigo-200/70",
-    pill: "Credentials Disclosed",
-    points: ["Verified qualifications & registration numbers", "Educate on general health topics", "Avoid comparative or superlative claims"]
+    pill: "Community",
+    points: ["Agreed response guidelines", "Escalation workflows for your team", "Permissions for people, music, footage and trademarks"]
   },
   {
-    title: "Verification & Profile Accuracy",
-    subtitle: "Official Profile Setup",
-    desc: "Assistance with official platform verification and accurate business profile information, where applicable.",
+    title: "Monthly Content & Performance Reviews",
+    subtitle: "Reporting",
+    desc: "A regular review of what was published and how it performed, with recommended next steps.",
     icon: BadgeCheck,
     color: "text-amber-600 bg-amber-50 border-amber-200/60",
-    pill: "Verification",
-    points: ["Meta verification submission support", "WhatsApp official business account setup", "Institutional brand protection"]
+    pill: "Reporting",
+    points: ["Content published against the calendar", "Platform insights summary", "Recommendations for the next month"]
   }
 ];
 
@@ -193,137 +193,137 @@ const strategySteps = [
   {
     phase: "01",
     stepNum: 1,
-    name: "Research",
-    time: "Days 1–3",
-    title: "Scope & Regulatory Review",
-    stage: "Scope Audit",
-    timeline: "Days 1–3",
+    name: "Discover",
+    time: "Planning",
+    title: "Platform & Audience Planning",
+    stage: "Discovery",
+    timeline: "Planning",
     icon: Search,
-    deliverable: "Content Scope & Disclosure Checklist",
+    deliverable: "Platform & Audience Plan",
     badgeBg: "bg-blue-50 text-blue-600 border-blue-200",
     boxBg: "bg-blue-50/70 border-blue-200/90",
     points: [
-      "Review of existing social content for accuracy and disclosures",
-      "Identification of public-health topics suited to education",
-      "Confirmation of applicable NMC, NDC, or AYUSH communication principles"
+      "Review of your existing social profiles and content",
+      "Identification of relevant audiences and platforms",
+      "Agreement on objectives and measures"
     ]
   },
   {
     phase: "02",
     stepNum: 2,
     name: "Calendar",
-    time: "Days 4–7",
-    title: "Monthly Content Architecture & Calendaring",
+    time: "Planning",
+    title: "Content Pillars, Calendars & Campaign Themes",
     stage: "Content Strategy",
-    timeline: "Days 4–7",
+    timeline: "Planning",
     icon: Layout,
-    deliverable: "30-Day Content Plan with Review Schedule",
+    deliverable: "Content Calendar",
     badgeBg: "bg-purple-50 text-purple-600 border-purple-200",
     boxBg: "bg-purple-50/70 border-purple-200/90",
     points: [
-      "Content pillars: Educational, Institutional Updates & Awareness",
-      "Practitioner recording schedule with reviewed scripts",
-      "Source references noted for each educational topic"
+      "Content pillars aligned with your brand and audience",
+      "Campaign themes and posting schedule",
+      "Review and approval steps agreed with your team"
     ]
   },
   {
     phase: "03",
     stepNum: 3,
-    name: "Production",
-    time: "Weeks 2–3",
-    title: "Educational Video Reels & Carousels",
+    name: "Create",
+    time: "Production",
+    title: "Post, Carousel, Story & Short-Form Video Creative",
     stage: "Creative Production",
-    timeline: "Weeks 2–3",
+    timeline: "Production",
     icon: Video,
-    deliverable: "Edited Educational Videos & Carousels",
+    deliverable: "Platform-Ready Creative Assets",
     badgeBg: "bg-pink-50 text-pink-600 border-pink-200",
     boxBg: "bg-pink-50/70 border-pink-200/90",
     points: [
-      "Captions, visuals, and clear explanatory animations",
-      "Educational carousels with accurate institutional branding",
-      "General Q&A stories with privacy-safe questions"
+      "Design and video creative for each format",
+      "Caption writing and content adaptation",
+      "Authentic visuals, with permissions obtained where needed"
     ]
   },
   {
     phase: "04",
     stepNum: 4,
-    name: "Publishing",
+    name: "Publish",
     time: "Ongoing",
-    title: "Multi-Platform Scheduling & Publishing",
+    title: "Publishing Coordination",
     stage: "Platform Distribution",
     timeline: "Ongoing",
     icon: Share2,
-    deliverable: "Scheduled Multi-Channel Distribution",
+    deliverable: "Scheduled Publishing",
     badgeBg: "bg-amber-50 text-amber-600 border-amber-200",
     boxBg: "bg-amber-50/70 border-amber-200/90",
     points: [
-      "Scheduled posting after pre-publication review",
-      "Accurate Pune & PCMC location tagging",
-      "Consistent publishing across Instagram, Facebook & LinkedIn"
+      "Scheduling after approval",
+      "Consistent publishing across your chosen platforms",
+      "Material relationships disclosed where required"
     ]
   },
   {
     phase: "05",
     stepNum: 5,
-    name: "Paid Boost",
-    time: "Weeks 3–4",
-    title: "Policy-Compliant Awareness Boosts",
+    name: "Amplify",
+    time: "Where appropriate",
+    title: "Paid Social Coordination",
     stage: "Paid Amplification",
-    timeline: "Weeks 3–4",
+    timeline: "Where appropriate",
     icon: Zap,
-    deliverable: "Transparent Paid Awareness Campaigns",
+    deliverable: "Coordinated Paid Social Plan",
     badgeBg: "bg-rose-50 text-rose-600 border-rose-200",
     boxBg: "bg-rose-50/70 border-rose-200/90",
     points: [
-      "Location-based awareness campaigns with clear disclosures",
-      "Boosting of educational content, not promotional offers",
-      "Truthful ad copy with no inducements or cure promises"
+      "Objectives, audiences and budgets agreed in advance",
+      "Creative that matches your organic content",
+      "Reporting that separates spend from results"
     ]
   },
   {
     phase: "06",
     stepNum: 6,
-    name: "Community",
-    time: "Ongoing",
-    title: "Community Management & Reporting",
+    name: "Review",
+    time: "Monthly",
+    title: "Community Management & Monthly Reviews",
     stage: "Engagement & Review",
-    timeline: "Ongoing",
+    timeline: "Monthly",
     icon: MessageCircle,
-    deliverable: "Monthly Content & Compliance Report",
+    deliverable: "Monthly Content & Performance Review",
     badgeBg: "bg-emerald-50 text-emerald-600 border-emerald-200",
     boxBg: "bg-emerald-50/70 border-emerald-200/90",
     points: [
-      "Professional responses to general comments and questions",
-      "Redirection of personal medical queries to appropriate channels",
-      "Monthly report on content published, disclosures, and platform insights"
+      "Responses guided by agreed community guidelines",
+      "Escalation of issues that need your team",
+      "Monthly review of content and platform performance"
     ]
   }
 ];
 
 const whyChooseCodigix = [
   {
-    title: "Ethics-First Approach",
-    desc: "We understand medical terminology, patient sensitivities, and healthcare communication ethics, and apply a pre-publication review to every piece of content.",
+    title: "Business-First Discovery",
+    desc: "We understand your business and audience before recommending channels, formats or a posting plan.",
     icon: ShieldCheck
   },
   {
-    title: "Educational, Not Promotional",
-    desc: "Every post and video is built to inform and educate on public-health topics, not to solicit or promote.",
+    title: "Integrated Thinking",
+    desc: "Social content planned together with your website, search and paid activity.",
     icon: Target
   },
   {
-    title: "Transparent Reporting",
-    desc: "We report on content published, disclosures applied, and platform insights so you always know what is live.",
+    title: "Clear Scope & Deliverables",
+    desc: "Scope, timelines and deliverables explained in plain terms before work begins.",
     icon: BarChart3
   },
   {
-    title: "Healthcare Experience",
-    desc: "Experience working with doctors, dental clinics, specialty practices, and multi-specialty hospitals under the relevant NMC, NDC, and AYUSH principles.",
+    title: "Honest Reporting",
+    desc: "Reports that distinguish activity, platform metrics and business outcomes.",
     icon: Award
   },
   {
-    title: "Local Understanding",
-    desc: "Familiarity with Pune & PCMC languages and neighborhoods, used to keep content clear and relevant.",
+    title: "Pune-Based Team",
+    desc: "A Pune-based team working with businesses across industries.",
     icon: Globe
   }
 ];
@@ -368,47 +368,47 @@ const clientShowcase = [
 ];
 
 const toolsList = [
-  "Meta Business Suite & Creator Studio",
-  "Canva Pro & Adobe Creative Cloud",
-  "CapCut & Premiere Pro for Educational Video",
-  "WhatsApp Business Platform",
-  "Social Media Insights & Analytics Tools",
-  "Content Review & Approval Workflow"
+  "Content planning calendars",
+  "Design and creative software",
+  "Video editing software",
+  "Platform-native publishing tools",
+  "Platform insights and analytics",
+  "Content review and approval workflow"
 ];
 
 const kpiList = [
   "Content Published vs. Planned Calendar",
-  "Disclosure Checklist Completion",
-  "AI-Assisted Media Labelling Status",
-  "Pre-Publication Review Status",
-  "Platform Insights (Reach & Engagement)",
-  "Profile Information Accuracy"
+  "Posting Consistency",
+  "Reach & Engagement (platform insights)",
+  "Community Response Handling",
+  "Profile Information Accuracy",
+  "Monthly Review Status"
 ];
 
 const faqs = [
   {
-    q: "Why does social media matter for healthcare organizations?",
-    a: "Many people look for general health information on Instagram and Facebook. A clear, educational and accurate social presence helps organizations share public-health awareness content and institutional updates responsibly."
+    q: "Why does social media matter for a business?",
+    a: "Social media gives businesses a way to share useful information, present products and services, communicate updates and take part in relevant conversations with their audience."
   },
   {
-    q: "Do you write scripts and produce educational videos?",
-    a: "Yes. We provide end-to-end video support: researching public-health topics, writing clear scripts based on established consensus, guiding camera delivery, and editing videos with captions and graphics. Practitioner credentials are disclosed and AI-assisted media is labelled."
+    q: "Do you create the content as well as manage the channels?",
+    a: "Yes. We plan content pillars and calendars, develop post, carousel, story and short-form video creative, write captions and coordinate publishing. The exact scope is agreed with you."
   },
   {
-    q: "How often will you post on our social media channels?",
-    a: "We agree a publishing calendar with you based on your goals and review capacity. Typical plans combine educational reels and carousels with regular stories, always subject to pre-publication review."
+    q: "How often will you post on our channels?",
+    a: "We agree a publishing calendar with you based on your objectives, audience and review capacity."
   },
   {
-    q: "Can you help with platform verification?",
-    a: "Yes. We assist with the documentation and submission process for official Meta verification and a WhatsApp official business account, where eligible. We cannot guarantee that a platform will approve a request."
+    q: "Do you manage paid social campaigns?",
+    a: "We coordinate paid social campaigns where appropriate. Campaign performance varies with budget, competition, offer, audience and creative, so we do not guarantee leads, sales or ROAS."
   },
   {
-    q: "Do you use patient testimonials or before-and-after content?",
-    a: "No. For medical engagements we do not publish promotional patient testimonials, before-and-after content, or reviews as marketing. Our content focuses on public-health education and factual institutional information."
+    q: "What content standards do you follow?",
+    a: "We use authentic visuals and approved assets, obtain permissions for people, locations, music, footage, trademarks and user-generated content, and disclose material relationships where required. We do not fabricate testimonials, followers, reviews or engagement."
   },
   {
-    q: "Is social media content compliant with medical advertising ethics?",
-    a: "Our medical-engagement content follows NMC (allopathic/hospital), NDC (dental), and AYUSH (Ayurvedic) communication principles, with credential disclosures and an internal pre-publication review. Data is handled in line with the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023 (and 2025 Rules)."
+    q: "How do we get started?",
+    a: "Contact our team with a short overview of your business and objectives. We can discuss scope, timelines and next steps."
   }
 ];
 
@@ -481,8 +481,8 @@ export default function SocialMediaMarketingPage() {
                 <Instagram size={16} />
               </div>
               <div>
-                <p className="text-[10px] text-slate-500 font-bold uppercase tracking-wider leading-none mb-1 text-left">Educational Reach</p>
-                <p className="text-sm text-[#1a1053] font-extrabold leading-none text-left">Awareness Videos</p>
+                <p className="text-[10px] text-slate-500 font-bold uppercase tracking-wider leading-none mb-1 text-left">Platforms</p>
+                <p className="text-sm text-[#1a1053] font-extrabold leading-none text-left">Audience Planning</p>
               </div>
             </motion.div>
 
@@ -497,7 +497,7 @@ export default function SocialMediaMarketingPage() {
               </div>
               <div>
                 <p className="text-[10px] text-slate-500 font-bold uppercase tracking-wider leading-none mb-1 text-left">Community</p>
-                <p className="text-sm text-[#1a1053] font-extrabold leading-none text-left">Responsible Engagement</p>
+                <p className="text-sm text-[#1a1053] font-extrabold leading-none text-left">Guided Engagement</p>
               </div>
             </motion.div>
 
@@ -511,8 +511,8 @@ export default function SocialMediaMarketingPage() {
                 <TrendingUp size={16} />
               </div>
               <div>
-                <p className="text-[10px] text-slate-500 font-bold uppercase tracking-wider leading-none mb-1 text-left">Disclosures</p>
-                <p className="text-sm text-[#1a1053] font-extrabold leading-none text-left">Credentials Disclosed</p>
+                <p className="text-[10px] text-slate-500 font-bold uppercase tracking-wider leading-none mb-1 text-left">Creative</p>
+                <p className="text-sm text-[#1a1053] font-extrabold leading-none text-left">Posts, Reels & Stories</p>
               </div>
             </motion.div>
 
@@ -526,8 +526,8 @@ export default function SocialMediaMarketingPage() {
                 <ShieldCheck size={16} />
               </div>
               <div>
-                <p className="text-[10px] text-slate-500 font-bold uppercase tracking-wider leading-none mb-1 text-left">Compliance</p>
-                <p className="text-sm text-[#1a1053] font-extrabold leading-none text-left">Ethics-Aligned Content</p>
+                <p className="text-[10px] text-slate-500 font-bold uppercase tracking-wider leading-none mb-1 text-left">Reporting</p>
+                <p className="text-sm text-[#1a1053] font-extrabold leading-none text-left">Monthly Reviews</p>
               </div>
             </motion.div>
           </div>
@@ -539,24 +539,24 @@ export default function SocialMediaMarketingPage() {
               <span className="relative inline-flex rounded-full h-2 w-2 bg-pink-500"></span>
             </span>
             <span className="text-xs sm:text-sm font-semibold text-[#1a1053] tracking-wide">
-              Social Media & Educational Video
+              Social Media Marketing & Management
             </span>
           </div>
 
           {/* Main Title */}
           <h1 className="text-4xl sm:text-5xl lg:text-[64px] font-extrabold text-[#1a1053] tracking-tight leading-[1.1] mb-6 max-w-4xl relative z-20">
-            Educational Video & <br className="hidden lg:block" /> Structured Social Communication
+            Build a Consistent and <br className="hidden lg:block" /> Relevant Social Media Presence
             <span className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27] mt-3">
-              Public-Health Education, Clearly Told
+              Planned, Creative and Consistent
             </span>
           </h1>
 
           {/* Hero Subtitle */}
           <p className="text-base sm:text-lg lg:text-xl text-slate-600 font-light leading-relaxed max-w-2xl mx-auto mb-10 relative z-20">
-            We plan, shoot, edit, and structure short- and long-form video and social content focused on public-health education, institutional updates, and clear brand storytelling.
+            Social media gives businesses a way to share useful information, present products and services, communicate updates and participate in relevant conversations. We help plan and manage content that reflects the brand and its audience.
           </p>
           <p className="text-xs sm:text-sm text-slate-500 font-light leading-relaxed max-w-2xl mx-auto mb-10 -mt-6 relative z-20">
-            Compliance Note: We do not produce promotional patient testimonials, sensationalized medical claims, or deceptive synthetic endorsements.
+            Content standard: We use authentic visuals and approved assets, obtain permissions for people, locations, music, footage, trademarks and user-generated content, disclose material relationships where required, and do not fabricate testimonials, followers, reviews or engagement.
           </p>
 
           {/* CTA Buttons */}
@@ -565,14 +565,14 @@ export default function SocialMediaMarketingPage() {
               href="/contact"
               className="inline-flex items-center justify-center gap-3 px-8 py-4 bg-[#1a1053] hover:bg-[#281878] text-white rounded-full font-semibold text-base transition-all shadow-[0_10px_25px_-5px_rgba(26,16,83,0.25)] hover:shadow-[0_15px_30px_-5px_rgba(26,16,83,0.35)] transform hover:-translate-y-0.5"
             >
-              <span>Schedule a Discovery Call</span>
+              <span>Let’s Discuss Your Goals</span>
               <ArrowRight size={18} />
             </Link>
             <a
               href="#strategy"
               className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white border border-slate-200 hover:bg-slate-50 text-[#1a1053] rounded-full font-semibold text-base shadow-xs transition-all"
             >
-              <span>Explore Our 6-Step Process</span>
+              <span>Explore Our Process</span>
               <ChevronDown size={18} />
             </a>
           </div>
@@ -590,16 +590,16 @@ export default function SocialMediaMarketingPage() {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-pink-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-pink-600"></span>
               </span>
-              <span>Our Execution Deliverables</span>
+              <span>What We Do</span>
             </div>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#1a1053] tracking-tight leading-[1.15]">
               Comprehensive <br className="hidden sm:block" />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">
-                Educational Social Content Services
+                Social Media Services
               </span>
             </h2>
             <p className="text-slate-600 text-base sm:text-lg font-light leading-relaxed max-w-2xl mx-auto">
-              A structured social media content service for doctors, clinics, hospitals, and enterprises, built around accuracy, disclosure, and educational communication.
+              A structured service covering planning, creative, publishing and community management, built around your brand and audience.
             </p>
           </div>
 
@@ -663,16 +663,16 @@ export default function SocialMediaMarketingPage() {
                 <div className="rounded-2xl bg-white border border-slate-200/90 shadow-lg p-6 space-y-4">
                   <div className="flex items-center justify-between border-b border-slate-100 pb-3">
                     <span className="text-xs font-bold text-slate-600 uppercase">Content Process</span>
-                    <span className="text-xs font-bold text-pink-600">Reviewed Content</span>
+                    <span className="text-xs font-bold text-pink-600">Planned Content</span>
                   </div>
 
                   <div className="space-y-3">
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 flex items-center justify-between">
                       <div className="flex items-center gap-2.5">
                         <span className="w-6 h-6 rounded-full bg-pink-600 text-white text-xs font-bold flex items-center justify-center">1</span>
-                        <span className="text-xs font-bold text-slate-800">Planned, Reviewed Content</span>
+                        <span className="text-xs font-bold text-slate-800">Planned Content</span>
                       </div>
-                      <span className="text-[11px] text-pink-600 font-semibold">Accuracy</span>
+                      <span className="text-[11px] text-pink-600 font-semibold">Strategy</span>
                     </div>
 
                     <div className="flex justify-center text-slate-300">
@@ -682,9 +682,9 @@ export default function SocialMediaMarketingPage() {
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 flex items-center justify-between">
                       <div className="flex items-center gap-2.5">
                         <span className="w-6 h-6 rounded-full bg-rose-600 text-white text-xs font-bold flex items-center justify-center">2</span>
-                        <span className="text-xs font-bold text-slate-800">Educational Reels &amp; Posts</span>
+                        <span className="text-xs font-bold text-slate-800">Posts, Reels &amp; Stories</span>
                       </div>
-                      <span className="text-[11px] text-rose-600 font-semibold">Credentials Disclosed</span>
+                      <span className="text-[11px] text-rose-600 font-semibold">Creative</span>
                     </div>
 
                     <div className="flex justify-center text-slate-300">
@@ -694,9 +694,9 @@ export default function SocialMediaMarketingPage() {
                     <div className="p-3 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center justify-between">
                       <div className="flex items-center gap-2.5">
                         <span className="w-6 h-6 rounded-full bg-emerald-600 text-white text-xs font-bold flex items-center justify-center">3</span>
-                        <span className="text-xs font-bold text-emerald-900">Responsible Community Management</span>
+                        <span className="text-xs font-bold text-emerald-900">Community Management</span>
                       </div>
-                      <span className="text-[11px] text-emerald-700 font-bold">Privacy-Aware</span>
+                      <span className="text-[11px] text-emerald-700 font-bold">Guided</span>
                     </div>
                   </div>
                 </div>
@@ -709,16 +709,16 @@ export default function SocialMediaMarketingPage() {
                 </span>
 
                 <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1a1053] tracking-tight">
-                  Social Media is Not About Posting — It’s About Accuracy and Clarity
+                  Social Media Is Not About Posting — It’s About Relevance and Consistency
                 </h2>
 
                 <p className="text-slate-600 text-base sm:text-lg leading-relaxed">
-                  Social content about health needs care. <br className="hidden sm:inline" />
-                  <strong className="text-[#1a1053] font-bold">We treat it as a channel for accurate, educational, responsibly reviewed communication.</strong>
+                  Good social content needs a plan. <br className="hidden sm:inline" />
+                  <strong className="text-[#1a1053] font-bold">We treat it as a channel for useful, relevant and consistent communication.</strong>
                 </p>
 
                 <div className="p-4 rounded-xl bg-pink-50 border-l-4 border-pink-500 text-pink-950 text-sm font-semibold">
-                  Your social media becomes a consistent, dependable channel for accurate institutional and public-health information.
+                  Your social media becomes a consistent, dependable channel for sharing information, products, services and updates.
                 </div>
 
                 <div className="space-y-3 pt-2">
@@ -726,19 +726,19 @@ export default function SocialMediaMarketingPage() {
                   <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                     <li className="flex items-center gap-2.5 text-sm text-slate-700 font-medium">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0" />
-                      <span>Planned, reviewed educational content</span>
+                      <span>Planned, brand-relevant content</span>
                     </li>
                     <li className="flex items-center gap-2.5 text-sm text-slate-700 font-medium">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0" />
-                      <span>Public-health awareness topics</span>
+                      <span>Platform and audience planning</span>
                     </li>
                     <li className="flex items-center gap-2.5 text-sm text-slate-700 font-medium">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0" />
-                      <span>Responsible DM &amp; story engagement</span>
+                      <span>Responsible community management</span>
                     </li>
                     <li className="flex items-center gap-2.5 text-sm text-slate-700 font-medium">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0" />
-                      <span>Practitioner credential disclosure</span>
+                      <span>Monthly content and performance reviews</span>
                     </li>
                   </ul>
                 </div>
@@ -761,7 +761,7 @@ export default function SocialMediaMarketingPage() {
               What You Get With Our Social Media Services
             </h2>
             <p className="text-slate-600 text-base sm:text-lg">
-              Clear institutional presence and educational content that is accurate, consistent, and responsibly reviewed.
+              A consistent brand presence and relevant content, planned and reviewed against agreed objectives.
             </p>
           </div>
 
@@ -807,7 +807,7 @@ export default function SocialMediaMarketingPage() {
 
 
         {/* ========================================================================= */}
-        {/* SECTION 5: WHAT IS INCLUDED IN OUR HEALTHCARE SOCIAL MEDIA SERVICES? */}
+        {/* SECTION 5: WHAT IS INCLUDED IN OUR SOCIAL MEDIA SERVICES? */}
         {/* ========================================================================= */}
         <section className="py-16 sm:py-24 max-w-7xl m-auto border-t border-slate-200/80 max-w-7xl mx-auto">
           <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
@@ -818,7 +818,7 @@ export default function SocialMediaMarketingPage() {
               What Is Included In Our Social Media Services?
             </h2>
             <p className="text-slate-600 text-base sm:text-lg">
-              Structured, compliance-aware offerings designed around accuracy, disclosure, and clear educational communication.
+              Planning, creative, publishing and community support shaped around your brand and audience.
             </p>
           </div>
 
@@ -877,7 +877,7 @@ export default function SocialMediaMarketingPage() {
               Our 6-Step Social Media Process
             </h2>
             <p className="text-slate-600 text-base sm:text-lg">
-              A structured framework for planning, producing, reviewing, and publishing accurate educational content across Pune & PCMC.
+              A structured framework for planning, producing, reviewing and publishing content for your platforms.
             </p>
           </div>
 
@@ -1091,7 +1091,7 @@ export default function SocialMediaMarketingPage() {
               Why Choose Codigix Infotech
             </h2>
             <p className="text-slate-600 text-base sm:text-lg">
-              We understand practitioner schedules, clinical nuances, and the content formats that explain health topics clearly.
+              We plan content around your business, audience and platforms, and explain scope and reporting in clear terms.
             </p>
           </div>
 
@@ -1124,15 +1124,15 @@ export default function SocialMediaMarketingPage() {
                 <span className="text-xs font-bold text-amber-400 uppercase tracking-wider flex items-center gap-1.5">
                   <Sparkles className="w-3.5 h-3.5" /> Educational Video Discovery Call
                 </span>
-                <h3 className="text-lg font-bold text-white">Want an educational video plan?</h3>
-                <p className="text-xs text-slate-300">We review your specialty and outline educational video topics suited to public-health awareness.</p>
+                <h3 className="text-lg font-bold text-white">Want a social media content plan?</h3>
+                <p className="text-xs text-slate-300">We review your current profiles and outline a practical content direction for your business.</p>
               </div>
               <div className="pt-4">
                 <Link
                   href="/contact"
                   className="inline-flex items-center gap-2 text-xs font-bold px-4 py-2.5 rounded-lg bg-[#e20b27] hover:bg-red-700 text-white transition-colors"
                 >
-                  <span>Schedule a Discovery Call</span>
+                  <span>Let’s Discuss Your Goals</span>
                   <ArrowRight className="w-4 h-4" />
                 </Link>
               </div>
@@ -1145,14 +1145,14 @@ export default function SocialMediaMarketingPage() {
         {/* SECTION 8: CLIENT SUCCESS SHOWCASE (SAME AS SEO PAGE) */}
         {/* ========================================================================= */}
         <ClientShowcaseSection
-          badgeText="Selected Work by Regulatory Scope"
-          headingPrefix="Organizations Across Pune & PCMC"
+          badgeText="Selected Work, Shown with Client Permission"
+          headingPrefix="Businesses Across Industries"
           headingGradient="Work With Codigix Infotech"
-          subtitle="Website architecture, factual service pages, and technical hygiene for healthcare organizations (NMC and NDC frameworks) and non-medical businesses, which sit outside NMC scope."
+          subtitle="Selected projects are shown only with client permission, with the business context and work delivered explained."
           strategicAdvantageTitle="How We Create Content"
-          strategicAdvantageSubtitle="Clinical accuracy, clear scripts, and practitioner credential disclosure."
-          guaranteeTitle="Ethical Communication Commitment"
-          guaranteeQuote='"Every video, script, and visual follows medical communication ethics, with credential disclosures and AI-assisted media labelled."'
+          strategicAdvantageSubtitle="Planned, relevant and consistent content across platforms."
+          guaranteeTitle="Content Standard"
+          guaranteeQuote='"Content is planned around your brand and audience, using authentic visuals and approved assets, with permissions obtained and material relationships disclosed where required."'
         />
 
 
@@ -1172,7 +1172,7 @@ export default function SocialMediaMarketingPage() {
                 </div>
                 <div>
                   <h3 className="text-xl sm:text-2xl font-bold text-white">Tools &amp; Technologies</h3>
-                  <p className="text-xs text-slate-300">Modern content editing and social automation stack</p>
+                  <p className="text-xs text-slate-300">Tools commonly used in social content workflows</p>
                 </div>
               </div>
 
@@ -1226,7 +1226,7 @@ export default function SocialMediaMarketingPage() {
               FAQ : <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Frequently Asked Questions</span>
             </h2>
             <p className="text-slate-600 text-sm sm:text-base">
-              Everything you need to know about our social media process, educational video production, and verification support.
+              Everything you need to know about our social media process and reporting.
             </p>
           </div>
 
@@ -1280,8 +1280,8 @@ export default function SocialMediaMarketingPage() {
                 <Instagram size={18} />
               </div>
               <div>
-                <h4 className="text-sm font-bold text-[#1a1053]">Need a content and disclosure review?</h4>
-                <p className="text-xs text-slate-600">Our team will review your current social profiles and outline accurate, educational content improvements.</p>
+                <h4 className="text-sm font-bold text-[#1a1053]">Need a content direction review?</h4>
+                <p className="text-xs text-slate-600">Our team will review your current social profiles and outline practical content improvements.</p>
               </div>
             </div>
             <Link
@@ -1306,15 +1306,15 @@ export default function SocialMediaMarketingPage() {
             <div className="relative z-10 max-w-3xl mx-auto text-center space-y-6">
               <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/20 text-xs font-bold text-pink-300">
                 <Sparkles className="w-4 h-4" />
-                <span>Clear Social Communication</span>
+                <span>Relevant Social Presence</span>
               </div>
 
               <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight">
-                Ready to Plan Educational Social Content?
+                Ready to Plan Your Social Media Content?
               </h2>
 
               <p className="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto">
-                Let’s plan accurate, educational content with clear credential disclosures and responsible review.
+                Tell us about your business and we will discuss a suitable content plan.
               </p>
 
               <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -1323,7 +1323,7 @@ export default function SocialMediaMarketingPage() {
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-xl bg-gradient-to-r from-pink-500 to-rose-600 hover:from-pink-600 hover:to-rose-700 text-white font-extrabold text-base shadow-lg shadow-pink-500/20 hover:shadow-xl transition-all"
                 >
                   <Sparkles className="w-5 h-5 text-white" />
-                  <span>Schedule a Discovery Call</span>
+                  <span>Let’s Discuss Your Goals</span>
                   <ArrowRight className="w-5 h-5" />
                 </Link>
 

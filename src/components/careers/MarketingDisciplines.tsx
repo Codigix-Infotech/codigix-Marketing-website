@@ -12,47 +12,47 @@ import {
 const disciplines = [
   {
     icon: Search,
-    title: 'SEO & Local Profile Management',
-    tagline: 'Technical SEO, Structured Data, Accurate Business Listings & AEO',
+    title: 'SEO & Content',
+    tagline: 'Technical SEO, Content Briefs, Local Search & Reporting',
     description:
-      'Our SEO team works on technical site optimization, structured metadata, crawl and index health, and accurate management of business listing details, without ranking manipulation or guaranteed position claims.',
-    rolesCount: '2 Open Roles',
+      'Keyword research, technical and on-page SEO, content briefs and reporting, without ranking guarantees.',
+    rolesCount: 'Role family',
     tools: ['Ahrefs', 'Semrush', 'Screaming Frog', 'GA4 & GSC'],
   },
   {
     icon: TrendingUp,
-    title: 'Paid Digital Campaigns',
-    tagline: 'Google Search, Meta Ads, Policy-Compliant Campaign Setup',
+    title: 'Performance Marketing',
+    tagline: 'Google Ads, Meta Ads, Tracking & Reporting',
     description:
-      'Plan and run policy-compliant search and social campaigns built around clear, truthful messaging and transparent audience disclosures, for healthcare and commercial clients.',
-    rolesCount: '2 Open Roles',
+      'Campaign setup, budget monitoring, tracking, optimisation and reporting, with clear messaging that follows platform policies.',
+    rolesCount: 'Role family',
     tools: ['Google Ads', 'Meta Ads Manager', 'Tag Manager', 'TripleWhale'],
   },
   {
     icon: Video,
-    title: 'Educational Video & Social Content',
-    tagline: 'Public-Health Awareness Videos, Scripting & Editing',
+    title: 'Social Media, Creative & Video',
+    tagline: 'Content Planning, Design, Scripting & Editing',
     description:
-      'Script, shoot and edit clear educational video and social content for public-health awareness and institutional updates, with practitioner credential disclosures and AI source labels where applicable.',
-    rolesCount: '1 Open Role',
+      'Content planning, copywriting, design coordination, video production and publishing, with permissions and AI labels where applicable.',
+    rolesCount: 'Role family',
     tools: ['Premiere Pro', 'CapCut', 'After Effects', 'Canva Pro'],
   },
   {
     icon: Layout,
-    title: 'UI/UX & Web Development',
-    tagline: 'Next.js & React Engineering, Tailwind, Accessibility',
+    title: 'Web & Technology',
+    tagline: 'UI/UX, Development, Testing & Integrations',
     description:
-      'Design and build fast, accessible, mobile-friendly web experiences with transparent privacy notices and minimal data collection on forms, aligned with Indian data-protection laws.',
-    rolesCount: '1 Open Role',
+      'UI/UX, development, testing, integrations and maintenance for responsive, usable websites with appropriate privacy controls.',
+    rolesCount: 'Role family',
     tools: ['Figma', 'Next.js 14', 'TailwindCSS', 'Hotjar'],
   },
   {
     icon: Users,
-    title: 'Client Partnerships & Delivery',
-    tagline: 'Healthcare Partnerships, Account Direction, Delivery Reviews',
+    title: 'Client Strategy & Accounts',
+    tagline: 'Briefing, Coordination, Timelines & Review',
     description:
-      'Act as the day-to-day partner for clinic founders, hospital administrators and enterprise teams, keeping engagements service-based and aligned with applicable communication guidelines.',
-    rolesCount: '1 Open Role',
+      'Briefing, coordination, timelines, communication and review for client engagements across industries.',
+    rolesCount: 'Role family',
     tools: ['HubSpot CRM', 'Looker Studio', 'Slack', 'Notion'],
   },
 ];

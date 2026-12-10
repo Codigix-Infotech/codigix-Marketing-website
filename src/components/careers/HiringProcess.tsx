@@ -4,15 +4,15 @@ import { Send, PhoneCall, BrainCircuit, Handshake, CheckCircle2 } from 'lucide-r
 const steps = [
   {
     step: '01',
-    title: 'Quick Application Review',
-    timing: 'Within 48 Hours',
+    title: 'Application Review',
+    timing: 'Application Review',
     description:
-      'We respect your time. Our hiring team reviews your resume and portfolio within two business days. We aim to respond to every applicant.',
+      'Our hiring team reviews your resume and portfolio against the role requirements.',
     icon: Send,
   },
   {
     step: '02',
-    title: '30-Min Discovery Conversation',
+    title: 'Discovery Conversation',
     timing: 'Culture & Goals',
     description:
       'A relaxed conversation with a senior team member about your past work, career ambitions, and what gets you excited.',
@@ -23,15 +23,15 @@ const steps = [
     title: 'Practical Work Discussion',
     timing: 'Proof of Thinking',
     description:
-      'No grueling 10-hour assignments or free work. You will walk through a real engineering, content or communication problem live, including how you would handle accuracy, disclosure and data-protection considerations.',
+      'You will walk through a practical engineering, content, marketing or communication problem, including how you would handle accuracy and privacy considerations.',
     icon: BrainCircuit,
   },
   {
     step: '04',
     title: 'Offer & Onboarding',
-    timing: 'Decision in 48 Hours',
+    timing: 'Offer',
     description:
-      'Transparent compensation and clear incentive structures that are never linked to patient procurement. We send out offers quickly.',
+      'Compensation and terms are explained clearly, and role-specific details are confirmed with you.',
     icon: Handshake,
   },
 ];

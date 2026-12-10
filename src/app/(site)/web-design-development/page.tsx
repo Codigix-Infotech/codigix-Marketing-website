@@ -51,63 +51,63 @@ import {
 const whatWeDoList = [
   {
     num: "01",
-    title: "Responsive UI & Front-End Engineering",
-    desc: "Clean layouts across desktop and mobile devices with fast load performance and accessible contrast and navigation."
+    title: "Business & Website Requirement Discovery",
+    desc: "We learn about your business, audience and goals, and define what the website needs to do."
   },
   {
     num: "02",
-    title: "Privacy-First Forms & Disclosures",
-    desc: "Clear consent notices, data minimization on inquiry forms, and alignment with the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023 (and 2025 Rules)."
+    title: "Information Architecture & User Journey Planning",
+    desc: "A clear structure, navigation and user journeys so visitors can find relevant information and take the next step."
   },
   {
     num: "03",
-    title: "Maintainable CMS & Content Workflows",
-    desc: "Easy-to-update structures for institutional announcements, educational resources, and factual directories."
+    title: "UI/UX Design & Responsive Front-End Development",
+    desc: "User-focused design and responsive front-end development that works across desktop and mobile devices."
   },
   {
     num: "04",
-    title: "Secure portal & report-download integration",
-    desc: "Secure, access-controlled portals and digital report downloads, built with data minimization and security in mind."
+    title: "CMS-Based Websites & Custom Development",
+    desc: "CMS-based websites or custom development, depending on scope, built to be maintainable."
   },
   {
     num: "05",
-    title: "SEO-ready architecture & structured data",
-    desc: "Built with clean schema markup, logical URL structures, accurate meta tags, and a Core Web Vitals focus from day one."
+    title: "Service, Product, Portfolio & Landing Pages",
+    desc: "Pages that explain what you offer, present your work and give each campaign a clear destination."
   },
   {
     num: "06",
-    title: "Ongoing maintenance & security support",
-    desc: "Uptime monitoring, regular cloud backups, SSL encryption, speed optimization, and regular content updates."
+    title: "Forms, Integrations & Technical SEO Foundations",
+    desc: "Contact forms and appropriate integrations, technical SEO foundations, testing, launch and maintenance."
   }
 ];
 
 const whatYouGet = [
   {
     icon: Layout,
-    title: "Clear, Accessible Design",
-    desc: "Every page layout, color choice, and button is designed for clarity, readability, and accessibility.",
-    badge: "WCAG 2.1 AA Aligned",
+    title: "Clear, Usable Design",
+    desc: "Page layouts, navigation and calls to action designed so visitors understand what you offer and what to do next.",
+    badge: "Usability",
     color: "from-blue-600 to-indigo-600"
   },
   {
     icon: Zap,
-    title: "Fast & Mobile-Optimized",
-    desc: "Pages built with a Core Web Vitals focus, so they load quickly and stay usable on mobile devices.",
-    badge: "Core Web Vitals Focused",
+    title: "Fast & Mobile-Friendly",
+    desc: "Responsive pages built with attention to performance, so they load quickly and stay usable on mobile devices.",
+    badge: "Performance",
     color: "from-amber-600 to-orange-600"
   },
   {
     icon: Search,
-    title: "SEO-Ready Structure",
-    desc: "Technical SEO built in — structured data, sitemaps, OpenGraph tags, and clean semantic HTML5, with no ranking guarantees.",
-    badge: "Structured Data",
+    title: "SEO Foundations",
+    desc: "Technical SEO foundations such as structured pages, metadata and sitemaps. We do not guarantee rankings.",
+    badge: "Content Structure",
     color: "from-emerald-600 to-teal-600"
   },
   {
     icon: ShieldCheck,
-    title: "Scalable & Secure",
-    desc: "Robust cloud architecture, SSL protection, spam protection, and privacy-by-design aligned with the IT Act, 2000 and the DPDP Act, 2023.",
-    badge: "Privacy by Design",
+    title: "Maintainable & Privacy-Aware",
+    desc: "Websites built to be maintained over time, with appropriate privacy practices described in terms of the actual controls implemented.",
+    badge: "Maintainability",
     color: "from-purple-600 to-pink-600"
   }
 ];
@@ -115,33 +115,33 @@ const whatYouGet = [
 const websiteTypes = [
   {
     icon: Stethoscope,
-    title: "Doctor Websites",
-    subtitle: "Solo Practitioners & Specialists",
-    desc: "Practitioner websites that present qualifications, registration details, specialties, and contact information factually."
+    title: "Business & Corporate Websites",
+    subtitle: "Company & Service Information",
+    desc: "Websites that explain who you are, what you offer and how to get in touch, with clear navigation and useful content."
   },
   {
     icon: Hospital,
-    title: "Clinic & Hospital Websites",
-    subtitle: "Multi-Page & Multi-Specialty",
-    desc: "Comprehensive institutional portals featuring department directories, practitioner listings, OPD timings, emergency information, and visitor guides."
+    title: "Service & Landing Pages",
+    subtitle: "Campaign Destinations",
+    desc: "Focused pages for individual services, offers or campaigns, with a clear next step for the visitor."
   },
   {
     icon: ShoppingCart,
     title: "E-Commerce Websites",
-    subtitle: "Non-Regulated Retail Stores",
-    desc: "Fast online stores for commercial, non-regulated retail businesses with secure payment gateways, cart management, and inventory tracking."
+    subtitle: "Online Stores",
+    desc: "Online stores with clear product presentation, simple navigation and a dependable checkout journey."
   },
   {
     icon: Smile,
-    title: "Dental Clinic Websites",
-    subtitle: "NDC Framework",
-    desc: "Clear websites for dental clinics presenting services, practitioner credentials, and registration details, following NDC communication principles."
+    title: "Portfolio & Product Websites",
+    subtitle: "Work & Catalogue Presentation",
+    desc: "Websites that present your portfolio, product range or catalogue in an organised, easy-to-browse way."
   },
   {
     icon: FlaskConical,
-    title: "Diagnostic & Pathology Labs",
-    subtitle: "Lab Information & Reports",
-    desc: "Clear test information catalogs, preparation guides, and secure report download portals."
+    title: "CMS-Based & Custom Websites",
+    subtitle: "Depending on Scope",
+    desc: "CMS-based websites or custom development, chosen according to your requirements and how you plan to maintain the site."
   }
 ];
 
@@ -149,135 +149,135 @@ const processSteps = [
   {
     step: "01",
     phase: "Phase 01",
-    title: "Discovery & Strategy",
-    tagline: "Architecture & Information Hierarchy",
-    desc: "We review your services, audiences, and applicable regulatory framework, and map out a clear information architecture and navigation.",
-    deliverable: "Information Architecture & Sitemap",
+    title: "Discovery",
+    tagline: "Business & Website Requirements",
+    desc: "We learn about your business, audience and objectives, and review your current website where there is one.",
+    deliverable: "Requirements Summary",
     points: [
-      "Audience & content requirements mapping",
-      "Existing site UX/UI review",
-      "Information hierarchy & sitemap planning",
-      "Regulatory framework check (NMC / NDC / AYUSH / non-medical)"
+      "Business and audience understanding",
+      "Existing site review",
+      "Goals and priorities",
+      "Scope and deliverables agreed"
     ]
   },
   {
     step: "02",
     phase: "Phase 02",
-    title: "UI/UX Design & Wireframing",
-    tagline: "Figma Prototyping & Accessible Design",
-    desc: "Crafting intuitive interfaces with calm palettes, high-contrast readability, and clear mobile layouts.",
-    deliverable: "Interactive High-Fidelity Prototype",
+    title: "Information Architecture",
+    tagline: "Structure & User Journeys",
+    desc: "We plan the site structure, navigation and the journeys visitors take to find information and enquire.",
+    deliverable: "Sitemap & User Journey Plan",
     points: [
-      "Figma interactive prototype creation",
-      "Accessible color palette & modern typography",
-      "Mobile-first responsive layouts",
-      "Client review and approval of design mockups"
+      "Sitemap and page hierarchy",
+      "Navigation planning",
+      "User journey mapping",
+      "Content requirements"
     ]
   },
   {
     step: "03",
     phase: "Phase 03",
-    title: "Development & Coding",
-    tagline: "Next.js Architecture & Core Web Vitals Focus",
-    desc: "Clean, fast code built with modern frameworks, click-to-contact options, and secure backend API integrations.",
-    deliverable: "Production-Grade Codebase",
+    title: "UI/UX Design",
+    tagline: "Responsive, User-Focused Design",
+    desc: "We design clear, responsive layouts with attention to usability and content structure.",
+    deliverable: "Design Mockups",
     points: [
-      "Modern Next.js / React / WordPress tech stack",
-      "Clean, performance-focused code architecture",
-      "Contact & enquiry API integration",
-      "Practitioner listings & department tabs"
+      "Wireframes and layout design",
+      "Mobile-first responsive layouts",
+      "Visual design aligned with your brand",
+      "Review and approval of designs"
     ]
   },
   {
     step: "04",
     phase: "Phase 04",
-    title: "Content & On-Page SEO",
-    tagline: "Accurate Content & Schema Setup",
-    desc: "Plain-language copy aligned with medical communication ethics, structured schema markup, and accurate local information.",
-    deliverable: "Reviewed Copy & Structured Data",
+    title: "Development",
+    tagline: "Build & Integrations",
+    desc: "We build the website using a CMS or custom development, depending on scope, with the forms and integrations you need.",
+    deliverable: "Working Website",
     points: [
-      "Factual, practitioner-reviewed copy",
-      "Schema.org structured data",
-      "Accurate local listing details",
-      "Image compression & WebP optimization"
+      "Responsive front-end development",
+      "CMS setup or custom development",
+      "Contact forms and appropriate integrations",
+      "Technical SEO foundations"
     ]
   },
   {
     step: "05",
     phase: "Phase 05",
     title: "Testing & Launch",
-    tagline: "Multi-Device QA & Careful Launch",
-    desc: "Testing across device viewports, a Core Web Vitals audit, accessibility checks, SSL verification, and careful domain migration.",
-    deliverable: "Live Website Deployment",
+    tagline: "Quality Checks Before Release",
+    desc: "We test the experience, forms, links and tracking before launch.",
+    deliverable: "Launched Website",
     points: [
-      "Cross-browser and multi-device QA testing",
-      "Core Web Vitals & accessibility check",
-      "SSL certificate & security hardening",
-      "Planned DNS migration to minimize downtime"
+      "Cross-browser and multi-device testing",
+      "Form, link and tracking checks",
+      "Performance checks",
+      "Planned launch"
     ]
   },
   {
     step: "06",
     phase: "Phase 06",
-    title: "Maintenance & Support",
-    tagline: "Security & Performance Reviews",
-    desc: "Regular cloud backups, proactive security patching, speed optimization, and prompt updates whenever your services evolve.",
-    deliverable: "Ongoing Maintenance",
+    title: "Maintenance",
+    tagline: "Ongoing Support",
+    desc: "We support the website after launch with maintenance, updates and documentation, depending on the agreed scope.",
+    deliverable: "Maintenance Plan",
     points: [
-      "Continuous server uptime monitoring",
-      "Regular automated cloud backups",
-      "Monthly speed & security health audits",
-      "Ongoing content additions & practitioner profile updates"
+      "Updates and fixes",
+      "Content additions",
+      "Performance and technical reviews",
+      "Documentation and handover"
     ]
   }
 ];
 
 const whyChooseUs = [
   {
-    title: "Clarity-Focused Approach",
-    desc: "We don't just build pretty pages; we build clear, accurate, accessible websites with logical navigation and transparent contact options.",
+    title: "Business-First Approach",
+    desc: "We start with your business, audience and objectives, then plan the website around them.",
     icon: Target
   },
   {
     title: "Performance-Focused Development",
-    desc: "Lightweight, efficient code built with a Core Web Vitals focus for a smooth mobile experience.",
+    desc: "Lightweight, efficient pages built with attention to speed and mobile experience.",
     icon: Zap
   },
   {
-    title: "Healthcare-Aware Design",
-    desc: "We understand medical communication ethics and clinical workflows, and design interfaces that inform clearly and calmly.",
+    title: "Clear Scope & Deliverables",
+    desc: "Scope, timelines and deliverables are explained in plain terms before work begins.",
     icon: HeartPulse
   },
   {
-    title: "IT Act & DPDP Alignment",
-    desc: "SSL encryption, secure form submissions, and privacy architecture aligned with the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023 (and 2025 Rules).",
+    title: "Privacy-Aware Practices",
+    desc: "We apply appropriate privacy practices and describe the actual controls implemented, without overstating them.",
     icon: Lock
   },
   {
-    title: "Local Market Understanding",
-    desc: "Familiarity with Pune and PCMC audiences, multi-lingual considerations (English/Marathi/Hindi), and local areas.",
+    title: "Pune-Based Team",
+    desc: "A Pune-based team working with businesses across industries.",
     icon: Globe
   }
 ];
 
 const techStack = [
-  "Next.js 14 / React",
-  "TailwindCSS & Vanilla CSS",
-  "WordPress & Elementor Pro",
-  "Node.js & PHP Engines",
-  "Vercel & AWS Cloud Hosting",
-  "Lighthouse & PageSpeed Insights",
-  "Yoast / RankMath SEO Suites",
-  "Cloudflare CDN & SSL"
+  "Responsive front-end development",
+  "CMS-based or custom development, depending on scope",
+  "Forms and enquiry integrations",
+  "Analytics and reporting setup",
+  "Performance testing tools",
+  "Accessibility and usability checks",
+  "Structured data and SEO foundations",
+  "Backups and maintenance routines"
 ];
 
 const kpisList = [
   "Core Web Vitals (LCP, INP, CLS)",
   "Mobile Page Load Speed",
-  "Accessibility (WCAG 2.1 AA aligned)",
+  "Accessibility and Usability Checks",
   "Structured Data Validity",
   "Privacy Notice & Consent Checks",
-  "SSL & Security Headers",
+  "Form and Link Testing",
   "Search Engine Indexation Status"
 ];
 
@@ -322,28 +322,28 @@ const clientShowcase = [
 
 const faqs = [
   {
-    q: "What makes a good website for a healthcare organization?",
-    a: "A good healthcare website is fast, mobile-responsive and accessible, clearly displays practitioner credentials and registration details, provides transparent contact information and privacy notices, and presents services factually without exaggerated claims."
+    q: "What makes a good business website?",
+    a: "A good website explains what you offer, helps visitors find relevant information and makes the next step clear. It is fast, works well on mobile, is easy to navigate and is easy for your team to maintain."
   },
   {
     q: "How long does it take to build a website?",
-    a: "A custom clinic website typically takes a few weeks, and larger multi-department or portal-based websites take longer. The timeline depends on content readiness, review cycles, and the integrations needed."
+    a: "The timeline depends on scope, content readiness, review cycles and the integrations needed. We agree timelines with you before work begins."
   },
   {
     q: "Will my website be mobile-friendly?",
-    a: "Yes. Every website we build is designed mobile-first, with smooth navigation, readable fonts, and click-to-call buttons across iOS and Android devices."
+    a: "Yes. We plan and develop responsive websites so they work across desktop and mobile devices."
   },
   {
     q: "Do you provide SEO with website development?",
-    a: "We build technical SEO foundations into every site: structured data, XML sitemaps, robots.txt, caching, accurate metadata, and OpenGraph previews. We do not guarantee rankings or search positions."
+    a: "We build technical SEO foundations into the website, such as structured pages, metadata and sitemaps. We do not guarantee any particular ranking, traffic level or timeline."
   },
   {
-    q: "How do you handle privacy and data protection?",
-    a: "We use SSL, secure form handling, data minimization, and clear privacy notices, aligned with the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023 (and 2025 Rules)."
+    q: "How do you handle privacy?",
+    a: "We apply appropriate privacy practices, such as collecting only the information that a form needs and showing clear consent and privacy notices, and we describe the actual controls implemented for each project."
   },
   {
-    q: "Can we manage or update content ourselves after launch?",
-    a: "Yes. We provide a user-friendly Content Management System (CMS) and walkthroughs so your staff can add articles, update practitioner profiles, or change timings without coding knowledge."
+    q: "Can we update content ourselves after launch?",
+    a: "Where the website is built on a CMS, yes. We provide documentation and handover so your team can make routine updates."
   }
 ];
 
@@ -393,7 +393,7 @@ export default function WebDesignDevelopmentPage() {
     <div className="min-h-screen bg-[#fafcff] text-slate-800 selection:bg-[#e20b27] selection:text-white">
 
       {/* ============================================================ */}
-      {/* 1. HERO SECTION: A Website Your Patients Can Trust */}
+      {/* 1. HERO SECTION: Websites Designed Around People and Business Needs */}
       {/* ============================================================ */}
       <section className="relative pt-32 pb-24 lg:pt-40 lg:pb-32 bg-gradient-to-b from-[#f8fafe] via-white to-[#f4f7fc] overflow-hidden border-b border-slate-200/80">
 
@@ -423,7 +423,7 @@ export default function WebDesignDevelopmentPage() {
             </div>
             <div>
               <p className="text-[10px] text-slate-500 font-bold uppercase tracking-wider leading-none mb-1">UI/UX Design</p>
-              <p className="text-sm text-[#1a1053] font-extrabold leading-none">Clear, Accessible Layouts</p>
+              <p className="text-sm text-[#1a1053] font-extrabold leading-none">Clear, Usable Layouts</p>
             </div>
           </motion.div>
 
@@ -438,7 +438,7 @@ export default function WebDesignDevelopmentPage() {
             </div>
             <div>
               <p className="text-[10px] text-slate-500 font-bold uppercase tracking-wider leading-none mb-1">Responsive</p>
-              <p className="text-sm text-[#1a1053] font-extrabold leading-none">Mobile-First Engine</p>
+              <p className="text-sm text-[#1a1053] font-extrabold leading-none">Mobile-First Layouts</p>
             </div>
           </motion.div>
 
@@ -453,7 +453,7 @@ export default function WebDesignDevelopmentPage() {
             </div>
             <div>
               <p className="text-[10px] text-slate-500 font-bold uppercase tracking-wider leading-none mb-1">Performance</p>
-              <p className="text-sm text-[#1a1053] font-extrabold leading-none">Core Web Vitals Focused</p>
+              <p className="text-sm text-[#1a1053] font-extrabold leading-none">Fast-Loading Pages</p>
             </div>
           </motion.div>
 
@@ -468,7 +468,7 @@ export default function WebDesignDevelopmentPage() {
             </div>
             <div>
               <p className="text-[10px] text-slate-500 font-bold uppercase tracking-wider leading-none mb-1">Architecture</p>
-              <p className="text-sm text-[#1a1053] font-extrabold leading-none">Structured Data Ready</p>
+              <p className="text-sm text-[#1a1053] font-extrabold leading-none">Structured Content</p>
             </div>
           </motion.div>
         </div>
@@ -487,21 +487,21 @@ export default function WebDesignDevelopmentPage() {
               <span className="relative inline-flex rounded-full h-2 w-2 bg-[#e20b27]"></span>
             </span>
             <span className="text-xs sm:text-sm font-semibold text-[#1a1053] tracking-wide">
-              Web Design & Development in Pune
+              Website Design & Development
             </span>
           </div>
 
           {/* Main Title */}
           <h1 className="text-4xl sm:text-5xl lg:text-[64px] font-extrabold text-[#1a1053] tracking-tight leading-[1.1] mb-6 max-w-4xl">
-            Accessible, Privacy-Conscious <br className="hidden lg:block" /> Web Design &
+            Websites Designed Around <br className="hidden lg:block" /> People and
             <span className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27] mt-3">
-              Development.
+              Business Needs.
             </span>
           </h1>
 
           {/* Hero Subtitle */}
           <p className="text-base sm:text-lg lg:text-xl text-slate-600 font-light leading-relaxed max-w-2xl mx-auto mb-10">
-            We design and engineer responsive websites and web applications built for reliability, accessibility, clear navigation, and data-protection alignment.
+            Your website should explain what you offer, help visitors find relevant information and make the next step clear. We plan and develop responsive websites with attention to usability, content structure, performance, maintainability and appropriate privacy practices.
           </p>
 
           {/* CTA Buttons */}
@@ -510,7 +510,7 @@ export default function WebDesignDevelopmentPage() {
               href="/contact"
               className="inline-flex items-center justify-center gap-3 px-8 py-4 bg-[#1a1053] hover:bg-[#281878] text-white rounded-full font-semibold text-base transition-all shadow-[0_10px_25px_-5px_rgba(26,16,83,0.25)] hover:shadow-[0_15px_30px_-5px_rgba(26,16,83,0.35)] transform hover:-translate-y-0.5"
             >
-              <span>Schedule a Discovery Call</span>
+              <span>Let’s Discuss Your Goals</span>
               <ArrowRight size={18} />
             </Link>
             <a
@@ -535,7 +535,7 @@ export default function WebDesignDevelopmentPage() {
           <div className="text-center max-w-3xl mx-auto mb-16">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-700 text-xs font-semibold uppercase tracking-wider mb-4">
               <Sparkles className="w-3.5 h-3.5" />
-              Full-Stack Web Engineering
+              What We Do
             </div>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#1a1053] tracking-tight leading-[1.15]">
               Comprehensive <br className="hidden sm:block" />
@@ -544,7 +544,7 @@ export default function WebDesignDevelopmentPage() {
               </span>
             </h2>
             <p className="mt-3 text-slate-600 text-base">
-              Comprehensive web design and development crafted around accuracy, accessibility, performance, and privacy.
+              Discovery, design, development and launch, planned around your business and users.
             </p>
           </div>
 
@@ -593,9 +593,9 @@ export default function WebDesignDevelopmentPage() {
                   <div className="space-y-3 pt-2">
                     {[
                       "Click-to-Call & Contact Options",
-                      "Practitioner Listings & OPD Timings",
-                      "Location Maps & Google Directions Embed",
-                      "Transparent Privacy Notices & Consent"
+                      "Service & Product Information Pages",
+                      "Location Maps & Directions",
+                      "Clear Privacy Notices & Consent"
                     ].map((bullet, i) => (
                       <div key={i} className="flex items-center gap-3 text-xs sm:text-sm text-slate-200">
                         <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
@@ -653,7 +653,7 @@ export default function WebDesignDevelopmentPage() {
                   <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                     <div className="bg-[#fafcff] p-4 rounded-xl border border-slate-200">
                       <div className="text-2xl font-black text-indigo-700">Fast</div>
-                      <div className="text-xs text-slate-600 mt-1">Core Web Vitals focused pages</div>
+                      <div className="text-xs text-slate-600 mt-1">Pages built with performance in mind</div>
                     </div>
                     <div className="bg-[#fafcff] p-4 rounded-xl border border-slate-200">
                       <div className="text-2xl font-black text-rose-600">Mobile</div>
@@ -661,27 +661,27 @@ export default function WebDesignDevelopmentPage() {
                     </div>
                     <div className="bg-[#fafcff] p-4 rounded-xl border border-slate-200">
                       <div className="text-2xl font-black text-emerald-600">Private</div>
-                      <div className="text-xs text-slate-600 mt-1">minimal data on forms, DPDP-aligned</div>
+                      <div className="text-xs text-slate-600 mt-1">minimal data collected on forms</div>
                     </div>
                   </div>
 
                   <p className="pt-2">
-                    At Codigix Infotech, we engineer websites that do more than showcase brochures. We build fast, responsive, accessible digital assets with accurate institutional information, practitioner credentials disclosed, and clear contact options.
+                    At Codigix Infotech, we plan and develop responsive websites with attention to usability, content structure, performance, maintainability and appropriate privacy practices.
                   </p>
 
                   <p className="text-xs sm:text-sm text-slate-500">
-                    Compliance Note: We advise organizations not to collect unnecessary sensitive personal or patient medical data through standard public contact forms.
+                    Note: We describe the actual security and privacy controls implemented for each website, and we advise collecting only the information a form needs.
                   </p>
                 </div>
 
                 <div className="flex flex-wrap gap-4 pt-2">
                   <div className="flex items-center gap-2 text-xs font-semibold text-indigo-900 bg-indigo-100/70 px-3 py-1.5 rounded-lg">
                     <Check className="w-4 h-4 text-indigo-700" />
-                    Practitioner Credential Disclosure
+                    Clear Information Architecture
                   </div>
                   <div className="flex items-center gap-2 text-xs font-semibold text-emerald-900 bg-emerald-100/70 px-3 py-1.5 rounded-lg">
                     <Check className="w-4 h-4 text-emerald-700" />
-                    Core Web Vitals Focused
+                    Performance-Focused Build
                   </div>
                   <div className="flex items-center gap-2 text-xs font-semibold text-rose-900 bg-rose-100/70 px-3 py-1.5 rounded-lg">
                     <Check className="w-4 h-4 text-rose-700" />
@@ -709,18 +709,18 @@ export default function WebDesignDevelopmentPage() {
                     </div>
 
                     <div className="p-3 rounded-xl bg-white/5 border border-white/10 flex items-center justify-between">
-                      <span>Accessibility (WCAG)</span>
-                      <span className="font-mono font-bold text-indigo-300">WCAG 2.1 AA aligned</span>
+                      <span>Usability</span>
+                      <span className="font-mono font-bold text-indigo-300">Reviewed</span>
                     </div>
 
                     <div className="p-3 rounded-xl bg-white/5 border border-white/10 flex items-center justify-between">
-                      <span>Privacy & Security</span>
-                      <span className="font-mono font-bold text-blue-300">DPDP-aligned forms</span>
+                      <span>Privacy</span>
+                      <span className="font-mono font-bold text-blue-300">Consent notices</span>
                     </div>
 
                     <div className="p-3 rounded-xl bg-white/5 border border-white/10 flex items-center justify-between">
-                      <span>SEO Structured Data</span>
-                      <span className="font-mono font-bold text-emerald-400">Schema.org</span>
+                      <span>SEO Foundations</span>
+                      <span className="font-mono font-bold text-emerald-400">Structured data</span>
                     </div>
                   </div>
                 </div>
@@ -748,7 +748,7 @@ export default function WebDesignDevelopmentPage() {
               What You Get With Our <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Website Services</span>
             </h2>
             <p className="mt-3 text-slate-600 text-base">
-              A modern digital experience designed for clarity, accessibility, and responsible communication.
+              A modern digital experience designed for clarity, usability and performance.
             </p>
           </div>
 
@@ -807,7 +807,7 @@ export default function WebDesignDevelopmentPage() {
               Types of Websites <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">We Build</span>
             </h2>
             <p className="mt-3 text-slate-600 text-base">
-              Custom web solutions tailored to hospitals, clinics, laboratories, and commercial businesses.
+              Custom web solutions tailored to your business model and audience.
             </p>
           </div>
 
@@ -1072,7 +1072,7 @@ export default function WebDesignDevelopmentPage() {
               Technologies & Quality Indicators
             </h2>
             <p className="text-sm sm:text-base text-slate-300 font-light leading-relaxed mt-4">
-              We build with modern tech stacks, with a focus on performance, security, accessibility, and privacy by design.
+              The kinds of capabilities and checks involved in our web work, with a focus on performance, usability and privacy-aware practice.
             </p>
           </div>
 
@@ -1085,7 +1085,7 @@ export default function WebDesignDevelopmentPage() {
                 </div>
                 <div>
                   <h3 className="text-xl sm:text-2xl font-bold text-white">Technologies We Use</h3>
-                  <p className="text-xs text-slate-300">Modern framework & secure web stack</p>
+                  <p className="text-xs text-slate-300">Capabilities we draw on, depending on scope</p>
                 </div>
               </div>
 
@@ -1112,7 +1112,7 @@ export default function WebDesignDevelopmentPage() {
                 </div>
                 <div>
                   <h3 className="text-xl sm:text-2xl font-bold text-white">KPIs We Track</h3>
-                  <p className="text-xs text-slate-300">Speed, accessibility, privacy & UX indicators</p>
+                  <p className="text-xs text-slate-300">Speed, usability, privacy & UX indicators</p>
                 </div>
               </div>
 
@@ -1151,7 +1151,7 @@ export default function WebDesignDevelopmentPage() {
               Why Choose <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Codigix Infotech</span>
             </h2>
             <p className="mt-3 text-slate-600 text-base">
-              Web developers experienced in building clear, accurate, and privacy-aware websites for healthcare and enterprise clients.
+              A Pune-based team building clear, usable websites for businesses across industries.
             </p>
           </div>
 
@@ -1185,14 +1185,14 @@ export default function WebDesignDevelopmentPage() {
       {/* 9. SECTION: CLIENT SUCCESS SHOWCASE (SAME AS SEO PAGE) */}
       {/* ============================================================ */}
       <ClientShowcaseSection
-        badgeText="Selected Work by Regulatory Scope"
-        headingPrefix="Organizations Across Pune & PCMC"
+        badgeText="Selected Work, Shown with Client Permission"
+        headingPrefix="Businesses Across Industries"
         headingGradient="Work With Codigix Infotech"
-        subtitle="Website architecture, factual service pages, and technical hygiene for healthcare organizations (NMC and NDC frameworks) and non-medical businesses, which sit outside NMC scope."
+        subtitle="Selected projects are shown only with client permission, with the business context and work delivered explained."
         strategicAdvantageTitle="How We Engineer"
-        strategicAdvantageSubtitle="Modern architecture, accessibility, security, and responsive UI."
-        guaranteeTitle="Ethical Communication Commitment"
-        guaranteeQuote='"Every website is built with clean code, accessible design, and privacy controls aligned with the IT Act, 2000 and the DPDP Act, 2023."'
+        strategicAdvantageSubtitle="Clear structure, responsive design and maintainable builds."
+        guaranteeTitle="Build Standard"
+        guaranteeQuote='"We describe the actual security and privacy controls implemented for each website, so you know exactly what has been put in place."'
       />
 
 
@@ -1211,7 +1211,7 @@ export default function WebDesignDevelopmentPage() {
               Frequently Asked <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Questions</span>
             </h2>
             <p className="mt-3 text-slate-600 text-base max-w-2xl mx-auto">
-              Everything you need to know about our website design, mobile performance, accessibility, and privacy practices.
+              Everything you need to know about our website design, performance and privacy practices.
             </p>
           </div>
 
@@ -1309,7 +1309,7 @@ export default function WebDesignDevelopmentPage() {
                 href="/contact"
                 className="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-gradient-to-r from-[#f59e0b] to-[#fbbf24] hover:from-[#d97706] hover:to-[#f59e0b] text-slate-950 font-bold text-sm shadow-xl hover:scale-105 transition-all"
               >
-                <span>Schedule a Discovery Call</span>
+                <span>Let’s Discuss Your Goals</span>
                 <ArrowRight className="w-4 h-4 text-slate-950" />
               </Link>
             </div>

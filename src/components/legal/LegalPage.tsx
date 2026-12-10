@@ -22,6 +22,7 @@ const others = [
   { href: '/privacy', label: 'Privacy Policy' },
   { href: '/terms', label: 'Terms of Service' },
   { href: '/cookies', label: 'Cookie Policy' },
+  { href: '/disclaimer', label: 'Disclaimer' },
 ];
 
 /** Shared server-rendered layout for the Privacy / Terms / Cookie policy pages. */

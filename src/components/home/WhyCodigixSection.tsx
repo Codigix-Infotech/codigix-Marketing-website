@@ -16,12 +16,12 @@ export default function WhyCodigixSection() {
   const [activeNode, setActiveNode] = useState<number | null>(null);
 
   const points = [
-    "Strategy aligned with business goals.",
-    "Creative thinking supported by data.",
-    "Cross-industry understanding.",
-    "Transparent communication.",
-    "Focus on dependable, well-engineered systems.",
-    "Continuous improvement."
+    "Business-first discovery before recommending channels.",
+    "Integrated thinking across marketing, creative and technology.",
+    "Clear scope, timelines and deliverables.",
+    "Reporting that distinguishes activity, platform metrics and business outcomes.",
+    "Content and campaigns adapted to the relevant industry and audience.",
+    "Review processes for privacy, accuracy, permissions and regulated-sector requirements."
   ];
 
   const features = [
@@ -39,7 +39,7 @@ export default function WhyCodigixSection() {
     {
       id: 1,
       icon: BrainCircuit,
-      label: "Data-Driven",
+      label: "Integrated",
       color: "text-purple-500",
       bg: "bg-purple-50",
       border: "border-purple-200",
@@ -50,7 +50,7 @@ export default function WhyCodigixSection() {
     {
       id: 2,
       icon: Layers,
-      label: "Versatile",
+      label: "Clear Scope",
       color: "text-emerald-500",
       bg: "bg-emerald-50",
       border: "border-emerald-200",
@@ -72,7 +72,7 @@ export default function WhyCodigixSection() {
     {
       id: 4,
       icon: Trophy,
-      label: "Outcomes",
+      label: "Reporting",
       color: "text-rose-500",
       bg: "bg-rose-50",
       border: "border-rose-200",
@@ -83,7 +83,7 @@ export default function WhyCodigixSection() {
     {
       id: 5,
       icon: InfinityIcon,
-      label: "Continuous",
+      label: "Reviewed",
       color: "text-cyan-500",
       bg: "bg-cyan-50",
       border: "border-cyan-200",
@@ -129,9 +129,9 @@ export default function WhyCodigixSection() {
               viewport={{ once: true }}
               className="text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#1a1053] leading-[1.15] tracking-tight mb-8"
             >
-              Good Ideas Need <br />
+              What Makes Our Approach <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">
-                Great Execution.
+                Practical.
               </span>
             </motion.h2>
 

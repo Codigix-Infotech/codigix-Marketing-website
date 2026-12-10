@@ -4,6 +4,18 @@ import { useState } from 'react';
 import { CheckCircle2, Loader2 } from 'lucide-react';
 import { submitPublic } from '@/lib/public-client';
 
+const INDUSTRIES = [
+  'Healthcare',
+  'Retail & E-commerce',
+  'Education & Training',
+  'Real Estate & Infrastructure',
+  'Hospitality, Catering & Events',
+  'Professional Services',
+  'Manufacturing, B2B & Technology',
+  'Agro, Tourism & Lifestyle',
+  'Other',
+];
+
 const input =
   'w-full bg-slate-50/80 hover:bg-slate-50 border border-slate-200/90 rounded-xl px-4 py-2.5 sm:py-3 text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500/25 focus:border-blue-500 focus:bg-white transition-all';
 const inputCompact =
@@ -27,7 +39,15 @@ export default function ContactForm({
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const form = e.currentTarget;
-    const body = Object.fromEntries(new FormData(form)) as Record<string, string>;
+    const data = Object.fromEntries(new FormData(form)) as Record<string, string>;
+    const { industry, preferred_contact, message: brief, ...rest } = data;
+    // The API stores name, email, phone, company, service and message; industry and the
+    // preferred contact method travel with the message so nothing is lost.
+    const extras = [
+      industry ? `Industry: ${industry}` : '',
+      preferred_contact ? `Preferred contact method: ${preferred_contact}` : '',
+    ].filter(Boolean).join('\n');
+    const body = { ...rest, message: extras ? `${brief}\n\n---\n${extras}` : brief };
     setState('loading');
     setError('');
     try {
@@ -60,31 +80,36 @@ export default function ContactForm({
       <input type="text" name="website_url" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
       <div className={`grid grid-cols-1 sm:grid-cols-2 ${compact ? 'gap-2' : 'gap-4'}`}>
         <div>
-          <label htmlFor="first_name" className={labelClass}>First Name *</label>
-          <input id="first_name" name="first_name" required maxLength={120} autoComplete="given-name" className={inputClass} placeholder="e.g. Rahul" />
+          <label htmlFor="first_name" className={labelClass}>Name *</label>
+          <input id="first_name" name="first_name" required maxLength={120} autoComplete="name" className={inputClass} placeholder="Your full name" />
         </div>
         <div>
-          <label htmlFor="last_name" className={labelClass}>Last Name</label>
-          <input id="last_name" name="last_name" maxLength={120} autoComplete="family-name" className={inputClass} placeholder="e.g. Sharma" />
-        </div>
-      </div>
-      <div className={`grid grid-cols-1 sm:grid-cols-2 ${compact ? 'gap-2' : 'gap-4'}`}>
-        <div>
-          <label htmlFor="email" className={labelClass}>Email Address *</label>
-          <input id="email" name="email" type="email" required autoComplete="email" className={inputClass} placeholder="doctor@clinic.com" />
-        </div>
-        <div>
-          <label htmlFor="phone" className={labelClass}>Phone</label>
-          <input id="phone" name="phone" type="tel" maxLength={40} autoComplete="tel" className={inputClass} placeholder="+91 98765..." />
+          <label htmlFor="company" className={labelClass}>Business / Organisation Name</label>
+          <input id="company" name="company" maxLength={160} autoComplete="organization" className={inputClass} placeholder="Your business name" />
         </div>
       </div>
       <div className={`grid grid-cols-1 sm:grid-cols-2 ${compact ? 'gap-2' : 'gap-4'}`}>
         <div>
-          <label htmlFor="company" className={labelClass}>Clinic / Company</label>
-          <input id="company" name="company" maxLength={160} autoComplete="organization" className={inputClass} placeholder="Clinic or Hospital Name" />
+          <label htmlFor="email" className={labelClass}>Work Email *</label>
+          <input id="email" name="email" type="email" required autoComplete="email" className={inputClass} placeholder="you@company.com" />
         </div>
         <div>
-          <label htmlFor="service" className={labelClass}>Interested In</label>
+          <label htmlFor="phone" className={labelClass}>Phone Number (optional)</label>
+          <input id="phone" name="phone" type="tel" maxLength={40} autoComplete="tel" className={inputClass} placeholder="Optional" />
+        </div>
+      </div>
+      <div className={`grid grid-cols-1 sm:grid-cols-2 ${compact ? 'gap-2' : 'gap-4'}`}>
+        <div>
+          <label htmlFor="industry" className={labelClass}>Industry</label>
+          <select id="industry" name="industry" className={inputClass} defaultValue="">
+            <option value="">Select industry</option>
+            {INDUSTRIES.map((s) => (
+              <option key={s} value={s}>{s}</option>
+            ))}
+          </select>
+        </div>
+        <div>
+          <label htmlFor="service" className={labelClass}>Service of Interest</label>
           <select id="service" name="service" className={inputClass} defaultValue="">
             <option value="">Select service</option>
             {services.map((s) => (
@@ -94,7 +119,16 @@ export default function ContactForm({
         </div>
       </div>
       <div>
-        <label htmlFor="message" className={labelClass}>Message *</label>
+        <label htmlFor="preferred_contact" className={labelClass}>Preferred Contact Method</label>
+        <select id="preferred_contact" name="preferred_contact" className={inputClass} defaultValue="">
+          <option value="">Select method</option>
+          <option value="Email">Email</option>
+          <option value="Phone call">Phone call</option>
+          <option value="WhatsApp">WhatsApp</option>
+        </select>
+      </div>
+      <div>
+        <label htmlFor="message" className={labelClass}>Brief Description of Requirements *</label>
         <textarea
           id="message"
           name="message"
@@ -103,11 +137,11 @@ export default function ContactForm({
           minLength={5}
           maxLength={5000}
           className={inputClass}
-          placeholder="Briefly describe your website, digital infrastructure or content requirements..."
+          placeholder="Tell us a little about your business and what you want to improve..."
         ></textarea>
       </div>
       <p className="text-[11px] text-slate-500 leading-snug">
-        Please do not share confidential patient medical records, diagnostic reports, or sensitive personal health information through this form. We use the details you submit only to respond to your enquiry, in line with our <a href="/privacy" className="underline">Privacy Policy</a> (IT Act, 2000 and DPDP Act, 2023).
+        By submitting this form, you agree that Codigix Infotech may use the information you provide to respond to your enquiry, in accordance with our <a href="/privacy" className="underline">Privacy Policy</a>. Do not submit confidential, sensitive or unnecessary personal information through this form. Healthcare organisations: please do not send patient records, diagnostic reports, clinical photographs or sensitive health information here.
       </p>
       {error && <p role="alert" className="text-xs text-red-600 bg-red-50 border border-red-100 rounded-lg px-3 py-1.5">{error}</p>}
       <button
@@ -116,7 +150,7 @@ export default function ContactForm({
         className={`w-full bg-[#1a1053] hover:bg-blue-600 text-white font-bold ${compact ? 'py-2.5 text-xs sm:text-sm' : 'py-3 text-sm'} rounded-xl transition-all shadow-md shadow-indigo-950/20 hover:shadow-lg hover:shadow-blue-600/25 disabled:opacity-70 inline-flex items-center justify-center gap-2 cursor-pointer`}
       >
         {state === 'loading' && <Loader2 size={16} className="animate-spin" />}
-        {state === 'loading' ? 'Sending Message…' : 'Send Message'}
+        {state === 'loading' ? 'Sending…' : 'Send Enquiry'}
       </button>
     </form>
   );

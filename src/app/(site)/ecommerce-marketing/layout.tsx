@@ -1,16 +1,16 @@
 import { jsonLd } from '@/lib/seo';
 import { pageMetadata, serviceJsonLd } from '@/lib/page-seo';
 
-// The page itself is a client component, so its metadata and structured data live here.
+// Its metadata and structured data live here.
 const PATH = '/ecommerce-marketing';
-const TITLE = 'E-Commerce & Digital Storefront Solutions | Codigix';
-const DESCRIPTION = 'We build and optimize digital storefronts, catalog structures, and checkout flows for retail and commercial businesses.';
+const TITLE = 'E-commerce Marketing & Online Store Solutions | Codigix Infotech';
+const DESCRIPTION = "Improve storefront presentation and plan marketing around your catalogue and customers, from product pages and SEO to campaigns and analytics.";
 
 export const generateMetadata = () =>
-  pageMetadata({ title: TITLE, description: DESCRIPTION, path: PATH, keywords: ['ecommerce marketing Pune', 'ecommerce SEO PCMC', 'Amazon Flipkart optimization', 'retail ecommerce solutions'] });
+  pageMetadata({ title: TITLE, description: DESCRIPTION, path: PATH, keywords: ["e-commerce marketing","online store solutions","e-commerce SEO"] });
 
 export default function Layout({ children }: { children: React.ReactNode }) {
-  const schema = serviceJsonLd({ name: 'E-Commerce Marketing', serviceType: 'E-commerce marketing', description: DESCRIPTION, path: PATH });
+  const schema = serviceJsonLd({ name: "E-commerce Marketing", serviceType: "e-commerce marketing", description: DESCRIPTION, path: PATH });
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(schema)} />

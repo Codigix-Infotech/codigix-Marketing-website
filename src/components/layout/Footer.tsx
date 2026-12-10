@@ -70,7 +70,7 @@ export default function Footer({ settings }: { settings: PublicSettings }) {
               <Mail size={20} />
             </span>
             <div>
-              <h3 className="text-lg sm:text-xl text-white font-semibold leading-tight">{site.newsletter_title || 'Join our Newsletter'}</h3>
+              <h3 className="text-lg sm:text-xl text-white font-semibold leading-tight">{site.newsletter_title || 'Ideas for Better Digital Business'}</h3>
               <p className="text-slate-300 text-[13px] font-light leading-relaxed mt-1.5">
                 {site.newsletter_text}
               </p>
@@ -98,7 +98,7 @@ export default function Footer({ settings }: { settings: PublicSettings }) {
               </p>
             ) : (
               <p className="mt-2 text-[11px] px-4 text-slate-400 font-light">
-                No spam. Unsubscribe anytime. See our <Link href="/privacy" className="underline hover:text-white">Privacy Policy</Link>.
+                Occasional updates only. Unsubscribe whenever you wish. Read our <Link href="/privacy" className="underline hover:text-white">Privacy Policy</Link>.
               </p>
             )}
           </div>
@@ -113,7 +113,7 @@ export default function Footer({ settings }: { settings: PublicSettings }) {
               <Logo size="lg" />
             </Link>
             <p className="text-sm text-secondary-text font-light mb-8 leading-relaxed">
-              Codigix Infotech provides web development, search visibility, content structuring, and digital communication services in accordance with applicable Indian laws (including the IT Act, 2000 and DPDP Act, 2023) and NMC ethical communication principles for healthcare engagements.
+              Codigix Infotech brings digital marketing and technology together to help businesses strengthen their online presence, communicate clearly and build better digital experiences. Our work spans multiple industries, with specialist review processes for regulated sectors such as healthcare.
             </p>
 
             {/* Social Icons */}
@@ -140,10 +140,12 @@ export default function Footer({ settings }: { settings: PublicSettings }) {
               {[
                 { name: 'Home', href: '/' },
                 { name: 'About Us', href: '/about' },
-                { name: 'Our Services', href: '/services' },
-                { name: 'Blog & Insights', href: '/blog' },
-                { name: 'Career', href: '/careers' },
-                { name: 'Contact Us', href: '/contact' }
+                { name: 'Services', href: '/services' },
+                { name: 'Industries', href: '/industries' },
+                { name: 'Our Work', href: '/work' },
+                { name: 'Insights', href: '/blog' },
+                { name: 'Careers', href: '/careers' },
+                { name: 'Contact', href: '/contact' }
               ].map((link) => (
                 <li key={link.name}>
                   <Link href={link.href} className="text-[14px] text-slate-500 hover:text-primary-accent transition-colors font-light flex items-center gap-2 group">
@@ -160,12 +162,15 @@ export default function Footer({ settings }: { settings: PublicSettings }) {
             <h4 className="font-semibold text-primary-text mb-6 text-sm tracking-wider uppercase">Services</h4>
             <ul className="flex flex-col gap-3.5">
               {[
-                { name: 'SEO Search Engine Optimization', href: '/best-seo-services-in-pcmc' },
-                { name: 'Paid Advertisements (PPC)', href: '/paid-advertisements-ppc' },
+                { name: 'Search Engine Optimization (SEO)', href: '/best-seo-services-in-pcmc' },
+                { name: 'Paid Advertising (PPC)', href: '/paid-advertisements-ppc' },
                 { name: 'Social Media Marketing', href: '/social-media-marketing' },
-                { name: 'E-Commerce Marketing', href: '/ecommerce-marketing' },
-                { name: 'Medical Content Marketing', href: '/medical-content-marketing' },
-                { name: 'Web Design & Development', href: '/web-design-development' }
+                { name: 'Branding & Creative Design', href: '/branding-creative-design' },
+                { name: 'Website Design & Development', href: '/web-design-development' },
+                { name: 'E-commerce Solutions', href: '/ecommerce-marketing' },
+                { name: 'Video Production', href: '/video-production' },
+                { name: 'Technology & Automation', href: '/technology-automation' },
+                { name: 'Healthcare Communication', href: '/medical-content-marketing' }
               ].map((service) => (
                 <li key={service.name}>
                   <Link href={service.href} className="text-[14px] text-slate-500 hover:text-primary-accent transition-colors font-light flex items-center gap-2 group">
@@ -191,12 +196,14 @@ export default function Footer({ settings }: { settings: PublicSettings }) {
                   ))}
                 </span>
               </li>
-              <li className="flex items-center gap-4 text-[14px] text-slate-500 font-light group">
-                <div className="w-8 h-8 rounded-full bg-white shadow-sm border border-slate-100 flex items-center justify-center text-primary-accent shrink-0 group-hover:bg-primary-accent group-hover:text-white transition-colors">
-                  <Phone size={14} />
-                </div>
-                <a href={`tel:${(contact.phone || '').replace(/[^+d]/g, '')}`} className="hover:text-primary-accent transition-colors">{contact.phone}</a>
-              </li>
+              {contact.phone ? (
+                <li className="flex items-center gap-4 text-[14px] text-slate-500 font-light group">
+                  <div className="w-8 h-8 rounded-full bg-white shadow-sm border border-slate-100 flex items-center justify-center text-primary-accent shrink-0 group-hover:bg-primary-accent group-hover:text-white transition-colors">
+                    <Phone size={14} />
+                  </div>
+                  <a href={`tel:${contact.phone.replace(/[^+\d]/g, '')}`} className="hover:text-primary-accent transition-colors">{contact.phone}</a>
+                </li>
+              ) : null}
               <li className="flex items-center gap-4 text-[14px] text-slate-500 font-light group">
                 <div className="w-8 h-8 rounded-full bg-white shadow-sm border border-slate-100 flex items-center justify-center text-primary-accent shrink-0 group-hover:bg-primary-accent group-hover:text-white transition-colors">
                   <Mail size={14} />
@@ -218,6 +225,7 @@ export default function Footer({ settings }: { settings: PublicSettings }) {
             <Link href="/privacy" className="inline-block py-2 hover:text-primary-accent transition-colors">Privacy Policy</Link>
             <Link href="/terms" className="inline-block py-2 hover:text-primary-accent transition-colors">Terms of Service</Link>
             <Link href="/cookies" className="inline-block py-2 hover:text-primary-accent transition-colors">Cookie Policy</Link>
+            <Link href="/disclaimer" className="inline-block py-2 hover:text-primary-accent transition-colors">Disclaimer</Link>
           </div>
 
           {/* Scroll to Top Button */}

@@ -625,28 +625,28 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
 
   // 5 Strategic KPI headline metrics (each with a 12-month sparkline)
   const deliveredMetrics = [
-    { title: 'Clients Catered', value: 75, suffix: '+', trend: 34, icon: 'users', color: 'blue', tabTarget: 'fields' as const,
+    { title: 'Sample: Projects', value: 24, suffix: '', trend: 34, icon: 'users', color: 'blue', tabTarget: 'fields' as const,
       spark: [38, 42, 45, 49, 52, 55, 58, 61, 64, 68, 71, 75] },
-    { title: 'GMB #1 Local Pack', value: 94, suffix: '%', trend: 48, icon: 'map-pin', color: 'emerald', tabTarget: 'gmb' as const,
+    { title: 'Sample: Local Profile', value: 60, suffix: '%', trend: 48, icon: 'map-pin', color: 'emerald', tabTarget: 'gmb' as const,
       spark: [52, 58, 61, 66, 70, 74, 78, 82, 85, 88, 91, 94] },
-    { title: 'Paid Ads Leads', value: 738, suffix: '', trend: 38, icon: 'target', color: 'purple', tabTarget: 'ads' as const,
+    { title: 'Sample: Ad Enquiries', value: 300, suffix: '', trend: 38, icon: 'target', color: 'purple', tabTarget: 'ads' as const,
       spark: [410, 452, 438, 505, 540, 528, 590, 612, 655, 680, 702, 738] },
-    { title: 'Consults Booked', value: 214, suffix: '', trend: 26, icon: 'calendar', color: 'indigo', tabTarget: 'ads' as const,
+    { title: 'Sample: Enquiries', value: 120, suffix: '', trend: 26, icon: 'calendar', color: 'indigo', tabTarget: 'ads' as const,
       spark: [120, 128, 135, 131, 150, 162, 170, 168, 185, 196, 205, 214] },
-    { title: 'Revenue Attributed', value: 28.4, decimals: 1, suffix: 'L', isCurrency: true, trend: 41, icon: 'coins', color: 'orange', tabTarget: 'overview' as const,
+    { title: 'Sample: Value', value: 10.0, decimals: 1, suffix: 'L', isCurrency: true, trend: 41, icon: 'coins', color: 'orange', tabTarget: 'overview' as const,
       spark: [12.1, 13.4, 14.2, 15.8, 16.5, 18.2, 19.4, 20.8, 22.5, 24.1, 26.2, 28.4] },
   ];
 
   const milestoneMetrics = [
-    { title: 'Clients Targeted', value: 120, suffix: '+', trend: 60, icon: 'users', color: 'blue', tabTarget: 'fields' as const,
+    { title: 'Sample Target: Projects', value: 40, suffix: '', trend: 60, icon: 'users', color: 'blue', tabTarget: 'fields' as const,
       spark: [75, 79, 83, 87, 91, 95, 99, 103, 107, 111, 116, 120] },
-    { title: 'GMB #1 Target', value: 98, suffix: '%', trend: 52, icon: 'map-pin', color: 'emerald', tabTarget: 'gmb' as const,
+    { title: 'Sample Target: Local', value: 80, suffix: '%', trend: 52, icon: 'map-pin', color: 'emerald', tabTarget: 'gmb' as const,
       spark: [94, 94.5, 95, 95.4, 95.8, 96.2, 96.6, 97, 97.3, 97.6, 97.8, 98] },
-    { title: 'Target Ad Leads', value: 1250, suffix: '', trend: 69, icon: 'target', color: 'purple', tabTarget: 'ads' as const,
+    { title: 'Sample Target: Ads', value: 500, suffix: '', trend: 69, icon: 'target', color: 'purple', tabTarget: 'ads' as const,
       spark: [738, 780, 825, 870, 915, 960, 1005, 1050, 1100, 1150, 1200, 1250] },
-    { title: 'Target Consults', value: 340, suffix: '', trend: 58, icon: 'calendar', color: 'indigo', tabTarget: 'ads' as const,
+    { title: 'Sample Target: Enquiries', value: 200, suffix: '', trend: 58, icon: 'calendar', color: 'indigo', tabTarget: 'ads' as const,
       spark: [214, 225, 236, 247, 258, 270, 281, 293, 305, 316, 328, 340] },
-    { title: 'Target Revenue', value: 42.5, decimals: 1, suffix: 'L', isCurrency: true, trend: 50, icon: 'coins', color: 'orange', tabTarget: 'overview' as const,
+    { title: 'Sample Target: Value', value: 20.0, decimals: 1, suffix: 'L', isCurrency: true, trend: 50, icon: 'coins', color: 'orange', tabTarget: 'overview' as const,
       spark: [28.4, 29.6, 30.9, 32.1, 33.4, 34.7, 36, 37.3, 38.6, 39.9, 41.2, 42.5] },
   ];
 
@@ -686,7 +686,7 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
           conversion_rate: adsStats.conversion_rate,
         };
   const INDUSTRY_CPL = 350;
-  const googleSharePct = Math.round((adsStats.google_ads.spend / adsStats.total_spend) * 100);
+  const googleSharePct = (adsStats.total_spend ? Math.round((adsStats.google_ads.spend / adsStats.total_spend) * 100) : 0);
   const LEAD_COLORS = ['#10b981', '#2563eb', '#9333ea'];
   const FUNNEL_WIDTHS = [100, 86, 72, 58, 46];
   const headToHead = [
@@ -758,17 +758,17 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
 
               <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white border border-slate-200 text-blue-700 text-[8px] font-mono font-semibold uppercase mb-1">
                 <Zap size={9} className="text-amber-500" />
-                <span>Client Niche & GMB Rank Telemetry</span>
+                <span>Illustrative Sample Data</span>
               </div>
 
               <h2 className="text-base sm:text-xl font-black text-[#1a1053] tracking-tight">
-                Codigix Infotech <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Growth Dashboard</span>
+                Codigix Infotech <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Performance Dashboard</span>
               </h2>
 
               <p className="text-[10px] sm:text-[11px] font-medium text-slate-600 mt-1">
-                {initProgress < 35 && "Loading 75+ Client Portfolios across 6 Healthcare Fields..."}
-                {initProgress >= 35 && initProgress < 70 && "Verifying Local GMB 3-Pack Rankings & Direct Calls..."}
-                {initProgress >= 70 && "Synthesizing Google & Meta Ads Performance Statistics..."}
+                {initProgress < 35 && "Loading illustrative sample data..."}
+                {initProgress >= 35 && initProgress < 70 && "Preparing sample reporting views..."}
+                {initProgress >= 70 && "Example of how reports are organised..."}
               </p>
 
               <div className="w-full max-w-[280px] sm:max-w-[340px] mt-3">
@@ -784,19 +784,19 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
             <div className="relative z-10 grid grid-cols-4 gap-2 pt-2 border-t border-slate-200/90 text-[7px] font-mono text-slate-600">
               <div className="flex items-center gap-1 bg-white/80 border border-slate-200/80 px-2 py-0.5 rounded-lg">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
-                <span className="text-slate-400">FIELDS:</span> <span className="font-semibold text-slate-700">6 Sectors</span>
+                <span className="text-slate-400">VIEW:</span> <span className="font-semibold text-slate-700">Sample</span>
               </div>
               <div className="flex items-center gap-1 bg-white/80 border border-slate-200/80 px-2 py-0.5 rounded-lg">
                 <span className="w-1.5 h-1.5 rounded-full bg-blue-500" />
-                <span className="text-slate-400">GMB 3-PACK:</span> <span className="font-semibold text-slate-700">94% Rank #1</span>
+                <span className="text-slate-400">SEARCH:</span> <span className="font-semibold text-slate-700">Example</span>
               </div>
               <div className="flex items-center gap-1 bg-white/80 border border-slate-200/80 px-2 py-0.5 rounded-lg">
                 <span className="w-1.5 h-1.5 rounded-full bg-purple-500" />
-                <span className="text-slate-400">ADS LEADS:</span> <span className="font-semibold text-slate-700">738 Verified</span>
+                <span className="text-slate-400">ADS:</span> <span className="font-semibold text-slate-700">Example</span>
               </div>
               <div className="flex items-center gap-1 bg-white/80 border border-slate-200/80 px-2 py-0.5 rounded-lg">
                 <span className="w-1.5 h-1.5 rounded-full bg-amber-500" />
-                <span className="text-slate-400">AVG CPL:</span> <span className="font-semibold text-slate-700">₹114.80</span>
+                <span className="text-slate-400">DATA:</span> <span className="font-semibold text-slate-700">Illustrative</span>
               </div>
             </div>
           </motion.div>
@@ -966,10 +966,10 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
         <div className="flex items-center gap-1.5 truncate">
           <CheckCircle2 size={9} className="text-emerald-600 shrink-0" />
           <span className="font-bold text-slate-800">
-            {activeTab === 'fields' && "CLIENTS BY FIELD: 75+ Healthcare & Enterprise Brands Across 6 Distinct Disciplines"}
-            {activeTab === 'gmb' && "GMB MAP RANKINGS: 94% Dominance in Google 3-Pack Maps with 14.8K+ Direct Calls"}
-            {activeTab === 'ads' && "PAID ADS LEADS: 738 Leads Across Google & Meta Ads at ₹114.80 Avg CPL"}
-            {activeTab === 'overview' && "ALL-IN-ONE OVERVIEW: 75+ Clients Catered • #1 GMB Ranks • 738 Paid Leads • ₹28.4L Attributed Revenue"}
+            {activeTab === 'fields' && "INDUSTRIES: Illustrative example of work mix across sectors (sample data)"}
+            {activeTab === 'gmb' && "LOCAL SEARCH: Illustrative example of local profile reporting (sample data)"}
+            {activeTab === 'ads' && "PAID ADVERTISING: Illustrative example of campaign reporting (sample data)"}
+            {activeTab === 'overview' && "OVERVIEW: Illustrative sample of how reports are structured. Not client results."}
           </span>
         </div>
         <div className="flex items-center gap-1.5 text-[6.5px] font-mono text-slate-500 shrink-0">
@@ -1147,11 +1147,11 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
                 {/* Retention strip */}
                 <div className="shrink-0 bg-gradient-to-r from-amber-50 via-white to-blue-50 border border-slate-200/90 rounded-xl px-2 py-1.5 flex items-center gap-2 text-[8.25px] sm:text-[9.25px] text-slate-600">
                   <Award size={12} className="text-amber-500 shrink-0" />
-                  <strong className="text-slate-800 shrink-0">Client Retention</strong>
+                  <strong className="text-slate-800 shrink-0">Sample Metric</strong>
                   <div className="flex-1 h-1.5 bg-slate-200/80 rounded-full overflow-hidden">
-                    <motion.div className="h-full bg-gradient-to-r from-amber-400 to-emerald-500 rounded-full" initial={{ width: 0 }} animate={{ width: '96.4%' }} transition={{ duration: 1, ease: EASE }} />
+                    <motion.div className="h-full bg-gradient-to-r from-amber-400 to-emerald-500 rounded-full" initial={{ width: 0 }} animate={{ width: '60%' }} transition={{ duration: 1, ease: EASE }} />
                   </div>
-                  <strong className="text-emerald-700 font-black shrink-0">96.4%</strong>
+                  <strong className="text-emerald-700 font-black shrink-0">Example</strong>
                   <button
                     type="button"
                     onClick={() => handleTabClick('gmb')}
@@ -1178,22 +1178,22 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
                   <div className="flex items-center gap-1.5">
                     <span className="w-2 h-2 rounded-full bg-emerald-500" />
                     <h3 className="text-[11px] sm:text-[12px] font-bold text-slate-900">
-                      Google Maps (GMB) Ranking Climb
+                      Local Profile Reporting (Example)
                     </h3>
                   </div>
                   <span className="bg-emerald-50 text-emerald-800 border border-emerald-200 px-1.5 py-0.5 rounded-full font-bold flex items-center gap-1 text-[8.25px]">
                     <Star size={7.5} className="fill-emerald-600 text-emerald-600" />
-                    <span>94% in Google 3-Pack</span>
+                    <span>Sample data</span>
                   </span>
                 </div>
 
                 {/* Stat tiles with mini visuals */}
                 <div className="shrink-0 grid grid-cols-4 gap-1.5">
                   <div className={`${CARD} p-1.5 flex items-center gap-1.5`}>
-                    <RadialGauge value={94.2} color="#10b981" display="94%" size="w-11 h-11 sm:w-14 sm:h-14" />
+                    <RadialGauge value={94.2} color="#10b981" display="Ex." size="w-11 h-11 sm:w-14 sm:h-14" />
                     <div className="min-w-0">
-                      <div className="text-[7.5px] text-slate-400 font-medium">Local 3-Pack Share</div>
-                      <div className="text-[10.25px] sm:text-[11px] font-black text-slate-900">#1 / #2 Spots</div>
+                      <div className="text-[7.5px] text-slate-400 font-medium">Local Visibility (Sample)</div>
+                      <div className="text-[10.25px] sm:text-[11px] font-black text-slate-900">Illustrative</div>
                     </div>
                   </div>
                   <div className={`${CARD} p-1.5 flex flex-col justify-between`}>
@@ -1329,7 +1329,7 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
                       ))}
                     </div>
                     <div className="flex items-center gap-2 mt-1 text-[7px] sm:text-[7.5px] text-slate-500">
-                      <span className="flex items-center gap-0.5"><span className="w-1.5 h-1.5 rounded-sm bg-emerald-500" /> Rank #1</span>
+                      <span className="flex items-center gap-0.5"><span className="w-1.5 h-1.5 rounded-sm bg-emerald-500" /> Top positions</span>
                       <span className="flex items-center gap-0.5"><span className="w-1.5 h-1.5 rounded-sm bg-blue-500" /> Rank #2</span>
                     </div>
                   </div>
@@ -1416,9 +1416,9 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
                   <div className={`${CARD} p-1.5 sm:p-2 flex items-center gap-1.5`}>
                     <RadialGauge value={adView.conversion_rate} max={40} color="#2563eb" display={`${adView.conversion_rate}%`} size="w-11 h-11 sm:w-14 sm:h-14" />
                     <div className="min-w-0">
-                      <div className="text-[7.5px] sm:text-[7.75px] font-medium text-slate-400 leading-tight">Lead → Consult</div>
-                      <div className="text-[9.25px] sm:text-[10.25px] font-black text-blue-700 leading-tight">{adsStats.consultations_booked} Booked</div>
-                      <div className="text-[7px] text-slate-500">In-clinic visits</div>
+                      <div className="text-[7.5px] sm:text-[7.75px] font-medium text-slate-400 leading-tight">Lead → Enquiry</div>
+                      <div className="text-[9.25px] sm:text-[10.25px] font-black text-blue-700 leading-tight">{adsStats.consultations_booked} Sample</div>
+                      <div className="text-[7px] text-slate-500">Enquiries</div>
                     </div>
                   </div>
                 </div>
@@ -1470,7 +1470,7 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
                     <div className="flex items-center justify-between mb-1">
                       <span className="text-[9.25px] sm:text-[10.25px] font-bold text-slate-900">Lead Funnel</span>
                       <span className="text-[7.5px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-1 rounded-full">
-                        {adsStats.roas}x ROAS
+                        Sample ROAS
                       </span>
                     </div>
                     <div className="flex-1 flex flex-col justify-center gap-[2px]">
@@ -1582,12 +1582,12 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
                   <div className={`${CARD} p-2 shrink-0`}>
                     <div className="flex items-center justify-between mb-1">
                       <h4 className="text-[9.75px] sm:text-[10.25px] font-bold text-slate-800">Performance Scorecard</h4>
-                      <span className="text-[7.5px] font-bold text-emerald-700 bg-emerald-50 px-1 rounded-full">{adsStats.roas}x ROAS</span>
+                      <span className="text-[7.5px] font-bold text-emerald-700 bg-emerald-50 px-1 rounded-full">Sample ROAS</span>
                     </div>
                     <div className="grid grid-cols-3 gap-1">
-                      <RadialGauge value={94} color="#10b981" display="94%" label="GMB 3-Pack" />
-                      <RadialGauge value={adsStats.conversion_rate} max={40} color="#2563eb" display={`${adsStats.conversion_rate}%`} label="Lead → Consult" />
-                      <RadialGauge value={96.4} color="#f59e0b" display="96%" label="Retention" />
+                      <RadialGauge value={60} color="#10b981" display="Ex." label="Local Search" />
+                      <RadialGauge value={adsStats.conversion_rate} max={40} color="#2563eb" display={`${adsStats.conversion_rate}%`} label="Lead → Enquiry" />
+                      <RadialGauge value={60} color="#f59e0b" display="Ex." label="Sample" />
                     </div>
                   </div>
 
@@ -1658,8 +1658,8 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
           </span>
           <span className="text-slate-400 truncate">
             {isMilestone
-              ? '+120 Clients Target • 98% Google #1 Maps • 1,250 Ad Leads Goal • ₹42.5L Revenue'
-              : '75+ Clients Catered Across 6 Fields • 94% #1 GMB Maps Ranks • 738 Paid Ad Leads (₹114 Avg CPL) • 4.8x ROAS'}
+              ? 'Illustrative sample data • Not client results'
+              : 'Illustrative sample data • Not client results'}
           </span>
         </div>
         <div className="shrink-0 font-mono text-[6.5px] text-slate-400 hidden sm:block">

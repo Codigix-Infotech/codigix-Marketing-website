@@ -114,7 +114,7 @@ const whatYouGetCards = [
   {
     icon: DollarSign,
     title: "Clear Budget Reporting",
-    desc: "Transparent reporting on every rupee of ad spend, with fees that are service-based and never tied to acquiring individual patients.",
+    desc: "Transparent reporting on every rupee of ad spend, with fees that are service-based and agreed in advance.",
     stat: "Service-Based",
     statLabel: "Fee Model",
     color: "from-purple-600 to-pink-600",
@@ -123,7 +123,7 @@ const whatYouGetCards = [
   {
     icon: TrendingUp,
     title: "Policy Alignment",
-    desc: "Campaigns are reviewed against platform advertising policies and applicable NMC, NDC, and AYUSH communication principles before launch.",
+    desc: "Campaigns are reviewed against platform advertising policies, and sector-specific rules where they apply, before launch.",
     stat: "Reviewed",
     statLabel: "Before Launch",
     color: "from-rose-600 to-amber-600",
@@ -171,11 +171,11 @@ const ppcAdTypes = [
   {
     title: "Audience Settings",
     subtitle: "Privacy-Aware Configuration",
-    desc: "Consent-aware tracking and audience configuration aligned with the DPDP Act, 2023, with no sensitive health data used for targeting.",
+    desc: "Consent-aware tracking and audience configuration with clear privacy notices and no sensitive personal data used for targeting.",
     icon: RotateCw,
     color: "text-emerald-600 bg-emerald-50 border-emerald-200/70",
     pill: "Privacy",
-    points: ["Consent-aware tracking setup", "No sensitive health-data targeting", "Clear privacy notices"]
+    points: ["Consent-aware tracking setup", "No sensitive-data targeting", "Clear privacy notices"]
   }
 ];
 
@@ -184,28 +184,28 @@ const ppcStrategySteps = [
     phase: "01",
     stepNum: 1,
     name: "Research",
-    time: "Days 1–3",
+    time: "Step 1",
     title: "Policy & Messaging Review",
     stage: "Research & Review",
-    timeline: "Days 1–3",
+    timeline: "Step 1",
     icon: Search,
     deliverable: "Messaging Guidelines & Policy Checklist",
     badgeBg: "bg-blue-50 text-blue-600 border-blue-200",
     boxBg: "bg-blue-50/70 border-blue-200/90",
     points: [
       "Review the organization's factual details and credentials",
-      "Map the relevant geography across Pune & PCMC",
-      "Check applicable platform and medical advertising policies"
+      "Map the relevant geography for your business",
+      "Check applicable platform and sector advertising policies"
     ]
   },
   {
     phase: "02",
     stepNum: 2,
     name: "Structure",
-    time: "Days 4–7",
+    time: "Step 2",
     title: "Campaign Architecture Setup",
     stage: "Campaign Architecture",
-    timeline: "Days 4–7",
+    timeline: "Step 2",
     icon: Layers,
     deliverable: "Organized Search & Social Campaign Structure",
     badgeBg: "bg-purple-50 text-purple-600 border-purple-200",
@@ -220,16 +220,16 @@ const ppcStrategySteps = [
     phase: "03",
     stepNum: 3,
     name: "Targeting",
-    time: "Week 2",
+    time: "Step 3",
     title: "Keyword & Location Settings",
     stage: "Targeting & Filters",
-    timeline: "Week 2",
+    timeline: "Step 3",
     icon: Target,
     deliverable: "Keyword List & Negative Keyword Filters",
     badgeBg: "bg-emerald-50 text-emerald-600 border-emerald-200",
     boxBg: "bg-emerald-50/70 border-emerald-200/90",
     points: [
-      "Location settings across Baner, Wakad, Hinjewadi, PCMC",
+      "Location settings for the areas you serve",
       "Negative keyword list to keep ads relevant",
       "Transparent audience definitions with no sensitive-data targeting"
     ]
@@ -238,10 +238,10 @@ const ppcStrategySteps = [
     phase: "04",
     stepNum: 4,
     name: "Creatives",
-    time: "Weeks 2–3",
+    time: "Step 4",
     title: "Factual Visuals & Copy",
     stage: "Creative Production",
-    timeline: "Weeks 2–3",
+    timeline: "Step 4",
     icon: Sparkles,
     deliverable: "Reviewed Ad Creatives & Educational Video",
     badgeBg: "bg-rose-50 text-rose-600 border-rose-200",
@@ -256,10 +256,10 @@ const ppcStrategySteps = [
     phase: "05",
     stepNum: 5,
     name: "Landing Pages",
-    time: "Weeks 3–4",
+    time: "Step 5",
     title: "Accessible Landing Pages",
     stage: "Landing Page Build",
-    timeline: "Weeks 3–4",
+    timeline: "Step 5",
     icon: Layout,
     deliverable: "Fast-Loading, Accessible Information Pages",
     badgeBg: "bg-amber-50 text-amber-600 border-amber-200",
@@ -303,52 +303,52 @@ const whyChooseCodigix = [
   },
   {
     title: "Transparent Measurement",
-    desc: "Tracking is configured with Google Tag Manager and consent-aware settings, aligned with the DPDP Act, 2023.",
+    desc: "Tracking is configured with Google Tag Manager and consent-aware settings, with clear privacy notices.",
     icon: BarChart3
   },
   {
     title: "Local Familiarity",
-    desc: "A Pune-based team familiar with the geography of Pune, PCMC, Wakad, Baner, and Hinjewadi.",
+    desc: "A Pune-based team working with businesses across industries and locations.",
     icon: Globe
   },
   {
     title: "Ethical Communication Principles",
-    desc: "Awareness of NMC, NDC, and AYUSH communication principles and strict advertising policies for healthcare engagements.",
+    desc: "Healthcare campaigns are handled as a specialist, compliance-reviewed service.",
     icon: ShieldCheck
   }
 ];
 
 const clientShowcase = [
   {
-    name: "Dr. Sheetal's Glow Clinic",
-    tag: "Dermatology (NMC scope)",
-    location: "Kothrud, Pune",
+    name: "Healthcare Practice",
+    tag: "Healthcare (compliance-reviewed)",
+    location: "Pune",
     duration: "Ongoing engagement",
     services: "Website development, technical SEO, factual service pages",
     result: "Website & Information Architecture",
     highlight: "Factual service pages"
   },
   {
-    name: "Canopy Dental Care",
-    tag: "Dental (NDC scope)",
-    location: "Baner, Pune",
+    name: "Specialty Care Provider",
+    tag: "Specialty Care (compliance-reviewed)",
+    location: "Pune",
     duration: "Ongoing engagement",
     services: "Website development, accurate local listings",
-    result: "Website & Accessibility Work",
+    result: "Website & Content Work",
     highlight: "Accurate listings"
   },
   {
-    name: "CorpLegal Solutions & Co",
-    tag: "Corporate Law & B2B (non-medical)",
-    location: "Bavdhan, Pune",
+    name: "Professional Services Firm",
+    tag: "Professional Services & B2B",
+    location: "Pune",
     duration: "Ongoing engagement",
     services: "Web development, content writing, technical SEO",
     result: "Structured Web Content",
     highlight: "Technical SEO hygiene"
   },
   {
-    name: "Bakul Hospitality & Catering",
-    tag: "Hospitality & Events (non-medical)",
+    name: "Hospitality Business",
+    tag: "Hospitality & Events",
     location: "Pune Metro",
     duration: "Ongoing engagement",
     services: "Web pages, accurate local listings",
@@ -371,8 +371,8 @@ const kpiList = [
   "Click-Through Rate (CTR) — Relevance of ad copy",
   "Ad Policy Status — Approval and compliance checks",
   "Landing Page Speed — Core Web Vitals focused",
-  "Accessibility Checks — WCAG 2.1 AA aligned",
-  "Consent & Privacy Checks — DPDP-aligned forms"
+  "Accessibility Checks — Basic usability review",
+  "Consent & Privacy Checks — Clear form notices"
 ];
 
 const faqs = [
@@ -382,7 +382,7 @@ const faqs = [
   },
   {
     q: "Why would my organization use paid campaigns?",
-    a: "Paid campaigns can share accurate institutional information, public-health awareness content, or service updates with relevant audiences while organic search structure is being built. For medical engagements, copy follows applicable NMC, NDC, or AYUSH communication principles."
+    a: "Paid campaigns can share accurate institutional information, public-health awareness content, or service updates with relevant audiences while organic search structure is being built. Healthcare engagements follow a separate compliance review."
   },
   {
     q: "Do you promise specific results?",
@@ -394,11 +394,11 @@ const faqs = [
   },
   {
     q: "How do you handle privacy and tracking?",
-    a: "Tracking is configured with consent-aware settings and clear privacy notices, aligned with the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023 (and 2025 Rules). We do not use sensitive health information for targeting."
+    a: "Tracking is configured with consent-aware settings and clear privacy notices and applicable data-protection requirements. We do not use sensitive personal information for targeting."
   },
   {
     q: "What ad budget should we start with?",
-    a: "We tailor budgets to your goals and geography. Budget decisions are made with you in advance, reported transparently, and our fees are service-based and never tied to acquiring individual patients."
+    a: "We tailor budgets to your goals and geography. Budget decisions are made with you in advance, reported transparently, and our fees are service-based."
   }
 ];
 
@@ -529,15 +529,15 @@ export default function PaidAdvertisementsPage() {
               <span className="relative inline-flex rounded-full h-2 w-2 bg-amber-500"></span>
             </span>
             <span className="text-xs sm:text-sm font-semibold text-[#1a1053] tracking-wide">
-              Policy-Compliant Search & Social Campaigns
+              Paid Advertising
             </span>
           </div>
 
           {/* Main Title */}
           <h1 className="text-4xl sm:text-5xl lg:text-[64px] font-extrabold text-[#1a1053] tracking-tight leading-[1.1] mb-6 max-w-4xl relative z-20">
-            Policy-Compliant Paid <br className="hidden lg:block" /> Search & Social Campaigns
+            Paid Campaigns That Support <br className="hidden lg:block" /> Your Marketing Goals
             <span className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27] mt-3">
-              Transparent, Truthful, Clearly Targeted
+              Transparent, Clearly Targeted, Reviewed
             </span>
           </h1>
 
@@ -546,7 +546,7 @@ export default function PaidAdvertisementsPage() {
             We set up, monitor, and refine paid digital campaigns aligned with platform advertising policies, transparent reporting, and clear audience targeting.
           </p>
           <p className="text-xs sm:text-sm text-slate-500 font-light leading-relaxed max-w-2xl mx-auto mb-10 -mt-6 relative z-20">
-            Compliance Note: For healthcare-related campaigns, messaging is structured to respect ethical communication rules against solicitation, unverified outcomes, and prohibited inducements.
+            Compliance Note: Campaign results depend on many factors and cannot be guaranteed. Healthcare campaigns follow a separate compliance review.
           </p>
 
           {/* CTA Buttons */}
@@ -555,7 +555,7 @@ export default function PaidAdvertisementsPage() {
               href="/contact"
               className="inline-flex items-center justify-center gap-3 px-8 py-4 bg-[#1a1053] hover:bg-[#281878] text-white rounded-full font-semibold text-base transition-all shadow-[0_10px_25px_-5px_rgba(26,16,83,0.25)] hover:shadow-[0_15px_30px_-5px_rgba(26,16,83,0.35)] transform hover:-translate-y-0.5"
             >
-              <span>Schedule a Discovery Call</span>
+              <span>Let's Discuss Your Goals</span>
               <ArrowRight size={18} />
             </Link>
             <a
@@ -1122,7 +1122,7 @@ export default function PaidAdvertisementsPage() {
                   href="/contact"
                   className="inline-flex items-center gap-2 text-xs font-bold px-4 py-2.5 rounded-lg bg-[#e20b27] hover:bg-red-700 text-white transition-colors"
                 >
-                  <span>Schedule a Discovery Call</span>
+                  <span>Let's Discuss Your Goals</span>
                   <ArrowRight className="w-4 h-4" />
                 </Link>
               </div>
@@ -1136,13 +1136,13 @@ export default function PaidAdvertisementsPage() {
         {/* ========================================================================= */}
         <ClientShowcaseSection
           badgeText="Selected Work by Regulatory Scope"
-          headingPrefix="Organizations Across Pune & PCMC"
+          headingPrefix="Sectors We Work With"
           headingGradient="Work With Codigix Infotech"
-          subtitle="Website architecture, factual service pages, and technical hygiene for healthcare organizations (NMC and NDC frameworks) and non-medical businesses, which sit outside NMC scope."
+          subtitle="Website architecture, factual service pages, and technical hygiene for businesses across industries. Healthcare engagements follow a separate compliance review."
           strategicAdvantageTitle="How We Run Campaigns"
           strategicAdvantageSubtitle="Transparent audience settings, factual messaging, and clear reporting."
           guaranteeTitle="Ethical Communication Commitment"
-          guaranteeQuote='"Campaign messaging is truthful and non-soliciting, with no inducements or cure promises, and tracking is configured in line with the IT Act, 2000 and the DPDP Act, 2023."'
+          guaranteeQuote='"Campaign messaging is truthful and clearly targeted, and tracking is configured with consent-aware settings and clear privacy notices."'
         />
 
 
@@ -1313,7 +1313,7 @@ export default function PaidAdvertisementsPage() {
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-xl bg-gradient-to-r from-amber-400 to-amber-500 hover:from-amber-500 hover:to-amber-600 text-slate-950 font-extrabold text-base shadow-lg shadow-amber-400/20 hover:shadow-xl transition-all"
                 >
                   <Sparkles className="w-5 h-5 text-slate-950" />
-                  <span>Schedule a Discovery Call</span>
+                  <span>Let's Discuss Your Goals</span>
                   <ArrowRight className="w-5 h-5" />
                 </Link>
 

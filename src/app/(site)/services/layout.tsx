@@ -2,12 +2,11 @@ import { jsonLd } from '@/lib/seo';
 import { pageMetadata } from '@/lib/page-seo';
 import { SITE_URL } from '@/lib/config';
 
-// The page itself is a client component, so its metadata and structured data live here.
 export const generateMetadata = () =>
   pageMetadata({
-    title: 'Digital Infrastructure, Search Visibility & Communication Services | Codigix',
+    title: 'Digital Marketing and Technology Services That Work Together | Codigix Infotech',
     description:
-      'Codigix Infotech delivers web engineering, structured content architecture, search discoverability, and digital campaign support for healthcare institutions, enterprises, and commercial businesses.',
+      'SEO, paid advertising, social media, branding, websites, e-commerce, video and technology services from Codigix Infotech, planned around your business requirements.',
     path: '/services',
   });
 

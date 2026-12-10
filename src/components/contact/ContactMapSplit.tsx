@@ -91,7 +91,7 @@ export default function ContactMapSplit({ contact }: ContactMapSplitProps) {
     contact.map_embed_url ||
     `https://maps.google.com/maps?q=Bramha+Sky+Uzuri,+Masulkar+Colony,+Pimpri-Chinchwad,+Pune,+Maharashtra+411018&t=&z=16&ie=UTF8&iwloc=&output=embed`;
 
-  const phonePrimary = contact.phone || '+91 98765 43210';
+  const phonePrimary = contact.phone || '';
   const whatsappNum = (contact.whatsapp || phonePrimary).replace(/[^\d]/g, '');
 
   useEffect(() => {
@@ -325,19 +325,19 @@ export default function ContactMapSplit({ contact }: ContactMapSplitProps) {
 
                   <div className="hidden sm:flex items-center gap-1 text-[11px] text-slate-500 font-medium bg-blue-50/70 px-2 py-0.5 rounded-full border border-blue-100">
                     <Sparkles size={11} className="text-blue-600" />
-                    <span>Discovery Call</span>
+                    <span>Project Discussion</span>
                   </div>
                 </div>
 
                 <h2 className="text-xl sm:text-2xl font-extrabold text-[#1a1053] tracking-tight leading-snug">
-                  Let’s Discuss Your{' '}
+                  Let’s Talk About Your{' '}
                   <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">
-                    Digital Requirements.
+                    Business Goals.
                   </span>
                 </h2>
 
                 <p className="text-xs text-slate-500 mt-1 leading-relaxed font-normal">
-                  Reach out to discuss website development, digital infrastructure, or educational content services. Please do not share confidential patient medical records, diagnostic reports, or sensitive personal health information through general inquiry forms or email.
+                  Tell us a little about your business, what you want to improve and the kind of support you are looking for. Our team can review your enquiry and discuss a suitable next step. Please do not send patient records, diagnostic reports, clinical photographs or sensitive health information through this form or by email.
                 </p>
 
                 {/* Trust Highlight Pills */}
@@ -348,7 +348,7 @@ export default function ContactMapSplit({ contact }: ContactMapSplitProps) {
                   </div>
                   <div className="flex items-center gap-1 bg-slate-50 px-2 py-0.5 rounded-lg border border-slate-200/80">
                     <ShieldCheck size={11} className="text-blue-600" />
-                    <span>DPDP-Aligned Handling</span>
+                    <span>Privacy-Aware Handling</span>
                   </div>
                   <div className="flex items-center gap-1 bg-slate-50 px-2 py-0.5 rounded-lg border border-slate-200/80">
                     <Award size={11} className="text-purple-600" />
@@ -362,36 +362,41 @@ export default function ContactMapSplit({ contact }: ContactMapSplitProps) {
                 <ContactForm services={contact.services} compact={true} />
               </div>
 
-              {/* Direct Reach Communication Row */}
-              <div className="pt-2 border-t border-slate-100 grid grid-cols-2 gap-2 text-xs">
-                <a
-                  href={`tel:${phonePrimary.replace(/[^+\d]/g, '')}`}
-                  className="flex items-center gap-2 p-1.5 sm:p-2 rounded-xl bg-slate-50 hover:bg-blue-50 border border-slate-200/80 transition-colors group"
-                >
-                  <div className="w-7 h-7 rounded-lg bg-blue-50 text-blue-600 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center shrink-0 transition-colors">
-                    <Phone size={13} />
-                  </div>
-                  <div className="truncate text-left">
-                    <div className="text-[9.5px] text-slate-400 font-bold uppercase leading-none">Call Directly</div>
-                    <div className="font-semibold text-slate-800 group-hover:text-blue-600 truncate text-[11px] sm:text-xs mt-0.5">{phonePrimary}</div>
-                  </div>
-                </a>
-
-                <a
-                  href={`https://wa.me/${whatsappNum}?text=${encodeURIComponent('Hello Codigix team, I would like to inquire about digital marketing services.')}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2 p-1.5 sm:p-2 rounded-xl bg-slate-50 hover:bg-emerald-50 border border-slate-200/80 transition-colors group"
-                >
-                  <div className="w-7 h-7 rounded-lg bg-emerald-50 text-emerald-600 group-hover:bg-emerald-600 group-hover:text-white flex items-center justify-center shrink-0 transition-colors">
-                    <MessageCircle size={13} />
-                  </div>
-                  <div className="truncate text-left">
-                    <div className="text-[9.5px] text-slate-400 font-bold uppercase leading-none">WhatsApp</div>
-                    <div className="font-semibold text-slate-800 group-hover:text-emerald-600 truncate text-[11px] sm:text-xs mt-0.5">Start Instant Chat</div>
-                  </div>
-                </a>
-              </div>
+              {/* Direct Reach Communication Row: only verified details are shown */}
+              {(phonePrimary || whatsappNum) && (
+                <div className="pt-2 border-t border-slate-100 grid grid-cols-2 gap-2 text-xs">
+                  {phonePrimary && (
+                  <a
+                    href={`tel:${phonePrimary.replace(/[^+\d]/g, '')}`}
+                    className="flex items-center gap-2 p-1.5 sm:p-2 rounded-xl bg-slate-50 hover:bg-blue-50 border border-slate-200/80 transition-colors group"
+                  >
+                    <div className="w-7 h-7 rounded-lg bg-blue-50 text-blue-600 group-hover:bg-blue-600 group-hover:text-white flex items-center justify-center shrink-0 transition-colors">
+                      <Phone size={13} />
+                    </div>
+                    <div className="truncate text-left">
+                      <div className="text-[9.5px] text-slate-400 font-bold uppercase leading-none">Call Directly</div>
+                      <div className="font-semibold text-slate-800 group-hover:text-blue-600 truncate text-[11px] sm:text-xs mt-0.5">{phonePrimary}</div>
+                    </div>
+                  </a>
+                  )}
+                  {whatsappNum && (
+                  <a
+                    href={`https://wa.me/${whatsappNum}?text=${encodeURIComponent('Hello Codigix team, I would like to discuss my business goals.')}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-2 p-1.5 sm:p-2 rounded-xl bg-slate-50 hover:bg-emerald-50 border border-slate-200/80 transition-colors group"
+                  >
+                    <div className="w-7 h-7 rounded-lg bg-emerald-50 text-emerald-600 group-hover:bg-emerald-600 group-hover:text-white flex items-center justify-center shrink-0 transition-colors">
+                      <MessageCircle size={13} />
+                    </div>
+                    <div className="truncate text-left">
+                      <div className="text-[9.5px] text-slate-400 font-bold uppercase leading-none">WhatsApp</div>
+                      <div className="font-semibold text-slate-800 group-hover:text-emerald-600 truncate text-[11px] sm:text-xs mt-0.5">Start Instant Chat</div>
+                    </div>
+                  </a>
+                  )}
+                </div>
+              )}
 
               {/* Address Quick Footnote */}
               <div className="flex items-center gap-1.5 text-[10.5px] text-slate-400 pt-0.5">

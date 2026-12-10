@@ -27,135 +27,129 @@ interface CaseStudy {
 const healthcareCaseStudies: CaseStudy[] = [
   {
     id: 1,
-    title: "Dr. Sheetal's Glow Clinic — Dermatology Clinic (NMC Scope)",
-    clientLogo: "/clients/sheetals-glow.webp",
-    location: "Kothrud, Pune",
-    category: "Dermatology & Skin",
-    speciality: "Skin & Aesthetics Clinic",
+    title: "Example scope: Website & Content",
+    location: "Pune & PCMC",
+    category: "Website",
+    speciality: "Website Design & Development",
     afterStats: {
-      rank: "NMC scope (allopathic)",
-      traffic: "Website architecture, responsive UI and navigation; factual service pages",
-      inquiries: "Clearer hierarchy, faster load, privacy and consent disclosures"
+      rank: "Illustrative scope",
+      traffic: "Structure, navigation, responsive layouts and useful content",
+      inquiries: "Clear next steps for visitors"
     },
     highlightMetric: "Website & Information Design",
-    metricLabel: "Clinic information architecture",
+    metricLabel: "Example website scope",
     tags: [
       { name: "Website Architecture", icon: <TrendingUp size={11} className="text-emerald-500" /> },
-      { name: "Accurate Listings", icon: <MapPin size={11} className="text-blue-500" /> },
-      { name: "Privacy & Consent Notices", icon: <ShieldCheck size={11} className="text-blue-500" /> }
+      { name: "Content Structure", icon: <MapPin size={11} className="text-blue-500" /> },
+      { name: "Privacy Notices", icon: <ShieldCheck size={11} className="text-blue-500" /> }
     ],
     imageAfter: "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&q=80&w=800",
-    desc: "Context: a dermatology clinic needing clear, factual service information. Delivered a structured website with accurate service pages and educational content organisation."
+    desc: "Illustrative example of how we scope website design & development work. Selected projects are shown only with client permission."
   },
   {
     id: 2,
-    title: "Smiles For All Dental Care — Dental Clinic (NDC Scope)",
-    clientLogo: "/clients/smiles-for-all.webp",
-    location: "Pashan, Pune",
-    category: "Dental Clinic",
-    speciality: "Dental Care",
+    title: "Example scope: SEO & Local Visibility",
+    location: "Pune & PCMC",
+    category: "Search",
+    speciality: "SEO & Local SEO",
     afterStats: {
-      rank: "NDC scope (dental)",
-      traffic: "Website architecture, responsive UI; factual treatment and facility pages",
-      inquiries: "Clearer hierarchy, streamlined contact workflow, accessibility basics"
+      rank: "Illustrative scope",
+      traffic: "Technical SEO, content planning and accurate business information",
+      inquiries: "Defined priorities and reporting"
     },
-    highlightMetric: "Website & Information Design",
-    metricLabel: "Dental clinic information architecture",
+    highlightMetric: "Search Foundations",
+    metricLabel: "Example SEO scope",
     tags: [
-      { name: "Website Architecture", icon: <TrendingUp size={11} className="text-emerald-500" /> },
-      { name: "Technical SEO Hygiene", icon: <Link2 size={11} className="text-purple-500" /> },
-      { name: "Accurate Listings", icon: <MapPin size={11} className="text-blue-500" /> }
+      { name: "Technical SEO", icon: <TrendingUp size={11} className="text-emerald-500" /> },
+      { name: "Content Planning", icon: <Link2 size={11} className="text-purple-500" /> },
+      { name: "Local Information", icon: <MapPin size={11} className="text-blue-500" /> }
     ],
     imageAfter: "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&q=80&w=800",
-    desc: "Context: a dental clinic requiring accurate, easy-to-navigate information. Delivered a responsive website with factual treatment pages and technical SEO hygiene."
+    desc: "Illustrative example of how we scope seo & local seo work. Selected projects are shown only with client permission."
   },
   {
     id: 3,
-    title: "Moraya Multispeciality Hospital — Hospital (NMC Scope)",
-    clientLogo: "/clients/morya.webp",
-    location: "Chinchwad, Pune",
-    category: "Hospital Information Systems",
-    speciality: "Multispeciality & Surgery",
+    title: "Example scope: Paid Campaigns",
+    location: "Pune & PCMC",
+    category: "Advertising",
+    speciality: "Paid Advertising",
     afterStats: {
-      rank: "NMC scope (hospital)",
-      traffic: "Website architecture; department, facility and service pages; educational content organisation",
-      inquiries: "Faster load, clearer navigation hierarchy, streamlined workflows"
+      rank: "Illustrative scope",
+      traffic: "Campaign structure, audiences, tracking and landing pages",
+      inquiries: "Transparent reporting"
     },
-    highlightMetric: "Department & Facility Pages",
-    metricLabel: "Institutional information design",
+    highlightMetric: "Campaign Structure",
+    metricLabel: "Example campaign scope",
     tags: [
-      { name: "Website Architecture", icon: <TrendingUp size={11} className="text-emerald-500" /> },
-      { name: "Technical SEO Hygiene", icon: <Link2 size={11} className="text-purple-500" /> },
-      { name: "Privacy & Consent Notices", icon: <ShieldCheck size={11} className="text-blue-500" /> }
+      { name: "Campaign Setup", icon: <TrendingUp size={11} className="text-emerald-500" /> },
+      { name: "Tracking", icon: <Link2 size={11} className="text-purple-500" /> },
+      { name: "Reporting", icon: <ShieldCheck size={11} className="text-blue-500" /> }
     ],
     imageAfter: "https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&q=80&w=800",
-    desc: "Context: a multispeciality hospital needing accurate department and facility information. Delivered structured pages, navigation and technical SEO hygiene."
+    desc: "Illustrative example of how we scope paid advertising work. Selected projects are shown only with client permission."
   },
   {
     id: 4,
-    title: "Kimaya Brain & Spine Clinic — Super-Speciality Clinic (NMC Scope)",
-    clientLogo: "/clients/kimaya.webp",
-    location: "Kalewadi, Pune",
-    category: "Super-Speciality",
-    speciality: "Neuro & Spine",
+    title: "Example scope: Social Content",
+    location: "Pune & PCMC",
+    category: "Social",
+    speciality: "Social Media Marketing",
     afterStats: {
-      rank: "NMC scope (allopathic)",
-      traffic: "Website architecture; practitioner profiles with credential and registration details; educational video organisation",
-      inquiries: "Clearer information hierarchy, accessible layouts, privacy notices"
+      rank: "Illustrative scope",
+      traffic: "Content pillars, calendars, creative and community guidelines",
+      inquiries: "Consistent presence"
     },
-    highlightMetric: "Practitioner & Service Information",
-    metricLabel: "Verified credential disclosure",
+    highlightMetric: "Content Planning",
+    metricLabel: "Example social scope",
     tags: [
-      { name: "Website Architecture", icon: <TrendingUp size={11} className="text-emerald-500" /> },
-      { name: "Educational Content", icon: <Youtube size={11} className="text-rose-500" /> },
-      { name: "Technical SEO Hygiene", icon: <Link2 size={11} className="text-purple-500" /> }
+      { name: "Content Calendar", icon: <TrendingUp size={11} className="text-emerald-500" /> },
+      { name: "Creative", icon: <Youtube size={11} className="text-rose-500" /> },
+      { name: "Publishing", icon: <Link2 size={11} className="text-purple-500" /> }
     ],
     imageAfter: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&q=80&w=800",
-    desc: "Context: a super-speciality clinic needing factual practitioner and service information. Delivered organised profiles, educational content structure and technical SEO hygiene."
+    desc: "Illustrative example of how we scope social media marketing work. Selected projects are shown only with client permission."
   },
   {
     id: 5,
-    title: "Shushrut Surgical Hospital & Piles Clinic — Surgical Hospital (NMC Scope)",
-    clientLogo: "/clients/shushrut.webp",
-    location: "Pimpri, Pune",
-    category: "Surgical & Proctology",
-    speciality: "Surgery & Proctology",
+    title: "Example scope: E-commerce Store",
+    location: "Pune & PCMC",
+    category: "E-commerce",
+    speciality: "E-commerce Solutions",
     afterStats: {
-      rank: "NMC scope (hospital)",
-      traffic: "Website architecture; factual service and facility pages; educational content organisation",
-      inquiries: "Faster load, clearer navigation, streamlined enquiry workflow"
+      rank: "Illustrative scope",
+      traffic: "Store structure, product pages, SEO and analytics",
+      inquiries: "Improved product presentation"
     },
-    highlightMetric: "Service & Facility Pages",
-    metricLabel: "Factual service information",
+    highlightMetric: "Storefront Experience",
+    metricLabel: "Example store scope",
     tags: [
-      { name: "Website Architecture", icon: <TrendingUp size={11} className="text-emerald-500" /> },
-      { name: "Accurate Listings", icon: <MapPin size={11} className="text-blue-500" /> },
-      { name: "Technical SEO Hygiene", icon: <Link2 size={11} className="text-purple-500" /> }
+      { name: "Product Pages", icon: <TrendingUp size={11} className="text-emerald-500" /> },
+      { name: "E-commerce SEO", icon: <MapPin size={11} className="text-blue-500" /> },
+      { name: "Analytics", icon: <Link2 size={11} className="text-purple-500" /> }
     ],
     imageAfter: "https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&q=80&w=800",
-    desc: "Context: a surgical hospital and clinic requiring clear, accurate information. Delivered structured service pages, accurate listing details and technical SEO hygiene."
+    desc: "Illustrative example of how we scope e-commerce solutions work. Selected projects are shown only with client permission."
   },
   {
     id: 6,
-    title: "Canopy Dental Care — Dental Clinic (NDC Scope)",
-    clientLogo: "/clients/canopy.webp",
-    location: "Baner, Pune",
-    category: "Dental Clinic",
-    speciality: "Orthodontics & Dentistry",
+    title: "Example scope: Video & Creative",
+    location: "Pune & PCMC",
+    category: "Video",
+    speciality: "Video & Content Production",
     afterStats: {
-      rank: "NDC scope (dental)",
-      traffic: "Website architecture, responsive UI and navigation; factual treatment information",
-      inquiries: "Clearer hierarchy, faster load, accessibility and privacy notices"
+      rank: "Illustrative scope",
+      traffic: "Concepts, scripts, editing and platform formats",
+      inquiries: "Platform-ready assets"
     },
-    highlightMetric: "Website & Information Design",
-    metricLabel: "Dental clinic information architecture",
+    highlightMetric: "Video Planning",
+    metricLabel: "Example video scope",
     tags: [
-      { name: "Website Architecture", icon: <TrendingUp size={11} className="text-emerald-500" /> },
-      { name: "Technical SEO Hygiene", icon: <Link2 size={11} className="text-purple-500" /> },
-      { name: "Privacy & Consent Notices", icon: <ShieldCheck size={11} className="text-blue-500" /> }
+      { name: "Scripts", icon: <TrendingUp size={11} className="text-emerald-500" /> },
+      { name: "Editing", icon: <Link2 size={11} className="text-purple-500" /> },
+      { name: "Formats", icon: <ShieldCheck size={11} className="text-blue-500" /> }
     ],
     imageAfter: "https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&q=80&w=800",
-    desc: "Context: a dental clinic needing clear, factual treatment information. Delivered a responsive website, educational content structure and technical SEO hygiene."
+    desc: "Illustrative example of how we scope video & content production work. Selected projects are shown only with client permission."
   }
 ];
 
@@ -321,21 +315,21 @@ export default function PortfolioSection() {
 
             {/* Headline */}
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#1a1053] leading-[1.15] tracking-tight mb-3.5">
-              Healthcare Organizations. <br />
+              Practical Digital Work. <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">
-                Clear Digital Foundations.
+                Clear Scope.
               </span>
             </h2>
 
             {/* Subtitle */}
             <p className="text-slate-600 font-light text-base sm:text-lg leading-relaxed mb-8 max-w-md">
-              Explore how we structure websites and factual information for hospitals, clinics, and doctors, grouped by regulatory framework: NMC (allopathic/hospital), NDC (dental), and AYUSH (Ayurvedic).
+              Explore selected projects that show how we approach websites, campaigns, content and digital experiences. Each project explains the business context, work delivered and measurement approach without overstating our contribution.
             </p>
 
             {/* Primary Action Button & Slider Controls */}
             <div className="flex items-center gap-4 mb-10">
               <Link
-                href="/services#case-studies"
+                href="/work"
                 className="inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-[#1a1053] hover:bg-[#25186f] text-white rounded-full font-medium text-sm transition-all shadow-[0_8px_20px_rgba(26,16,83,0.18)] hover:-translate-y-0.5"
               >
                 <span>View All Case Studies</span>
@@ -368,8 +362,8 @@ export default function PortfolioSection() {
                   <ShieldCheck size={16} />
                 </div>
                 <div className="flex flex-col">
-                  <span className="text-xs font-semibold text-slate-800">Factual &amp; Non-Promotional</span>
-                  <span className="text-[11px] font-light text-slate-500 mt-0.5">No clinical or patient-acquisition claims, ratings or rankings are shown in our case studies.</span>
+                  <span className="text-xs font-semibold text-slate-800">Shown With Permission</span>
+                  <span className="text-[11px] font-light text-slate-500 mt-0.5">Client names, logos and results are published only with written permission and supporting evidence.</span>
                 </div>
               </div>
             </div>
@@ -410,7 +404,7 @@ export default function PortfolioSection() {
               </div>
 
               <Link
-                href="/services#case-studies"
+                href="/work"
                 className="text-xs sm:text-sm font-medium text-[#1a1053] hover:text-[#e20b27] flex items-center gap-1.5 transition-colors group"
               >
                 <span>Explore More Case Studies</span>

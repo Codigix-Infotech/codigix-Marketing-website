@@ -8,10 +8,10 @@ import FitWidth from '@/components/common/FitWidth';
 import type { HeroDashboardData } from '@/lib/types';
 
 const sectorCategories = [
-   "Organizations",
-   "Enterprises",
+   "Growing Businesses",
    "Retail Brands",
    "Professional Firms",
+   "Educational Institutions",
    "Healthcare Providers"
 ];
 
@@ -171,13 +171,13 @@ export default function HeroSection({ dashboard }: { dashboard?: HeroDashboardDa
                         PUNE
                      </span>
                      <span className="text-[11px] sm:text-xs  text-[#1a1053]  ">
-                        DIGITAL INFRASTRUCTURE & ETHICAL COMMUNICATION
+                        DIGITAL MARKETING + TECHNOLOGY
                      </span>
                   </div>
 
                   {/* Main Headline with Animated Categories - Stable Height & No Layout Jump */}
                   <h1 className="text-3xl sm:text-5xl lg:text-[3.2rem] xl:text-[3rem]  leading-[1.12] text-[#1a1053] tracking-tight mb-5">
-                     Digital Systems & Clear Information Architecture for <br />
+                     Build Your Business with Smarter Digital Marketing and Technology for <br />
                      <span className="relative inline-flex items-center h-[1.24em] overflow-hidden align-middle">
                         <AnimatePresence mode="popLayout">
                            <motion.span
@@ -197,15 +197,15 @@ export default function HeroSection({ dashboard }: { dashboard?: HeroDashboardDa
 
                   {/* Subtitle Paragraph */}
                   <p className="text-base sm:text-lg text-slate-600 mb-7 max-w-xl font-light leading-relaxed">
-                     Codigix Infotech builds reliable websites, accurate institutional profiles, and structured, educational content for healthcare organizations, enterprises, and commercial businesses—designed around transparency, accessibility, and regulatory alignment.
+                     From building your online presence to reaching the right audience, Codigix Infotech combines strategy, creative communication and technology to support businesses at every stage of their digital journey.
                   </p>
 
                   {/* Proof Strip */}
                   <div className="grid grid-cols-3 w-full max-w-xl mb-8 rounded-2xl bg-white/80 backdrop-blur-sm border border-slate-200/80 shadow-[0_4px_20px_-8px_rgba(26,16,83,0.12)] divide-x divide-slate-200/80">
                      {[
-                        { icon: Globe, value: 'WCAG', label: '2.1 AA aligned', tint: 'text-blue-600 bg-blue-50' },
-                        { icon: ShieldCheck, value: 'DPDP', label: 'Aligned forms', tint: 'text-emerald-600 bg-emerald-50' },
-                        { icon: TrendingUp, value: 'CWV', label: 'Core Web Vitals focused', tint: 'text-[#e20b27] bg-rose-50' },
+                        { icon: Globe, value: 'Strategy', label: 'Business-first', tint: 'text-blue-600 bg-blue-50' },
+                        { icon: ShieldCheck, value: 'Clarity', label: 'Transparent', tint: 'text-emerald-600 bg-emerald-50' },
+                        { icon: TrendingUp, value: 'Tech', label: 'Built for you', tint: 'text-[#e20b27] bg-rose-50' },
                      ].map(({ icon: Icon, value, label, tint }) => (
                         <div key={label} className="flex items-center gap-2.5 px-3 sm:px-4 py-3">
                            <div className={`hidden 2xl:flex w-9 h-9 rounded-xl items-center justify-center shrink-0 ${tint}`}>
@@ -222,25 +222,25 @@ export default function HeroSection({ dashboard }: { dashboard?: HeroDashboardDa
                   {/* Action CTA Buttons */}
                   <div className="flex flex-col sm:flex-row items-center gap-3 sm:gap-5 w-full mb-8">
                      <a
-                        href="https://codigix.co/about-us/"
+                        href="/contact"
                         className="group inline-flex items-center justify-center gap-3 pl-7 pr-2 py-2 w-full sm:w-auto bg-[#1a1053] hover:bg-[#26186b] text-white rounded-full font-medium text-[15px] shadow-[0_10px_25px_rgba(26,16,83,0.25)] hover:shadow-[0_14px_35px_rgba(26,16,83,0.35)] hover:-translate-y-0.5 active:translate-y-0 transition-all duration-300"
                      >
-                        <span>Explore Our Services</span>
+                        <span>Let&apos;s Discuss Your Goals</span>
                         <div className="w-10 h-10 rounded-full bg-white/15 flex items-center justify-center group-hover:bg-[#e20b27] group-hover:text-white transition-colors duration-300">
                            <ArrowRight size={16} className="group-hover:translate-x-0.5 transition-transform" />
                         </div>
                      </a>
 
-                     <button className="group inline-flex items-center justify-center gap-3 px-2 py-2 w-full sm:w-auto text-[#1a1053] font-medium text-[15px] transition-all duration-300">
+                     <a href="/services" className="group inline-flex items-center justify-center gap-3 px-2 py-2 w-full sm:w-auto text-[#1a1053] font-medium text-[15px] transition-all duration-300">
                         <span className="relative w-11 h-11 rounded-full bg-white border border-slate-200 shadow-[0_6px_16px_-6px_rgba(226,11,39,0.4)] flex items-center justify-center text-[#e20b27] group-hover:bg-[#e20b27] group-hover:text-white group-hover:border-[#e20b27] transition-colors duration-300">
                            <span className="absolute inset-0 rounded-full border border-[#e20b27]/40 animate-ping opacity-40" />
                            <Play size={16} className="fill-current ml-0.5" />
                         </span>
                         <span className="flex flex-col items-start leading-tight">
-                           <span>Watch Video</span>
-                           <span className="text-[11px] font-normal text-slate-500">Know About Codigix Infotech</span>
+                           <span>Explore Our Services</span>
+                           <span className="text-[11px] font-normal text-slate-500">Strategy-led. Transparent. Built around your business.</span>
                         </span>
-                     </button>
+                     </a>
                   </div>
 
                   {/* Our services */}
@@ -248,10 +248,10 @@ export default function HeroSection({ dashboard }: { dashboard?: HeroDashboardDa
                      <span className="text-[10px] font-semibold uppercase tracking-[0.14em] text-slate-400 mr-1">Our services</span>
                      {[
                         { icon: TrendingUp, label: 'SEO', color: 'text-emerald-600' },
-                        { icon: MapPin, label: 'Local Profiles', color: 'text-blue-600' },
-                        { icon: Link2, label: 'Content Structure', color: 'text-purple-600' },
-                        { icon: Instagram, label: 'Educational Social', color: 'text-pink-600' },
-                        { icon: Youtube, label: 'Educational Video', color: 'text-[#e20b27]' },
+                        { icon: MapPin, label: 'Paid Advertising', color: 'text-blue-600' },
+                        { icon: Link2, label: 'Websites', color: 'text-purple-600' },
+                        { icon: Instagram, label: 'Social Media', color: 'text-pink-600' },
+                        { icon: Youtube, label: 'Video & Content', color: 'text-[#e20b27]' },
                      ].map(({ icon: Icon, label, color }) => (
                         <span key={label} className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white border border-slate-200/80 text-[11px] font-medium text-slate-700 shadow-[0_1px_2px_rgba(15,23,42,0.04)]">
                            <Icon size={12} className={color} /> {label}
@@ -288,8 +288,8 @@ export default function HeroSection({ dashboard }: { dashboard?: HeroDashboardDa
                         <Link2 size={14} />
                      </div>
                      <div className="leading-tight">
-                        <div className="text-[13px] font-extrabold text-[#1a1053]">Structured Data</div>
-                        <div className="text-[9.5px] font-medium text-slate-500">Schema &amp; metadata hygiene</div>
+                        <div className="text-[13px] font-extrabold text-[#1a1053]">Search Visibility</div>
+                        <div className="text-[9.5px] font-medium text-slate-500">SEO &amp; local business information</div>
                      </div>
                   </motion.div>
 
@@ -304,10 +304,10 @@ export default function HeroSection({ dashboard }: { dashboard?: HeroDashboardDa
                      </div>
                      <div className="leading-tight">
                         <div className="text-[13px] font-extrabold flex items-center gap-1">
-                           Accurate Listings
+                           Paid Campaigns
                            <span className="flex h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
                         </div>
-                        <div className="text-[9.5px] font-medium text-slate-300">Location, hours &amp; departments</div>
+                        <div className="text-[9.5px] font-medium text-slate-300">Google &amp; Meta, clear reporting</div>
                      </div>
                   </motion.div>
 
@@ -322,9 +322,9 @@ export default function HeroSection({ dashboard }: { dashboard?: HeroDashboardDa
                      </div>
                      <div className="leading-tight">
                         <div className="text-[13px] font-extrabold text-[#1a1053] flex items-center gap-1">
-                           Educational Video
+                           Video &amp; Content
                         </div>
-                        <div className="text-[9.5px] font-medium text-slate-500">Credential disclosures &amp; AI labels</div>
+                        <div className="text-[9.5px] font-medium text-slate-500">Clear, platform-ready creative</div>
                      </div>
                   </motion.div>
 
@@ -360,8 +360,8 @@ export default function HeroSection({ dashboard }: { dashboard?: HeroDashboardDa
                         <CheckCircle size={16} />
                      </div>
                      <div className="flex flex-col">
-                        <span className="text-[11px] font-semibold text-slate-800">Factual &amp; Non-Promotional</span>
-                        <span className="text-[10px] font-light text-slate-500">Accuracy-first communication</span>
+                        <span className="text-[11px] font-semibold text-slate-800">Strategy-led</span>
+                        <span className="text-[10px] font-light text-slate-500">Built around your business goals</span>
                      </div>
                   </div>
 
@@ -372,10 +372,10 @@ export default function HeroSection({ dashboard }: { dashboard?: HeroDashboardDa
                      </div>
                      <div className="flex flex-col">
                         <div className="flex items-center gap-1.5">
-                           <span className="text-[11px] font-semibold tracking-wide text-white">Data Protection First</span>
+                           <span className="text-[11px] font-semibold tracking-wide text-white">Transparent Reporting</span>
                            <span className="flex h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
                         </div>
-                        <span className="text-[9px] text-slate-300 font-light">IT Act, 2000 &amp; DPDP Act, 2023 aligned</span>
+                        <span className="text-[9px] text-slate-300 font-light">Clear scope, timelines and deliverables</span>
                      </div>
                   </div>
                </motion.div>

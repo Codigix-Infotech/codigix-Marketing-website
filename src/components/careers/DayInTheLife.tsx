@@ -3,34 +3,34 @@ import { Coffee, BarChart3, Palette, Rocket, PartyPopper } from 'lucide-react';
 
 const schedule = [
   {
-    time: '09:30 AM',
-    title: 'Morning Check-In & Site Health Review',
+    time: 'Start',
+    title: 'Check-In & Performance Review',
     description:
-      'Start with a team check-in. Review site health, accessibility and performance reports, and any listing or content accuracy updates that came in overnight.',
+      'Start with a team check-in. Review site, campaign and content performance and any updates that came in.',
     icon: Coffee,
     color: 'bg-amber-500/10 text-amber-600 border-amber-200/60',
   },
   {
-    time: '11:15 AM',
+    time: 'Planning',
     title: 'Content Planning & Review',
     description:
-      'Huddle with writers and reviewers. Plan educational video scripts and public-health articles, check practitioner credential disclosures and sources, and sketch visual storyboards.',
+      'Huddle with writers, designers and reviewers. Plan content, scripts and campaigns, check sources and permissions, and sketch visual storyboards.',
     icon: Palette,
     color: 'bg-purple-500/10 text-purple-600 border-purple-200/60',
   },
   {
-    time: '02:30 PM',
+    time: 'Delivery',
     title: 'Deep Work & Delivery',
     description:
-      'Uninterrupted focus time. Build and ship web features, update structured data and accurate business listings, and write source-referenced informational content.',
+      'Focus time. Build and ship web features, update listings and structured data, and write useful, accurate content.',
     icon: Rocket,
     color: 'bg-blue-500/10 text-blue-600 border-blue-200/60',
   },
   {
-    time: '05:00 PM',
+    time: 'Review',
     title: 'Pre-Publication Review & Wrap-Up',
     description:
-      'Run the pre-publication checklist for factual accuracy, credential disclosures, privacy safeguards and AI labelling, share learnings with the team, and wrap up with clean documentation.',
+      'Run the pre-publication checklist for accuracy, permissions, privacy and AI labelling, share learnings with the team, and wrap up with clear documentation.',
     icon: PartyPopper,
     color: 'bg-rose-500/10 text-[#e20b27] border-rose-200/60',
   },

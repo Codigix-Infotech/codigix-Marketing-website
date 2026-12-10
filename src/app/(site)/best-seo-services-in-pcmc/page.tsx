@@ -40,8 +40,8 @@ import {
 const whatWeDoList = [
   {
     num: "01",
-    title: "Local profile & listing accuracy for Pune/PCMC",
-    desc: "Accurate location, hours, departments, and service details across your locality (Kothrud, Baner, Wakad, Pimpri, Chinchwad, Hinjewadi) so people can find correct information.",
+    title: "Local profile & listing accuracy",
+    desc: "Accurate location, hours, departments, and service details across the locations you serve so people can find correct information.",
     icon: MapPin,
     color: "from-blue-600 to-indigo-600",
     bg: "bg-blue-50 text-blue-600 border-blue-200"
@@ -106,7 +106,7 @@ const whatYouGetCards = [
   {
     icon: MapPin,
     title: "Local Profile Accuracy",
-    desc: "Accurate Google Business Profile details for Pune & PCMC, with no ranking manipulation or guaranteed positions.",
+    desc: "Accurate Google Business Profile details, with no ranking manipulation or guaranteed positions.",
     color: "from-purple-600 to-pink-600",
     bg: "bg-purple-50/80 border-purple-200/70"
   },
@@ -159,26 +159,26 @@ const seoProcessSteps = [
 
 const clientShowcase = [
   {
-    name: "Dr. Sheetal's Glow Clinic",
-    tag: "Healthcare & Dermatology (NMC scope)",
-    location: "Kothrud, Pune",
+    name: "Healthcare Practice",
+    tag: "Healthcare (compliance-reviewed)",
+    location: "Pune",
     duration: "Ongoing engagement",
     services: "Website development, technical SEO, factual service pages",
     result: "Website & Information Architecture",
     highlight: "Factual service pages"
   },
   {
-    name: "Canopy Dental Care",
-    tag: "Dental (NDC scope)",
+    name: "Specialty Care Provider",
+    tag: "Specialty Care (compliance-reviewed)",
     location: "Baner, Pune",
     duration: "Ongoing engagement",
     services: "Website development, accurate local listings",
-    result: "Website & Accessibility Work",
+    result: "Website & Content Work",
     highlight: "Accurate listings"
   },
   {
-    name: "CorpLegal Solutions & Co",
-    tag: "Corporate Law & B2B (Non-medical)",
+    name: "Professional Services Firm",
+    tag: "Professional Services & B2B",
     location: "Bavdhan, Pune",
     duration: "Ongoing engagement",
     services: "Web development, content writing, technical SEO",
@@ -186,8 +186,8 @@ const clientShowcase = [
     highlight: "Technical SEO hygiene"
   },
   {
-    name: "Bakul Hospitality & Catering",
-    tag: "Hospitality & Events (Non-medical)",
+    name: "Hospitality Business",
+    tag: "Hospitality & Events",
     location: "Pune Metro",
     duration: "Ongoing engagement",
     services: "Web pages, accurate local listings",
@@ -213,8 +213,8 @@ const whyChoosePoints = [
     icon: BarChart3
   },
   {
-    title: "Local Presence in Pune & PCMC",
-    desc: "A Pune-based team familiar with the local areas across Pune, PCMC, and surrounding hubs.",
+    title: "Pune-Based Team",
+    desc: "A Pune-based team working with businesses across industries and locations.",
     icon: MapPin
   },
   {
@@ -251,7 +251,7 @@ const faqs = [
     a: "Search visibility changes gradually and depends on competition, site health, and search engine decisions. We do not promise or guarantee any specific timeline, ranking, or position."
   },
   {
-    q: "Do you provide local profile management for Pune and PCMC?",
+    q: "Do you provide local profile management?",
     a: "Yes. We manage the accuracy of your Google Business Profile and local listings, including location, hours, departments, services, and factual information, without ranking manipulation."
   },
   {
@@ -324,10 +324,10 @@ const roadmapPhases = [
     phase: "01",
     stepNum: 1,
     name: "Audit",
-    time: "Wks 1–2",
+    time: "Step 1",
     title: "Find & Fix Website Errors",
     stage: "Audit & Fixes",
-    timeline: "Weeks 1–2",
+    timeline: "Discover",
     icon: Search,
     deliverable: "Website Health & Fix Report",
     badgeBg: "bg-blue-50 text-blue-600 border-blue-200",
@@ -342,10 +342,10 @@ const roadmapPhases = [
     phase: "02",
     stepNum: 2,
     name: "Keywords",
-    time: "Wks 2–3",
+    time: "Step 2",
     title: "Research Informational Keywords",
     stage: "Keyword Research",
-    timeline: "Weeks 2–3",
+    timeline: "Audit",
     icon: Target,
     deliverable: "Informational Keyword & Topic List",
     badgeBg: "bg-purple-50 text-purple-600 border-purple-200",
@@ -360,10 +360,10 @@ const roadmapPhases = [
     phase: "03",
     stepNum: 3,
     name: "On-Page",
-    time: "Wks 3–5",
+    time: "Step 3",
     title: "Clarify Titles, Headings & Content",
     stage: "On-Page Structure",
-    timeline: "Weeks 3–5",
+    timeline: "Fix",
     icon: Layers,
     deliverable: "Well-Structured Informational Web Pages",
     badgeBg: "bg-emerald-50 text-emerald-600 border-emerald-200",
@@ -378,10 +378,10 @@ const roadmapPhases = [
     phase: "04",
     stepNum: 4,
     name: "Speed",
-    time: "Wks 5–6",
+    time: "Step 4",
     title: "Improve Page Speed & Core Web Vitals",
     stage: "Speed & Performance",
-    timeline: "Weeks 5–6",
+    timeline: "Create",
     icon: Zap,
     deliverable: "Core Web Vitals Focused Page Performance",
     badgeBg: "bg-amber-50 text-amber-600 border-amber-200",
@@ -396,10 +396,10 @@ const roadmapPhases = [
     phase: "05",
     stepNum: 5,
     name: "Local Profile",
-    time: "Wks 6–8",
+    time: "Step 5",
     title: "Keep Local Profiles Accurate",
     stage: "Local Profile",
-    timeline: "Weeks 6–8",
+    timeline: "Report",
     icon: MapPin,
     deliverable: "Accurate Google Business Profile & Listings",
     badgeBg: "bg-rose-50 text-rose-600 border-rose-200",
@@ -570,15 +570,15 @@ export default function BestSeoServicesPage() {
               <span className="relative inline-flex rounded-full h-2 w-2 bg-[#e20b27]"></span>
             </span>
             <span className="text-xs sm:text-sm font-semibold text-[#1a1053] tracking-wide">
-              SEO & Local Profile Management in Pune
+              SEO and Search Visibility
             </span>
           </div>
 
           {/* Main Title */}
           <h1 className="text-4xl sm:text-5xl lg:text-[64px] font-extrabold text-[#1a1053] tracking-tight leading-[1.1] mb-6 max-w-4xl">
-            Technical SEO & Accurate <br className="hidden lg:block" /> Local Information Management
+            Make Your Website <br className="hidden lg:block" /> Easier to Discover
             <span className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27] mt-3">
-              Crawlable, Fast, Well-Structured
+              Search Visibility Built on Quality
             </span>
           </h1>
 
@@ -587,7 +587,7 @@ export default function BestSeoServicesPage() {
             We help organizations maintain crawlable, fast, and well-structured websites along with accurate business listings across search and map directories.
           </p>
           <p className="text-xs sm:text-sm text-slate-500 font-light leading-relaxed max-w-2xl mx-auto mb-10 -mt-6">
-            Compliance Note: Search engine rankings depend on independent platform algorithms and cannot be guaranteed. We do not engage in ranking manipulation, review fabrication, or patient solicitation.
+            Compliance Note: Search engine rankings depend on independent platform algorithms and cannot be guaranteed. We do not engage in ranking manipulation, review fabrication, or misleading promotion.
           </p>
 
           {/* CTA Buttons */}
@@ -596,7 +596,7 @@ export default function BestSeoServicesPage() {
               href="/contact"
               className="inline-flex items-center justify-center gap-3 px-8 py-4 bg-[#1a1053] hover:bg-[#281878] text-white rounded-full font-semibold text-base transition-all shadow-[0_10px_25px_-5px_rgba(26,16,83,0.25)] hover:shadow-[0_15px_30px_-5px_rgba(26,16,83,0.35)] transform hover:-translate-y-0.5"
             >
-              <span>Schedule a Discovery Call</span>
+              <span>Let's Discuss Your Goals</span>
               <ArrowRight size={18} />
             </Link>
             <a
@@ -634,7 +634,7 @@ export default function BestSeoServicesPage() {
               </span>
             </h2>
             <p className="text-slate-600 text-base sm:text-lg font-light leading-relaxed max-w-2xl mx-auto">
-              Built for Pune and PCMC hospitals, clinics, enterprises, and local businesses that want accurate, well-structured, and technically healthy search presence.
+              Built for businesses across industries that want accurate, well-structured, and technically healthy search presence.
             </p>
           </div>
 
@@ -727,7 +727,7 @@ export default function BestSeoServicesPage() {
               </div>
               <div className="flex items-center gap-3">
                 <span className="hidden sm:inline-block px-3 py-1 rounded-full bg-slate-100 font-medium text-slate-600 text-[11px]">
-                  Coverage: PCMC & Pune
+                  Coverage: Pune & beyond
                 </span>
                 <span className="px-3 py-1 rounded-full bg-blue-50 text-blue-700 font-bold text-[11px] border border-blue-200">
                   Accuracy First
@@ -785,7 +785,7 @@ export default function BestSeoServicesPage() {
                           </span>
                         </div>
                         <h4 className="text-xs sm:text-sm font-bold text-blue-700 leading-snug hover:underline cursor-pointer mb-1">
-                          Your Organization | Services in PCMC
+                          Your Business | Services
                         </h4>
                         <p className="text-[11px] text-slate-500 line-clamp-2 leading-relaxed">
                           An illustrative search result showing an accurate title and description. Actual search results are determined by search engines.
@@ -879,7 +879,7 @@ export default function BestSeoServicesPage() {
                   </div>
 
                   <p className="text-slate-600 text-xs sm:text-sm font-light leading-relaxed mb-6">
-                    Keep your Google Business Profile accurate across PCMC and Pune: location, hours, departments, services, and factual information. We do not manipulate rankings or generate reviews.
+                    Keep your Google Business Profile accurate across your service areas: location, hours, departments, services, and factual information. We do not manipulate rankings or generate reviews.
                   </p>
 
                   {/* Google Maps Business Profile Interactive Simulation */}
@@ -900,7 +900,7 @@ export default function BestSeoServicesPage() {
                     </div>
 
                     <p className="text-[11px] text-slate-500 mb-3">
-                      PCMC areas: Wakad, Hinjawadi, Chinchwad, Pimpri, Bhosari
+                      Areas: your service locations
                     </p>
 
                     {/* Listing Action Buttons */}
@@ -968,7 +968,7 @@ export default function BestSeoServicesPage() {
                     </div>
 
                     <p className="text-xs text-slate-700 leading-relaxed mb-3">
-                      "<strong className="text-indigo-900 font-bold underline decoration-indigo-400">[Your Organization]</strong> is located in PCMC and provides the following services, as described on its official website..."
+                      "<strong className="text-indigo-900 font-bold underline decoration-indigo-400">[Your Organization]</strong> is located in your city and provides the following services, as described on its official website..."
                     </p>
 
                     {/* Official-Style Source Link Chips */}
@@ -1141,7 +1141,7 @@ export default function BestSeoServicesPage() {
                       </span>
                     </div>
                     <p className="text-xs sm:text-[13px] text-slate-500 leading-relaxed">
-                      Research the queries people actually use to look for services and information in PCMC & Pune.
+                      Research the queries people actually use to look for services and information in your market.
                     </p>
                   </div>
                 </div>
@@ -1190,7 +1190,7 @@ export default function BestSeoServicesPage() {
 
               {/* Compact Trust Endorsement */}
               <div className="px-4 py-3 mt-2 rounded-lg bg-slate-50 border-l-4 border-[#e20b27] text-sm font-light text-slate-600 leading-relaxed">
-                "Built for organizations across PCMC & Pune that value accurate information and sound technical foundations."
+                "Built for organizations that value accurate information and sound technical foundations."
               </div>
 
             </div>
@@ -1263,7 +1263,7 @@ export default function BestSeoServicesPage() {
                         <span className="text-sm font-black text-amber-600 font-mono">Reviewed</span>
                       </div>
                       <div className="flex items-center justify-between text-[11px] text-slate-500">
-                        <span>Speed, WCAG 2.1 AA alignment</span>
+                        <span>Speed and accessibility checks</span>
                         <span className="text-slate-600 font-medium">Engineering</span>
                       </div>
                     </div>
@@ -1277,7 +1277,7 @@ export default function BestSeoServicesPage() {
                     href="/contact"
                     className="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27] hover:from-blue-500 hover:to-[#ff1f3d] text-white font-bold text-xs text-center flex items-center justify-center gap-2 shadow-md shadow-blue-600/20 hover:scale-[1.01] active:scale-[0.99] transition-all cursor-pointer"
                   >
-                    <span>Schedule a Discovery Call</span>
+                    <span>Let's Discuss Your Goals</span>
                     <ArrowRight size={14} />
                   </Link>
 
@@ -1577,13 +1577,13 @@ export default function BestSeoServicesPage() {
               <span>Selected Work by Regulatory Scope</span>
             </div>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#1a1053] leading-[1.15] tracking-tight mb-4">
-              Organizations Across PCMC & Pune <br />
+              Sectors We Work With <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">
                 Work With Codigix Infotech
               </span>
             </h2>
             <p className="text-slate-600 text-base sm:text-lg font-light leading-relaxed max-w-2xl mx-auto">
-              Website architecture, factual service pages, and technical hygiene for healthcare organizations (NMC and NDC frameworks) and non-medical businesses, which sit outside NMC scope.
+              Website architecture, factual service pages, and technical hygiene for businesses across industries. Healthcare engagements follow a separate compliance review.
             </p>
           </motion.div>
 
@@ -1603,7 +1603,7 @@ export default function BestSeoServicesPage() {
                   How We Work
                 </h3>
                 <p className="text-xs text-slate-500 font-light mb-4">
-                  Engineering, accuracy, and privacy-by-design across Pune & PCMC.
+                  Engineering, accuracy, and privacy-aware design.
                 </p>
 
                 <div className="space-y-2.5">
@@ -1645,7 +1645,7 @@ export default function BestSeoServicesPage() {
                   <Award size={14} className="text-[#e20b27]" />
                   <span>Ethical Communication Commitment</span>
                 </div>
-                "Built for hospitals, clinics, enterprises, and local businesses in Pune & PCMC that need accurate, accessible, and privacy-aligned digital systems. Healthcare engagements follow NMC (allopathic), NDC (dental), and AYUSH (Ayurvedic) communication principles."
+                "Built for businesses across industries that need accurate, accessible, and privacy-aware digital systems. Healthcare work is handled as a specialist, compliance-reviewed service."
               </motion.div>
             </motion.div>
 
@@ -1712,97 +1712,97 @@ export default function BestSeoServicesPage() {
                 {(() => {
                   const clientShowcaseList = [
                     {
-                      name: "Dr. Sheetal's Glow Clinic",
-                      tag: "Healthcare & Dermatology (NMC scope)",
+                      name: "Healthcare Practice",
+                      tag: "Healthcare (compliance-reviewed)",
                       tagColor: "bg-emerald-50 text-emerald-700 border-emerald-200/80",
                       avatarBg: "bg-emerald-50 text-emerald-600 border-emerald-200",
-                      logo: "/clients/sheetals-glow.webp",
+                      logo: "/clients/placeholder.webp",
                       coverImage: "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&q=80&w=800",
                       icon: Stethoscope,
                       duration: "Ongoing engagement",
                       result: "Website & Information Architecture",
                       rankKeyword: "Factual service & department pages",
-                      area: "Pimpri-Chinchwad",
+                      area: "Maharashtra",
                       rating: "",
                       reviews: "",
                       trendPath: "M0 18 Q 20 16, 40 10 T 70 6 T 90 2"
                     },
                     {
-                      name: "CorpLegal Solutions & Co",
-                      tag: "Corporate Law & B2B (Non-medical)",
+                      name: "Professional Services Firm",
+                      tag: "Professional Services & B2B",
                       tagColor: "bg-blue-50 text-blue-700 border-blue-200/80",
                       avatarBg: "bg-blue-50 text-blue-600 border-blue-200",
-                      logo: "/clients/corplegal.webp",
+                      logo: "/clients/placeholder.webp",
                       coverImage: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=800",
                       icon: Building2,
                       duration: "Ongoing engagement",
                       result: "Structured Web Content",
                       rankKeyword: "Technical SEO hygiene & site structure",
-                      area: "Pune & PCMC",
+                      area: "Maharashtra",
                       rating: "",
                       reviews: "",
                       trendPath: "M0 20 Q 25 18, 45 11 T 72 5 T 90 2"
                     },
                     {
-                      name: "Precision Tech Engineering",
-                      tag: "Manufacturing & Industrial (Non-medical)",
+                      name: "Manufacturing Business",
+                      tag: "Manufacturing & Industrial",
                       tagColor: "bg-amber-50 text-amber-800 border-amber-200/80",
                       avatarBg: "bg-amber-50 text-amber-600 border-amber-200",
-                      logo: "/clients/regain.webp",
+                      logo: "/clients/placeholder.webp",
                       coverImage: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=800",
                       icon: Factory,
                       duration: "Ongoing engagement",
                       result: "Catalog & Enquiry Workflows",
                       rankKeyword: "Product pages & technical SEO",
-                      area: "Bhosari MIDC",
+                      area: "Maharashtra",
                       rating: "",
                       reviews: "",
                       trendPath: "M0 19 Q 22 17, 42 12 T 68 7 T 90 3"
                     },
                     {
-                      name: "Bakul Hospitality & Catering",
-                      tag: "Hospitality & Events (Non-medical)",
+                      name: "Hospitality Business",
+                      tag: "Hospitality & Events",
                       tagColor: "bg-purple-50 text-purple-700 border-purple-200/80",
                       avatarBg: "bg-purple-50 text-purple-600 border-purple-200",
-                      logo: "/clients/bakul.webp",
+                      logo: "/clients/placeholder.webp",
                       coverImage: "https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&q=80&w=800",
                       icon: UtensilsCrossed,
                       duration: "Ongoing engagement",
                       result: "Responsive Website Refresh",
                       rankKeyword: "Clear service pages & navigation",
-                      area: "Pune Metro",
+                      area: "Maharashtra",
                       rating: "",
                       reviews: "",
                       trendPath: "M0 20 Q 20 19, 45 13 T 70 6 T 90 2"
                     },
                     {
-                      name: "Canopy Healthcare & Aligners",
-                      tag: "Dental & Specialized Care (NDC scope)",
+                      name: "Specialty Care Provider",
+                      tag: "Specialty Care (compliance-reviewed)",
                       tagColor: "bg-cyan-50 text-cyan-700 border-cyan-200/80",
                       avatarBg: "bg-cyan-50 text-cyan-600 border-cyan-200",
-                      logo: "/clients/canopy.webp",
+                      logo: "/clients/placeholder.webp",
                       coverImage: "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&q=80&w=800",
                       icon: Activity,
                       duration: "Ongoing engagement",
-                      result: "Website & Accessibility Work",
+                      result: "Website & Content Work",
                       rankKeyword: "Accurate listings & service pages",
-                      area: "Wakad & Hinjawadi",
+                      area: "Maharashtra",
                       rating: "",
                       reviews: "",
                       trendPath: "M0 18 Q 24 15, 48 9 T 72 4 T 90 1"
                     },
                     {
-                      name: "Sanskruti Agro Tourism",
-                      tag: "Tourism & Leisure (Non-medical)",
+                      name: "Tourism Business",
+                      tag: "Tourism & Leisure",
                       tagColor: "bg-rose-50 text-rose-700 border-rose-200/80",
                       avatarBg: "bg-rose-50 text-rose-600 border-rose-200",
-                      logo: "/clients/sanskruti-agro-farm.webp",
+                      logo: "/clients/placeholder.webp",
                       coverImage: "https://images.unsplash.com/photo-1500651230702-0e2d8a49d4ad?auto=format&fit=crop&q=80&w=800",
                       icon: Globe,
                       duration: "Ongoing engagement",
                       result: "Responsive Website & Listings",
                       rankKeyword: "Accurate listing details",
-                      area: "Pune Outskirts",
+                      area: "Maharashtra",
                       rating: "",
                       reviews: "",
                       trendPath: "M0 19 Q 20 18, 44 11 T 70 5 T 90 2"

@@ -46,48 +46,48 @@ import {
 const whatWeDoList = [
   {
     num: "01",
-    title: "Storefront UX & Catalog Architecture",
-    desc: "Intuitive product categorization, search and filtering, and mobile-friendly shopping flows.",
+    title: "Store Structure, Category & Product-Page Planning",
+    desc: "Clear category structure, navigation and product-page layouts that make a store easy to browse and maintain.",
     icon: ShoppingCart,
     color: "from-blue-600 to-indigo-600",
     bg: "bg-blue-50 text-blue-600 border-blue-200"
   },
   {
     num: "02",
-    title: "Performance & Analytics Setup",
-    desc: "Page-speed tuning and transparent funnel and storefront analytics.",
-    icon: Search,
+    title: "Product Catalogue Content & Image Coordination",
+    desc: "Accurate product titles, descriptions and specifications, with imagery coordinated across the catalogue.",
+    icon: Package,
     color: "from-emerald-600 to-teal-600",
     bg: "bg-emerald-50 text-emerald-600 border-emerald-200"
   },
   {
     num: "03",
-    title: "Regulatory & Sector Separation",
-    desc: "Clear separation between commercial product retail and regulated medical practice communication, adhering to applicable product and advertising laws.",
-    icon: Zap,
+    title: "E-Commerce SEO & Product Discoverability",
+    desc: "Technical and on-page SEO for category and product pages, to help the right shoppers find your products.",
+    icon: Search,
     color: "from-purple-600 to-pink-600",
     bg: "bg-purple-50 text-purple-600 border-purple-200"
   },
   {
     num: "04",
-    title: "Checkout Communication & Customer Messaging",
-    desc: "Transactional WhatsApp and email flows for order confirmations and shipping updates, with clear consent and opt-out controls.",
-    icon: Repeat,
+    title: "Paid Campaign Setup, Where Eligible & Suitable",
+    desc: "Product campaigns set up around your catalogue, objectives and budget, where they are eligible and suitable.",
+    icon: Zap,
     color: "from-amber-600 to-orange-600",
     bg: "bg-amber-50 text-amber-600 border-amber-200"
   },
   {
     num: "05",
-    title: "Customer Feedback Handling",
-    desc: "Ethical, genuine customer feedback collection and response handling, with no fabricated or incentivized reviews.",
-    icon: Star,
+    title: "Storefront UX Recommendations & Conversion Journey Review",
+    desc: "A review of the shopping journey from product page to checkout, with practical recommendations.",
+    icon: Layout,
     color: "from-rose-600 to-red-600",
     bg: "bg-rose-50 text-rose-600 border-rose-200"
   },
   {
     num: "06",
-    title: "Storefront Analytics & Tracking",
-    desc: "Consent-aware GA4 e-commerce tracking and clear storefront usability review, from product page to checkout.",
+    title: "Analytics & Consent-Aware Measurement",
+    desc: "Analytics and tracking configured around your goals, with consent-aware measurement setup.",
     icon: BarChart3,
     color: "from-cyan-600 to-blue-600",
     bg: "bg-cyan-50 text-cyan-600 border-cyan-200"
@@ -97,37 +97,37 @@ const whatWeDoList = [
 const whatYouGetCards = [
   {
     icon: ShoppingBag,
-    title: "Clear Catalog Architecture",
-    desc: "Well-organized categories, product attributes, and listings that make a store easier to browse and maintain.",
+    title: "Clear Store Structure",
+    desc: "Well-organised categories, product pages and navigation that make a store easier to browse and maintain.",
     stat: "Structured",
-    statLabel: "Catalog Architecture",
+    statLabel: "Catalogue Structure",
     color: "from-blue-600 to-indigo-600",
     bg: "bg-blue-50/80 border-blue-200/70"
   },
   {
     icon: DollarSign,
     title: "Transparent Campaign Reporting",
-    desc: "Clear reporting on ad spend and campaign delivery for product campaigns across Google & Meta.",
+    desc: "Reporting that separates spend, clicks and results for product campaigns, where campaigns are in scope.",
     stat: "Transparent",
-    statLabel: "Spend Reporting",
+    statLabel: "Campaign Reporting",
     color: "from-emerald-600 to-teal-600",
     bg: "bg-emerald-50/80 border-emerald-200/70"
   },
   {
     icon: Target,
-    title: "Storefront Performance",
-    desc: "Fast-loading, accessible product pages and a friction-light checkout, built around Core Web Vitals.",
-    stat: "Core Web Vitals",
-    statLabel: "Performance Focus",
+    title: "Better Shopping Experience",
+    desc: "A review of the journey from product page to checkout, with practical recommendations for improvement.",
+    stat: "Reviewed",
+    statLabel: "Shopping Journey",
     color: "from-amber-600 to-orange-600",
     bg: "bg-amber-50/80 border-amber-200/70"
   },
   {
     icon: Repeat,
-    title: "Customer Communication Workflows",
-    desc: "Consent-based order updates and re-order reminders for non-regulated retail products.",
-    stat: "Consent-Based",
-    statLabel: "Messaging",
+    title: "Consent-Aware Measurement",
+    desc: "Analytics configured around your goals, with consent-aware measurement setup.",
+    stat: "Consent-Aware",
+    statLabel: "Measurement",
     color: "from-purple-600 to-indigo-600",
     bg: "bg-purple-50/80 border-purple-200/70"
   }
@@ -136,57 +136,57 @@ const whatYouGetCards = [
 const ecommerceServicesIncluded = [
   {
     title: "E-Commerce SEO",
-    subtitle: "Technical & Catalog SEO",
-    desc: "Technical SEO and structured data for product and category pages, with no guaranteed position claims.",
+    subtitle: "Product Discoverability",
+    desc: "Technical and on-page SEO for category and product pages. We do not guarantee rankings.",
     icon: Search,
     color: "text-blue-600 bg-blue-50 border-blue-200/70",
     pill: "Organic Search",
-    points: ["Category & product page SEO", "E-commerce schema structured data", "Crawl & index health"]
+    points: ["Category & product page SEO", "Product structured data where appropriate", "Crawl & index health"]
   },
   {
     title: "Product Campaign Setup",
-    subtitle: "Policy-Compliant Campaigns",
-    desc: "Google Shopping, Performance Max, and Meta catalog campaigns configured with accurate product data and clear policy review.",
+    subtitle: "Where Eligible & Suitable",
+    desc: "Paid product campaigns set up around your catalogue, objectives and budget, where they are eligible and suitable.",
     icon: Zap,
     color: "text-amber-600 bg-amber-50 border-amber-200/70",
     pill: "Campaign Setup",
-    points: ["Google Shopping feed setup", "Meta catalog configuration", "Transparent budget reporting"]
+    points: ["Campaign objectives and structure", "Product feed and catalogue coordination", "Transparent budget reporting"]
   },
   {
-    title: "Marketplace Management",
-    subtitle: "Amazon & Flipkart",
-    desc: "Management of your listings, A+ brand stories, and marketplace catalog accuracy across Amazon and Flipkart.",
+    title: "Marketplace Content Support",
+    subtitle: "Where Within Scope",
+    desc: "Marketplace content support where it falls within the agreed scope, with product information kept consistent across channels.",
     icon: Store,
     color: "text-emerald-600 bg-emerald-50 border-emerald-200/70",
     pill: "Marketplaces",
-    points: ["Amazon Seller Central management", "A+ content & brand store design", "Catalog and pricing accuracy"]
+    points: ["Listing content support", "Consistent product information", "Pricing and offer accuracy"]
   },
   {
     title: "Storefront UX",
     subtitle: "Store Usability",
-    desc: "Improve your Shopify or WooCommerce store layout for clear navigation, readable pages, and a smoother checkout.",
+    desc: "Recommendations for clear navigation, readable pages and a smoother path to purchase.",
     icon: Layout,
     color: "text-indigo-600 bg-indigo-50 border-indigo-200/70",
     pill: "Clear UX",
-    points: ["Mobile checkout speed tuning", "UPI & COD payment integration", "Accessible page structure"]
+    points: ["Conversion journey review", "Mobile shopping experience", "Navigation and page structure"]
   },
   {
-    title: "Customer Communication",
-    subtitle: "Transactional Messaging",
-    desc: "Set up email, SMS, and WhatsApp updates for orders and shipping, with clear consent and opt-out controls.",
+    title: "Analytics & Measurement",
+    subtitle: "Consent-Aware Setup",
+    desc: "Analytics and consent-aware measurement configured around your goals.",
     icon: RefreshCw,
     color: "text-purple-600 bg-purple-50 border-purple-200/70",
-    pill: "Consent-Based",
-    points: ["Order & shipping updates", "Consent and opt-out management", "Privacy notice integration"]
+    pill: "Measurement",
+    points: ["Event and conversion tracking", "Consent-aware configuration", "Clear reporting"]
   },
   {
-    title: "Product Listing Optimization",
-    subtitle: "Accurate Product Content",
-    desc: "Clear product copy, accurate specifications, usage information, and clean product imagery.",
+    title: "Product Listing Content",
+    subtitle: "Accurate Product Information",
+    desc: "Clear product copy, accurate specifications and consistent imagery across your catalogue.",
     icon: Package,
     color: "text-rose-600 bg-rose-50 border-rose-200/70",
     pill: "Product Pages",
-    points: ["Accurate specification copy", "High-resolution image galleries", "Clear policy and returns information"]
+    points: ["Accurate specification copy", "Image coordination", "Clear shipping, returns and warranty information"]
   }
 ];
 
@@ -195,90 +195,90 @@ const growthFrameworkSteps = [
     phase: "01",
     stepNum: 1,
     name: "Audit",
-    time: "Days 1–3",
-    title: "Store UX & Speed Review",
+    time: "Planning",
+    title: "Store & Catalogue Review",
     stage: "Store Diagnostic",
-    timeline: "Days 1–3",
+    timeline: "Planning",
     icon: Search,
-    deliverable: "UX, Speed & Catalog Diagnostic",
+    deliverable: "Store Review Summary",
     badgeBg: "bg-blue-50 text-blue-600 border-blue-200",
     boxBg: "bg-blue-50/70 border-blue-200/90",
     points: [
-      "Review of the checkout flow and navigation",
-      "Core Web Vitals & mobile page load audit",
-      "Catalog structure and marketplace listing review"
+      "Review of the shopping journey and navigation",
+      "Review of product pages and catalogue structure",
+      "Agreement on goals and priorities"
     ]
   },
   {
     phase: "02",
     stepNum: 2,
-    name: "SEO & Pages",
-    time: "Days 4–7",
-    title: "Product Listing & Category SEO",
-    stage: "Catalog Optimization",
-    timeline: "Days 4–7",
+    name: "Structure",
+    time: "Planning",
+    title: "Store Structure & Product-Page Planning",
+    stage: "Catalogue Planning",
+    timeline: "Planning",
     icon: Package,
-    deliverable: "Accurate Product Pages & Schema Markup",
+    deliverable: "Store & Product-Page Plan",
     badgeBg: "bg-purple-50 text-purple-600 border-purple-200",
     boxBg: "bg-purple-50/70 border-purple-200/90",
     points: [
-      "Clear keyword-informed product titles and tags",
-      "Accurate descriptions and usage information",
-      "Product structured data schema (price, availability)"
+      "Category and product-page planning",
+      "Product content and image coordination",
+      "Consistent product information"
     ]
   },
   {
     phase: "03",
     stepNum: 3,
-    name: "Campaigns",
-    time: "Weeks 2–3",
-    title: "Google Shopping & Meta Catalog Setup",
-    stage: "Campaign Setup",
-    timeline: "Weeks 2–3",
+    name: "Discoverability",
+    time: "Implementation",
+    title: "E-Commerce SEO & Product Content",
+    stage: "SEO & Content",
+    timeline: "Implementation",
     icon: Zap,
-    deliverable: "Google Shopping Feed & Meta Catalog Configuration",
+    deliverable: "Improved Product & Category Pages",
     badgeBg: "bg-emerald-50 text-emerald-600 border-emerald-200",
     boxBg: "bg-emerald-50/70 border-emerald-200/90",
     points: [
-      "Google Shopping and Performance Max configuration",
-      "Meta dynamic product catalog setup",
-      "Negative keyword lists to keep campaigns relevant"
+      "Technical and on-page SEO",
+      "Product titles, descriptions and metadata",
+      "Structured data where appropriate"
     ]
   },
   {
     phase: "04",
     stepNum: 4,
-    name: "Checkout",
-    time: "Weeks 3–4",
-    title: "Checkout Usability",
-    stage: "Storefront Usability",
-    timeline: "Weeks 3–4",
+    name: "Campaigns",
+    time: "Where suitable",
+    title: "Paid Campaign Setup",
+    stage: "Campaign Setup",
+    timeline: "Where suitable",
     icon: Layout,
-    deliverable: "Streamlined Checkout with UPI & Cards",
+    deliverable: "Campaign Structure & Setup",
     badgeBg: "bg-amber-50 text-amber-600 border-amber-200",
     boxBg: "bg-amber-50/70 border-amber-200/90",
     points: [
-      "Streamlined checkout with UPI & cards",
-      "Clear security and payment information",
-      "Mobile-first, plain-language micro-copy"
+      "Campaigns set up where eligible and suitable",
+      "Objectives, audiences and budgets agreed in advance",
+      "Ads, listings and landing pages kept consistent"
     ]
   },
   {
     phase: "05",
     stepNum: 5,
-    name: "Messaging",
+    name: "Experience",
     time: "Ongoing",
-    title: "Order Communication Setup",
-    stage: "Customer Communication",
+    title: "Storefront UX & Conversion Journey Review",
+    stage: "Storefront Usability",
     timeline: "Ongoing",
     icon: RefreshCw,
-    deliverable: "Consent-Based Order Update Messaging",
+    deliverable: "UX Recommendations",
     badgeBg: "bg-rose-50 text-rose-600 border-rose-200",
     boxBg: "bg-rose-50/70 border-rose-200/90",
     points: [
-      "Order confirmation and shipping updates",
-      "Consent and opt-out controls for every channel",
-      "Re-order reminders for non-regulated consumable products"
+      "Review of the path from product page to checkout",
+      "Mobile shopping experience",
+      "Practical recommendations"
     ]
   },
   {
@@ -286,45 +286,45 @@ const growthFrameworkSteps = [
     stepNum: 6,
     name: "Reporting",
     time: "Ongoing",
-    title: "Storefront Analytics & Reporting",
+    title: "Analytics & Reporting",
     stage: "Review & Reporting",
     timeline: "Ongoing",
     icon: TrendingUp,
-    deliverable: "Transparent GA4 E-Commerce Reporting",
+    deliverable: "Regular Performance Reports",
     badgeBg: "bg-cyan-50 text-cyan-600 border-cyan-200",
     boxBg: "bg-cyan-50/70 border-cyan-200/90",
     points: [
-      "Consent-aware GA4 e-commerce reporting",
-      "Regular catalog and listing accuracy review",
-      "Clear monthly summary of work delivered"
+      "Consent-aware analytics configuration",
+      "Reports that distinguish activity, platform metrics and business outcomes",
+      "Recommendations for next steps"
     ]
   }
 ];
 
 const whyChooseCodigix = [
   {
-    title: "Engineering-Led Approach",
-    desc: "We prioritize dependable storefront engineering, accurate catalogs, and clear structure over vanity metrics.",
+    title: "Business-First Approach",
+    desc: "We start from your products, customers and goals before recommending channels or changes.",
     icon: DollarSign
   },
   {
-    title: "Usability-First Strategy",
+    title: "Usability-First Thinking",
     desc: "We look at every touchpoint of the shopping experience, from the product page to checkout.",
     icon: Target
   },
   {
     title: "Transparent Execution",
-    desc: "Spend, delivery, and work completed are reported clearly with consent-aware tracking.",
+    desc: "Spend, delivery and work completed are reported clearly, with consent-aware measurement.",
     icon: BarChart3
   },
   {
-    title: "Local & National Experience",
-    desc: "Support for retail businesses in Pune/PCMC and for stores that serve customers across India.",
+    title: "Integrated Marketing & Technology",
+    desc: "Store, search, content and campaigns planned together around the same catalogue.",
     icon: Globe
   },
   {
-    title: "Separation from Clinical Promotion",
-    desc: "Retail commerce is kept separate from clinical promotion. Healthcare services and regulated products are outside this service.",
+    title: "Accurate Product Information",
+    desc: "Product claims, pricing, stock, shipping, returns, warranties and discounts kept consistent across ads, listings and landing pages.",
     icon: ShieldCheck
   }
 ];
@@ -360,47 +360,47 @@ const clientShowcase = [
 ];
 
 const toolsList = [
-  "Shopify & WooCommerce",
-  "Google Merchant Center",
-  "Meta Catalog Manager",
-  "Amazon Seller Central & Flipkart Seller Hub",
-  "Brevo & WhatsApp Business Platform",
-  "Google Analytics 4 E-Commerce Tracking"
+  "Store platform administration tools",
+  "Product feed and catalogue tools",
+  "Advertising platform tools",
+  "Marketplace seller dashboards, where in scope",
+  "Email and messaging tools, where in scope",
+  "Analytics and e-commerce tracking"
 ];
 
 const kpiList = [
-  "Page Speed — Core Web Vitals focused",
-  "Catalog Accuracy — Titles, attributes, and pricing",
-  "Structured Data — Product schema validity",
-  "Accessibility — WCAG 2.1 AA aligned",
-  "Consent & Privacy — DPDP-aligned forms",
-  "Order Communication — Delivery and opt-out status"
+  "Page Speed — storefront performance",
+  "Catalogue Accuracy — titles, attributes and pricing",
+  "Structured Data — product schema validity",
+  "Shopping Journey — path from product page to checkout",
+  "Consent & Privacy — notices and consent checks",
+  "Campaign Reporting — spend, delivery and results"
 ];
 
 const faqs = [
   {
-    q: "What are Commercial & E-Commerce Solutions?",
-    a: "They cover catalog architecture, storefront performance, and digital workflows for commercial and non-regulated retail businesses, including stores on Shopify, WooCommerce, Amazon, and Flipkart."
+    q: "What does E-Commerce Marketing & Store Solutions cover?",
+    a: "We help improve store structure and presentation, product catalogue content, e-commerce SEO, paid campaign setup where eligible and suitable, storefront UX, analytics, and marketplace content support where within scope."
   },
   {
-    q: "Is this service for healthcare organizations?",
-    a: "No. This service is for commercial and non-regulated retail businesses. Healthcare organizations (NMC, NDC, AYUSH) are served through our separate website, content, and search services, and retail commerce is kept separate from clinical promotion."
+    q: "Which platforms do you work with?",
+    a: "The platforms and marketplaces covered depend on the project and on what our team can support. We confirm this with you during scoping."
   },
   {
-    q: "Why combine E-Commerce SEO with paid campaigns?",
-    a: "E-Commerce SEO improves site structure and product data over time, while paid campaigns can share product information in the meantime. We do not guarantee rankings or sales outcomes for either."
+    q: "Why combine e-commerce SEO with paid campaigns?",
+    a: "SEO improves site structure and product data over time, while paid campaigns can present your products in the meantime. We do not guarantee rankings, leads, sales or ROAS for either."
   },
   {
     q: "How are results reported?",
-    a: "We report on work delivered and technical health: storefront speed, accessibility, catalog accuracy, structured data validity, and campaign spend and delivery. We do not promise specific revenue or conversion outcomes."
+    a: "Reports distinguish spend, impressions, clicks, conversions and cost metrics, along with downstream business outcomes where reliable data is available. We explain attribution settings and limitations."
   },
   {
-    q: "What makes Codigix different from other E-Commerce agencies?",
-    a: "We focus on dependable storefront engineering, accurate catalogs, consent-aware tracking, and clear platform-policy review, with data handled in line with the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023 (and 2025 Rules)."
+    q: "Why does product information need to be consistent?",
+    a: "Product claims, pricing, stock, shipping, returns, warranties and discounts must be accurate and consistent across ads, listings and landing pages."
   },
   {
-    q: "Do you handle marketplace management on Amazon and Flipkart?",
-    a: "Yes. We manage listing creation, A+ content design, brand store setup, and catalog accuracy, with campaign setup subject to platform policies. We do not create or incentivize reviews."
+    q: "How do we get started?",
+    a: "Contact our team with a short overview of your store, products and objectives. We can discuss scope, timelines and next steps."
   }
 ];
 
@@ -473,8 +473,8 @@ export default function EcommerceMarketingPage() {
                 <ShoppingCart size={16} />
               </div>
               <div>
-                <p className="text-[10px] text-slate-500 font-bold uppercase tracking-wider leading-none mb-1 text-left">Marketplace</p>
-                <p className="text-sm text-[#1a1053] font-extrabold leading-none text-left">Retail Commerce</p>
+                <p className="text-[10px] text-slate-500 font-bold uppercase tracking-wider leading-none mb-1 text-left">Storefront</p>
+                <p className="text-sm text-[#1a1053] font-extrabold leading-none text-left">Product Presentation</p>
               </div>
             </motion.div>
 
@@ -503,8 +503,8 @@ export default function EcommerceMarketingPage() {
                 <TrendingUp size={16} />
               </div>
               <div>
-                <p className="text-[10px] text-slate-500 font-bold uppercase tracking-wider leading-none mb-1 text-left">Performance</p>
-                <p className="text-sm text-[#1a1053] font-extrabold leading-none text-left">Core Web Vitals Focused</p>
+                <p className="text-[10px] text-slate-500 font-bold uppercase tracking-wider leading-none mb-1 text-left">Experience</p>
+                <p className="text-sm text-[#1a1053] font-extrabold leading-none text-left">Simple Navigation</p>
               </div>
             </motion.div>
 
@@ -518,8 +518,8 @@ export default function EcommerceMarketingPage() {
                 <RefreshCw size={16} />
               </div>
               <div>
-                <p className="text-[10px] text-slate-500 font-bold uppercase tracking-wider leading-none mb-1 text-left">Messaging</p>
-                <p className="text-sm text-[#1a1053] font-extrabold leading-none text-left">Consent-Based</p>
+                <p className="text-[10px] text-slate-500 font-bold uppercase tracking-wider leading-none mb-1 text-left">Measurement</p>
+                <p className="text-sm text-[#1a1053] font-extrabold leading-none text-left">Consent-Aware</p>
               </div>
             </motion.div>
           </div>
@@ -531,21 +531,21 @@ export default function EcommerceMarketingPage() {
               <span className="relative inline-flex rounded-full h-2 w-2 bg-amber-500"></span>
             </span>
             <span className="text-xs sm:text-sm font-semibold text-[#1a1053] tracking-wide">
-              Commercial & E-Commerce Solutions
+              E-Commerce Marketing & Store Solutions
             </span>
           </div>
 
           {/* Main Title */}
           <h1 className="text-4xl sm:text-5xl lg:text-[64px] font-extrabold text-[#1a1053] tracking-tight leading-[1.1] mb-6 max-w-4xl relative z-20">
-            E-Commerce & <br className="hidden lg:block" /> Digital Storefront
+            Create a Better <br className="hidden lg:block" /> Experience for
             <span className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27] mt-3">
-              Solutions.
+              Online Shoppers.
             </span>
           </h1>
 
           {/* Hero Subtitle */}
           <p className="text-base sm:text-lg lg:text-xl text-slate-600 font-light leading-relaxed max-w-2xl mx-auto mb-10 relative z-20">
-            We build and optimize digital storefronts, catalog structures, and checkout flows for retail and commercial businesses.
+            An effective online store combines clear product information, simple navigation, a dependable checkout journey and relevant customer communication. We help businesses improve their storefront presentation and plan marketing activity around their catalogue and customers.
           </p>
 
           {/* CTA Buttons */}
@@ -554,14 +554,14 @@ export default function EcommerceMarketingPage() {
               href="/contact"
               className="inline-flex items-center justify-center gap-3 px-8 py-4 bg-[#1a1053] hover:bg-[#281878] text-white rounded-full font-semibold text-base transition-all shadow-[0_10px_25px_-5px_rgba(26,16,83,0.25)] hover:shadow-[0_15px_30px_-5px_rgba(26,16,83,0.35)] transform hover:-translate-y-0.5"
             >
-              <span>Schedule a Discovery Call</span>
+              <span>Let’s Discuss Your Goals</span>
               <ArrowRight size={18} />
             </Link>
             <a
               href="#framework"
               className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white border border-slate-200 hover:bg-slate-50 text-[#1a1053] rounded-full font-semibold text-base shadow-xs transition-all"
             >
-              <span>Explore Our 6-Step Process</span>
+              <span>Explore Our Process</span>
               <ChevronDown size={18} />
             </a>
           </div>
@@ -579,7 +579,7 @@ export default function EcommerceMarketingPage() {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-blue-600"></span>
               </span>
-              <span>Our Execution Capabilities</span>
+              <span>What We Do</span>
             </div>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#1a1053] tracking-tight leading-[1.15]">
               Comprehensive <br className="hidden sm:block" />
@@ -588,7 +588,7 @@ export default function EcommerceMarketingPage() {
               </span>
             </h2>
             <p className="text-slate-600 text-base sm:text-lg font-light leading-relaxed max-w-2xl mx-auto">
-              End-to-end catalog, storefront, and marketplace services built around accuracy, performance, and clear customer communication.
+              Catalogue, storefront and marketplace support built around accuracy, performance and clear customer communication.
             </p>
           </div>
 
@@ -671,9 +671,9 @@ export default function EcommerceMarketingPage() {
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 flex items-center justify-between">
                       <div className="flex items-center gap-2.5">
                         <span className="w-6 h-6 rounded-full bg-indigo-600 text-white text-xs font-bold flex items-center justify-center">2</span>
-                        <span className="text-xs font-bold text-slate-800">Accessible Shopping Experience</span>
+                        <span className="text-xs font-bold text-slate-800">Clear Shopping Experience</span>
                       </div>
-                      <span className="text-[11px] text-indigo-600 font-semibold">Fast Checkout</span>
+                      <span className="text-[11px] text-indigo-600 font-semibold">Dependable Checkout</span>
                     </div>
 
                     <div className="flex justify-center text-slate-300">
@@ -683,9 +683,9 @@ export default function EcommerceMarketingPage() {
                     <div className="p-3 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center justify-between">
                       <div className="flex items-center gap-2.5">
                         <span className="w-6 h-6 rounded-full bg-emerald-600 text-white text-xs font-bold flex items-center justify-center">3</span>
-                        <span className="text-xs font-bold text-emerald-900">Order Updates &amp; Consent Controls</span>
+                        <span className="text-xs font-bold text-emerald-900">Customer Communication</span>
                       </div>
-                      <span className="text-[11px] text-emerald-700 font-bold">Privacy-Aware</span>
+                      <span className="text-[11px] text-emerald-700 font-bold">Consent-Aware</span>
                     </div>
                   </div>
                 </div>
@@ -703,11 +703,11 @@ export default function EcommerceMarketingPage() {
 
                 <p className="text-slate-600 text-base sm:text-lg leading-relaxed">
                   Many stores focus only on traffic. <br className="hidden sm:inline" />
-                  <strong className="text-[#1a1053] font-bold">We focus on catalog accuracy, storefront performance, and clear customer communication.</strong>
+                  <strong className="text-[#1a1053] font-bold">We focus on catalogue accuracy, storefront experience and clear customer communication.</strong>
                 </p>
 
                 <div className="p-4 rounded-xl bg-amber-50 border-l-4 border-amber-500 text-amber-950 text-sm font-semibold">
-                  A well-structured store is easier for customers to use and for your team to maintain.
+                  A well-structured store is easier for customers to use and for your team to maintain. Product claims, pricing, stock, shipping, returns, warranties and discounts must be accurate and consistent across ads, listings and landing pages.
                 </div>
 
                 <div className="space-y-3 pt-2">
@@ -719,15 +719,15 @@ export default function EcommerceMarketingPage() {
                     </li>
                     <li className="flex items-center gap-2.5 text-sm text-slate-700 font-medium">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0" />
-                      <span>Policy-compliant product campaigns</span>
+                      <span>Well-planned product campaigns</span>
                     </li>
                     <li className="flex items-center gap-2.5 text-sm text-slate-700 font-medium">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0" />
-                      <span>Accessible checkout experience</span>
+                      <span>Dependable checkout journey</span>
                     </li>
                     <li className="flex items-center gap-2.5 text-sm text-slate-700 font-medium">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0" />
-                      <span>Multi-channel marketplace management</span>
+                      <span>Marketplace content support, where within scope</span>
                     </li>
                   </ul>
                 </div>
@@ -750,7 +750,7 @@ export default function EcommerceMarketingPage() {
               What You Get With Our E-Commerce Services
             </h2>
             <p className="text-slate-600 text-base sm:text-lg">
-              Clear, transparent e-commerce systems built around accuracy, usability, and responsible communication.
+              Clear e-commerce systems built around accurate product information, usability and relevant customer communication.
             </p>
           </div>
 
@@ -807,7 +807,7 @@ export default function EcommerceMarketingPage() {
               What Is Included In Our E-Commerce Services
             </h2>
             <p className="text-slate-600 text-base sm:text-lg">
-              Structured, policy-aware offerings designed around catalog accuracy, technical SEO, and storefront performance.
+              Structured offerings designed around catalogue accuracy, product discoverability and storefront experience.
             </p>
           </div>
 
@@ -1080,7 +1080,7 @@ export default function EcommerceMarketingPage() {
               Why Choose Codigix Infotech
             </h2>
             <p className="text-slate-600 text-base sm:text-lg">
-              We combine retail catalog understanding with careful campaign setup and checkout usability work.
+              We combine catalogue understanding with careful campaign setup and storefront experience work.
             </p>
           </div>
 
@@ -1121,7 +1121,7 @@ export default function EcommerceMarketingPage() {
                   href="/contact"
                   className="inline-flex items-center gap-2 text-xs font-bold px-4 py-2.5 rounded-lg bg-[#e20b27] hover:bg-red-700 text-white transition-colors"
                 >
-                  <span>Schedule a Discovery Call</span>
+                  <span>Let’s Discuss Your Goals</span>
                   <ArrowRight className="w-4 h-4" />
                 </Link>
               </div>
@@ -1134,14 +1134,14 @@ export default function EcommerceMarketingPage() {
         {/* SECTION 8: CLIENT SUCCESS SHOWCASE (SAME AS SEO PAGE) */}
         {/* ========================================================================= */}
         <ClientShowcaseSection
-          badgeText="Selected Work by Regulatory Scope"
-          headingPrefix="Organizations Across Pune & PCMC"
+          badgeText="Selected Work, Shown with Client Permission"
+          headingPrefix="Businesses Across Industries"
           headingGradient="Work With Codigix Infotech"
-          subtitle="Website architecture, factual service pages, and technical hygiene for healthcare organizations (NMC and NDC frameworks) and non-medical businesses, which sit outside NMC scope."
+          subtitle="Selected projects are shown only with client permission, with the business context and work delivered explained."
           strategicAdvantageTitle="How We Build Stores"
-          strategicAdvantageSubtitle="Catalog architecture, storefront performance, and consent-aware tracking."
-          guaranteeTitle="Ethical Communication Commitment"
-          guaranteeQuote='"Retail commerce is kept separate from clinical promotion, and data is handled in line with the IT Act, 2000 and the DPDP Act, 2023."'
+          strategicAdvantageSubtitle="Catalogue structure, storefront experience and consent-aware measurement."
+          guaranteeTitle="Product Information Standard"
+          guaranteeQuote='"Product claims, pricing, stock, shipping, returns, warranties and discounts must be accurate and consistent across ads, listings and landing pages."'
         />
 
 
@@ -1161,7 +1161,7 @@ export default function EcommerceMarketingPage() {
                 </div>
                 <div>
                   <h3 className="text-xl sm:text-2xl font-bold text-white">Tools &amp; Platforms We Use</h3>
-                  <p className="text-xs text-slate-300">E-commerce platforms and analytics stack</p>
+                  <p className="text-xs text-slate-300">Capabilities and measurement we draw on</p>
                 </div>
               </div>
 

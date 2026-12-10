@@ -26,9 +26,9 @@ export default function InsightsSection({ posts = [] }: { posts?: BlogSummary[] 
               <span>Insights &amp; Articles</span>
             </div>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#1a1053] leading-[1.15] tracking-tight">
-              Ideas, Insights & <br className="hidden sm:block" />
+              Ideas, Guides and Insights for <br className="hidden sm:block" />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">
-                Inspiration.
+                the Digital Business World
               </span>
             </h2>
           </div>
