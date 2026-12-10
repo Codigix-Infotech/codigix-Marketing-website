@@ -1,0 +1,96 @@
+# Career details template (/careers/[slug])
+
+## careers/[slug]/page.tsx
+
+- Performance Marketing & Google Ads Specialist
+- Paid Digital Campaigns
+- Pune, Maharashtra
+- Full-time
+- Hybrid
+- 2–4 years
+- ₹5.5L – ₹9.5L + Campaign Bonuses
+- Plan and manage policy-compliant Google Ads and Meta campaigns with clear, truthful messaging and transparent audience disclosures.
+- <p>Plan search and social campaigns for our healthcare institutions and commercial clients. Healthcare campaigns follow applicable ethical communication guidelines: factual, non-soliciting copy with no cure promises or inducements.</p>
+- Set up Google Search and display campaigns with factual, policy-compliant ad copy
+- Manage Meta Ads Manager campaigns with transparent audience disclosures
+- Run A/B tests on ad copy and landing page clarity within platform and advertising policies
+- Report on campaign delivery in GA4 & Looker Studio using consent-based, privacy-aware tracking
+- Collaborate with healthcare clients so that all campaign messaging is accurate and non-solicitous
+- 2+ years of hands-on paid media management experience
+- Certified in Google Ads (Search & Measurement) and Meta Blueprint
+- Strong grasp of UTM tagging, consent-aware tracking, and landing page clarity
+- Analytical mindset with proficiency in Excel/Sheets and GA4
+- Performance-based incentives, never linked to patient procurement
+- Annual learning and certification allowance
+- Flexible hybrid work schedule (Pune office + remote)
+- Direct client exposure and strategic autonomy
+- Medical Content Strategist & Copywriter
+- Content & Strategy
+- Pune, Maharashtra
+- Full-time
+- Hybrid
+- 1–4 years
+- ₹4.5L – ₹7.5L
+- Translate complex medical topics into accurate, source-referenced public-health information, reviewed before publication.
+- <p>Translate complex clinical topics into clear, empathetic and factual public-health information that is structured for search discoverability, with practitioner credential disclosures and no unsubstantiated claims or cure promises.</p>
+- Research and write accurate public-health education drawn from established consensus and published literature
+- Script educational Q&A videos and explainers with practitioner credential disclosures
+- Collaborate with qualified reviewers on pre-publication accuracy, source and disclosure checks
+- Optimize content for Answer Engine Optimization (AEO) and AI Overviews
+- 1+ years writing experience in healthcare, wellness, or B2B content
+- Understanding of search intent, on-page SEO, and E-E-A-T principles
+- Exceptional written English with strong empathy and narrative flow
+- Work alongside qualified reviewers and healthcare professionals
+- Flexible working hours and comprehensive medical coverage
+- Continuous mentorship from senior content and compliance reviewers
+- UI/UX & Web Designer
+- Design & Tech
+- Pune, Maharashtra
+- Full-time
+- Hybrid
+- 2–4 years
+- ₹5.0L – ₹8.5L
+- Design accessible, privacy-aware healthcare web interfaces, department and service pages, and responsive design systems in Figma.
+- <p>Design fast, accessible and clear digital experiences for clinical and enterprise websites with Figma, Tailwind, and modern UX patterns, with transparent privacy notices and minimal data collection.</p>
+- Design responsive, mobile-first web pages and enquiry flows in Figma
+- Build and maintain scalable design systems with reusable components
+- Partner closely with frontend engineers to ensure pixel-perfect Next.js delivery
+- Improve clarity and accessibility through usability testing, with consent-based analytics
+- 2+ years in digital product or web UI/UX design with strong Figma portfolio
+- Deep understanding of visual hierarchy, typography, and mobile UX
+- Knowledge of web performance fundamentals and Tailwind CSS is a plus
+- High-end workstation setup with dual ergonomic displays
+- Creative leadership opportunities and freedom to experiment
+- Generous paid time off and annual team retreats
+- Healthcare Client Partnerships & Account Manager
+- Client Partnerships
+- Pune, Maharashtra
+- Full-time
+- On-site
+- 2–5 years
+- ₹6.0L – ₹10.0L + Incentives
+- Serve as the day-to-day partner for hospital administrators and medical clinics, keeping engagements service-based and aligned with applicable communication guidelines.
+- <p>Own client relationships with clinic directors and administrators, and coordinate delivery across web, SEO, content and campaign teams.</p>
+- Lead regular delivery reviews with clinic directors and administrators
+- Coordinate execution across SEO, Paid Media, and Creative production teams
+- Identify opportunities to improve site quality, accessibility and information accuracy
+- Ensure clear client communication and that no engagement is tied to patient procurement or referral incentives
+- 2+ years in account management or client servicing at a digital agency
+- Polished communication and presentation skills
+- Ability to interpret Google Analytics 4 and site health reports
+- Direct exposure to client leadership and decision making
+- Performance-based incentives, never linked to patient procurement
+- Clear progression path within client partnerships
+- Job not found
+- Apply for {…} at Codigix Infotech.
+- Organization
+- Place
+- Pune
+- All positions
+- What you'll do
+- What we're looking for
+- Why you'll love working here
+- Apply for this role
+- This position is closed
+- We're no longer accepting applications for this role.
+- See open positions

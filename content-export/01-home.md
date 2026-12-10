@@ -1,0 +1,654 @@
+# Home (/)
+
+## page.tsx
+
+- Web Engineering & Digital Communication | Codigix Infotech
+
+## components/home/HeroSection.tsx
+
+- Organizations
+- Enterprises
+- Retail Brands
+- Professional Firms
+- Healthcare Providers
+- DIGITAL INFRASTRUCTURE & ETHICAL COMMUNICATION
+- Digital Systems & Clear Information Architecture for
+- Codigix Infotech builds reliable websites, accurate institutional profiles, and structured, educational content for healthcare organizations, enterprises, and commercial businesses—designed around transparency, accessibility, and regulatory alignment.
+- 2.1 AA aligned
+- Aligned forms
+- Core Web Vitals focused
+- Explore Our Services
+- Watch Video
+- Know About Codigix Infotech
+- Our services
+- Local Profiles
+- Content Structure
+- Educational Social
+- Educational Video
+- Structured Data
+- Schema &amp; metadata hygiene
+- Accurate Listings
+- Location, hours &amp; departments
+- Educational Video
+- Credential disclosures &amp; AI labels
+- Factual &amp; Non-Promotional
+- Accuracy-first communication
+- Data Protection First
+- IT Act, 2000 &amp; DPDP Act, 2023 aligned
+
+## components/home/ClientVisuals.tsx
+
+- accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share
+- ✕ Close
+- Shorts
+- Educational Video Production
+- Public-Health Education
+- in Video
+- Structured video and social content focused on public-health awareness, institutional updates, and clear educational explanations.
+- Practitioner credential disclosures are included, and AI-assisted media is clearly labelled where applicable.
+- Explore Video Services
+- Click any card to play video preview
+- Educational video &amp; social content
+
+## components/home/IndustriesSection.tsx
+
+- Hospital
+- Clinic
+- ENT Specialists
+- Dentist
+- Dermatologists
+- Neurologist
+- Oncologist
+- Ophthalmologist
+- Gastroenterologist
+- Cardiologist
+- Ayurveda
+- Surgeons
+- Gynecologist
+- IVF & Fertility
+- Advocate / Legal
+- Agrotourism
+- Catering & Events
+- More Industries
+- Healthcare Specialities · Digital Systems
+- Healthcare Specialities.
+- Clear, Accurate
+- Digital Information.
+- We build websites, structured information, technical SEO and educational content across medical specialities, with accurate institutional details and verified practitioner credentials, aligned with applicable NMC, NDC and AYUSH communication guidelines.
+- Healthcare Digital Hub
+- Clear, Accurate Digital Information
+- Standards-aligned
+- 2.1 AA aligned
+- Schema
+- Structured data
+- Aligned forms
+- Hospitals
+- Dental Clinics
+- IVF & Fertility
+- Specialist Departments
+- Primary Specialities
+- Medical Disciplines We Support
+- Continuous medical category coverage
+- Cross-Industry Work
+- Other Industries We Cater To
+- Dependable web engineering applied to diverse business sectors
+- Let's Talk
+- Have a specialized practice?
+- Let's discuss website engineering and clear information design for your domain.
+- Healthcare &amp; Enterprise
+- Sectors We Work With
+- Reliable Digital Foundations For Healthcare
+- Explore All Specialities
+
+## components/home/ServicesOverview.tsx
+
+- SEO Search Engine Optimization
+- Technical site optimization, structured metadata, crawl/index health, and accurate local listing details, with no ranking manipulation or guaranteed positions.
+- Technical SEO
+- Paid Advertisements (PPC)
+- Policy-compliant search and social campaigns built around clear, truthful messaging and transparent audience disclosures.
+- Truthful Ads
+- Social Media Marketing
+- Educational video and social content for public-health awareness and institutional updates, with credential disclosures and AI labels.
+- Education
+- E-Commerce Marketing
+- Catalog architecture, storefront performance, and digital workflows for commercial and non-regulated retail businesses.
+- Commerce
+- Medical Content Marketing
+- Well-organized informational pages, department guides, and public-health articles reviewed for accuracy before publication.
+- Information
+- Web Design & Development
+- Responsive, accessible, security-conscious websites with clear privacy controls aligned with Indian data-protection laws.
+- Web Engineering
+- Accurate Listings
+- Local profile information
+- Core Capabilities · Digital Systems
+- Search Visibility &
+- Structured Information
+- Digital strategy, web systems and compliance-aligned communication: technical SEO, accurate local profile management, educational video and social content, and accessible web development.
+- View All Services
+- Step
+- Slow reading pace (4.6s per capability) • Hover to pause
+
+## components/home/PortfolioSection.tsx
+
+- Dr. Sheetal's Glow Clinic — Dermatology Clinic (NMC Scope)
+- Kothrud, Pune
+- Dermatology & Skin
+- Skin & Aesthetics Clinic
+- NMC scope (allopathic)
+- Website architecture, responsive UI and navigation; factual service pages
+- Clearer hierarchy, faster load, privacy and consent disclosures
+- Website & Information Design
+- Clinic information architecture
+- Website Architecture
+- Accurate Listings
+- Privacy & Consent Notices
+- Context: a dermatology clinic needing clear, factual service information. Delivered a structured website with accurate service pages and educational content organisation.
+- Smiles For All Dental Care — Dental Clinic (NDC Scope)
+- Pashan, Pune
+- Dental Clinic
+- Dental Care
+- NDC scope (dental)
+- Website architecture, responsive UI; factual treatment and facility pages
+- Clearer hierarchy, streamlined contact workflow, accessibility basics
+- Website & Information Design
+- Dental clinic information architecture
+- Website Architecture
+- Technical SEO Hygiene
+- Accurate Listings
+- Context: a dental clinic requiring accurate, easy-to-navigate information. Delivered a responsive website with factual treatment pages and technical SEO hygiene.
+- Moraya Multispeciality Hospital — Hospital (NMC Scope)
+- Chinchwad, Pune
+- Hospital Information Systems
+- Multispeciality & Surgery
+- NMC scope (hospital)
+- Website architecture; department, facility and service pages; educational content organisation
+- Faster load, clearer navigation hierarchy, streamlined workflows
+- Department & Facility Pages
+- Institutional information design
+- Website Architecture
+- Technical SEO Hygiene
+- Privacy & Consent Notices
+- Context: a multispeciality hospital needing accurate department and facility information. Delivered structured pages, navigation and technical SEO hygiene.
+- Kimaya Brain & Spine Clinic — Super-Speciality Clinic (NMC Scope)
+- Kalewadi, Pune
+- Super-Speciality
+- Neuro & Spine
+- NMC scope (allopathic)
+- Website architecture; practitioner profiles with credential and registration details; educational video organisation
+- Clearer information hierarchy, accessible layouts, privacy notices
+- Practitioner & Service Information
+- Verified credential disclosure
+- Website Architecture
+- Educational Content
+- Technical SEO Hygiene
+- Context: a super-speciality clinic needing factual practitioner and service information. Delivered organised profiles, educational content structure and technical SEO hygiene.
+- Shushrut Surgical Hospital & Piles Clinic — Surgical Hospital (NMC Scope)
+- Pimpri, Pune
+- Surgical & Proctology
+- Surgery & Proctology
+- NMC scope (hospital)
+- Website architecture; factual service and facility pages; educational content organisation
+- Faster load, clearer navigation, streamlined enquiry workflow
+- Service & Facility Pages
+- Factual service information
+- Website Architecture
+- Accurate Listings
+- Technical SEO Hygiene
+- Context: a surgical hospital and clinic requiring clear, accurate information. Delivered structured service pages, accurate listing details and technical SEO hygiene.
+- Canopy Dental Care — Dental Clinic (NDC Scope)
+- Baner, Pune
+- Dental Clinic
+- Orthodontics & Dentistry
+- NDC scope (dental)
+- Website architecture, responsive UI and navigation; factual treatment information
+- Clearer hierarchy, faster load, accessibility and privacy notices
+- Website & Information Design
+- Dental clinic information architecture
+- Website Architecture
+- Technical SEO Hygiene
+- Privacy & Consent Notices
+- Context: a dental clinic needing clear, factual treatment information. Delivered a responsive website, educational content structure and technical SEO hygiene.
+- Case Study
+- Work Delivered
+- Operational Notes
+- Case Studies
+- Healthcare Organizations.
+- Clear Digital Foundations.
+- Explore how we structure websites and factual information for hospitals, clinics, and doctors, grouped by regulatory framework: NMC (allopathic/hospital), NDC (dental), and AYUSH (Ayurvedic).
+- View All Case Studies
+- Factual &amp; Non-Promotional
+- No clinical or patient-acquisition claims, ratings or rankings are shown in our case studies.
+- Work delivered for our healthcare partners
+- Explore More Case Studies
+
+## components/home/ProcessSection.tsx
+
+- Client Onboarding
+- Audit & Research
+- Strategy & Roadmap
+- Web Design & Development
+- Technical SEO & Structured Data
+- Educational Social & Video
+- Accurate Local Profiles
+- Content & Citation Accuracy
+- Campaign Launch
+- Usability & Accessibility Review
+- Analytics & Reporting
+- Quarterly Review
+- Long-term Maintenance
+- 0px 4px 6px rgba(0,0,0,0.02)
+- 0px 20px 30px -10px rgba(26,16,83,0.18)
+- Educational
+- AI-labelled
+- Video & Social Content
+- No Fake Reviews
+- Disclosed
+- Authenticity &amp; AI Transparency
+- Factual
+- Reviewed
+- Pre-publication Review
+- Data Protection
+- IT Act &amp; DPDP Act aligned
+- Continuous Improvement Cycle
+- A Clear Process for
+- Responsible Healthcare Communication.
+- We follow a transparent, continuous lifecycle that includes internal pre-publication review for factual accuracy, credential and registration disclosures, privacy safeguards, and AI-content labelling.
+
+## components/home/WhyCodigixSection.tsx
+
+- Strategy aligned with business goals.
+- Creative thinking supported by data.
+- Cross-industry understanding.
+- Transparent communication.
+- Focus on dependable, well-engineered systems.
+- Continuous improvement.
+- Strategic
+- Data-Driven
+- Versatile
+- Transparent
+- Outcomes
+- Continuous
+- Why Partner With Us
+- Good Ideas Need
+- Great Execution.
+- Codigix
+- Active
+
+## components/home/ClientLogos.tsx
+
+- Shushrut
+- The Codigix Network
+- Our Clients in
+- Pune & Beyond
+- Web engineering and clear digital communication for healthcare institutions, enterprises, and commercial businesses across Pune and beyond.
+- Codigix Infotech Headquarters
+- Pune HQ
+- Visit Website
+- View Case Study
+
+## components/home/InsightsSection.tsx
+
+- Insights &amp; Articles
+- Ideas, Insights &
+- Inspiration.
+- Explore All Insights
+- Read Article
+
+## components/home/CtaSection.tsx
+
+- Higher
+- Goals
+- Brighter
+- Tomorrow
+- Let's Build What's Next
+- Build Clear, Reliable
+- Digital Foundations
+- Connect with our team to discuss website engineering, factual information architecture, or public-health content workflows aligned with applicable Indian digital and medical communication guidelines.
+- Schedule a Discovery Call
+- Explore Our Services →
+
+## components/home/HeroDashboard.tsx
+
+- M{…},{…}
+- C{…},{…} {…},{…} {…},{…}
+- url(#{…}-clip)
+- {…} L{…},{…} L{…},{…} Z
+- url(#{…}-clip)
+- % YoY
+- Clients Catered
+- GMB #1 Local Pack
+- Paid Ads Leads
+- Consults Booked
+- Revenue Attributed
+- Clients Targeted
+- GMB #1 Target
+- Target Ad Leads
+- Target Consults
+- Target Revenue
+- Nov
+- Jan
+- Mar
+- Apr
+- May
+- Jun
+- Jul
+- Aug
+- Sep
+- Oct
+- {…}K
+- Leads
+- Clicks
+- {…}K
+- Conv.
+- Codigix Infotech Live Practice Telemetry
+- CALIBRATING CLIENT DATA
+- Client Niche & GMB Rank Telemetry
+- Codigix Infotech
+- Growth Dashboard
+- Loading 75+ Client Portfolios across 6 Healthcare Fields...
+- Verifying Local GMB 3-Pack Rankings & Direct Calls...
+- Synthesizing Google & Meta Ads Performance Statistics...
+- FIELDS:
+- 6 Sectors
+- GMB 3-PACK:
+- 94% Rank #1
+- ADS LEADS:
+- 738 Verified
+- AVG CPL:
+- Codigix Infotech Dashboard
+- Pause automatic tab tour
+- Resume automatic tab tour
+- Paused
+- Auto
+- Play
+- Overview
+- Clients by Field
+- GMB Ranks
+- Ads Leads
+- Delivered
+- Milestones
+- Click to re-sync live telemetry
+- CLIENTS BY FIELD: 75+ Healthcare & Enterprise Brands Across 6 Distinct Disciplines
+- GMB MAP RANKINGS: 94% Dominance in Google 3-Pack Maps with 14.8K+ Direct Calls
+- PAID ADS LEADS: 738 Leads Across Google & Meta Ads at ₹114.80 Avg CPL
+- ALL-IN-ONE OVERVIEW: 75+ Clients Catered • #1 GMB Ranks • 738 Paid Leads • ₹28.4L Attributed Revenue
+- Hovered (Paused)
+- Auto-Playing
+- Manual Mode
+- Clients Catered By Field & Speciality
+- Total:
+- + Active Practices
+- Portfolio Mix
+- 6 Sectors
+- Practices
+- Practices Catered & Signature Win
+- HOVER TO EXPLORE
+- Client
+- Client Retention
+- View GMB Ranks
+- Google Maps (GMB) Ranking Climb
+- 94% in Google 3-Pack
+- Local 3-Pack Share
+- Direct Map Calls
+- Direction Requests
+- Avg. Doctor Rating
+- 2,800+ reviews
+- Rank Movement: Before → After Codigix
+- Before
+- Now
+- Monthly Calls from Maps
+- en-IN
+- {…}K
+- Rank #1
+- Rank #2
+- Paid Ads Performance & Lead Generation
+- Combined
+- Google Ads
+- Meta Ads
+- Total Ad Spend
+- en-IN
+- Google
+- Meta
+- Verified Leads
+- Cost / Lead vs Industry
+- Ours
+- Lead → Consult
+- Booked
+- In-clinic visits
+- Lead Channels
+- Lead Funnel
+- x ROAS
+- Attributed Revenue:
+- Google vs Meta
+- Google
+- Meta
+- Growth Trajectory
+- Target
+- With Codigix
+- Baseline
+- Market Avg.
+- Performance Scorecard
+- x ROAS
+- GMB 3-Pack
+- Lead → Consult
+- Retention
+- Lead Sources
+- Ads Funnel →
+- Clients by Field
+- + Total →
+- Targets
+- Live
+- +120 Clients Target • 98% Google #1 Maps • 1,250 Ad Leads Goal • ₹42.5L Revenue
+- 75+ Clients Catered Across 6 Fields • 94% #1 GMB Maps Ranks • 738 Paid Ad Leads (₹114 Avg CPL) • 4.8x ROAS
+- VERIFIED DATA • PUNE & PCMC
+
+## lib/defaults.ts
+
+- Codigix Infotech
+- Web Engineering & Digital Communication
+- Pune-based technology and digital communication firm providing web engineering, structured information design, search discoverability, and clear educational communication for hospitals, clinics, and enterprises.
+- Join our Newsletter
+- Get practical insights on web engineering, structured information, accessibility, and responsible digital communication delivered to your inbox.
+- Web Engineering & Digital Communication | Codigix Infotech
+- %s | Codigix Infotech
+- Pune-based web development, search visibility, content structuring and digital communication for hospitals, clinics and enterprises, aligned with the IT Act, 2000, the DPDP Act, 2023 and NMC ethical communication principles.
+- Insights & Blog
+- Insights on web engineering, structured information, search visibility and responsible public-health communication from the Codigix team.
+- Office No. 309, Bramha Sky Uzuri
+- Old BP Road, Masulkar Colony, Pimpri-Chinchwad
+- Pune
+- Maharashtra
+- India
+- info@codigix.co
+- careers@codigix.com
+- Mon – Sat, 10:00 AM – 7:00 PM
+- SEO Search Engine Optimization
+- Paid Advertisements (PPC)
+- Social Media Marketing
+- E-Commerce Marketing
+- Medical Content Marketing
+- Web Design & Development
+- Other
+- Website Visitors
+- Total Leads
+- Conversions
+- Revenue (Attributed)
+- Marketing ROI
+- Google Ads
+- Clicks
+- 1.8M Impressions
+- ₹ 320 CPC
+- Meta Ads
+- Clicks
+- 2.4M Impressions
+- ₹ 280 CPC
+- SEO (Organic)
+- 12.4K
+- Organic Visits
+- 320 Keywords
+- Google Business Profile
+- Profile Views
+- 1,248 Calls
+- 986 Actions
+- AEO (Answer Engine)
+- 2.8K
+- Answer Clicks
+- 650 Brand Mentions
+- Social Media
+- 210K
+- Total Reach
+- 24K Engagements
+- 1 Sep
+- 10 Sep
+- 20 Sep
+- 30 Sep
+- Organic Search
+- Paid Ads
+- Direct
+- Social Media
+- Referral
+- hair transplant pune
+- 6.4K
+- best dermatologist pcmc
+- 4.8K
+- ivf center near me
+- 5.2K
+- dental clinic baner
+- 3.1K
+- knee replacement cost
+- 2.9K
+- FUE vs FUT Hair Transplant (Video)
+- 18.4K
+- Root Canal Myths & Recovery Facts
+- 12.6K
+- PRP Hair Regrowth Protocol
+- 9.4K
+- Knee Arthroscopy Recovery Guide
+- 8.1K
+- Clear Aligners Cost in Pune
+- 7.2K
+- Ad Spend
+- Total Clicks
+- Appointments
+- Cost / Inquiry
+- Clinic Visitors
+- Inquiries
+- Qualified Leads
+- Consultations Booked
+- Treatments Started
+- Hospitals & Multispeciality
+- Hospitals
+- Surgical & Multispeciality Hubs
+- +4.2x Footfall
+- Shushrut Surgical Hospital
+- Moraya Multispeciality
+- Kimaya Brain & Spine
+- Dental Clinics & Implant Centers
+- Dental
+- Implants, Aligners & Laser Dentistry
+- 320+ Implant Leads / Mo
+- Dr. Shagun Rao
+- Smiles For All
+- Canopy Dental Care
+- Dermatology & Skin Aesthetics
+- Skin Care
+- Laser Aesthetics & Anti-Aging
+- 18.4K Video Reach
+- Dr. Sheetal's Glow
+- Shriraj Clinic
+- Hair Transplant & Trichology
+- Hair Clinics
+- FUE / FUT Restoration & PRP
+- ₹88 Cost Per Consultation
+- Regain Hair Clinic
+- Ayurveda, Wellness & Lifestyle
+- Ayurveda
+- Chronic Healing & Panchakarma
+- 150+ Monthly Inquiries
+- Aayurlekha
+- Bakul
+- Corporate, Legal & Agro Enterprises
+- Corporate/Agro
+- Agro Farms, Legal Advisory & Retail
+- 5,000+ High-DA Backlinks
+- Sanskruti Agro Farm
+- Viranjany
+- Kitchen Canvas
+- Shushrut Surgical Hospital
+- Pimpri, PCMC
+- multispeciality hospital pcmc
+- Dr. Shagun Rao Dental
+- Aundh, Pune
+- best dental clinic pune
+- Dr. Sheetal's Glow Clinic
+- Kothrud / Baner
+- skin laser clinic baner
+- Regain Hair Clinic
+- Wakad, PCMC
+- hair transplant clinic wakad
+- Moraya Multispeciality Hospital
+- Chinchwad
+- emergency hospital chinchwad
+- Aayurlekha Clinic
+- Sangamwadi / Kothrud
+- ayurvedic clinic in pune
+- 4.2M
+- ₹28.4L
+- Ad Impressions
+- High-Intent Clicks
+- Qualified Leads
+- Booked Doctor Consults
+- Confirmed Treatments
+- Dr. Sheetal's Glow
+- Kothrud
+- Smiles For All
+- Pashan
+- Ayurlekha
+- Sangamwadi
+- Bavdhan
+- Dr. Shagun Rao
+- Aundh
+- Shriraj Clinic
+- Bhosari
+- Sanskruti Agro Farm
+- Chakan
+- Moraya Multispeciality
+- Chinchwad
+- Canopy Dental Care
+- Baner
+- Kimaya Brain & Spine
+- Kalewadi
+- Bakul
+- Kharalwadi
+- Kitchen Canvas
+- Aundh
+- Regain
+- Wakad
+- Shushrut Surgical Hospital
+- Pimpri
+- Shushrut Piles Clinic
+- Pimpri
+- Shushrut Clinic
+- Pimpri
+- Viranjany
+- Wakad
+- Digital Infrastructure
+- Clear Information for Healthcare Websites
+- Accurate Institutional Information
+- An overview of structuring factual, accessible institutional information on hospital and clinic websites.
+- Search & Structured Data
+- Search Visibility & Structured Information
+- How Search Engines Read Your Site
+- How structured data and clear topical architecture help keep organizational information accurate and discoverable.
+- 2LCpb3gkv4w
+- Educational Video
+- Educational Video Production
+- Public-Health Awareness Content
+- Our approach to educational video: practitioner credential disclosures, source accuracy and AI-assistance labelling where applicable.
+- Brzz1X9F-VE
+- Ethical Communication
+- Our Ethical Communication Commitments
+- Transparency & Data Protection
+- How we approach factual framing, authenticity and data protection under the IT Act, 2000 and the DPDP Act, 2023.

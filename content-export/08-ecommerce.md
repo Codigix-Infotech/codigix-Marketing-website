@@ -1,0 +1,338 @@
+# E-Commerce Marketing (/ecommerce-marketing)
+
+## ecommerce-marketing/layout.tsx
+
+- E-Commerce & Digital Storefront Solutions | Codigix
+- We build and optimize digital storefronts, catalog structures, and checkout flows for retail and commercial businesses.
+- ecommerce marketing Pune
+- ecommerce SEO PCMC
+- Amazon Flipkart optimization
+- retail ecommerce solutions
+- E-Commerce Marketing
+- E-commerce marketing
+
+## ecommerce-marketing/page.tsx
+
+- Storefront UX & Catalog Architecture
+- Intuitive product categorization, search and filtering, and mobile-friendly shopping flows.
+- Performance & Analytics Setup
+- Page-speed tuning and transparent funnel and storefront analytics.
+- Regulatory & Sector Separation
+- Clear separation between commercial product retail and regulated medical practice communication, adhering to applicable product and advertising laws.
+- Checkout Communication & Customer Messaging
+- Transactional WhatsApp and email flows for order confirmations and shipping updates, with clear consent and opt-out controls.
+- Customer Feedback Handling
+- Ethical, genuine customer feedback collection and response handling, with no fabricated or incentivized reviews.
+- Storefront Analytics & Tracking
+- Consent-aware GA4 e-commerce tracking and clear storefront usability review, from product page to checkout.
+- Clear Catalog Architecture
+- Well-organized categories, product attributes, and listings that make a store easier to browse and maintain.
+- Structured
+- Catalog Architecture
+- Transparent Campaign Reporting
+- Clear reporting on ad spend and campaign delivery for product campaigns across Google & Meta.
+- Transparent
+- Spend Reporting
+- Storefront Performance
+- Fast-loading, accessible product pages and a friction-light checkout, built around Core Web Vitals.
+- Core Web Vitals
+- Performance Focus
+- Customer Communication Workflows
+- Consent-based order updates and re-order reminders for non-regulated retail products.
+- Consent-Based
+- Messaging
+- E-Commerce SEO
+- Technical & Catalog SEO
+- Technical SEO and structured data for product and category pages, with no guaranteed position claims.
+- Organic Search
+- Category & product page SEO
+- E-commerce schema structured data
+- Crawl & index health
+- Product Campaign Setup
+- Policy-Compliant Campaigns
+- Google Shopping, Performance Max, and Meta catalog campaigns configured with accurate product data and clear policy review.
+- Campaign Setup
+- Google Shopping feed setup
+- Meta catalog configuration
+- Transparent budget reporting
+- Marketplace Management
+- Amazon & Flipkart
+- Management of your listings, A+ brand stories, and marketplace catalog accuracy across Amazon and Flipkart.
+- Marketplaces
+- Amazon Seller Central management
+- A+ content & brand store design
+- Catalog and pricing accuracy
+- Storefront UX
+- Store Usability
+- Improve your Shopify or WooCommerce store layout for clear navigation, readable pages, and a smoother checkout.
+- Clear UX
+- Mobile checkout speed tuning
+- UPI & COD payment integration
+- Accessible page structure
+- Customer Communication
+- Transactional Messaging
+- Set up email, SMS, and WhatsApp updates for orders and shipping, with clear consent and opt-out controls.
+- Consent-Based
+- Order & shipping updates
+- Consent and opt-out management
+- Privacy notice integration
+- Product Listing Optimization
+- Accurate Product Content
+- Clear product copy, accurate specifications, usage information, and clean product imagery.
+- Product Pages
+- Accurate specification copy
+- High-resolution image galleries
+- Clear policy and returns information
+- Audit
+- Days 1–3
+- Store UX & Speed Review
+- Store Diagnostic
+- Days 1–3
+- UX, Speed & Catalog Diagnostic
+- Review of the checkout flow and navigation
+- Core Web Vitals & mobile page load audit
+- Catalog structure and marketplace listing review
+- SEO & Pages
+- Days 4–7
+- Product Listing & Category SEO
+- Catalog Optimization
+- Days 4–7
+- Accurate Product Pages & Schema Markup
+- Clear keyword-informed product titles and tags
+- Accurate descriptions and usage information
+- Product structured data schema (price, availability)
+- Campaigns
+- Weeks 2–3
+- Google Shopping & Meta Catalog Setup
+- Campaign Setup
+- Weeks 2–3
+- Google Shopping Feed & Meta Catalog Configuration
+- Google Shopping and Performance Max configuration
+- Meta dynamic product catalog setup
+- Negative keyword lists to keep campaigns relevant
+- Checkout
+- Weeks 3–4
+- Checkout Usability
+- Storefront Usability
+- Weeks 3–4
+- Streamlined Checkout with UPI & Cards
+- Streamlined checkout with UPI & cards
+- Clear security and payment information
+- Mobile-first, plain-language micro-copy
+- Messaging
+- Ongoing
+- Order Communication Setup
+- Customer Communication
+- Ongoing
+- Consent-Based Order Update Messaging
+- Order confirmation and shipping updates
+- Consent and opt-out controls for every channel
+- Re-order reminders for non-regulated consumable products
+- Reporting
+- Ongoing
+- Storefront Analytics & Reporting
+- Review & Reporting
+- Ongoing
+- Transparent GA4 E-Commerce Reporting
+- Consent-aware GA4 e-commerce reporting
+- Regular catalog and listing accuracy review
+- Clear monthly summary of work delivered
+- Engineering-Led Approach
+- We prioritize dependable storefront engineering, accurate catalogs, and clear structure over vanity metrics.
+- Usability-First Strategy
+- We look at every touchpoint of the shopping experience, from the product page to checkout.
+- Transparent Execution
+- Spend, delivery, and work completed are reported clearly with consent-aware tracking.
+- Local & National Experience
+- Support for retail businesses in Pune/PCMC and for stores that serve customers across India.
+- Separation from Clinical Promotion
+- Retail commerce is kept separate from clinical promotion. Healthcare services and regulated products are outside this service.
+- Precision Tech Engineering
+- Manufacturing & Industrial (non-medical)
+- Bhosari MIDC, Pune
+- Ongoing engagement
+- Catalog pages, enquiry workflows, technical SEO
+- Catalog & Enquiry Workflows
+- Product pages & technical SEO
+- Bakul Hospitality & Catering
+- Hospitality & Events (non-medical)
+- Pune Metro
+- Ongoing engagement
+- Web pages, accurate local listings
+- Responsive Website Refresh
+- Clear service pages
+- Sanskruti Agro Tourism
+- Agro Tourism & Leisure (non-medical)
+- Chakan & Outskirts
+- Ongoing engagement
+- Website, accurate local listings
+- Responsive Website & Listings
+- Accurate listing details
+- Shopify & WooCommerce
+- Google Merchant Center
+- Meta Catalog Manager
+- Amazon Seller Central & Flipkart Seller Hub
+- Brevo & WhatsApp Business Platform
+- Google Analytics 4 E-Commerce Tracking
+- Page Speed — Core Web Vitals focused
+- Catalog Accuracy — Titles, attributes, and pricing
+- Structured Data — Product schema validity
+- Accessibility — WCAG 2.1 AA aligned
+- Consent & Privacy — DPDP-aligned forms
+- Order Communication — Delivery and opt-out status
+- What are Commercial & E-Commerce Solutions?
+- They cover catalog architecture, storefront performance, and digital workflows for commercial and non-regulated retail businesses, including stores on Shopify, WooCommerce, Amazon, and Flipkart.
+- Is this service for healthcare organizations?
+- No. This service is for commercial and non-regulated retail businesses. Healthcare organizations (NMC, NDC, AYUSH) are served through our separate website, content, and search services, and retail commerce is kept separate from clinical promotion.
+- Why combine E-Commerce SEO with paid campaigns?
+- E-Commerce SEO improves site structure and product data over time, while paid campaigns can share product information in the meantime. We do not guarantee rankings or sales outcomes for either.
+- How are results reported?
+- We report on work delivered and technical health: storefront speed, accessibility, catalog accuracy, structured data validity, and campaign spend and delivery. We do not promise specific revenue or conversion outcomes.
+- What makes Codigix different from other E-Commerce agencies?
+- We focus on dependable storefront engineering, accurate catalogs, consent-aware tracking, and clear platform-policy review, with data handled in line with the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023 (and 2025 Rules).
+- Do you handle marketplace management on Amazon and Flipkart?
+- Yes. We manage listing creation, A+ content design, brand store setup, and catalog accuracy, with campaign setup subject to platform policies. We do not create or incentivize reviews.
+- Marketplace
+- Retail Commerce
+- Visibility
+- Accurate Listings
+- Performance
+- Core Web Vitals Focused
+- Messaging
+- Consent-Based
+- Commercial & E-Commerce Solutions
+- E-Commerce &
+- Digital Storefront
+- Solutions.
+- We build and optimize digital storefronts, catalog structures, and checkout flows for retail and commercial businesses.
+- Schedule a Discovery Call
+- Explore Our 6-Step Process
+- Our Execution Capabilities
+- Comprehensive
+- E-Commerce Solutions
+- End-to-end catalog, storefront, and marketplace services built around accuracy, performance, and clear customer communication.
+- Explore Deliverable
+- E-Commerce System
+- Accurate Data
+- Clear Product Pages
+- Structured
+- Accessible Shopping Experience
+- Fast Checkout
+- Order Updates &amp; Consent Controls
+- Privacy-Aware
+- Complete Commerce System
+- Not Just Marketing — A Complete E-Commerce System
+- Many stores focus only on traffic.
+- We focus on catalog accuracy, storefront performance, and clear customer communication.
+- A well-structured store is easier for customers to use and for your team to maintain.
+- At Codigix Infotech, we build:
+- Clear product page structure
+- Policy-compliant product campaigns
+- Accessible checkout experience
+- Multi-channel marketplace management
+- Clear Value
+- What You Get With Our E-Commerce Services
+- Clear, transparent e-commerce systems built around accuracy, usability, and responsible communication.
+- Comprehensive Service Suite
+- What Is Included In Our E-Commerce Services
+- Structured, policy-aware offerings designed around catalog accuracy, technical SEO, and storefront performance.
+- Our Framework
+- Our 6-Step E-Commerce Process
+- A structured roadmap that reviews the store, organizes the catalog, sets up campaigns, streamlines checkout, and reports clearly.
+- Phase
+- What You Get
+- DELIVERABLE ✓
+- The Codigix Edge
+- Why Choose Codigix Infotech
+- We combine retail catalog understanding with careful campaign setup and checkout usability work.
+- E-Commerce Discovery Call
+- Need a Store Review?
+- We review your product listings, checkout experience, and catalog structure and suggest next steps.
+- Schedule a Discovery Call
+- Selected Work by Regulatory Scope
+- Organizations Across Pune & PCMC
+- Work With Codigix Infotech
+- Website architecture, factual service pages, and technical hygiene for healthcare organizations (NMC and NDC frameworks) and non-medical businesses, which sit outside NMC scope.
+- How We Build Stores
+- Catalog architecture, storefront performance, and consent-aware tracking.
+- Ethical Communication Commitment
+- "Retail commerce is kept separate from clinical promotion, and data is handled in line with the IT Act, 2000 and the DPDP Act, 2023."
+- Tools &amp; Platforms We Use
+- E-commerce platforms and analytics stack
+- KPIs We Track
+- Indicators we review on your store
+- Answers to Your Questions
+- FAQ :
+- Frequently Asked Questions
+- Everything you need to know about our e-commerce SEO, catalog, marketplace, and storefront services.
+- Need a custom store review?
+- Our team will review your checkout flow and outline sensible improvements.
+- Talk to Our Team
+
+## components/services/ClientShowcaseSection.tsx
+
+- Engineering-Led Approach
+- We focus on dependable website engineering, clear information hierarchy, and accessible, fast-loading pages.
+- Clear Information Architecture
+- Factual service and department pages, logical navigation, and privacy and consent disclosures built into every touchpoint.
+- Documented, Reviewed Process
+- Each deliverable passes an internal review for factual accuracy, credential disclosures, privacy safeguards, and AI labeling.
+- Local Presence in Pune & PCMC
+- A Pune-based team working with organizations across Pune, PCMC, Wakad, Baner, and surrounding areas.
+- Dr. Sheetal's Glow Clinic
+- Healthcare & Dermatology (NMC scope)
+- Ongoing engagement
+- Website & Information Architecture
+- Factual service & department pages
+- Pimpri-Chinchwad
+- M0 18 Q 20 16, 40 10 T 70 6 T 90 2
+- Canopy Healthcare & Aligners
+- Dental & Specialized Care (NDC scope)
+- Ongoing engagement
+- Website & Accessibility Work
+- Accurate listings & service pages
+- Wakad & Hinjawadi
+- M0 18 Q 24 15, 48 9 T 72 4 T 90 1
+- CorpLegal Solutions & Co
+- Corporate Law & B2B (Non-medical)
+- Ongoing engagement
+- Structured Web Content
+- Technical SEO hygiene & site structure
+- Pune & PCMC
+- M0 20 Q 25 18, 45 11 T 72 5 T 90 2
+- Precision Tech Engineering
+- Manufacturing & Industrial (Non-medical)
+- Ongoing engagement
+- Catalog & Enquiry Workflows
+- Product pages & technical SEO
+- Bhosari MIDC
+- M0 19 Q 22 17, 42 12 T 68 7 T 90 3
+- Bakul Hospitality & Catering
+- Hospitality & Events (Non-medical)
+- Ongoing engagement
+- Responsive Website Refresh
+- Clear service pages & navigation
+- Pune Metro
+- M0 20 Q 20 19, 45 13 T 70 6 T 90 2
+- Sanskruti Agro Tourism
+- Tourism & Leisure (Non-medical)
+- Ongoing engagement
+- Responsive Website & Listings
+- Accurate listing details
+- Pune Outskirts
+- M0 19 Q 20 18, 44 11 T 70 5 T 90 2
+- Selected Work by Regulatory Scope
+- Organizations Across PCMC & Pune
+- Work With Codigix Infotech
+- Website architecture, factual service pages, and technical hygiene for healthcare organizations (NMC and NDC frameworks) and non-medical businesses, which sit outside NMC scope.
+- How We Work
+- Engineering, accuracy, and privacy-by-design across Pune & PCMC.
+- Ethical Communication Commitment
+- "Built for hospitals, clinics, enterprises, and local businesses in Pune & PCMC that need accurate, accessible, and privacy-aligned digital systems. Healthcare engagements follow NMC (allopathic), NDC (dental), and AYUSH (Ayurvedic) communication principles."
+- Work Delivered
+- Scope-based engagement
+- Selected Engagements by Framework
+- Hover to pause scroll
+- col1-{…}
+- col2-{…}
+- mob-{…}

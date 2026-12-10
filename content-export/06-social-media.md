@@ -1,0 +1,350 @@
+# Social Media Marketing (/social-media-marketing)
+
+## social-media-marketing/layout.tsx
+
+- Educational Video & Structured Social Communication | Codigix
+- We plan, shoot, edit, and structure short- and long-form video and social content focused on public-health education, institutional updates, and clear brand storytelling.
+- educational social media content
+- healthcare social media Pune
+- Instagram marketing for clinics
+- Social Media Marketing
+- Social media marketing
+
+## social-media-marketing/page.tsx
+
+- Platform Strategy for Instagram, Facebook & LinkedIn
+- A structured content roadmap tailored to your organization, audience, and geographic area in Pune/PCMC, with clear editorial standards.
+- AI & Media Transparency
+- Any AI-assisted visuals, voiceovers, or edits used in permitted content are explicitly marked with source disclosures.
+- Public-Health & Explainer Formats
+- Clear educational segments, facility/service overviews, and structured Q&A formats reviewed prior to publication.
+- Community Management & Responsible Engagement
+- Professional responses to general comments and questions, directing personal medical queries to appropriate channels and never discussing individual patient information publicly.
+- Practitioner & Regulatory Alignment
+- Where medical professionals participate in public educational communication, we include accurate qualification, specialty, and registration disclosures as required.
+- Monthly Content & Compliance Reporting
+- Transparent monthly reporting on content published, review status, disclosures applied, and platform insights.
+- Clear Institutional Presence
+- Accurate, consistent institutional and practitioner profiles across your social channels, with credentials and registration disclosed.
+- Accurate
+- Profile Information
+- Educational Content
+- Valuable public-health education through clear explainers, awareness posts, and general Q&A stories.
+- Educational
+- Content Focus
+- Responsible Engagement
+- Professional handling of general queries, with privacy-aware guidance and no discussion of individual medical cases.
+- Privacy-Aware
+- Community Handling
+- Multi-Platform Consistency
+- Consistent messaging across Instagram, Facebook, YouTube, and LinkedIn, with AI-assisted media labelled.
+- Consistent
+- Cross-Platform Messaging
+- Social Media Management
+- Complete Platform Handling
+- End-to-end management of your organization's Instagram, Facebook & LinkedIn pages with planned, reviewed posting.
+- Full Management
+- Planned story updates & regular feed posts
+- Profile consistency & bio accuracy
+- Hashtag curation for accurate discoverability
+- Paid Social Awareness
+- Policy-Compliant Campaigns
+- Targeted, policy-compliant social campaigns with clear, truthful messaging and transparent audience disclosures.
+- Transparent Targeting
+- Truthful, non-soliciting ad copy
+- Transparent audience disclosures
+- No inducements or cure promises
+- Educational Video Production
+- Public-Health Explainers
+- Educational videos on public-health topics, department introductions, and facility overviews, with practitioner credentials disclosed.
+- Educational Video
+- Script writing with practitioner review
+- Professional video editing & captions
+- AI-assisted media clearly labelled
+- WhatsApp Business Communication
+- Structured Communication
+- Set up business communication flows for general information, with clear privacy notices and no collection of medical records.
+- Business Messaging
+- Clear greeting & information menu
+- Privacy notice on first contact
+- Guidance not to share medical records
+- Practitioner Profile Content
+- Credential Disclosure
+- Accurate practitioner profile content that discloses qualifications and registration details, built around medical ethics and patient education.
+- Credentials Disclosed
+- Verified qualifications & registration numbers
+- Educate on general health topics
+- Avoid comparative or superlative claims
+- Verification & Profile Accuracy
+- Official Profile Setup
+- Assistance with official platform verification and accurate business profile information, where applicable.
+- Verification
+- Meta verification submission support
+- WhatsApp official business account setup
+- Institutional brand protection
+- Research
+- Days 1–3
+- Scope & Regulatory Review
+- Scope Audit
+- Days 1–3
+- Content Scope & Disclosure Checklist
+- Review of existing social content for accuracy and disclosures
+- Identification of public-health topics suited to education
+- Confirmation of applicable NMC, NDC, or AYUSH communication principles
+- Calendar
+- Days 4–7
+- Monthly Content Architecture & Calendaring
+- Content Strategy
+- Days 4–7
+- 30-Day Content Plan with Review Schedule
+- Content pillars: Educational, Institutional Updates & Awareness
+- Practitioner recording schedule with reviewed scripts
+- Source references noted for each educational topic
+- Production
+- Weeks 2–3
+- Educational Video Reels & Carousels
+- Creative Production
+- Weeks 2–3
+- Edited Educational Videos & Carousels
+- Captions, visuals, and clear explanatory animations
+- Educational carousels with accurate institutional branding
+- General Q&A stories with privacy-safe questions
+- Publishing
+- Ongoing
+- Multi-Platform Scheduling & Publishing
+- Platform Distribution
+- Ongoing
+- Scheduled Multi-Channel Distribution
+- Scheduled posting after pre-publication review
+- Accurate Pune & PCMC location tagging
+- Consistent publishing across Instagram, Facebook & LinkedIn
+- Paid Boost
+- Weeks 3–4
+- Policy-Compliant Awareness Boosts
+- Paid Amplification
+- Weeks 3–4
+- Transparent Paid Awareness Campaigns
+- Location-based awareness campaigns with clear disclosures
+- Boosting of educational content, not promotional offers
+- Truthful ad copy with no inducements or cure promises
+- Community
+- Ongoing
+- Community Management & Reporting
+- Engagement & Review
+- Ongoing
+- Monthly Content & Compliance Report
+- Professional responses to general comments and questions
+- Redirection of personal medical queries to appropriate channels
+- Monthly report on content published, disclosures, and platform insights
+- Ethics-First Approach
+- We understand medical terminology, patient sensitivities, and healthcare communication ethics, and apply a pre-publication review to every piece of content.
+- Educational, Not Promotional
+- Every post and video is built to inform and educate on public-health topics, not to solicit or promote.
+- Transparent Reporting
+- We report on content published, disclosures applied, and platform insights so you always know what is live.
+- Healthcare Experience
+- Experience working with doctors, dental clinics, specialty practices, and multi-specialty hospitals under the relevant NMC, NDC, and AYUSH principles.
+- Local Understanding
+- Familiarity with Pune & PCMC languages and neighborhoods, used to keep content clear and relevant.
+- Dr. Sheetal's Glow Clinic
+- Dermatology (NMC scope)
+- Kothrud, Pune
+- Ongoing engagement
+- Website development, technical SEO, factual service pages
+- Website & Information Architecture
+- Factual service pages
+- Canopy Dental Care
+- Dental (NDC scope)
+- Baner, Pune
+- Ongoing engagement
+- Website development, accurate local listings
+- Website & Accessibility Work
+- Accurate listings
+- CorpLegal Solutions & Co
+- Corporate Law & B2B (non-medical)
+- Bavdhan, Pune
+- Ongoing engagement
+- Web development, content writing, technical SEO
+- Structured Web Content
+- Technical SEO hygiene
+- Bakul Hospitality & Catering
+- Hospitality & Events (non-medical)
+- Pune Metro
+- Ongoing engagement
+- Social content, web pages, accurate local listings
+- Responsive Website Refresh
+- Clear service pages
+- Meta Business Suite & Creator Studio
+- Canva Pro & Adobe Creative Cloud
+- CapCut & Premiere Pro for Educational Video
+- WhatsApp Business Platform
+- Social Media Insights & Analytics Tools
+- Content Review & Approval Workflow
+- Content Published vs. Planned Calendar
+- Disclosure Checklist Completion
+- AI-Assisted Media Labelling Status
+- Pre-Publication Review Status
+- Platform Insights (Reach & Engagement)
+- Profile Information Accuracy
+- Why does social media matter for healthcare organizations?
+- Many people look for general health information on Instagram and Facebook. A clear, educational and accurate social presence helps organizations share public-health awareness content and institutional updates responsibly.
+- Do you write scripts and produce educational videos?
+- Yes. We provide end-to-end video support: researching public-health topics, writing clear scripts based on established consensus, guiding camera delivery, and editing videos with captions and graphics. Practitioner credentials are disclosed and AI-assisted media is labelled.
+- How often will you post on our social media channels?
+- We agree a publishing calendar with you based on your goals and review capacity. Typical plans combine educational reels and carousels with regular stories, always subject to pre-publication review.
+- Can you help with platform verification?
+- Yes. We assist with the documentation and submission process for official Meta verification and a WhatsApp official business account, where eligible. We cannot guarantee that a platform will approve a request.
+- Do you use patient testimonials or before-and-after content?
+- No. For medical engagements we do not publish promotional patient testimonials, before-and-after content, or reviews as marketing. Our content focuses on public-health education and factual institutional information.
+- Is social media content compliant with medical advertising ethics?
+- Our medical-engagement content follows NMC (allopathic/hospital), NDC (dental), and AYUSH (Ayurvedic) communication principles, with credential disclosures and an internal pre-publication review. Data is handled in line with the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023 (and 2025 Rules).
+- Educational Reach
+- Awareness Videos
+- Community
+- Responsible Engagement
+- Disclosures
+- Credentials Disclosed
+- Compliance
+- Ethics-Aligned Content
+- Social Media & Educational Video
+- Educational Video &
+- Structured Social Communication
+- Public-Health Education, Clearly Told
+- We plan, shoot, edit, and structure short- and long-form video and social content focused on public-health education, institutional updates, and clear brand storytelling.
+- Compliance Note: We do not produce promotional patient testimonials, sensationalized medical claims, or deceptive synthetic endorsements.
+- Schedule a Discovery Call
+- Explore Our 6-Step Process
+- Our Execution Deliverables
+- Comprehensive
+- Educational Social Content Services
+- A structured social media content service for doctors, clinics, hospitals, and enterprises, built around accuracy, disclosure, and educational communication.
+- Explore Deliverable
+- Content Process
+- Reviewed Content
+- Planned, Reviewed Content
+- Accuracy
+- Educational Reels &amp; Posts
+- Credentials Disclosed
+- Responsible Community Management
+- Privacy-Aware
+- Our Approach
+- Social Media is Not About Posting — It’s About Accuracy and Clarity
+- Social content about health needs care.
+- We treat it as a channel for accurate, educational, responsibly reviewed communication.
+- Your social media becomes a consistent, dependable channel for accurate institutional and public-health information.
+- At Codigix Infotech, we focus on:
+- Planned, reviewed educational content
+- Public-health awareness topics
+- Responsible DM &amp; story engagement
+- Practitioner credential disclosure
+- What You Get
+- What You Get With Our Social Media Services
+- Clear institutional presence and educational content that is accurate, consistent, and responsibly reviewed.
+- Comprehensive Service Suite
+- What Is Included In Our Social Media Services?
+- Structured, compliance-aware offerings designed around accuracy, disclosure, and clear educational communication.
+- Step-by-Step Blueprint
+- Our 6-Step Social Media Process
+- A structured framework for planning, producing, reviewing, and publishing accurate educational content across Pune & PCMC.
+- Phase
+- What You Get
+- DELIVERABLE ✓
+- The Codigix Distinction
+- Why Choose Codigix Infotech
+- We understand practitioner schedules, clinical nuances, and the content formats that explain health topics clearly.
+- Educational Video Discovery Call
+- Want an educational video plan?
+- We review your specialty and outline educational video topics suited to public-health awareness.
+- Schedule a Discovery Call
+- Selected Work by Regulatory Scope
+- Organizations Across Pune & PCMC
+- Work With Codigix Infotech
+- Website architecture, factual service pages, and technical hygiene for healthcare organizations (NMC and NDC frameworks) and non-medical businesses, which sit outside NMC scope.
+- How We Create Content
+- Clinical accuracy, clear scripts, and practitioner credential disclosure.
+- Ethical Communication Commitment
+- "Every video, script, and visual follows medical communication ethics, with credential disclosures and AI-assisted media labelled."
+- Tools &amp; Technologies
+- Modern content editing and social automation stack
+- KPIs We Track
+- Indicators we review each month
+- Got Questions?
+- FAQ :
+- Frequently Asked Questions
+- Everything you need to know about our social media process, educational video production, and verification support.
+- Need a content and disclosure review?
+- Our team will review your current social profiles and outline accurate, educational content improvements.
+- Talk to Our Team
+- Clear Social Communication
+- Ready to Plan Educational Social Content?
+- Let’s plan accurate, educational content with clear credential disclosures and responsible review.
+- Schedule a Discovery Call
+- View All Services
+
+## components/services/ClientShowcaseSection.tsx
+
+- Engineering-Led Approach
+- We focus on dependable website engineering, clear information hierarchy, and accessible, fast-loading pages.
+- Clear Information Architecture
+- Factual service and department pages, logical navigation, and privacy and consent disclosures built into every touchpoint.
+- Documented, Reviewed Process
+- Each deliverable passes an internal review for factual accuracy, credential disclosures, privacy safeguards, and AI labeling.
+- Local Presence in Pune & PCMC
+- A Pune-based team working with organizations across Pune, PCMC, Wakad, Baner, and surrounding areas.
+- Dr. Sheetal's Glow Clinic
+- Healthcare & Dermatology (NMC scope)
+- Ongoing engagement
+- Website & Information Architecture
+- Factual service & department pages
+- Pimpri-Chinchwad
+- M0 18 Q 20 16, 40 10 T 70 6 T 90 2
+- Canopy Healthcare & Aligners
+- Dental & Specialized Care (NDC scope)
+- Ongoing engagement
+- Website & Accessibility Work
+- Accurate listings & service pages
+- Wakad & Hinjawadi
+- M0 18 Q 24 15, 48 9 T 72 4 T 90 1
+- CorpLegal Solutions & Co
+- Corporate Law & B2B (Non-medical)
+- Ongoing engagement
+- Structured Web Content
+- Technical SEO hygiene & site structure
+- Pune & PCMC
+- M0 20 Q 25 18, 45 11 T 72 5 T 90 2
+- Precision Tech Engineering
+- Manufacturing & Industrial (Non-medical)
+- Ongoing engagement
+- Catalog & Enquiry Workflows
+- Product pages & technical SEO
+- Bhosari MIDC
+- M0 19 Q 22 17, 42 12 T 68 7 T 90 3
+- Bakul Hospitality & Catering
+- Hospitality & Events (Non-medical)
+- Ongoing engagement
+- Responsive Website Refresh
+- Clear service pages & navigation
+- Pune Metro
+- M0 20 Q 20 19, 45 13 T 70 6 T 90 2
+- Sanskruti Agro Tourism
+- Tourism & Leisure (Non-medical)
+- Ongoing engagement
+- Responsive Website & Listings
+- Accurate listing details
+- Pune Outskirts
+- M0 19 Q 20 18, 44 11 T 70 5 T 90 2
+- Selected Work by Regulatory Scope
+- Organizations Across PCMC & Pune
+- Work With Codigix Infotech
+- Website architecture, factual service pages, and technical hygiene for healthcare organizations (NMC and NDC frameworks) and non-medical businesses, which sit outside NMC scope.
+- How We Work
+- Engineering, accuracy, and privacy-by-design across Pune & PCMC.
+- Ethical Communication Commitment
+- "Built for hospitals, clinics, enterprises, and local businesses in Pune & PCMC that need accurate, accessible, and privacy-aligned digital systems. Healthcare engagements follow NMC (allopathic), NDC (dental), and AYUSH (Ayurvedic) communication principles."
+- Work Delivered
+- Scope-based engagement
+- Selected Engagements by Framework
+- Hover to pause scroll
+- col1-{…}
+- col2-{…}
+- mob-{…}

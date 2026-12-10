@@ -1,0 +1,336 @@
+# Web Design & Development (/web-design-development)
+
+## web-design-development/layout.tsx
+
+- Accessible, Privacy-Conscious Web Design & Development | Codigix
+- We design and engineer responsive websites and web applications built for reliability, accessibility, clear navigation, and data-protection alignment.
+- healthcare website design Pune
+- clinic website development
+- hospital website design PCMC
+- Website Design & Development
+- Web design and development
+
+## web-design-development/page.tsx
+
+- Responsive UI & Front-End Engineering
+- Clean layouts across desktop and mobile devices with fast load performance and accessible contrast and navigation.
+- Privacy-First Forms & Disclosures
+- Clear consent notices, data minimization on inquiry forms, and alignment with the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023 (and 2025 Rules).
+- Maintainable CMS & Content Workflows
+- Easy-to-update structures for institutional announcements, educational resources, and factual directories.
+- Secure portal & report-download integration
+- Secure, access-controlled portals and digital report downloads, built with data minimization and security in mind.
+- SEO-ready architecture & structured data
+- Built with clean schema markup, logical URL structures, accurate meta tags, and a Core Web Vitals focus from day one.
+- Ongoing maintenance & security support
+- Uptime monitoring, regular cloud backups, SSL encryption, speed optimization, and regular content updates.
+- Clear, Accessible Design
+- Every page layout, color choice, and button is designed for clarity, readability, and accessibility.
+- WCAG 2.1 AA Aligned
+- Fast & Mobile-Optimized
+- Pages built with a Core Web Vitals focus, so they load quickly and stay usable on mobile devices.
+- Core Web Vitals Focused
+- SEO-Ready Structure
+- Technical SEO built in — structured data, sitemaps, OpenGraph tags, and clean semantic HTML5, with no ranking guarantees.
+- Structured Data
+- Scalable & Secure
+- Robust cloud architecture, SSL protection, spam protection, and privacy-by-design aligned with the IT Act, 2000 and the DPDP Act, 2023.
+- Privacy by Design
+- Doctor Websites
+- Solo Practitioners & Specialists
+- Practitioner websites that present qualifications, registration details, specialties, and contact information factually.
+- Clinic & Hospital Websites
+- Multi-Page & Multi-Specialty
+- Comprehensive institutional portals featuring department directories, practitioner listings, OPD timings, emergency information, and visitor guides.
+- E-Commerce Websites
+- Non-Regulated Retail Stores
+- Fast online stores for commercial, non-regulated retail businesses with secure payment gateways, cart management, and inventory tracking.
+- Dental Clinic Websites
+- NDC Framework
+- Clear websites for dental clinics presenting services, practitioner credentials, and registration details, following NDC communication principles.
+- Diagnostic & Pathology Labs
+- Lab Information & Reports
+- Clear test information catalogs, preparation guides, and secure report download portals.
+- Phase 01
+- Discovery & Strategy
+- Architecture & Information Hierarchy
+- We review your services, audiences, and applicable regulatory framework, and map out a clear information architecture and navigation.
+- Information Architecture & Sitemap
+- Audience & content requirements mapping
+- Existing site UX/UI review
+- Information hierarchy & sitemap planning
+- Regulatory framework check (NMC / NDC / AYUSH / non-medical)
+- Phase 02
+- UI/UX Design & Wireframing
+- Figma Prototyping & Accessible Design
+- Crafting intuitive interfaces with calm palettes, high-contrast readability, and clear mobile layouts.
+- Interactive High-Fidelity Prototype
+- Figma interactive prototype creation
+- Accessible color palette & modern typography
+- Mobile-first responsive layouts
+- Client review and approval of design mockups
+- Phase 03
+- Development & Coding
+- Next.js Architecture & Core Web Vitals Focus
+- Clean, fast code built with modern frameworks, click-to-contact options, and secure backend API integrations.
+- Production-Grade Codebase
+- Modern Next.js / React / WordPress tech stack
+- Clean, performance-focused code architecture
+- Contact & enquiry API integration
+- Practitioner listings & department tabs
+- Phase 04
+- Content & On-Page SEO
+- Accurate Content & Schema Setup
+- Plain-language copy aligned with medical communication ethics, structured schema markup, and accurate local information.
+- Reviewed Copy & Structured Data
+- Factual, practitioner-reviewed copy
+- Schema.org structured data
+- Accurate local listing details
+- Image compression & WebP optimization
+- Phase 05
+- Testing & Launch
+- Multi-Device QA & Careful Launch
+- Testing across device viewports, a Core Web Vitals audit, accessibility checks, SSL verification, and careful domain migration.
+- Live Website Deployment
+- Cross-browser and multi-device QA testing
+- Core Web Vitals & accessibility check
+- SSL certificate & security hardening
+- Planned DNS migration to minimize downtime
+- Phase 06
+- Maintenance & Support
+- Security & Performance Reviews
+- Regular cloud backups, proactive security patching, speed optimization, and prompt updates whenever your services evolve.
+- Ongoing Maintenance
+- Continuous server uptime monitoring
+- Regular automated cloud backups
+- Monthly speed & security health audits
+- Ongoing content additions & practitioner profile updates
+- Clarity-Focused Approach
+- We don't just build pretty pages; we build clear, accurate, accessible websites with logical navigation and transparent contact options.
+- Performance-Focused Development
+- Lightweight, efficient code built with a Core Web Vitals focus for a smooth mobile experience.
+- Healthcare-Aware Design
+- We understand medical communication ethics and clinical workflows, and design interfaces that inform clearly and calmly.
+- IT Act & DPDP Alignment
+- SSL encryption, secure form submissions, and privacy architecture aligned with the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023 (and 2025 Rules).
+- Local Market Understanding
+- Familiarity with Pune and PCMC audiences, multi-lingual considerations (English/Marathi/Hindi), and local areas.
+- Next.js 14 / React
+- TailwindCSS & Vanilla CSS
+- WordPress & Elementor Pro
+- Node.js & PHP Engines
+- Vercel & AWS Cloud Hosting
+- Lighthouse & PageSpeed Insights
+- Yoast / RankMath SEO Suites
+- Cloudflare CDN & SSL
+- Core Web Vitals (LCP, INP, CLS)
+- Mobile Page Load Speed
+- Accessibility (WCAG 2.1 AA aligned)
+- Structured Data Validity
+- Privacy Notice & Consent Checks
+- SSL & Security Headers
+- Search Engine Indexation Status
+- Dr. Sheetal's Glow Clinic
+- Dermatology (NMC scope)
+- Kothrud, Pune
+- Ongoing engagement
+- Website development, technical SEO, factual service pages
+- Website & Information Architecture
+- Factual service pages
+- Canopy Dental Care
+- Dental (NDC scope)
+- Baner, Pune
+- Ongoing engagement
+- Website development, accurate local listings
+- Website & Accessibility Work
+- Accurate listings
+- CorpLegal Solutions & Co
+- Corporate Law & B2B (non-medical)
+- Bavdhan, Pune
+- Ongoing engagement
+- Web development, content writing, technical SEO
+- Structured Web Content
+- Technical SEO hygiene
+- Bakul Hospitality & Catering
+- Hospitality & Events (non-medical)
+- Pune Metro
+- Ongoing engagement
+- Web pages, accurate local listings
+- Responsive Website Refresh
+- Clear service pages
+- What makes a good website for a healthcare organization?
+- A good healthcare website is fast, mobile-responsive and accessible, clearly displays practitioner credentials and registration details, provides transparent contact information and privacy notices, and presents services factually without exaggerated claims.
+- How long does it take to build a website?
+- A custom clinic website typically takes a few weeks, and larger multi-department or portal-based websites take longer. The timeline depends on content readiness, review cycles, and the integrations needed.
+- Will my website be mobile-friendly?
+- Yes. Every website we build is designed mobile-first, with smooth navigation, readable fonts, and click-to-call buttons across iOS and Android devices.
+- Do you provide SEO with website development?
+- We build technical SEO foundations into every site: structured data, XML sitemaps, robots.txt, caching, accurate metadata, and OpenGraph previews. We do not guarantee rankings or search positions.
+- How do you handle privacy and data protection?
+- We use SSL, secure form handling, data minimization, and clear privacy notices, aligned with the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023 (and 2025 Rules).
+- Can we manage or update content ourselves after launch?
+- Yes. We provide a user-friendly Content Management System (CMS) and walkthroughs so your staff can add articles, update practitioner profiles, or change timings without coding knowledge.
+- [data-phase-index="{…}"]
+- UI/UX Design
+- Clear, Accessible Layouts
+- Responsive
+- Mobile-First Engine
+- Performance
+- Core Web Vitals Focused
+- Architecture
+- Structured Data Ready
+- Web Design & Development in Pune
+- Accessible, Privacy-Conscious
+- Web Design &
+- Development.
+- We design and engineer responsive websites and web applications built for reliability, accessibility, clear navigation, and data-protection alignment.
+- Schedule a Discovery Call
+- Explore Features
+- Full-Stack Web Engineering
+- Comprehensive
+- Web Solutions & Development
+- Comprehensive web design and development crafted around accuracy, accessibility, performance, and privacy.
+- Engineered for Clarity & Speed
+- A slow or confusing website frustrates visitors. We build clean, intuitive digital front doors that present information clearly and load quickly.
+- Click-to-Call & Contact Options
+- Practitioner Listings & OPD Timings
+- Location Maps & Google Directions Embed
+- Transparent Privacy Notices & Consent
+- Request a Walkthrough
+- Web Architecture
+- Not Just Website Design —
+- A Reliable Digital Asset
+- A website should not simply look good — it must be clear and dependable:
+- Fast
+- Core Web Vitals focused pages
+- Mobile
+- first, responsive layouts
+- Private
+- minimal data on forms, DPDP-aligned
+- At Codigix Infotech, we engineer websites that do more than showcase brochures. We build fast, responsive, accessible digital assets with accurate institutional information, practitioner credentials disclosed, and clear contact options.
+- Compliance Note: We advise organizations not to collect unnecessary sensitive personal or patient medical data through standard public contact forms.
+- Practitioner Credential Disclosure
+- Core Web Vitals Focused
+- Clear Contact Options
+- Technical Quality Checklist
+- Checklist
+- Performance & Speed
+- Core Web Vitals
+- Accessibility (WCAG)
+- WCAG 2.1 AA aligned
+- Privacy & Security
+- DPDP-aligned forms
+- SEO Structured Data
+- Schema.org
+- What You Get
+- What You Get With Our
+- Website Services
+- A modern digital experience designed for clarity, accessibility, and responsible communication.
+- Explore details
+- Website Types
+- Types of Websites
+- We Build
+- Custom web solutions tailored to hospitals, clinics, laboratories, and commercial businesses.
+- Our Process
+- Our 6-Phase
+- Web Development Process
+- A transparent workflow covering architecture, accessible design, fast development, accurate content, testing, and maintenance.
+- Active
+- Reviewed
+- Modern Stack & Quality Indicators
+- Technologies & Quality Indicators
+- We build with modern tech stacks, with a focus on performance, security, accessibility, and privacy by design.
+- Technologies We Use
+- Modern framework & secure web stack
+- KPIs We Track
+- Speed, accessibility, privacy & UX indicators
+- The Codigix Distinction
+- Why Choose
+- Codigix Infotech
+- Web developers experienced in building clear, accurate, and privacy-aware websites for healthcare and enterprise clients.
+- Selected Work by Regulatory Scope
+- Organizations Across Pune & PCMC
+- Work With Codigix Infotech
+- Website architecture, factual service pages, and technical hygiene for healthcare organizations (NMC and NDC frameworks) and non-medical businesses, which sit outside NMC scope.
+- How We Engineer
+- Modern architecture, accessibility, security, and responsive UI.
+- Ethical Communication Commitment
+- "Every website is built with clean code, accessible design, and privacy controls aligned with the IT Act, 2000 and the DPDP Act, 2023."
+- Got Questions?
+- Frequently Asked
+- Questions
+- Everything you need to know about our website design, mobile performance, accessibility, and privacy practices.
+- Have specific questions about your website?
+- Speak directly with our web architecture team.
+- Schedule Call
+- Ready to Build a Clear, Reliable Website?
+- Connect with our team to discuss a review of your existing website or a quote for a new one.
+- Schedule a Discovery Call
+
+## components/services/ClientShowcaseSection.tsx
+
+- Engineering-Led Approach
+- We focus on dependable website engineering, clear information hierarchy, and accessible, fast-loading pages.
+- Clear Information Architecture
+- Factual service and department pages, logical navigation, and privacy and consent disclosures built into every touchpoint.
+- Documented, Reviewed Process
+- Each deliverable passes an internal review for factual accuracy, credential disclosures, privacy safeguards, and AI labeling.
+- Local Presence in Pune & PCMC
+- A Pune-based team working with organizations across Pune, PCMC, Wakad, Baner, and surrounding areas.
+- Dr. Sheetal's Glow Clinic
+- Healthcare & Dermatology (NMC scope)
+- Ongoing engagement
+- Website & Information Architecture
+- Factual service & department pages
+- Pimpri-Chinchwad
+- M0 18 Q 20 16, 40 10 T 70 6 T 90 2
+- Canopy Healthcare & Aligners
+- Dental & Specialized Care (NDC scope)
+- Ongoing engagement
+- Website & Accessibility Work
+- Accurate listings & service pages
+- Wakad & Hinjawadi
+- M0 18 Q 24 15, 48 9 T 72 4 T 90 1
+- CorpLegal Solutions & Co
+- Corporate Law & B2B (Non-medical)
+- Ongoing engagement
+- Structured Web Content
+- Technical SEO hygiene & site structure
+- Pune & PCMC
+- M0 20 Q 25 18, 45 11 T 72 5 T 90 2
+- Precision Tech Engineering
+- Manufacturing & Industrial (Non-medical)
+- Ongoing engagement
+- Catalog & Enquiry Workflows
+- Product pages & technical SEO
+- Bhosari MIDC
+- M0 19 Q 22 17, 42 12 T 68 7 T 90 3
+- Bakul Hospitality & Catering
+- Hospitality & Events (Non-medical)
+- Ongoing engagement
+- Responsive Website Refresh
+- Clear service pages & navigation
+- Pune Metro
+- M0 20 Q 20 19, 45 13 T 70 6 T 90 2
+- Sanskruti Agro Tourism
+- Tourism & Leisure (Non-medical)
+- Ongoing engagement
+- Responsive Website & Listings
+- Accurate listing details
+- Pune Outskirts
+- M0 19 Q 20 18, 44 11 T 70 5 T 90 2
+- Selected Work by Regulatory Scope
+- Organizations Across PCMC & Pune
+- Work With Codigix Infotech
+- Website architecture, factual service pages, and technical hygiene for healthcare organizations (NMC and NDC frameworks) and non-medical businesses, which sit outside NMC scope.
+- How We Work
+- Engineering, accuracy, and privacy-by-design across Pune & PCMC.
+- Ethical Communication Commitment
+- "Built for hospitals, clinics, enterprises, and local businesses in Pune & PCMC that need accurate, accessible, and privacy-aligned digital systems. Healthcare engagements follow NMC (allopathic), NDC (dental), and AYUSH (Ayurvedic) communication principles."
+- Work Delivered
+- Scope-based engagement
+- Selected Engagements by Framework
+- Hover to pause scroll
+- col1-{…}
+- col2-{…}
+- mob-{…}

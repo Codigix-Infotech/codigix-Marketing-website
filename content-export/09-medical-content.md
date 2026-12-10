@@ -1,0 +1,347 @@
+# Medical Content Marketing (/medical-content-marketing)
+
+## medical-content-marketing/layout.tsx
+
+- Health Education & Institutional Content Architecture | Codigix
+- We help hospitals, clinics, and health organizations publish clear, well-structured informational pages and public-health educational guides.
+- medical content marketing
+- healthcare content writing
+- practitioner credential disclosure
+- patient education content
+- Medical Content Marketing
+- Content marketing
+
+## medical-content-marketing/page.tsx
+
+- Department & Service Information Pages
+- Clear, factual descriptions of departments, facilities, general care pathways, and visiting and contact details.
+- Public Health & Awareness Articles
+- Plain-language educational content grounded in established medical information and reviewed for clarity before publishing.
+- Journal-Grounded Case References
+- Where clinical cases are referenced in educational contexts, discussion is restricted to properly de-identified, published medical journal literature.
+- Educational video scripts
+- Clear scripts for public-health explainers and institutional introductions, with practitioner credentials disclosed and AI-assisted media labelled.
+- Search-structured informational content
+- Well-organized informational content with clear headings and structured data, so accurate information is easy for people and search engines to find.
+- Practitioner profile writing
+- Accurate practitioner profiles listing qualifications, registration numbers, and experience, written factually and without superlatives.
+- Accurate, Reviewed Content
+- Content written from established consensus and referenced sources, reviewed for factual accuracy before publication.
+- Accuracy
+- Clear Information Structure
+- Logical headings, structured data, and internal linking that make accurate information easy to find, without any ranking guarantees.
+- Structure
+- Public-Health Education
+- Educational material that helps the public understand general health topics before speaking to a qualified practitioner.
+- Education
+- Compliance Review
+- Credential and registration disclosures, source notes, and AI-assistance labelling reviewed before each piece goes live.
+- Disclosures
+- Web Pages
+- Department & Service Pages
+- Factual department pages, service descriptions, and institutional overview content that explain what is offered and who provides it.
+- Website Content
+- Complete Institutional Websites
+- Clear, professional web pages with accurate institutional details, credentials, and privacy notices.
+- Institutional Profiles
+- Accurate Organizational Information
+- Accurate profiles of departments, facilities, and practitioners, based on verified information. No patient stories or testimonials.
+- Public Health Guides & FAQs
+- Comprehensive Guides
+- Step-by-step general guides on common health topics, with a clear note that they do not replace advice from a qualified practitioner.
+- Practitioner Articles & Interviews
+- Educational Features
+- Educational articles and interviews by practitioners, with credentials and registration disclosed.
+- Phase 01
+- Topic Research & Source Mapping
+- Established Consensus & Reliable Sources
+- We identify the public-health topics your audience asks about and map reliable, established sources and published literature for each.
+- Topic List & Source Map
+- Identify frequently asked general health questions
+- Map established guidelines and published literature
+- Review existing site content for accuracy gaps
+- Confirm the applicable NMC, NDC, or AYUSH framework
+- Phase 02
+- Content Planning & Topic Structure
+- Quarterly Editorial Roadmap
+- Structuring topic clusters, seasonal public-health awareness themes, and practitioner review schedules.
+- Quarterly Editorial Calendar
+- 3-month content roadmap
+- Seasonal public-health awareness integration
+- Topic clustering for clear site structure
+- Practitioner review & approval calendar
+- Phase 03
+- Content Creation
+- Referenced & Practitioner-Reviewed
+- Drafted by healthcare writers with attention to clinical accuracy and plain language, and reviewed by your clinical team before publication.
+- Reviewed, Source-Referenced Copy
+- Written by experienced healthcare writers
+- References to established sources and published literature
+- Plain, easy-to-read language
+- No cure promises, superlatives, or outcome claims
+- Phase 04
+- Practitioner Profiles & Educational Video
+- Credentials Disclosed
+- Accurate practitioner profiles, educational articles, and video scripts, with credentials and registration disclosed and AI assistance labelled.
+- Practitioner Profiles & Video Scripts
+- Factual practitioner profile pages
+- Qualification and registration disclosure
+- Clear educational video scripts
+- Informational graphics with source notes
+- Phase 05
+- Structured Data & Compliance Review
+- Schema & Pre-Publication Review
+- Adding appropriate schema markup, accurate metadata, and internal linking, then completing a pre-publication review for accuracy, disclosures, privacy, and AI labelling.
+- Structured Data & Review Sign-Off
+- Structured data and metadata
+- Internal linking architecture
+- Pre-publication accuracy review
+- AI-assistance labelling check
+- Phase 06
+- Publication & Ongoing Maintenance
+- Publication Details & Updates
+- Publishing with date, author, reviewer, and reference notes, and keeping content up to date as guidance changes.
+- Published Content with Review Notes
+- Publication date, author, and reviewer notes
+- Reference list on educational articles
+- Scheduled content accuracy reviews
+- Updates when guidance changes
+- Individual Doctors & Surgeons
+- Accurate practitioner profiles & educational articles
+- Multi-Speciality Hospitals
+- Department guides & public-health information
+- Dental Clinics (NDC framework)
+- Procedure explainers & oral-health education
+- Diagnostic & Pathology Labs
+- General test information & preparation guides
+- Organizations & Enterprises
+- Clear informational content for non-clinical audiences
+- Ayurveda Practices (AYUSH framework)
+- Informational wellness articles under AYUSH principles
+- Healthcare Communication Experience
+- Our writers understand medical terminology, plain-language communication, and healthcare communication ethics.
+- Accuracy & Source Notes
+- Every article is researched from established sources and published literature, then reviewed for clinical accuracy and compliance.
+- Consistent Multi-Format Content
+- From long-form articles to video scripts and brochures, we keep information consistent across formats.
+- Clear, Calm Communication
+- We write with clarity, turning complex medical terms into plain, easy-to-understand information.
+- Local Understanding
+- Familiarity with Pune & PCMC languages and community health topics, used to keep content clear and relevant.
+- Grammarly Premium
+- Google Search Console
+- Copyscape Plagiarism Checker
+- PubMed & NCBI Medical Journals
+- Google Analytics 4
+- Schema Markup Validators
+- Accessibility Checkers
+- Editorial Review Workflow
+- Content Accuracy Review Status
+- Credential & Registration Disclosure Status
+- Source & Reference Coverage
+- AI-Assistance Labelling Status
+- Readability & Accessibility Checks
+- Structured Data Validity
+- Content Freshness & Update Schedule
+- Dr. Sheetal's Glow Clinic
+- Dermatology (NMC scope)
+- Kothrud, Pune
+- Ongoing engagement
+- Website development, technical SEO, factual service pages
+- Website & Information Architecture
+- Factual service pages
+- Canopy Dental Care
+- Dental (NDC scope)
+- Baner, Pune
+- Ongoing engagement
+- Website development, accurate local listings
+- Website & Accessibility Work
+- Accurate listings
+- CorpLegal Solutions & Co
+- Corporate Law & B2B (non-medical)
+- Bavdhan, Pune
+- Ongoing engagement
+- Web development, content writing, technical SEO
+- Structured Web Content
+- Technical SEO hygiene
+- Bakul Hospitality & Catering
+- Hospitality & Events (non-medical)
+- Pune Metro
+- Ongoing engagement
+- Web pages, accurate local listings
+- Responsive Website Refresh
+- Clear service pages
+- What is health and institutional content architecture?
+- It is the planning, writing, and organization of accurate, plain-language health information, such as department guides, public-health articles, practitioner profiles, and video scripts, written for clarity and reviewed for compliance before publication.
+- Why is clear content important for healthcare organizations?
+- Many people look up health information online. Accurate, well-organized content helps the public understand general health topics and helps organizations present their facilities, departments, and practitioners factually.
+- Is the content reviewed and accurate?
+- Our writers use established consensus, published literature, and recognised health authorities as sources. We coordinate with your clinical team to review and approve descriptions before publication. We do not make cure promises or outcome claims.
+- Do you publish patient stories or testimonials?
+- No. For medical engagements we do not publish patient testimonials, before-and-after content, or review ratings as marketing. Any case examples are anonymised, drawn from published literature, and used only for education.
+- What makes Codigix Infotech different from general writing agencies?
+- We apply an internal pre-publication review covering factual accuracy, credential and registration disclosures, privacy safeguards, and AI labelling, and we follow NMC (allopathic/hospital), NDC (dental), and AYUSH (Ayurvedic) communication principles for healthcare engagements.
+- [data-phase-index="{…}"]
+- Information
+- Source-Referenced
+- Education
+- Plain-Language Guides
+- Review
+- Practitioner-Reviewed
+- Ethics
+- NMC, NDC & AYUSH Principles
+- Health & Institutional Content Architecture
+- Health Education &
+- Institutional Content
+- Architecture.
+- We help hospitals, clinics, and health organizations publish clear, well-structured informational pages and public-health educational guides.
+- Schedule a Discovery Call
+- Explore What We Write
+- Core Capabilities
+- Comprehensive
+- Health & Institutional Content Solutions
+- End-to-end content creation crafted to educate the public, present institutions accurately, and keep information easy to find.
+- Specialized Medical Writers & Clinical Reviewers
+- We work with healthcare communicators who understand anatomy, treatments, and pharmacology, and who write for clarity and accuracy.
+- Plagiarism-Checked & Fact-Checked
+- Evidence-Based Medical Research
+- Structured for Clear Search Discoverability
+- Plain-Language Reading Level
+- Request a Sample Content Outline
+- Accuracy-First Philosophy
+- Content That Informs &
+- Stays Accurate
+- Many people look up health information online, so our content standards matter:
+- Sourced
+- every educational claim traced to an established source
+- Reviewed
+- by your clinical team before publication
+- Disclosed
+- credentials, registration, and AI assistance
+- At Codigix Infotech, we ensure your healthcare content is written with medical precision, verified by clinical reviewers, and crafted in plain, easy-to-understand language. We turn complex medical topics into clear general information, without promotional claims or cure promises.
+- Compliance Note: Educational content is designed to inform the public rather than solicit patients, guarantee cures, or replace individualized medical consultation.
+- Practitioner-Reviewed
+- Source-Referenced
+- Plain Language
+- Content Review Journey
+- Review Steps
+- 1. Topic & Source Research
+- We identify a general health topic and gather established sources and guidelines.
+- 2. Plain-Language Draft
+- A writer drafts a clear, balanced general explainer with source notes.
+- 3. Practitioner Review
+- Your clinical team reviews the draft and credentials and registration details are added.
+- 4. Compliance Review & Publication
+- Pre-publication check for accuracy, privacy, and AI labelling, then publication with date and reviewer notes.
+- What You Get
+- What You Get With Our
+- Health & Institutional Content
+- Every content piece is a durable, accurate reference for your organization that is kept up to date.
+- Learn more
+- Content Formats
+- Types of Content
+- We Specialize In
+- From department web pages to public-health brochures and practitioner articles — we cover the main formats an institution needs.
+- Our Process
+- Our 6-Phase
+- Content Process
+- A systematic process ensuring clinical accuracy, credential disclosure, privacy safeguards, and clear source notes.
+- Active
+- Reviewed
+- Selected Work by Regulatory Scope
+- Organizations Across Pune & PCMC
+- Work With Codigix Infotech
+- Website architecture, factual service pages, and technical hygiene for healthcare organizations (NMC and NDC frameworks) and non-medical businesses, which sit outside NMC scope.
+- How We Write
+- Written by healthcare communicators and reviewed for clinical accuracy before publication.
+- Ethical Communication Commitment
+- "Every piece of healthcare content is reviewed for accuracy, credential disclosure, privacy safeguards, and AI labelling before it is published."
+- The Codigix Edge
+- Why Choose
+- Codigix Infotech
+- We bridge medical science and plain-language public communication.
+- Data & Technology Stack
+- Tools & Review Indicators
+- We combine editorial and search tools with clinical research sources and report on review and accuracy indicators.
+- Tools & Technologies
+- Content, research & structured-data stack
+- KPIs We Track
+- Accuracy, disclosure, and review indicators
+- Have Questions?
+- Frequently Asked
+- Questions
+- Everything you need to know about our content process and clinical accuracy protocols.
+- Have a specific medical specialty in mind?
+- We plan content across medical and surgical specialties under the relevant NMC, NDC, or AYUSH framework.
+- Talk to Our Team
+- Ready to Plan Accurate, Reviewed Content?
+- Connect with our team to discuss your content needs and review process.
+- Schedule a Discovery Call
+
+## components/services/ClientShowcaseSection.tsx
+
+- Engineering-Led Approach
+- We focus on dependable website engineering, clear information hierarchy, and accessible, fast-loading pages.
+- Clear Information Architecture
+- Factual service and department pages, logical navigation, and privacy and consent disclosures built into every touchpoint.
+- Documented, Reviewed Process
+- Each deliverable passes an internal review for factual accuracy, credential disclosures, privacy safeguards, and AI labeling.
+- Local Presence in Pune & PCMC
+- A Pune-based team working with organizations across Pune, PCMC, Wakad, Baner, and surrounding areas.
+- Dr. Sheetal's Glow Clinic
+- Healthcare & Dermatology (NMC scope)
+- Ongoing engagement
+- Website & Information Architecture
+- Factual service & department pages
+- Pimpri-Chinchwad
+- M0 18 Q 20 16, 40 10 T 70 6 T 90 2
+- Canopy Healthcare & Aligners
+- Dental & Specialized Care (NDC scope)
+- Ongoing engagement
+- Website & Accessibility Work
+- Accurate listings & service pages
+- Wakad & Hinjawadi
+- M0 18 Q 24 15, 48 9 T 72 4 T 90 1
+- CorpLegal Solutions & Co
+- Corporate Law & B2B (Non-medical)
+- Ongoing engagement
+- Structured Web Content
+- Technical SEO hygiene & site structure
+- Pune & PCMC
+- M0 20 Q 25 18, 45 11 T 72 5 T 90 2
+- Precision Tech Engineering
+- Manufacturing & Industrial (Non-medical)
+- Ongoing engagement
+- Catalog & Enquiry Workflows
+- Product pages & technical SEO
+- Bhosari MIDC
+- M0 19 Q 22 17, 42 12 T 68 7 T 90 3
+- Bakul Hospitality & Catering
+- Hospitality & Events (Non-medical)
+- Ongoing engagement
+- Responsive Website Refresh
+- Clear service pages & navigation
+- Pune Metro
+- M0 20 Q 20 19, 45 13 T 70 6 T 90 2
+- Sanskruti Agro Tourism
+- Tourism & Leisure (Non-medical)
+- Ongoing engagement
+- Responsive Website & Listings
+- Accurate listing details
+- Pune Outskirts
+- M0 19 Q 20 18, 44 11 T 70 5 T 90 2
+- Selected Work by Regulatory Scope
+- Organizations Across PCMC & Pune
+- Work With Codigix Infotech
+- Website architecture, factual service pages, and technical hygiene for healthcare organizations (NMC and NDC frameworks) and non-medical businesses, which sit outside NMC scope.
+- How We Work
+- Engineering, accuracy, and privacy-by-design across Pune & PCMC.
+- Ethical Communication Commitment
+- "Built for hospitals, clinics, enterprises, and local businesses in Pune & PCMC that need accurate, accessible, and privacy-aligned digital systems. Healthcare engagements follow NMC (allopathic), NDC (dental), and AYUSH (Ayurvedic) communication principles."
+- Work Delivered
+- Scope-based engagement
+- Selected Engagements by Framework
+- Hover to pause scroll
+- col1-{…}
+- col2-{…}
+- mob-{…}

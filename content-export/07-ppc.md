@@ -1,0 +1,343 @@
+# Paid Advertisements / PPC (/paid-advertisements-ppc)
+
+## paid-advertisements-ppc/layout.tsx
+
+- Policy-Compliant Paid Search & Social Campaigns | Codigix
+- We set up, monitor, and refine paid digital campaigns aligned with platform advertising policies, transparent reporting, and clear audience targeting.
+- PPC agency Pune
+- Google Ads compliance
+- Meta ads for clinics
+- policy-compliant paid campaigns
+- Paid Advertisements (PPC)
+- Pay-per-click advertising
+
+## paid-advertisements-ppc/page.tsx
+
+- Google Search & Display Campaigns
+- Policy-compliant search and display campaigns with clear, truthful messaging that describes services, departments, and facilities factually.
+- Meta (Facebook & Instagram) Campaigns
+- Awareness and institutional-update campaigns on Instagram and Facebook, with transparent audience disclosures and educational, non-promotional framing.
+- Campaign Setup & Keyword/Audience Structure
+- Organized ad groups, negative keyword hygiene, and landing-page alignment.
+- Landing Page Design & Disclosures
+- Fast-loading, accessible landing pages with factual information, practitioner credential disclosures, and clear privacy notices.
+- Clear, Truthful Ad Copy
+- Straightforward messaging that avoids exaggerated claims, fear-based framing, or misleading promises.
+- Transparent Reporting
+- Clear reporting on spend, impressions, clicks, and technical landing-page performance.
+- Truthful, Factual Messaging
+- Ad copy that describes your organization, departments, and services accurately, without exaggeration or unsubstantiated claims.
+- Factual
+- Ad Copy Standard
+- Transparent Audience Settings
+- Audiences are defined by location and general topical relevance, with clear disclosure of how campaigns are targeted.
+- Disclosed
+- Audience Targeting
+- Clear Budget Reporting
+- Transparent reporting on every rupee of ad spend, with fees that are service-based and never tied to acquiring individual patients.
+- Service-Based
+- Fee Model
+- Policy Alignment
+- Campaigns are reviewed against platform advertising policies and applicable NMC, NDC, and AYUSH communication principles before launch.
+- Reviewed
+- Before Launch
+- Google Search Ads
+- Search-Based Visibility
+- Factual search ads that present accurate organization, department, and location details to people already looking for that information.
+- Search
+- Accurate location and department details
+- Policy-compliant ad copy
+- Click-to-call extensions with verified numbers
+- Display Ads
+- Visual Information Placement
+- Informational display creative for institutional updates and public-health awareness, placed with transparent targeting.
+- Awareness
+- Clear informational banners
+- Practitioner credential disclosures
+- Geographic placement settings
+- YouTube Ads
+- Educational Video
+- Educational explainer videos on public-health topics and institutional updates, with practitioner credentials disclosed and AI-assisted media labelled.
+- Educational
+- Public-health explainer videos
+- Credential and registration disclosure
+- AI-assisted media labelled
+- Meta Ads (FB & IG)
+- Social Awareness
+- Awareness and informational campaigns using video and carousel formats, with transparent audience disclosures.
+- Awareness
+- Transparent audience disclosures
+- Informational carousels
+- Educational Reels & Story formats
+- Audience Settings
+- Privacy-Aware Configuration
+- Consent-aware tracking and audience configuration aligned with the DPDP Act, 2023, with no sensitive health data used for targeting.
+- Privacy
+- Consent-aware tracking setup
+- No sensitive health-data targeting
+- Clear privacy notices
+- Research
+- Days 1–3
+- Policy & Messaging Review
+- Research & Review
+- Days 1–3
+- Messaging Guidelines & Policy Checklist
+- Review the organization's factual details and credentials
+- Map the relevant geography across Pune & PCMC
+- Check applicable platform and medical advertising policies
+- Structure
+- Days 4–7
+- Campaign Architecture Setup
+- Campaign Architecture
+- Days 4–7
+- Organized Search & Social Campaign Structure
+- Search campaigns built around accurate, informational queries
+- Social campaigns focused on public-health awareness
+- Clear separation of campaign topics and audiences
+- Targeting
+- Week 2
+- Keyword & Location Settings
+- Targeting & Filters
+- Week 2
+- Keyword List & Negative Keyword Filters
+- Location settings across Baner, Wakad, Hinjewadi, PCMC
+- Negative keyword list to keep ads relevant
+- Transparent audience definitions with no sensitive-data targeting
+- Creatives
+- Weeks 2–3
+- Factual Visuals & Copy
+- Creative Production
+- Weeks 2–3
+- Reviewed Ad Creatives & Educational Video
+- Educational explainers with practitioner credential disclosure
+- Calm, factual copywriting without fear-based messaging
+- AI-assisted media labelled where applicable
+- Landing Pages
+- Weeks 3–4
+- Accessible Landing Pages
+- Landing Page Build
+- Weeks 3–4
+- Fast-Loading, Accessible Information Pages
+- Click-to-call and contact options with clear privacy notices
+- Core Web Vitals focused, mobile-friendly pages
+- Practitioner credentials and registration details disclosed
+- Review
+- Ongoing
+- Ongoing Policy & Performance Review
+- Review & Reporting
+- Ongoing
+- Transparent Reporting Dashboard
+- Regular review of ad copy against policy changes
+- Budget adjustments agreed in advance with you
+- Transparent monthly reporting on spend and delivery
+- Policy-Compliant Campaigns
+- We prioritize truthful, non-soliciting messaging that follows platform policies and applicable communication principles.
+- Clear Information Flow
+- We make sure the path from ad to landing page presents accurate information with clear privacy and credential disclosures.
+- Transparent Measurement
+- Tracking is configured with Google Tag Manager and consent-aware settings, aligned with the DPDP Act, 2023.
+- Local Familiarity
+- A Pune-based team familiar with the geography of Pune, PCMC, Wakad, Baner, and Hinjewadi.
+- Ethical Communication Principles
+- Awareness of NMC, NDC, and AYUSH communication principles and strict advertising policies for healthcare engagements.
+- Dr. Sheetal's Glow Clinic
+- Dermatology (NMC scope)
+- Kothrud, Pune
+- Ongoing engagement
+- Website development, technical SEO, factual service pages
+- Website & Information Architecture
+- Factual service pages
+- Canopy Dental Care
+- Dental (NDC scope)
+- Baner, Pune
+- Ongoing engagement
+- Website development, accurate local listings
+- Website & Accessibility Work
+- Accurate listings
+- CorpLegal Solutions & Co
+- Corporate Law & B2B (non-medical)
+- Bavdhan, Pune
+- Ongoing engagement
+- Web development, content writing, technical SEO
+- Structured Web Content
+- Technical SEO hygiene
+- Bakul Hospitality & Catering
+- Hospitality & Events (non-medical)
+- Pune Metro
+- Ongoing engagement
+- Web pages, accurate local listings
+- Responsive Website Refresh
+- Clear service pages
+- Google Ads (Search, Display, Video)
+- Meta Ads Manager (Facebook & Instagram)
+- Google Analytics 4 (GA4)
+- Google Tag Manager (consent-aware setup)
+- Platform Policy & Ad Review Tools
+- Privacy Notice & Consent Banner Configuration
+- Impressions — Visibility of campaign delivery
+- Click-Through Rate (CTR) — Relevance of ad copy
+- Ad Policy Status — Approval and compliance checks
+- Landing Page Speed — Core Web Vitals focused
+- Accessibility Checks — WCAG 2.1 AA aligned
+- Consent & Privacy Checks — DPDP-aligned forms
+- What are paid digital campaigns?
+- Paid digital campaigns are search and social advertisements that you pay to run on platforms such as Google, Facebook, and Instagram. We design them around clear, truthful messaging and transparent audience disclosures.
+- Why would my organization use paid campaigns?
+- Paid campaigns can share accurate institutional information, public-health awareness content, or service updates with relevant audiences while organic search structure is being built. For medical engagements, copy follows applicable NMC, NDC, or AYUSH communication principles.
+- Do you promise specific results?
+- No. We do not promise or guarantee rankings, volumes of enquiries, or business outcomes. We focus on accurate messaging, policy-compliant setup, and transparent reporting.
+- Which is better: Google Ads or Meta Ads?
+- They serve different purposes. Google Ads presents factual information to people searching for it. Meta Ads suit educational and awareness content in video or carousel formats. We recommend a mix based on your content and goals, and never use fear-based messaging, cure promises, or inducements.
+- How do you handle privacy and tracking?
+- Tracking is configured with consent-aware settings and clear privacy notices, aligned with the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023 (and 2025 Rules). We do not use sensitive health information for targeting.
+- What ad budget should we start with?
+- We tailor budgets to your goals and geography. Budget decisions are made with you in advance, reported transparently, and our fees are service-based and never tied to acquiring individual patients.
+- Search Ads
+- Factual Search Copy
+- Reporting
+- Transparent Spend
+- Messaging
+- Truthful & Non-Soliciting
+- Optimization
+- Policy-Aligned
+- Policy-Compliant Search & Social Campaigns
+- Policy-Compliant Paid
+- Search & Social Campaigns
+- Transparent, Truthful, Clearly Targeted
+- We set up, monitor, and refine paid digital campaigns aligned with platform advertising policies, transparent reporting, and clear audience targeting.
+- Compliance Note: For healthcare-related campaigns, messaging is structured to respect ethical communication rules against solicitation, unverified outcomes, and prohibited inducements.
+- Schedule a Discovery Call
+- Explore Our 6-Step Process
+- Our Execution Capabilities
+- Comprehensive
+- Paid Digital Campaign Services
+- Campaign services designed for organizations that need accurate, transparent communication. We combine factual messaging, clear audience disclosures, and policy review across search and social channels.
+- Explore Deliverable
+- Campaign Process
+- Policy Reviewed
+- Relevant Search Query
+- Relevant
+- Accessible Landing Page
+- Clear Disclosures
+- Clear Contact Information
+- Privacy Notice
+- Transparent Process
+- Not Just Ads — A Transparent, Policy-Aware Process
+- Paid advertising (PPC) lets you pay when users click your ad. For healthcare and institutional communication, the quality of the message and the landing page matter as much as the setup.
+- Running ads without clear messaging and policy review creates compliance and reputation risk.
+- We focus on an end-to-end, transparent campaign process:
+- Transparent audience targeting
+- Policy-compliant ad campaigns
+- Clear budget reporting
+- Truthful, non-soliciting ad copy
+- Transparent Value
+- What You Get With Our PPC Services
+- Clear, transparent advertising systems built around accurate messaging and responsible communication.
+- Search & Social Coverage
+- What Is Included In Our Paid Campaign Services?
+- From search ads on Google to awareness campaigns on Facebook & Instagram, each is built around accurate, non-promotional information.
+- Our Framework
+- Our 6-Step Campaign Process
+- A structured roadmap designed around policy review, factual messaging, accessible landing pages, and transparent reporting.
+- Phase
+- What You Get
+- DELIVERABLE ✓
+- The Codigix Edge
+- Why Choose Codigix Infotech
+- We combine healthcare industry awareness with careful advertising setup so that campaigns stay accurate, transparent, and policy-compliant.
+- Campaign Discovery Call
+- Need a campaign policy review?
+- We review your messaging, audience settings, and landing pages for accuracy and policy alignment.
+- Schedule a Discovery Call
+- Selected Work by Regulatory Scope
+- Organizations Across Pune & PCMC
+- Work With Codigix Infotech
+- Website architecture, factual service pages, and technical hygiene for healthcare organizations (NMC and NDC frameworks) and non-medical businesses, which sit outside NMC scope.
+- How We Run Campaigns
+- Transparent audience settings, factual messaging, and clear reporting.
+- Ethical Communication Commitment
+- "Campaign messaging is truthful and non-soliciting, with no inducements or cure promises, and tracking is configured in line with the IT Act, 2000 and the DPDP Act, 2023."
+- Tools & Platforms We Use
+- Ad platforms and analytics stack
+- KPIs We Track
+- Transparent indicators we review
+- Answers to Your Questions
+- FAQ :
+- Frequently Asked Questions
+- Clear answers to common questions about our paid campaign services.
+- Have a specific advertising question?
+- Our team is ready to discuss your location, messaging needs, and budget.
+- Talk to Our Team
+- Transparent Campaign Setup
+- Ready to Plan Policy-Compliant Paid Campaigns?
+- Connect with our team to discuss clear, truthful, policy-compliant search and social campaigns for your organization.
+- Schedule a Discovery Call
+- View All 6 Services
+
+## components/services/ClientShowcaseSection.tsx
+
+- Engineering-Led Approach
+- We focus on dependable website engineering, clear information hierarchy, and accessible, fast-loading pages.
+- Clear Information Architecture
+- Factual service and department pages, logical navigation, and privacy and consent disclosures built into every touchpoint.
+- Documented, Reviewed Process
+- Each deliverable passes an internal review for factual accuracy, credential disclosures, privacy safeguards, and AI labeling.
+- Local Presence in Pune & PCMC
+- A Pune-based team working with organizations across Pune, PCMC, Wakad, Baner, and surrounding areas.
+- Dr. Sheetal's Glow Clinic
+- Healthcare & Dermatology (NMC scope)
+- Ongoing engagement
+- Website & Information Architecture
+- Factual service & department pages
+- Pimpri-Chinchwad
+- M0 18 Q 20 16, 40 10 T 70 6 T 90 2
+- Canopy Healthcare & Aligners
+- Dental & Specialized Care (NDC scope)
+- Ongoing engagement
+- Website & Accessibility Work
+- Accurate listings & service pages
+- Wakad & Hinjawadi
+- M0 18 Q 24 15, 48 9 T 72 4 T 90 1
+- CorpLegal Solutions & Co
+- Corporate Law & B2B (Non-medical)
+- Ongoing engagement
+- Structured Web Content
+- Technical SEO hygiene & site structure
+- Pune & PCMC
+- M0 20 Q 25 18, 45 11 T 72 5 T 90 2
+- Precision Tech Engineering
+- Manufacturing & Industrial (Non-medical)
+- Ongoing engagement
+- Catalog & Enquiry Workflows
+- Product pages & technical SEO
+- Bhosari MIDC
+- M0 19 Q 22 17, 42 12 T 68 7 T 90 3
+- Bakul Hospitality & Catering
+- Hospitality & Events (Non-medical)
+- Ongoing engagement
+- Responsive Website Refresh
+- Clear service pages & navigation
+- Pune Metro
+- M0 20 Q 20 19, 45 13 T 70 6 T 90 2
+- Sanskruti Agro Tourism
+- Tourism & Leisure (Non-medical)
+- Ongoing engagement
+- Responsive Website & Listings
+- Accurate listing details
+- Pune Outskirts
+- M0 19 Q 20 18, 44 11 T 70 5 T 90 2
+- Selected Work by Regulatory Scope
+- Organizations Across PCMC & Pune
+- Work With Codigix Infotech
+- Website architecture, factual service pages, and technical hygiene for healthcare organizations (NMC and NDC frameworks) and non-medical businesses, which sit outside NMC scope.
+- How We Work
+- Engineering, accuracy, and privacy-by-design across Pune & PCMC.
+- Ethical Communication Commitment
+- "Built for hospitals, clinics, enterprises, and local businesses in Pune & PCMC that need accurate, accessible, and privacy-aligned digital systems. Healthcare engagements follow NMC (allopathic), NDC (dental), and AYUSH (Ayurvedic) communication principles."
+- Work Delivered
+- Scope-based engagement
+- Selected Engagements by Framework
+- Hover to pause scroll
+- col1-{…}
+- col2-{…}
+- mob-{…}

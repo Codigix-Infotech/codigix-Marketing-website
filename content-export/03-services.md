@@ -1,0 +1,372 @@
+# Services (/services)
+
+## services/layout.tsx
+
+- Digital Infrastructure, Search Visibility & Communication Services | Codigix
+- Codigix Infotech delivers web engineering, structured content architecture, search discoverability, and digital campaign support for healthcare institutions, enterprises, and commercial businesses.
+- Home
+- Services
+- {…}/services
+
+## services/page.tsx
+
+- SEO & Local Profile Management
+- Technical Site Optimization & Accurate Listings
+- Technical site optimization, structured metadata, crawl/index health, and accurate management of business listing details (location, hours, departments, services, and factual information) without ranking manipulation or guaranteed position claims.
+- Organic Search
+- 3 min read
+- Structured Data & Schema
+- Accurate Business Listings
+- Crawl & Index Health
+- Technical SEO
+- No Guaranteed Positions
+- Paid Digital Campaigns
+- Policy-Compliant Search & Social Campaigns
+- Targeted, policy-compliant search and social campaigns designed around clear, truthful messaging and transparent audience disclosures.
+- Policy-Compliant
+- 2 min read
+- Factual Ad Copy
+- Transparent Audience Disclosures
+- No Inducements or Cure Promises
+- Truthful Messaging
+- Platform Policy Aligned
+- Social Media & Educational Video Production
+- Public-Health Awareness & Institutional Updates
+- Structured video and social content focused on public-health awareness, institutional updates, and clear educational explanations, complete with appropriate practitioner credential disclosures and AI source labels where applicable.
+- Educational Content
+- 3 min read
+- Public-Health Awareness Videos
+- Credential Disclosures
+- AI-Assisted Media Labelled
+- Credential Disclosure
+- AI Source Labels Where Applicable
+- Commercial & E-Commerce Solutions
+- Retail Commerce, Kept Separate from Clinical Communication
+- Catalog architecture, storefront performance, and digital workflows tailored for commercial and non-regulated retail businesses.
+- Retail Commerce
+- 4 min read
+- Catalog Architecture
+- Storefront Performance
+- Marketplace Listing Accuracy
+- Non-Regulated Retail
+- Outside NMC Scope
+- Health & Institutional Content Architecture
+- Accurate, Review-Ready Informational Content
+- Well-organized informational pages, department guides, and public-health articles written for clarity, accuracy, and compliance review prior to publication.
+- Content Architecture
+- 3 min read
+- Department Guides
+- Public-Health Articles
+- Pre-Publication Review
+- Reviewed Before Publishing
+- Factual Accuracy & Source Notes
+- Web Design & Development
+- Accessible, Fast, Privacy-Aware Websites
+- Responsive, accessible, and security-conscious web applications built with clear privacy controls aligned with Indian data-protection laws.
+- Web Engineering
+- 3 min read
+- Core Web Vitals Focused
+- WCAG 2.1 AA Aligned
+- DPDP-Aligned Forms
+- Privacy by Design
+- IT Act, 2000 & DPDP Act, 2023
+- Search & Listing Accuracy
+- SEO & Local Profile Management
+- Discovery Layer
+- Accurate institutional details, structured metadata, and clean site architecture help people find correct information about your organization in Pune & PCMC.
+- Accurate Listing Details
+- Structured Data & Schema
+- Crawl & Index Health
+- Technical SEO Hygiene
+- No Ranking Guarantees
+- Transparent Paid Campaigns
+- Paid Digital Campaigns
+- Policy-Compliant
+- Search and social campaigns use clear, truthful messaging and transparent audience disclosures, with no inducements or cure promises.
+- Factual Ad Copy
+- Audience Disclosures
+- Platform Policy Alignment
+- Truthful Messaging
+- Non-Soliciting Copy
+- Educational Video & Social
+- Educational Video & Social Media
+- Public-Health Awareness
+- Structured educational videos and institutional updates with practitioner credential disclosures and AI source labels where applicable.
+- Public-Health Explainers
+- Credential Disclosures
+- AI Media Labelling
+- Credential Disclosure
+- AI Source Labels
+- Content Architecture & Review
+- Health & Institutional Content
+- Public Education
+- Department guides and public-health articles are written from established consensus and reviewed for accuracy and compliance before publication.
+- Department Guides
+- Source-Referenced Articles
+- Pre-Publication Compliance Review
+- Reviewed Before Publishing
+- Source Notes Included
+- Accessible, Privacy-Aware Web
+- Web Design & Development
+- Web Engineering
+- Responsive, accessible websites with transparent privacy notices and minimal data collection on forms.
+- Core Web Vitals Focused
+- WCAG 2.1 AA Aligned
+- DPDP-Aligned Forms
+- Privacy by Design
+- IT Act & DPDP Aligned
+- Commercial & Retail Workflows
+- Commercial & E-Commerce Solutions
+- Non-Regulated Retail
+- Catalog architecture and storefront workflows for commercial and non-regulated retail businesses, kept separate from clinical communication.
+- Catalog Architecture
+- Storefront Performance
+- Workflow Automation
+- Retail Commerce
+- Outside NMC Scope
+- NMC Framework
+- Hospitals & Allopathic Practices
+- Factual Institutional Info
+- Credential & Registration Disclosure
+- No Solicitation
+- Reviewed Before Publishing
+- NMC Aligned
+- Scope defined during discovery
+- Website & Department Pages
+- Technical SEO & Accurate Listings
+- Public-Health Education
+- Department Guides
+- Accurate Practitioner Profiles
+- DPDP-Aligned Forms
+- NDC Framework
+- Dental Clinics & Specialized Dental Care
+- Factual Clinic Information
+- Credential & Registration Disclosure
+- No Inducements
+- Reviewed Before Publishing
+- NDC Aligned
+- Scope defined during discovery
+- Clinic Website & Service Pages
+- Accurate Local Listings
+- Oral-Health Education
+- Service Page Architecture
+- Accurate Listing Details
+- Privacy Notices
+- AYUSH Framework
+- Ayurvedic & Traditional Medicine Practices
+- Factual Practice Information
+- Registration Disclosure
+- No Cure Promises
+- Reviewed Before Publishing
+- AYUSH Aligned
+- Scope defined during discovery
+- Practice Website & Information Pages
+- Accurate Local Listings
+- Wellness Education
+- Informational Pages
+- Registration Disclosures
+- Responsible Content Review
+- Enterprises & Commercial
+- Non-Medical Sectors, Outside NMC Scope
+- Catalog & Site Architecture
+- Storefront Performance
+- Transparent Campaigns
+- Policy-Compliant Messaging
+- Non-Medical
+- Scope defined during discovery
+- Website & Catalog Engineering
+- Technical SEO
+- Policy-Compliant Campaigns
+- Catalog Architecture
+- Technical SEO Hygiene
+- Workflow Automation
+- Multi-Speciality Hospital
+- Multi-Department Institutional Information Systems
+- Department-Wise Information
+- Accessible Site Architecture
+- No Referral Incentives
+- Reviewed Before Publishing
+- NMC Aligned
+- Scope defined during discovery
+- Institutional Website System
+- Technical SEO & Accurate Listings
+- Public-Health Education
+- Department Guides
+- Accessible Web System
+- Privacy-by-Design Forms
+- Which digital service should my organization start with?
+- Most engagements begin with a Web Design & Development or technical SEO review, since accurate, accessible, fast-loading pages and clean site structure are the foundation for everything else. Educational content and policy-compliant campaigns can follow once that foundation is in place.
+- Do you work only with healthcare organizations?
+- No. We work across hospitals, clinics, enterprises, and commercial businesses. For healthcare engagements we follow applicable NMC (allopathic/hospital), NDC (dental), and AYUSH (Ayurvedic) communication principles, and non-medical sectors sit outside NMC scope.
+- Can I combine multiple services into a single plan?
+- Yes. Many organizations combine web development, technical SEO, content architecture, and educational video into one coordinated scope. Fees are service-based and are never tied to acquiring individual patients or to referral incentives.
+- How do you report on the work?
+- We provide transparent reporting on technical health: site performance, accessibility checks, crawl and index status, listing accuracy, and content review status. We do not promise or guarantee specific rankings or business outcomes.
+- What makes Codigix Infotech different from general agencies?
+- Every deliverable passes an internal pre-publication review covering factual accuracy, credential and registration disclosures, privacy safeguards, and AI labeling, with data handled in line with the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023 (and 2025 Rules).
+- Pune | Web Engineering & Digital Communication
+- Digital Infrastructure,
+- Search Visibility & Communication Services
+- Codigix Infotech delivers web engineering, structured content architecture, search discoverability, and digital campaign support for healthcare institutions, enterprises, and commercial businesses.
+- Accurate Institutional & Listing Information
+- NMC, NDC & AYUSH Communication Principles
+- Accessible, DPDP-Aligned Web Systems
+- Pre-Publication Factual & Compliance Review
+- Schedule a Discovery Call
+- Explore Our Services
+- Service-based engagements only
+- Serving hospitals, clinics, and enterprises across Pune & PCMC
+- Digital Systems Hub
+- Institutional Information Systems
+- Capabilities
+- Search
+- Schema
+- Structured Data
+- Accessibility
+- 2.1 AA Aligned
+- Privacy
+- Aligned Forms
+- Typical Engagement Scope
+- ● Reviewed
+- Department & Service Pages
+- Content
+- Technical SEO Hygiene
+- Search
+- Privacy & Consent Notices
+- Compliance
+- Ethical Communication Principles
+- Discuss Your Project →
+- Core Service Areas
+- Explore Our Digital Services
+- Web engineering, structured information design, search discoverability, and clear educational communication for hospitals, clinics, enterprises, and commercial businesses.
+- NMC, NDC & AYUSH Principles
+- IT Act & DPDP Aligned
+- Pune & PCMC Based
+- Explore Service
+- Custom Service Scope
+- Not sure which service mix fits your organization?
+- Schedule a discovery call. We will review your current website and information structure and recommend a suitable scope of work.
+- Schedule a Discovery Call →
+- Talk to Our Team
+- Connected Service Framework
+- ❚❚ Paused
+- ▶ Auto-Cycling
+- How Our Services Fit Together
+- Each service area builds on accurate information, accessible engineering, and privacy-aware design, with every deliverable reviewed before publication.
+- url(#glow)
+- Click to advance to next phase
+- Phase
+- 360° Active
+- Phase
+- of 06
+- Previous phase
+- Resume auto rotation
+- Pause auto rotation
+- Next phase
+- Core System Deliverables
+- Focus Area
+- Principle
+- Explore Service Details
+- Regulatory Scope Explorer
+- ❚❚ Paused
+- ▶ Auto-Cycling
+- Select Your Sector to See the Applicable Framework
+- Healthcare engagements follow NMC (allopathic/hospital), NDC (dental), and AYUSH (Ayurvedic) communication principles; non-medical sectors sit outside NMC scope.
+- Focus
+- Framework
+- Previous specialty
+- Resume auto cycle
+- Pause auto cycle
+- Next specialty
+- Information Focus
+- Disclosure / Scope
+- Engagement Principle
+- Review Standard
+- Work Focus Areas
+- Typical Mix
+- Recommended Engine:
+- Discuss Scope for
+- How We Structure Healthcare Engagements
+- The Codigix Edge
+- Factual Information & Accessibility
+- We help hospitals and clinics organize accurate department details, operating hours, facilities, and educational resources.
+- Ethical Communication Guardrails
+- Our healthcare work avoids patient solicitation, promotional testimonials, unverified "#1" or outcome guarantees, and referral-linked fee models.
+- Local Pune & PCMC Presence
+- A Pune-based team familiar with the local areas (Baner, Wakad, Kothrud, Pimpri, Chinchwad, Nigdi, Hinjewadi).
+- Data Protection & Transparency
+- We design web forms and digital workflows with data minimization, privacy notices aligned with Indian law (IT Act, 2000 and DPDP Act, 2023), and clear AI-content labels where applicable.
+- Multi-Channel Cohesion
+- Your website, search structure, content, and campaigns are planned together so information stays consistent.
+- Transparent Reporting
+- Clear reporting on site performance, accessibility, listing accuracy, and content review status.
+- Clear Answers
+- Frequently Asked Questions
+
+## components/services/ClientShowcaseSection.tsx
+
+- Engineering-Led Approach
+- We focus on dependable website engineering, clear information hierarchy, and accessible, fast-loading pages.
+- Clear Information Architecture
+- Factual service and department pages, logical navigation, and privacy and consent disclosures built into every touchpoint.
+- Documented, Reviewed Process
+- Each deliverable passes an internal review for factual accuracy, credential disclosures, privacy safeguards, and AI labeling.
+- Local Presence in Pune & PCMC
+- A Pune-based team working with organizations across Pune, PCMC, Wakad, Baner, and surrounding areas.
+- Dr. Sheetal's Glow Clinic
+- Healthcare & Dermatology (NMC scope)
+- Ongoing engagement
+- Website & Information Architecture
+- Factual service & department pages
+- Pimpri-Chinchwad
+- M0 18 Q 20 16, 40 10 T 70 6 T 90 2
+- Canopy Healthcare & Aligners
+- Dental & Specialized Care (NDC scope)
+- Ongoing engagement
+- Website & Accessibility Work
+- Accurate listings & service pages
+- Wakad & Hinjawadi
+- M0 18 Q 24 15, 48 9 T 72 4 T 90 1
+- CorpLegal Solutions & Co
+- Corporate Law & B2B (Non-medical)
+- Ongoing engagement
+- Structured Web Content
+- Technical SEO hygiene & site structure
+- Pune & PCMC
+- M0 20 Q 25 18, 45 11 T 72 5 T 90 2
+- Precision Tech Engineering
+- Manufacturing & Industrial (Non-medical)
+- Ongoing engagement
+- Catalog & Enquiry Workflows
+- Product pages & technical SEO
+- Bhosari MIDC
+- M0 19 Q 22 17, 42 12 T 68 7 T 90 3
+- Bakul Hospitality & Catering
+- Hospitality & Events (Non-medical)
+- Ongoing engagement
+- Responsive Website Refresh
+- Clear service pages & navigation
+- Pune Metro
+- M0 20 Q 20 19, 45 13 T 70 6 T 90 2
+- Sanskruti Agro Tourism
+- Tourism & Leisure (Non-medical)
+- Ongoing engagement
+- Responsive Website & Listings
+- Accurate listing details
+- Pune Outskirts
+- M0 19 Q 20 18, 44 11 T 70 5 T 90 2
+- Selected Work by Regulatory Scope
+- Organizations Across PCMC & Pune
+- Work With Codigix Infotech
+- Website architecture, factual service pages, and technical hygiene for healthcare organizations (NMC and NDC frameworks) and non-medical businesses, which sit outside NMC scope.
+- How We Work
+- Engineering, accuracy, and privacy-by-design across Pune & PCMC.
+- Ethical Communication Commitment
+- "Built for hospitals, clinics, enterprises, and local businesses in Pune & PCMC that need accurate, accessible, and privacy-aligned digital systems. Healthcare engagements follow NMC (allopathic), NDC (dental), and AYUSH (Ayurvedic) communication principles."
+- Work Delivered
+- Scope-based engagement
+- Selected Engagements by Framework
+- Hover to pause scroll
+- col1-{…}
+- col2-{…}
+- mob-{…}

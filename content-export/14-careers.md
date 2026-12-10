@@ -1,0 +1,289 @@
+# Careers (/careers)
+
+## careers/page.tsx
+
+- Careers in Pune | Codigix Infotech
+- Join Codigix Infotech, a Pune-based technology and digital communication firm. We hire engineers, SEO specialists, content writers and designers who value ethical communication and data protection.
+- Home
+- Careers
+- {…}/careers
+- Fast-Track Application
+- Don&apos;t See the Exact Role? Let&apos;s Talk Anyway.
+- We are always glad to hear from strong candidates. Send us your resume and examples of your work, or reach out directly to our hiring team.
+- Chat with Talent Scout on WhatsApp
+
+## components/careers/CareersHero.tsx
+
+- We&apos;re Hiring Across Engineering, Search & Content
+- Build Reliable Digital Systems.
+- Grow Your Career with Ethical Communication.
+- Join a Pune-based technology and digital communication firm. Work on web engineering, technical SEO, structured information and educational content, with clear expectations around ethical communication, accuracy and data protection.
+- Explore Open Roles
+- Our Culture & Expectations
+- Web
+- Engineering &amp; Content
+- Ethics
+- Communication Standards
+- Learning
+- Support for Certifications
+- Reviews
+- Regular Performance Reviews
+
+## components/careers/OpenRolesSection.tsx
+
+- SEO Executive & Local Search Specialist
+- SEO & Search
+- Pune, Maharashtra
+- Full-time
+- Hybrid
+- 1–3 yrs
+- ₹3.5L – ₹6L + Bonus
+- Lead on-page and technical SEO, structured data, and accurate business listing management for healthcare and business clients, without ranking manipulation.
+- Performance Marketing & Google Ads Specialist
+- Paid Digital Campaigns
+- Pune, Maharashtra
+- Full-time
+- Hybrid
+- 2–4 yrs
+- ₹5.5L – ₹9.5L + Bonus
+- Plan and manage policy-compliant Google Ads and Meta campaigns with clear, truthful messaging and transparent audience disclosures.
+- Social Media & Short-Form Video Creator
+- Creative & Video
+- Pune, Maharashtra
+- Full-time
+- On-site
+- 1–3 yrs
+- ₹3.5L – ₹6L
+- Script, shoot, and edit educational videos and social content for public-health awareness, with practitioner credential disclosures and AI labels where applicable.
+- Medical Content Strategist & Copywriter
+- Content & Strategy
+- Pune, Maharashtra
+- Full-time
+- Hybrid
+- 1–4 yrs
+- ₹4.5L – ₹7.5L
+- Write accurate, source-referenced public-health education and institutional content, reviewed for clarity, credential disclosure and compliance before publication.
+- UI/UX & Web Designer
+- Design & Tech
+- Pune, Maharashtra
+- Full-time
+- Hybrid
+- 2–4 yrs
+- ₹5L – ₹8.5L
+- Design accessible, privacy-aware web interfaces, department and service pages, and Figma design systems with minimal data collection.
+- Healthcare Client Partnerships & Account Manager
+- Client Partnerships
+- Pune, Maharashtra
+- Full-time
+- On-site
+- 2–5 yrs
+- ₹6L – ₹10L + Bonus
+- Serve as the day-to-day partner for hospital administrators and clinics, keeping engagements service-based and aligned with applicable communication guidelines.
+- Local Profiles
+- Ahrefs
+- Technical SEO
+- Ahrefs
+- Business Listings
+- Technical SEO
+- Google Ads
+- Meta Ads
+- GA4 & Reporting
+- Educational Video
+- Premiere Pro
+- Video Production
+- Scripting
+- Source Referencing
+- Health Education
+- AEO Search
+- Figma
+- Next.js UX
+- Accessibility
+- Figma
+- Next.js UX
+- Accessibility
+- Client Partnerships
+- GA4 Insights
+- Delivery Reviews
+- Client Partnerships
+- GA4 Insights
+- Delivery Reviews
+- Current Openings (
+- Pune Office & Hybrid Positions
+- Search by role or skill…
+- All Roles
+- Growth
+- Strategy
+- Analytics
+- Openings
+- Apply
+- No positions match your filter criteria.
+- Reset Filters
+
+## components/careers/CultureAndPerks.tsx
+
+- Real Projects
+- Meaningful Work & Clear Ownership
+- Work on real web engineering, technical SEO and content projects for hospitals, clinics and enterprises, with clear ownership of your deliverables.
+- Clear ownership
+- Quality & accuracy focus
+- Real client projects
+- Professional Tools
+- Professional Tools for Your Role
+- You get access to the professional SEO, design, video and development tools your role needs. Where AI tools are used, outputs are reviewed and labelled.
+- SEO & analytics tools
+- Design & video tools
+- Reviewed, labelled AI assistance
+- Ethical Practice
+- Learn Ethical Healthcare Communication
+- Learn how to communicate responsibly in healthcare: factual framing, practitioner credential disclosure, NMC, NDC and AYUSH communication principles, and data protection under the IT Act, 2000 and DPDP Act, 2023 (and 2025 Rules).
+- No patient solicitation
+- Factual, non-promotional content
+- Data protection first
+- Learning
+- Learning & Certification Support
+- We support your professional development with role-relevant certifications and a course and book allowance. Details are shared during the interview process.
+- Role-relevant certifications
+- Course & book allowance
+- Dedicated learning hours
+- Work Environment
+- Flexible Hybrid Work
+- Work from our Pune office or take advantage of our hybrid policy. We focus on quality of work rather than micro-managing hours.
+- Flexible hybrid model
+- Ergonomic workstations
+- Reliable connectivity
+- Merit Culture
+- Transparent Merit-Based Growth
+- Roles are reviewed regularly. Strong, accurate and compliant work, and initiative in leading improvements, is recognised through progression and compensation.
+- Regular performance reviews
+- Quality & compliance recognition
+- Clear progression roadmap
+- Life at Codigix
+- Designed for People Who Value
+- Quality and Integrity.
+- We want Codigix to be a place where engineers, writers and marketers do careful, accurate work with real ownership, good tools and clear ethical and data-protection expectations.
+
+## components/careers/MarketingDisciplines.tsx
+
+- SEO & Local Profile Management
+- Technical SEO, Structured Data, Accurate Business Listings & AEO
+- Our SEO team works on technical site optimization, structured metadata, crawl and index health, and accurate management of business listing details, without ranking manipulation or guaranteed position claims.
+- 2 Open Roles
+- Ahrefs
+- Semrush
+- Screaming Frog
+- GA4 & GSC
+- Paid Digital Campaigns
+- Google Search, Meta Ads, Policy-Compliant Campaign Setup
+- Plan and run policy-compliant search and social campaigns built around clear, truthful messaging and transparent audience disclosures, for healthcare and commercial clients.
+- 2 Open Roles
+- Google Ads
+- Meta Ads Manager
+- Tag Manager
+- Educational Video & Social Content
+- Public-Health Awareness Videos, Scripting & Editing
+- Script, shoot and edit clear educational video and social content for public-health awareness and institutional updates, with practitioner credential disclosures and AI source labels where applicable.
+- 1 Open Role
+- Premiere Pro
+- After Effects
+- Canva Pro
+- UI/UX & Web Development
+- Next.js & React Engineering, Tailwind, Accessibility
+- Design and build fast, accessible, mobile-friendly web experiences with transparent privacy notices and minimal data collection on forms, aligned with Indian data-protection laws.
+- 1 Open Role
+- Figma
+- Next.js 14
+- Hotjar
+- Client Partnerships & Delivery
+- Healthcare Partnerships, Account Direction, Delivery Reviews
+- Act as the day-to-day partner for clinic founders, hospital administrators and enterprise teams, keeping engagements service-based and aligned with applicable communication guidelines.
+- 1 Open Role
+- HubSpot CRM
+- Looker Studio
+- Slack
+- Notion
+- Our Disciplines
+- Pick Your Arena in
+- Digital Marketing
+- Whether you enjoy technical site health, educational storytelling or careful campaign planning, we have a team for your skills.
+- Have a Unique Superpower?
+- Don&apos;t see your exact role listed? If you have proven work in engineering, SEO, content or design, get in touch; we are always glad to hear from strong candidates.
+- Submit General Application
+
+## components/careers/DayInTheLife.tsx
+
+- 09:30 AM
+- Morning Check-In & Site Health Review
+- Start with a team check-in. Review site health, accessibility and performance reports, and any listing or content accuracy updates that came in overnight.
+- 11:15 AM
+- Content Planning & Review
+- Huddle with writers and reviewers. Plan educational video scripts and public-health articles, check practitioner credential disclosures and sources, and sketch visual storyboards.
+- 02:30 PM
+- Deep Work & Delivery
+- Uninterrupted focus time. Build and ship web features, update structured data and accurate business listings, and write source-referenced informational content.
+- 05:00 PM
+- Pre-Publication Review & Wrap-Up
+- Run the pre-publication checklist for factual accuracy, credential disclosures, privacy safeguards and AI labelling, share learnings with the team, and wrap up with clean documentation.
+- Agency Rhythm
+- A Day in the Life at
+- Codigix
+- Here is what a typical day can look like inside our Pune team.
+
+## components/careers/HiringProcess.tsx
+
+- Quick Application Review
+- Within 48 Hours
+- We respect your time. Our hiring team reviews your resume and portfolio within two business days. We aim to respond to every applicant.
+- 30-Min Discovery Conversation
+- Culture & Goals
+- A relaxed conversation with a senior team member about your past work, career ambitions, and what gets you excited.
+- Practical Work Discussion
+- Proof of Thinking
+- No grueling 10-hour assignments or free work. You will walk through a real engineering, content or communication problem live, including how you would handle accuracy, disclosure and data-protection considerations.
+- Offer & Onboarding
+- Decision in 48 Hours
+- Transparent compensation and clear incentive structures that are never linked to patient procurement. We send out offers quickly.
+- Fast & Respectful Process
+- Our 4-Step Hiring Blueprint
+- We move swiftly because good people don&apos;t stay on the market for long.
+
+## components/careers/CareersFaq.tsx
+
+- Do I need previous healthcare experience to apply?
+- Not necessarily. If you have strong fundamentals in web development, technical SEO, content, video or UX, we will train you on our internal review practices, including ethical healthcare communication principles (NMC, NDC and AYUSH frameworks where relevant), the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023 (and 2025 Rules).
+- What does your hybrid work policy look like?
+- We operate with high trust. Most roles are hybrid (2–3 days in our Pune creative studio for team jams and client strategy huddles, and the rest from home). Fully remote options are also available for select senior content and technical roles.
+- How are performance reviews and incentives handled?
+- Roles are reviewed regularly against agreed delivery, quality and compliance goals. Incentives are never tied to acquiring individual patients or to patient referrals; details for each role are shared during the interview process.
+- What tools and equipment will I have access to?
+- Every team member gets modern workstation hardware plus licensed access to the professional tools your role needs, such as SEO, design, video and development tools. Where AI tools are used, outputs are reviewed and labelled in line with our AI-transparency practice.
+- How fast is the interview and offer timeline?
+- We respect your schedule and move quickly. From your initial application to a formal offer, our process typically takes between 4 to 8 business days.
+- Candidate Questions
+- Frequently Asked
+- Questions
+- Everything you need to know about working and growing at Codigix.
+
+## components/forms/ApplicationForm.tsx
+
+- Resume must be a PDF, DOC or DOCX file
+- Resume must be smaller than {…} MB
+- Application received!
+- Thanks for applying
+- for {…}
+- Full Name *
+- Email *
+- Phone
+- Total Experience
+- e.g. 2 years
+- Current Company
+- LinkedIn URL
+- Portfolio / Work Samples URL
+- Why do you want to join Codigix?
+- Resume * (PDF, DOC, DOCX · max
+- MB)
+- Click to upload your resume
+- Please share only information relevant to your application, and do not include confidential patient medical records or sensitive personal health information. Your details are used only to assess your application, in line with our
+- Privacy Policy
+- (IT Act, 2000 and DPDP Act, 2023).
+- Submitting…
+- Submit Application
