@@ -1,9 +1,9 @@
 "use client";
+import FaqAccordion from '@/components/ui/FaqAccordion';
 
 import React, { useState, useRef, useEffect } from 'react';
 import Link from 'next/link';
 import { motion, AnimatePresence, useInView } from 'framer-motion';
-import ClientShowcaseSection from '@/components/services/ClientShowcaseSection';
 import {
   Zap,
   Target,
@@ -1131,20 +1131,6 @@ export default function PaidAdvertisementsPage() {
         </section>
 
 
-        {/* ========================================================================= */}
-        {/* SECTION 8: CLIENT SUCCESS SHOWCASE (SAME AS SEO PAGE) */}
-        {/* ========================================================================= */}
-        <ClientShowcaseSection
-          badgeText="Selected Work by Regulatory Scope"
-          headingPrefix="Sectors We Work With"
-          headingGradient="Work With Codigix Infotech"
-          subtitle="Website architecture, factual service pages, and technical hygiene for businesses across industries. Healthcare engagements follow a separate compliance review."
-          strategicAdvantageTitle="How We Run Campaigns"
-          strategicAdvantageSubtitle="Transparent audience settings, factual messaging, and clear reporting."
-          guaranteeTitle="Ethical Communication Commitment"
-          guaranteeQuote='"Campaign messaging is truthful and clearly targeted, and tracking is configured with consent-aware settings and clear privacy notices."'
-        />
-
 
         {/* ========================================================================= */}
         {/* SECTION 9: TOOLS & PLATFORMS WE USE & KPIS WE TRACK */}
@@ -1207,82 +1193,7 @@ export default function PaidAdvertisementsPage() {
         {/* ========================================================================= */}
         {/* SECTION 10: FAQ (RESPONSIVE 2-COLUMN GRID) */}
         {/* ========================================================================= */}
-        <section className="py-16 sm:py-24 max-w-7xl m-auto">
-          <div className="text-center max-w-3xl mx-auto space-y-4 mb-12">
-            <span className="inline-block px-3.5 py-1 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-xs font-bold uppercase tracking-wider">
-              Answers to Your Questions
-            </span>
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1a1053] tracking-tight">
-              FAQ : <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Frequently Asked Questions</span>
-            </h2>
-            <p className="text-slate-600 text-sm sm:text-base">
-              Clear answers to common questions about our paid campaign services.
-            </p>
-          </div>
-
-          {/* 2-Column Responsive Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 lg:gap-5 items-start   mx-auto">
-            {faqs.map((faq, idx) => {
-              const isOpen = openFaqs.includes(idx);
-              return (
-                <div
-                  key={idx}
-                  className={`rounded-2xl border transition-all duration-200 overflow-hidden ${isOpen
-                    ? 'border-blue-300 bg-white shadow-xs ring-2 ring-blue-500/10'
-                    : 'border-slate-200/80 bg-slate-50/60 hover:bg-white hover:border-slate-300'
-                    }`}
-                >
-                  <button
-                    type="button"
-                    onClick={() => toggleFaq(idx)}
-                    className="w-full flex items-center justify-between p-4 sm:p-5 text-left font-bold text-[#1a1053] text-sm sm:text-base hover:text-blue-600 transition-colors gap-3 cursor-pointer"
-                  >
-                    <span className="leading-snug">{faq.q}</span>
-                    <div className={`w-7 h-7 rounded-full flex items-center justify-center shrink-0 transition-all duration-300 ${isOpen ? 'bg-blue-600 text-white rotate-180' : 'bg-white border border-slate-200 text-slate-500'
-                      }`}>
-                      <ChevronDown size={15} />
-                    </div>
-                  </button>
-                  <AnimatePresence initial={false}>
-                    {isOpen && (
-                      <motion.div
-                        initial={{ opacity: 0, height: 0 }}
-                        animate={{ opacity: 1, height: 'auto' }}
-                        exit={{ opacity: 0, height: 0 }}
-                        transition={{ duration: 0.22 }}
-                        className="overflow-hidden"
-                      >
-                        <div className="px-4 sm:px-5 pb-5 text-xs sm:text-sm font-light text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
-                          {faq.a}
-                        </div>
-                      </motion.div>
-                    )}
-                  </AnimatePresence>
-                </div>
-              );
-            })}
-          </div>
-
-          {/* Quick Contact Card Below FAQ */}
-          <div className="mt-10 max-w-4xl mx-auto p-5 sm:p-6 rounded-2xl bg-gradient-to-r from-blue-50 via-indigo-50 to-purple-50 border border-blue-200/80 flex flex-col sm:flex-row items-center justify-between gap-4">
-            <div className="flex items-center gap-3.5 text-center sm:text-left">
-              <div className="w-10 h-10 rounded-xl bg-blue-600 text-white flex items-center justify-center shrink-0 shadow-sm">
-                <MessageSquare size={18} />
-              </div>
-              <div>
-                <h4 className="text-sm font-bold text-[#1a1053]">Have a specific advertising question?</h4>
-                <p className="text-xs text-slate-600">Our team is ready to discuss your location, messaging needs, and budget.</p>
-              </div>
-            </div>
-            <Link
-              href="/contact"
-              className="inline-flex items-center gap-2 py-2.5 px-5 rounded-xl bg-[#e20b27] hover:bg-red-700 text-white font-bold text-xs shrink-0 shadow-sm transition-colors"
-            >
-              <PhoneCall size={14} />
-              <span>Talk to Our Team</span>
-            </Link>
-          </div>
-        </section>
+        <FaqAccordion faqs={faqs} subtitle="Clear answers to common questions about our paid campaign services." />
 
 
         {/* ========================================================================= */}

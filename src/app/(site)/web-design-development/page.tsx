@@ -1,9 +1,9 @@
 "use client";
+import FaqAccordion from '@/components/ui/FaqAccordion';
 
 import React, { useState, useRef, useEffect } from 'react';
 import Link from 'next/link';
 import { motion, AnimatePresence, useInView } from 'framer-motion';
-import ClientShowcaseSection from '@/components/services/ClientShowcaseSection';
 import {
   Code2,
   Layout,
@@ -1139,184 +1139,72 @@ export default function WebDesignDevelopmentPage() {
       {/* ============================================================ */}
       {/* 8. SECTION: Why Choose Codigix Infotech */}
       {/* ============================================================ */}
-      <section className="py-20 lg:py-28 bg-white relative">
+      <section className="py-20 lg:py-28 bg-gradient-to-b from-white to-[#f8faff] relative overflow-hidden">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-[1360px]">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
 
-          <div className="text-center max-w-3xl mx-auto mb-16">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-rose-50 border border-rose-200 text-rose-700 text-xs font-semibold uppercase tracking-wider mb-4">
-              <ShieldCheck className="w-3.5 h-3.5" />
-              The Codigix Distinction
-            </div>
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1a1053] tracking-tight">
-              Why Choose <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Codigix Infotech</span>
-            </h2>
-            <p className="mt-3 text-slate-600 text-base">
-              A Pune-based team building clear, usable websites for businesses across industries.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {whyChooseUs.map((item, idx) => {
-              const IconC = item.icon;
-              return (
-                <div
-                  key={idx}
-                  className="rounded-2xl bg-[#fafcff] border border-slate-200/90 p-7 hover:border-indigo-300 hover:bg-white transition-all duration-300 hover:shadow-lg group"
-                >
-                  <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-indigo-500/10 to-blue-500/10 border border-indigo-200/60 flex items-center justify-center text-indigo-700 group-hover:bg-indigo-600 group-hover:text-white transition-all mb-5">
-                    <IconC className="w-6 h-6" />
-                  </div>
-                  <h3 className="text-lg font-bold text-[#1a1053] group-hover:text-indigo-700 transition-colors mb-2">
-                    {item.title}
-                  </h3>
-                  <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    {item.desc}
-                  </p>
+            {/* Left: intro panel */}
+            <div className="lg:col-span-4 relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#1a1053] to-[#2d1b8a] p-8 lg:p-10 flex flex-col justify-between">
+              <div className="absolute -right-16 -top-16 h-56 w-56 rounded-full bg-[#e20b27]/25 blur-3xl" />
+              <div className="absolute -left-16 -bottom-16 h-56 w-56 rounded-full bg-blue-400/20 blur-3xl" />
+              <div className="relative">
+                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-white text-xs font-semibold uppercase tracking-wider mb-6">
+                  <ShieldCheck className="w-3.5 h-3.5" />
+                  The Codigix Distinction
                 </div>
-              );
-            })}
-          </div>
+                <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight !text-white mb-4">
+                  Why Choose Codigix Infotech
+                </h2>
+                <p className="text-base leading-relaxed !text-slate-200">
+                  A Pune-based team building clear, usable websites for businesses across industries.
+                </p>
+              </div>
+              <a
+                href="/contact"
+                className="relative mt-10 inline-flex w-fit items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-semibold text-[#1a1053] hover:bg-slate-100 transition-colors"
+              >
+                Discuss Your Website
+                <ArrowRight className="w-4 h-4" />
+              </a>
+            </div>
 
+            {/* Right: reasons */}
+            <div className="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-5">
+              {whyChooseUs.map((item, idx) => {
+                const IconC = item.icon;
+                const isLast = idx === whyChooseUs.length - 1 && whyChooseUs.length % 2 === 1;
+                return (
+                  <div
+                    key={idx}
+                    className={`relative overflow-hidden rounded-2xl bg-white border border-slate-200/90 p-7 shadow-sm hover:border-indigo-300 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group ${isLast ? 'sm:col-span-2' : ''}`}
+                  >
+                    <span className="absolute right-5 top-3 text-5xl font-extrabold text-slate-100 group-hover:text-indigo-50 transition-colors">
+                      {String(idx + 1).padStart(2, '0')}
+                    </span>
+                    <div className="relative w-12 h-12 rounded-xl bg-gradient-to-br from-indigo-500/10 to-blue-500/10 border border-indigo-200/60 flex items-center justify-center text-indigo-700 group-hover:bg-indigo-600 group-hover:text-white transition-all mb-5">
+                      <IconC className="w-6 h-6" />
+                    </div>
+                    <h3 className="relative text-lg font-bold text-[#1a1053] group-hover:text-indigo-700 transition-colors mb-2">
+                      {item.title}
+                    </h3>
+                    <p className="relative text-sm text-slate-600 leading-relaxed">
+                      {item.desc}
+                    </p>
+                  </div>
+                );
+              })}
+            </div>
+
+          </div>
         </div>
       </section>
 
-
-      {/* ============================================================ */}
-      {/* 9. SECTION: CLIENT SUCCESS SHOWCASE (SAME AS SEO PAGE) */}
-      {/* ============================================================ */}
-      <ClientShowcaseSection
-        badgeText="Selected Work, Shown with Client Permission"
-        headingPrefix="Businesses Across Industries"
-        headingGradient="Work With Codigix Infotech"
-        subtitle="Selected projects are shown only with client permission, with the business context and work delivered explained."
-        strategicAdvantageTitle="How We Engineer"
-        strategicAdvantageSubtitle="Clear structure, responsive design and maintainable builds."
-        guaranteeTitle="Build Standard"
-        guaranteeQuote='"We describe the actual security and privacy controls implemented for each website, so you know exactly what has been put in place."'
-      />
 
 
       {/* ============================================================ */}
       {/* 10. SECTION: FAQ (Frequently Asked Questions - Responsive 2-Column Grid) */}
       {/* ============================================================ */}
-      <section className="py-20 lg:py-28 bg-white relative">
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-[1360px]">
-
-          <div className="text-center max-w-3xl mx-auto mb-14">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-700 text-xs font-semibold uppercase tracking-wider mb-4">
-              <HelpCircle className="w-3.5 h-3.5" />
-              Got Questions?
-            </div>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#1a1053] tracking-tight">
-              Frequently Asked <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Questions</span>
-            </h2>
-            <p className="mt-3 text-slate-600 text-base max-w-2xl mx-auto">
-              Everything you need to know about our website design, performance and privacy practices.
-            </p>
-          </div>
-
-          {/* 2-Column FAQ Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 lg:gap-5 items-start   mx-auto mb-16">
-            {faqs.map((faq, idx) => {
-              const isOpen = openFaqs.includes(idx);
-              return (
-                <div
-                  key={idx}
-                  className={`rounded-2xl border transition-all duration-300 overflow-hidden ${isOpen
-                    ? 'bg-white border-indigo-300 shadow-[0_8px_25px_rgba(99,102,241,0.08)]'
-                    : 'bg-[#fafcff] border-slate-200/80 hover:border-slate-300'
-                    }`}
-                >
-                  <button
-                    onClick={() => toggleFaq(idx)}
-                    className="w-full text-left p-5 sm:p-6 flex items-start justify-between gap-4 font-bold text-slate-900 hover:text-indigo-700 transition-colors"
-                  >
-                    <span className="text-sm sm:text-base leading-snug">{faq.q}</span>
-                    <span className={`w-8 h-8 rounded-full flex items-center justify-center shrink-0 transition-colors duration-300 ${isOpen ? 'bg-indigo-100 text-indigo-700' : 'bg-slate-100 text-slate-500'
-                      }`}>
-                      <ChevronDown
-                        className={`w-4 h-4 transition-transform duration-300 ${isOpen ? 'rotate-180' : ''
-                          }`}
-                      />
-                    </span>
-                  </button>
-
-                  <AnimatePresence initial={false}>
-                    {isOpen && (
-                      <motion.div
-                        initial={{ height: 0, opacity: 0 }}
-                        animate={{ height: 'auto', opacity: 1 }}
-                        exit={{ height: 0, opacity: 0 }}
-                        transition={{ duration: 0.28, ease: 'easeInOut' }}
-                      >
-                        <div className="px-5 sm:px-6 pb-6 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
-                          {faq.a}
-                        </div>
-                      </motion.div>
-                    )}
-                  </AnimatePresence>
-                </div>
-              );
-            })}
-          </div>
-
-          {/* Clean Bottom Contact Strip */}
-          <div className="max-w-4xl mx-auto rounded-3xl bg-gradient-to-r from-[#1a1053] to-[#201060] p-6 sm:p-8 text-white flex flex-col sm:flex-row items-center justify-between gap-6 shadow-xl">
-            <div className="flex items-center gap-4 text-center sm:text-left">
-              <div className="w-12 h-12 rounded-2xl bg-indigo-500/20 border border-indigo-400/30 flex items-center justify-center text-indigo-300 shrink-0">
-                <Monitor className="w-6 h-6" />
-              </div>
-              <div>
-                <h3 className="text-base sm:text-lg font-bold text-white">Have specific questions about your website?</h3>
-                <p className="text-xs sm:text-sm text-indigo-200/80">Speak directly with our web architecture team.</p>
-              </div>
-            </div>
-
-            <Link
-              href="/contact"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-gradient-to-r from-[#e20b27] to-[#ff2b47] hover:from-[#c20920] hover:to-[#e20b27] text-white text-xs sm:text-sm font-semibold shadow-md hover:shadow-lg transition-all shrink-0"
-            >
-              <span>Schedule Call</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-          </div>
-
-        </div>
-      </section>
-
-
-      {/* ============================================================ */}
-      {/* 11. SECTION: Bottom Banner CTA */}
-      {/* ============================================================ */}
-      <section className="py-16 bg-[#fafcff] relative">
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-[1360px]">
-          <div className="relative rounded-3xl bg-gradient-to-r from-[#0a0724] via-[#1a1053] to-[#201060] text-white p-8 sm:p-12 lg:p-14 shadow-2xl overflow-hidden flex flex-col lg:flex-row items-center justify-between gap-8">
-
-            <div className="absolute top-0 right-0 w-80 h-80 bg-indigo-500/15 rounded-full blur-3xl pointer-events-none" />
-            <div className="absolute bottom-0 left-0 w-80 h-80 bg-rose-500/15 rounded-full blur-3xl pointer-events-none" />
-
-            <div className="relative z-10 max-w-2xl space-y-3 text-center lg:text-left">
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-white">
-                Ready to Build a Clear, Reliable Website?
-              </h2>
-              <p className="text-sm sm:text-base text-indigo-200/90 font-light">
-                Connect with our team to discuss a review of your existing website or a quote for a new one.
-              </p>
-            </div>
-
-            <div className="relative z-10 shrink-0">
-              <Link
-                href="/contact"
-                className="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-gradient-to-r from-[#f59e0b] to-[#fbbf24] hover:from-[#d97706] hover:to-[#f59e0b] text-slate-950 font-bold text-sm shadow-xl hover:scale-105 transition-all"
-              >
-                <span>Let’s Discuss Your Goals</span>
-                <ArrowRight className="w-4 h-4 text-slate-950" />
-              </Link>
-            </div>
-
-          </div>
-        </div>
-      </section>
+      <FaqAccordion faqs={faqs} subtitle="Everything you need to know about our website design, performance and privacy practices." ctaTitle="Have specific questions about your website?" ctaText="Speak directly with our web architecture team." />
 
     </div>
   );

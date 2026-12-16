@@ -1,4 +1,5 @@
 "use client";
+import FaqAccordion from '@/components/ui/FaqAccordion';
 
 import React, { useState, useRef, useEffect } from 'react';
 import Link from 'next/link';
@@ -1136,90 +1137,7 @@ export default function MedicalContentMarketingPage() {
       {/* ============================================================ */}
       {/* 10. SECTION: FAQ (Frequently Asked Questions - Responsive 2-Column Grid) */}
       {/* ============================================================ */}
-      <section className="py-20 lg:py-28 bg-[#fafcff] relative">
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-[1360px]">
-
-          <div className="text-center max-w-3xl mx-auto mb-14">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-purple-50 border border-purple-200 text-purple-700 text-xs font-semibold uppercase tracking-wider mb-4">
-              <HelpCircle className="w-3.5 h-3.5" />
-              Have Questions?
-            </div>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#1a1053] tracking-tight">
-              Frequently Asked <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Questions</span>
-            </h2>
-            <p className="mt-3 text-slate-600 text-base max-w-2xl mx-auto">
-              Common questions about our healthcare communication work.
-            </p>
-          </div>
-
-          {/* 2-Column FAQ Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 lg:gap-5 items-start   mx-auto mb-16">
-            {faqs.map((faq, idx) => {
-              const isOpen = openFaqs.includes(idx);
-              return (
-                <div
-                  key={idx}
-                  className={`rounded-2xl border transition-all duration-300 overflow-hidden ${isOpen
-                    ? 'bg-white border-purple-300 shadow-[0_8px_25px_rgba(147,51,234,0.08)]'
-                    : 'bg-white/70 border-slate-200/80 hover:border-slate-300'
-                    }`}
-                >
-                  <button
-                    onClick={() => toggleFaq(idx)}
-                    className="w-full text-left p-5 sm:p-6 flex items-start justify-between gap-4 font-bold text-slate-900 hover:text-purple-700 transition-colors"
-                  >
-                    <span className="text-sm sm:text-base leading-snug">{faq.q}</span>
-                    <span className={`w-8 h-8 rounded-full flex items-center justify-center shrink-0 transition-colors duration-300 ${isOpen ? 'bg-purple-100 text-purple-700' : 'bg-slate-100 text-slate-500'
-                      }`}>
-                      <ChevronDown
-                        className={`w-4 h-4 transition-transform duration-300 ${isOpen ? 'rotate-180' : ''
-                          }`}
-                      />
-                    </span>
-                  </button>
-
-                  <AnimatePresence initial={false}>
-                    {isOpen && (
-                      <motion.div
-                        initial={{ height: 0, opacity: 0 }}
-                        animate={{ height: 'auto', opacity: 1 }}
-                        exit={{ height: 0, opacity: 0 }}
-                        transition={{ duration: 0.28, ease: 'easeInOut' }}
-                      >
-                        <div className="px-5 sm:px-6 pb-6 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
-                          {faq.a}
-                        </div>
-                      </motion.div>
-                    )}
-                  </AnimatePresence>
-                </div>
-              );
-            })}
-          </div>
-
-          {/* Clean Bottom Contact Strip */}
-          <div className="max-w-4xl mx-auto rounded-3xl bg-gradient-to-r from-[#1a1053] to-[#251066] p-6 sm:p-8 text-white flex flex-col sm:flex-row items-center justify-between gap-6 shadow-xl">
-            <div className="flex items-center gap-4 text-center sm:text-left">
-              <div className="w-12 h-12 rounded-2xl bg-purple-500/20 border border-purple-400/30 flex items-center justify-center text-purple-300 shrink-0">
-                <HelpCircle className="w-6 h-6" />
-              </div>
-              <div>
-                <h3 className="text-base sm:text-lg font-bold text-white">Have a specific healthcare area in mind?</h3>
-                <p className="text-xs sm:text-sm text-purple-200/80">We plan the work for your area and review it against the rules that apply to it.</p>
-              </div>
-            </div>
-
-            <Link
-              href="/contact"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-gradient-to-r from-[#e20b27] to-[#ff2b47] hover:from-[#c20920] hover:to-[#e20b27] text-white text-xs sm:text-sm font-semibold shadow-md hover:shadow-lg transition-all shrink-0"
-            >
-              <span>Talk to Our Team</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-          </div>
-
-        </div>
-      </section>
+      <FaqAccordion faqs={faqs} subtitle="Common questions about our healthcare communication work." ctaTitle="Have a specific healthcare area in mind?" ctaText="We plan the work for your area and review it against the rules that apply to it." />
 
 
       {/* ============================================================ */}

@@ -50,9 +50,6 @@ export default function IndustriesSection() {
   ];
 
   const otherIndustries = [
-    { name: "Professional Services", Icon: Scale, color: "text-slate-700", bg: "bg-slate-50", border: "border-slate-200" },
-    { name: "Agro, Tourism & Lifestyle", Icon: Tractor, color: "text-emerald-600", bg: "bg-emerald-50", border: "border-emerald-100" },
-    { name: "Hospitality & Events", Icon: Utensils, color: "text-orange-500", bg: "bg-orange-50", border: "border-orange-100" },
     { name: "More Industries", Icon: Plus, color: "text-primary-accent", bg: "bg-slate-50", border: "border-slate-200" },
   ];
 
@@ -233,106 +230,42 @@ export default function IndustriesSection() {
           </div>
         </div>
 
-        {/* Other Industries Catered */}
-        <div className="mb-6 flex items-center justify-between">
-          <div className="flex items-center gap-3">
-            <div className="bg-slate-100 text-slate-600 text-[11px] font-medium uppercase tracking-wider py-1 px-3 rounded-full shadow-xs border border-slate-200/60">
-              Cross-Industry Work
-            </div>
-            <h3 className="text-xl font-semibold text-[#1a1053]">More Ways We Support Businesses</h3>
-          </div>
-          <p className="text-xs font-light text-slate-400 hidden sm:inline-block">
-            Marketing and technology applied to diverse business sectors
-          </p>
-        </div>
-
-        {/* Grid layout for Other Industries */}
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 mb-16">
-          {otherIndustries.map((industry, idx) => {
-            const solidColorClass = industry.bg.replace('bg-', 'bg-').replace('-50', '-500');
-            return (
-              <motion.div
-                key={idx}
-                initial={{ opacity: 0 }}
-                whileInView={{ opacity: 1 }}
-                viewport={{ once: true, margin: "-50px" }}
-                transition={{ delay: idx * 0.08, duration: 0.5, type: "spring", stiffness: 100 }}
-                className={`bg-white rounded-2xl p-5 border ${industry.border} shadow-[0_4px_20px_rgba(0,0,0,0.02)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] hover:-translate-y-1 transition-all duration-300 group cursor-pointer flex flex-col justify-between min-h-[140px] relative overflow-hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-accent`}
-                tabIndex={0}
-              >
-                <div className="flex justify-between items-start mb-4">
-                  <div className={`w-14 h-14 rounded-full ${industry.bg} ${industry.color} flex items-center justify-center transition-transform duration-300 group-hover:scale-110`}>
-                    <industry.Icon size={24} strokeWidth={1.25} className="transition-all duration-300 group-hover:fill-current" />
-                  </div>
-                  <div className="w-6 h-6 rounded-full bg-slate-50 flex items-center justify-center text-slate-400 group-hover/card:bg-[#1a1053] group-hover/card:text-white transition-colors duration-300">
-                    <ChevronRight size={14} className="transition-transform duration-300 group-hover/card:translate-x-0.5" />
-                  </div>
-                </div>
-
-                <h4 className="font-medium text-[13px] text-[#1a1053] leading-tight pr-2 group-hover:text-blue-600 transition-colors duration-300 z-10 relative">
-                  {industry.name}
-                </h4>
-
-                <div className="absolute bottom-0 left-0 w-full h-[3px] bg-slate-100 overflow-hidden">
-                  <div className={`h-full w-full ${solidColorClass} -translate-x-full group-hover:translate-x-0 transition-transform duration-500 ease-out`} />
-                </div>
-              </motion.div>
-            );
-          })}
-
-          {/* Ready to Explore CTA Card */}
-          <motion.div
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            viewport={{ once: true, margin: "-50px" }}
-            transition={{ delay: 0.3, duration: 0.5, type: "spring", stiffness: 100 }}
-            className="col-span-2 lg:col-span-2 bg-gradient-to-br from-[#1a1053] via-[#26186b] to-[#382f7c] rounded-2xl p-5 shadow-[0_8px_30px_rgba(26,16,83,0.25)] hover:-translate-y-1 transition-all duration-300 group cursor-pointer flex flex-col justify-between min-h-[140px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-accent"
-          >
-            <div className="flex justify-between items-start mb-2">
-              <div className="w-12 h-12 rounded-full bg-white/15 flex items-center justify-center text-white transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-12 backdrop-blur-sm">
-                <PhoneCall size={20} className="text-[#e20b27]" />
+        {/* Cross-industry CTA band */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-50px" }}
+          transition={{ duration: 0.5 }}
+          className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#1a1053] via-[#26186b] to-[#382f7c] px-6 py-9 sm:px-10 sm:py-10 shadow-[0_8px_30px_rgba(26,16,83,0.25)]"
+        >
+          <div className="absolute -top-16 -right-10 w-64 h-64 rounded-full bg-[#e20b27]/15 blur-3xl pointer-events-none" />
+          <div className="absolute -bottom-20 -left-10 w-64 h-64 rounded-full bg-blue-500/20 blur-3xl pointer-events-none" />
+          <div className="relative flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
+            <div className="flex items-start gap-5 max-w-2xl">
+              <div className="w-12 h-12 rounded-full bg-white/15 backdrop-blur-sm flex items-center justify-center shrink-0">
+                <Users size={20} className="text-white" />
               </div>
-              <Link href="/contact" className="text-white text-[10px] font-medium uppercase tracking-widest border border-white/20 rounded-full py-1.5 px-3 hover:bg-white hover:text-[#1a1053] transition-colors">
-                Let's Talk
+              <div>
+                <div className="inline-block bg-white/10 text-white/80 text-[11px] font-medium uppercase tracking-wider py-1 px-3 rounded-full border border-white/15 mb-3">
+                  Cross-Industry Work
+                </div>
+                <h3 className="text-2xl font-semibold text-white leading-tight">Marketing + Technology for Every Kind of Business</h3>
+                <p className="mt-2 text-sm font-light text-slate-300 leading-relaxed">
+                  Have a specialised business? Tell us about your audience and objectives and we will suggest a suitable mix of services.
+                </p>
+              </div>
+            </div>
+            <div className="flex flex-col sm:flex-row gap-3 shrink-0">
+              <Link href="/contact" className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-bold text-[#1a1053] hover:bg-indigo-50 transition-colors">
+                <PhoneCall size={16} className="text-[#e20b27]" /> Let&apos;s Talk
+              </Link>
+              <Link href="/industries" className="group inline-flex items-center justify-center gap-2 rounded-full border border-white/30 px-7 py-3.5 text-sm font-semibold text-white hover:bg-white/10 transition-colors">
+                Explore All Industries
+                <ChevronRight size={16} className="transition-transform duration-300 group-hover:translate-x-1" />
               </Link>
             </div>
-            <div>
-              <h4 className="font-semibold text-white text-[14px] leading-tight mb-1">
-                Have a specialised business?
-              </h4>
-              <p className="text-slate-300 text-[11px] font-light leading-snug">Tell us about your audience and objectives and we will suggest a suitable mix of services.</p>
-            </div>
-          </motion.div>
-        </div>
-
-        {/* Bottom Banner */}
-        <div className="flex flex-col md:flex-row items-center justify-between gap-6 pt-4">
-          <div className="flex items-center gap-6 bg-white py-3 px-6 rounded-xl border border-slate-100 shadow-sm transition-shadow hover:shadow-md">
-            <div className="w-10 h-10 rounded-full bg-[#f8f9ff] text-blue-600 flex items-center justify-center shrink-0">
-              <Users size={20} />
-            </div>
-            <div>
-              <h4 className="font-semibold text-[#1a1053] text-lg leading-none mb-1">
-                Businesses Across Sectors
-              </h4>
-              <p className="text-[11px] font-light text-slate-500 uppercase tracking-wider">Sectors We Work With</p>
-            </div>
           </div>
-
-          <div className="flex-1 hidden md:flex items-center justify-center px-8">
-            <div className="h-[1px] w-full bg-slate-200 relative">
-              <span className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 bg-[#fafbfe] px-4 text-[10px] font-light text-slate-400 tracking-[0.2em] uppercase whitespace-nowrap">
-                Marketing + Technology For Business Growth
-              </span>
-            </div>
-          </div>
-
-          <Link href="/services" className="group flex items-center gap-2 text-sm font-semibold text-[#1a1053] hover:text-[#e20b27] transition-colors shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-accent rounded-lg px-2 py-1 relative">
-            <span>Explore All Industries</span>
-            <ChevronRight size={16} className="transition-transform duration-300 group-hover:translate-x-1" />
-            <span className="absolute -bottom-1 left-2 right-8 h-[2px] bg-[#e20b27] scale-x-0 origin-left transition-transform duration-300 group-hover:scale-x-100" />
-          </Link>
-        </div>
+        </motion.div>
       </div >
     </div >
   );

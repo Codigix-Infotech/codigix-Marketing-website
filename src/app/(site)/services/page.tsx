@@ -1,9 +1,9 @@
 "use client";
+import FaqAccordion from '@/components/ui/FaqAccordion';
 
 import React, { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { motion, AnimatePresence, useInView } from 'framer-motion';
-import ClientShowcaseSection from '@/components/services/ClientShowcaseSection';
 import {
   Search,
   Zap,
@@ -1577,11 +1577,6 @@ export default function ServicesPage() {
 
 
       {/* ============================================================ */}
-      {/* 4.5. CLIENT SUCCESS SHOWCASE (SAME AS SEO PAGE) */}
-      {/* ============================================================ */}
-      <ClientShowcaseSection />
-
-      {/* ============================================================ */}
       {/* 5. WHY CHOOSE CODIGIX INFOTECH (Grid Cards) */}
       {/* ============================================================ */}
       <section className="py-12 lg:py-16 bg-white relative">
@@ -1654,70 +1649,7 @@ export default function ServicesPage() {
       {/* ============================================================ */}
       {/* 6. FAQ (Frequently Asked Questions) */}
       {/* ============================================================ */}
-      <section className="py-20 lg:py-28 bg-[#fafcff] relative border-t border-slate-200/80">
-        <div className="mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl">
-
-          <div className="max-w-4xl mx-auto">
-
-            {/* FAQ Accordion */}
-            <div className="space-y-8">
-              <div className="text-center">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-700 text-[11px] font-bold uppercase tracking-wider mb-4">
-                  <MessageSquare className="w-3.5 h-3.5" />
-                  Clear Answers
-                </div>
-                <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1a1053] tracking-tight leading-tight">
-                  Frequently Asked Questions
-                </h2>
-              </div>
-
-              <div className="space-y-4">
-                {faqs.map((faq, idx) => {
-                  const isOpen = openFaq === idx;
-                  return (
-                    <div
-                      key={idx}
-                      className={`group rounded-2xl border transition-all duration-300 overflow-hidden ${isOpen
-                        ? 'bg-white border-indigo-200 shadow-[0_10px_30px_rgba(26,16,83,0.06)]'
-                        : 'bg-white/60 border-slate-200/60 hover:border-slate-300 hover:bg-white hover:shadow-sm'
-                        }`}
-                    >
-                      <button
-                        onClick={() => setOpenFaq(isOpen ? null : idx)}
-                        className="w-full text-left p-5 sm:p-6 flex items-start justify-between gap-4"
-                      >
-                        <h4 className={`text-base sm:text-lg font-bold transition-colors leading-snug mt-0.5 ${isOpen ? 'text-[#1a1053]' : 'text-slate-800 group-hover:text-[#1a1053]'}`}>
-                          {faq.q}
-                        </h4>
-                        <div className={`w-8 h-8 rounded-full flex items-center justify-center shrink-0 transition-colors ${isOpen ? 'bg-[#1a1053] text-white' : 'bg-slate-100 text-slate-500 group-hover:bg-indigo-50 group-hover:text-indigo-600'}`}>
-                          {isOpen ? <Minus size={16} /> : <Plus size={16} />}
-                        </div>
-                      </button>
-
-                      <AnimatePresence>
-                        {isOpen && (
-                          <motion.div
-                            initial={{ height: 0, opacity: 0 }}
-                            animate={{ height: 'auto', opacity: 1 }}
-                            exit={{ height: 0, opacity: 0 }}
-                            transition={{ duration: 0.3, ease: "easeInOut" }}
-                          >
-                            <div className="px-5 sm:px-6 pb-6 text-sm text-slate-600 leading-relaxed font-light border-t border-slate-100 pt-4">
-                              {faq.a}
-                            </div>
-                          </motion.div>
-                        )}
-                      </AnimatePresence>
-                    </div>
-                  );
-                })}
-              </div>
-            </div>
-
-          </div>
-
-        </div>
-      </section>
+      <FaqAccordion faqs={faqs} />
 
 
       {/* ============================================================ */}

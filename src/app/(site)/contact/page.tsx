@@ -1,6 +1,7 @@
 import React from 'react';
 import { getClients, getSettings } from '@/lib/api';
 import ContactMapSplit from '@/components/contact/ContactMapSplit';
+import ContactMapAccordion from '@/components/contact/ContactMapAccordion';
 import { pageMetadata } from '@/lib/page-seo';
 import { absoluteUrl, SITE_URL } from '@/lib/config';
 import { jsonLd } from '@/lib/seo';
@@ -42,6 +43,7 @@ export default async function ContactPage() {
     <div className="flex flex-col min-h-screen bg-[#f8fafc]">
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(business)} />
       <ContactMapSplit contact={contact} clients={clients} />
+      <ContactMapAccordion contact={contact} />
     </div>
   );
 }

@@ -80,7 +80,13 @@ export async function getDashboard(): Promise<HeroDashboardData> {
   return safe(
     async () => {
       const { data } = await get<{ data: Partial<HeroDashboardData> }>('/dashboard', ['dashboard']);
-      const merged = merge(defaultDashboard, data);
+      // The home dashboard shows illustrative sample data only (per the content review); previously
+      // stored CMS figures are not published, so only the neutral defaults are used.
+      // Client names and local-profile figures may be entered in the admin dashboard editor.
+      const merged = merge(defaultDashboard, {
+        clients_by_field: data?.clients_by_field,
+        gmb_rankings: data?.gmb_rankings,
+      });
       if (merged.keywords?.some((k) => /erp|crm|manufacturing/i.test(k.keyword))) {
         merged.keywords = defaultDashboard.keywords;
       }

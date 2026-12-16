@@ -376,7 +376,7 @@ export default function PortfolioSection() {
             {/* Interactive Notice Badge */}
             <div className="flex items-center justify-between mb-4 px-1">
               <span className="text-[11px] font-light text-slate-400 flex items-center gap-1.5">
-                <Sparkles size={12} className="text-blue-500" /> Work delivered for our healthcare partners
+                <Sparkles size={12} className="text-blue-500" /> Selected work, shown with client permission
               </span>
             </div>
 

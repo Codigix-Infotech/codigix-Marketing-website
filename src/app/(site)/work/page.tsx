@@ -1,5 +1,5 @@
-import Link from 'next/link';
-import PageHero from '@/components/ui/PageHero';
+import WorkHero from '@/components/work/WorkHero';
+import ClientShowcaseSection from '@/components/services/ClientShowcaseSection';
 import { pageMetadata } from '@/lib/page-seo';
 
 export const generateMetadata = () =>
@@ -23,46 +23,57 @@ const template = [
 export default function WorkPage() {
   return (
     <div className="flex flex-col min-h-screen bg-white">
-      <PageHero
-        title="Practical Digital Work."
-        gradientText="Clear Scope. Measurable Learning."
-        subtitle="Explore selected projects that show how we approach websites, campaigns, content and digital experiences. Each project explains the business context, work delivered and measurement approach without overstating the agency's contribution."
+      <WorkHero />
+
+      <ClientShowcaseSection
+        badgeText="Selected Work, Shown with Client Permission"
+        headingPrefix="Businesses Across Industries"
+        headingGradient="Work With Codigix Infotech"
+        strategicAdvantageTitle="How We Work"
       />
 
-      <section className="py-16 lg:py-20">
-        <div className="container mx-auto px-4 sm:px-6 max-w-4xl">
-          <h2 className="text-3xl font-serif text-[#1a1053] mb-3">How we document our work</h2>
-          <p className="text-slate-500 leading-relaxed mb-8">
-            Every case study we publish follows the same structure, so you can see what was agreed, what was done and how it was measured.
-          </p>
-          <div className="overflow-hidden rounded-2xl border border-slate-200">
-            <table className="w-full text-left text-sm">
-              <thead className="bg-[#1a1053] text-white">
-                <tr>
-                  <th className="px-5 py-3 font-semibold">Section</th>
-                  <th className="px-5 py-3 font-semibold">What it covers</th>
-                </tr>
-              </thead>
-              <tbody>
-                {template.map((row, idx) => (
-                  <tr key={row.section} className={idx % 2 ? 'bg-[#fafbfe]' : 'bg-white'}>
-                    <td className="px-5 py-3 font-semibold text-[#1a1053] align-top">{row.section}</td>
-                    <td className="px-5 py-3 text-slate-600">{row.content}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
+      <section className="relative py-16 lg:py-24 bg-white overflow-hidden">
+        <div className="absolute -top-24 right-0 h-72 w-72 rounded-full bg-blue-100/40 blur-3xl pointer-events-none" />
+        <div className="container relative mx-auto px-4 sm:px-6 max-w-6xl">
+          <div className="text-center max-w-3xl mx-auto mb-12">
+            <span className="inline-flex items-center gap-2 rounded-full bg-blue-50 border border-blue-200/80 px-4 py-1.5 text-xs font-bold text-blue-700 tracking-wide mb-4">
+              <span className="h-2 w-2 rounded-full bg-emerald-500" />
+              Our Case Study Framework
+            </span>
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-serif text-[#1a1053] leading-tight mb-4">
+              How we{' '}
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">
+                document our work
+              </span>
+            </h2>
+            <p className="text-slate-500 text-lg leading-relaxed">
+              Every case study we publish follows the same seven-part structure, so you can see what was agreed, what was done and how it was measured.
+            </p>
           </div>
-        </div>
-      </section>
 
-      <section className="pb-24">
-        <div className="container mx-auto px-4 sm:px-6 max-w-4xl rounded-3xl bg-[#1a1053] p-10 text-center">
-          <h2 className="text-3xl font-serif text-white mb-3">Case studies are published with client permission</h2>
-          <p className="text-slate-300 mb-6">Enquire about our work and we will share relevant examples for your sector.</p>
-          <Link href="/contact" className="inline-block rounded-full bg-white px-8 py-3 font-semibold text-[#1a1053] hover:bg-slate-100">
-            Enquire About Our Work
-          </Link>
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {template.map((row, idx) => (
+              <div
+                key={row.section}
+                className="group relative rounded-2xl border border-slate-200/90 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-blue-300 hover:shadow-xl"
+              >
+                <div className="mb-4 flex items-center justify-between">
+                  <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#1a1053] text-sm font-bold text-white transition-colors group-hover:bg-[#e20b27]">
+                    {String(idx + 1).padStart(2, '0')}
+                  </span>
+                  <span className="h-px flex-1 ml-4 bg-gradient-to-r from-slate-200 to-transparent" />
+                </div>
+                <h3 className="text-lg font-bold text-[#1a1053] mb-1.5">{row.section}</h3>
+                <p className="text-sm leading-relaxed text-slate-600">{row.content}</p>
+              </div>
+            ))}
+            <div className="rounded-2xl bg-gradient-to-br from-[#1a1053] to-[#2d1b8a] p-6 text-white flex flex-col justify-center">
+              <h3 className="text-lg font-bold mb-1.5 !text-white">Evidence over claims</h3>
+              <p className="text-sm leading-relaxed !text-slate-200">
+                We separate what we delivered from what the business achieved, and never present correlation as causation.
+              </p>
+            </div>
+          </div>
         </div>
       </section>
     </div>

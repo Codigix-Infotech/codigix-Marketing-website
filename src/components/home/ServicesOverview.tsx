@@ -372,7 +372,7 @@ export default function ServicesOverview() {
 
               <span className="text-xs font-light text-slate-400 flex items-center gap-1.5">
                 <Sparkles size={12} className="text-blue-500" />
-                Slow reading pace (4.6s per capability) • Hover to pause
+                Auto-advances every few seconds • Hover to pause
               </span>
             </div>
 

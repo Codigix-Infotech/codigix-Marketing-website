@@ -1,4 +1,5 @@
 "use client";
+import FaqAccordion from '@/components/ui/FaqAccordion';
 
 import React, { useState } from 'react';
 import Link from 'next/link';
@@ -229,40 +230,7 @@ export default function ServicePageTemplate({
         </div>
       </section>
 
-      {/* FAQ */}
-      <section className="py-20 lg:py-24 bg-[#fafcff]">
-        <div className="container mx-auto px-4 sm:px-6 max-w-3xl">
-          <motion.div {...fade} className="text-center mb-10">
-            <p className="text-xs font-bold uppercase tracking-widest text-[#e20b27]">Got Questions?</p>
-            <h2 className="mt-3 text-3xl sm:text-4xl font-extrabold text-[#1a1053] tracking-tight">Frequently Asked Questions</h2>
-          </motion.div>
-          <div className="space-y-3">
-            {faqs.map((f, i) => {
-              const open = openFaq === i;
-              return (
-                <div key={f.q} className={`rounded-2xl border bg-white transition-colors ${open ? 'border-indigo-300 shadow-sm' : 'border-slate-200'}`}>
-                  <h3>
-                    <button
-                      type="button"
-                      onClick={() => setOpenFaq(open ? null : i)}
-                      aria-expanded={open}
-                      aria-controls={`faq-panel-${i}`}
-                      id={`faq-btn-${i}`}
-                      className="w-full flex items-center justify-between gap-4 text-left px-5 py-4 font-bold text-[#1a1053]"
-                    >
-                      <span>{f.q}</span>
-                      <ChevronDown className={`w-5 h-5 shrink-0 text-slate-400 transition-transform ${open ? 'rotate-180' : ''}`} />
-                    </button>
-                  </h3>
-                  <div id={`faq-panel-${i}`} role="region" aria-labelledby={`faq-btn-${i}`} hidden={!open} className="px-5 pb-5 text-sm text-slate-600 leading-relaxed">
-                    {f.a}
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        </div>
-      </section>
+      <FaqAccordion faqs={faqs.map((f) => ({ q: f.q, a: f.a }))} />
 
       {/* RELATED */}
       <section className="py-16 bg-white border-t border-slate-200/70">

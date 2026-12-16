@@ -1,4 +1,5 @@
 "use client";
+import FaqAccordion from '@/components/ui/FaqAccordion';
 
 import React, { useState, useRef, useEffect } from 'react';
 import Link from 'next/link';
@@ -2005,70 +2006,7 @@ export default function BestSeoServicesPage() {
       </section>
 
       {/* 9. FAQ GRID (RESPONSIVE 2-COLUMN GRID) */}
-      <section className="py-14 lg:py-20 bg-white border-b border-slate-100">
-        <div className="container mx-auto px-4 lg:px-8  ">
-
-          <div className="text-center mb-12">
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-50 border border-blue-200/80 shadow-xs text-xs font-bold text-blue-700 tracking-wide mb-4">
-              <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-blue-600"></span>
-              </span>
-              <span>Got Questions?</span>
-            </div>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#1a1053] leading-[1.15] tracking-tight mb-4">
-              FAQ : <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Frequently Asked Questions</span>
-            </h2>
-            <p className="text-slate-600 font-light text-base sm:text-lg leading-relaxed max-w-2xl mx-auto">
-              Clear answers to common questions about our SEO and local profile services.
-            </p>
-          </div>
-
-          {/* 2-Column Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 lg:gap-5 items-start">
-            {faqs.map((faq, idx) => {
-              const isOpen = openFaqs.includes(idx);
-              return (
-                <div
-                  key={idx}
-                  className={`rounded-2xl border transition-all duration-200 overflow-hidden ${isOpen
-                    ? 'border-blue-300 bg-white shadow-xs ring-2 ring-blue-500/10'
-                    : 'border-slate-200/80 bg-slate-50/60 hover:bg-white hover:border-slate-300'
-                    }`}
-                >
-                  <button
-                    type="button"
-                    onClick={() => toggleFaq(idx)}
-                    className="w-full flex items-center justify-between p-4 sm:p-5 text-left font-bold text-[#1a1053] text-sm sm:text-base hover:text-blue-600 transition-colors gap-3 cursor-pointer"
-                  >
-                    <span className="leading-snug">{faq.q}</span>
-                    <div className={`w-7 h-7 rounded-full flex items-center justify-center shrink-0 transition-all duration-300 ${isOpen ? 'bg-blue-600 text-white rotate-180' : 'bg-white border border-slate-200 text-slate-500'
-                      }`}>
-                      <ChevronDown size={15} />
-                    </div>
-                  </button>
-                  <AnimatePresence initial={false}>
-                    {isOpen && (
-                      <motion.div
-                        initial={{ opacity: 0, height: 0 }}
-                        animate={{ opacity: 1, height: 'auto' }}
-                        exit={{ opacity: 0, height: 0 }}
-                        transition={{ duration: 0.22 }}
-                        className="overflow-hidden"
-                      >
-                        <div className="px-4 sm:px-5 pb-5 text-xs sm:text-sm font-light text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
-                          {faq.a}
-                        </div>
-                      </motion.div>
-                    )}
-                  </AnimatePresence>
-                </div>
-              );
-            })}
-          </div>
-
-        </div>
-      </section>
+      <FaqAccordion faqs={faqs} subtitle="Clear answers to common questions about our SEO and local profile services." />
 
 
 

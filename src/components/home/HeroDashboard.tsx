@@ -485,7 +485,7 @@ function MetricCard({
 
 const CARD = 'bg-white/95 backdrop-blur-sm rounded-xl border border-slate-200/90 shadow-2xs min-h-0 overflow-hidden';
 
-const TABS = ['overview', 'fields', 'gmb', 'ads'] as const;
+const TABS = ['overview', 'fields', 'gmb', 'ads', 'enquiries'] as const;
 type DashboardTab = typeof TABS[number];
 
 function HeroDashboard({ data }: { data?: HeroDashboardData }) {
@@ -625,28 +625,28 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
 
   // 5 Strategic KPI headline metrics (each with a 12-month sparkline)
   const deliveredMetrics = [
-    { title: 'Sample: Projects', value: 24, suffix: '', trend: 34, icon: 'users', color: 'blue', tabTarget: 'fields' as const,
+    { title: 'Projects', value: 17, suffix: '', trend: 34, icon: 'users', color: 'blue', tabTarget: 'fields' as const,
       spark: [38, 42, 45, 49, 52, 55, 58, 61, 64, 68, 71, 75] },
-    { title: 'Sample: Local Profile', value: 60, suffix: '%', trend: 48, icon: 'map-pin', color: 'emerald', tabTarget: 'gmb' as const,
+    { title: 'Local Visibility', value: 60, suffix: '%', trend: 48, icon: 'map-pin', color: 'emerald', tabTarget: 'gmb' as const,
       spark: [52, 58, 61, 66, 70, 74, 78, 82, 85, 88, 91, 94] },
-    { title: 'Sample: Ad Enquiries', value: 300, suffix: '', trend: 38, icon: 'target', color: 'purple', tabTarget: 'ads' as const,
+    { title: 'Ad Enquiries', value: 300, suffix: '', trend: 38, icon: 'target', color: 'purple', tabTarget: 'ads' as const,
       spark: [410, 452, 438, 505, 540, 528, 590, 612, 655, 680, 702, 738] },
-    { title: 'Sample: Enquiries', value: 120, suffix: '', trend: 26, icon: 'calendar', color: 'indigo', tabTarget: 'ads' as const,
+    { title: 'Enquiries', value: 120, suffix: '', trend: 26, icon: 'calendar', color: 'indigo', tabTarget: 'enquiries' as const,
       spark: [120, 128, 135, 131, 150, 162, 170, 168, 185, 196, 205, 214] },
-    { title: 'Sample: Value', value: 10.0, decimals: 1, suffix: 'L', isCurrency: true, trend: 41, icon: 'coins', color: 'orange', tabTarget: 'overview' as const,
+    { title: 'Pipeline Value', value: 10.0, decimals: 1, suffix: 'L', isCurrency: true, trend: 41, icon: 'coins', color: 'orange', tabTarget: 'overview' as const,
       spark: [12.1, 13.4, 14.2, 15.8, 16.5, 18.2, 19.4, 20.8, 22.5, 24.1, 26.2, 28.4] },
   ];
 
   const milestoneMetrics = [
-    { title: 'Sample Target: Projects', value: 40, suffix: '', trend: 60, icon: 'users', color: 'blue', tabTarget: 'fields' as const,
+    { title: 'Target: Projects', value: 40, suffix: '', trend: 60, icon: 'users', color: 'blue', tabTarget: 'fields' as const,
       spark: [75, 79, 83, 87, 91, 95, 99, 103, 107, 111, 116, 120] },
-    { title: 'Sample Target: Local', value: 80, suffix: '%', trend: 52, icon: 'map-pin', color: 'emerald', tabTarget: 'gmb' as const,
+    { title: 'Target: Visibility', value: 80, suffix: '%', trend: 52, icon: 'map-pin', color: 'emerald', tabTarget: 'gmb' as const,
       spark: [94, 94.5, 95, 95.4, 95.8, 96.2, 96.6, 97, 97.3, 97.6, 97.8, 98] },
-    { title: 'Sample Target: Ads', value: 500, suffix: '', trend: 69, icon: 'target', color: 'purple', tabTarget: 'ads' as const,
+    { title: 'Target: Ad Enquiries', value: 500, suffix: '', trend: 69, icon: 'target', color: 'purple', tabTarget: 'ads' as const,
       spark: [738, 780, 825, 870, 915, 960, 1005, 1050, 1100, 1150, 1200, 1250] },
-    { title: 'Sample Target: Enquiries', value: 200, suffix: '', trend: 58, icon: 'calendar', color: 'indigo', tabTarget: 'ads' as const,
+    { title: 'Target: Enquiries', value: 200, suffix: '', trend: 58, icon: 'calendar', color: 'indigo', tabTarget: 'enquiries' as const,
       spark: [214, 225, 236, 247, 258, 270, 281, 293, 305, 316, 328, 340] },
-    { title: 'Sample Target: Value', value: 20.0, decimals: 1, suffix: 'L', isCurrency: true, trend: 50, icon: 'coins', color: 'orange', tabTarget: 'overview' as const,
+    { title: 'Target: Value', value: 20.0, decimals: 1, suffix: 'L', isCurrency: true, trend: 50, icon: 'coins', color: 'orange', tabTarget: 'overview' as const,
       spark: [28.4, 29.6, 30.9, 32.1, 33.4, 34.7, 36, 37.3, 38.6, 39.9, 41.2, 42.5] },
   ];
 
@@ -735,7 +735,7 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
                 </div>
                 <span className="font-mono text-[#1a1053] font-bold tracking-wider text-[7.5px] sm:text-[8.5px] uppercase flex items-center gap-1.5 ml-1">
                   <Activity size={10} className="text-emerald-600 animate-pulse" />
-                  <span>Codigix Infotech Live Practice Telemetry</span>
+                  <span>Codigix Infotech Reporting Dashboard</span>
                 </span>
               </div>
               <div className="flex items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-50 border border-emerald-300/80 text-emerald-800 text-[7px] font-mono font-semibold">
@@ -743,7 +743,7 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-500 opacity-75"></span>
                   <span className="relative inline-flex rounded-full h-1.5 w-1.5 bg-emerald-600"></span>
                 </span>
-                <span>CALIBRATING CLIENT DATA</span>
+                <span>SAMPLE DATA</span>
               </div>
             </div>
 
@@ -919,6 +919,27 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
               </div>
             )}
           </button>
+
+          <button
+            type="button"
+            onClick={() => handleTabClick('enquiries')}
+            className={`relative px-2 py-0.5 rounded-md transition-all font-semibold cursor-pointer flex items-center gap-1 overflow-hidden ${
+              activeTab === 'enquiries'
+                ? 'bg-indigo-600 text-white shadow-xs'
+                : 'text-slate-400 hover:text-white'
+            }`}
+          >
+            <Phone size={8.5} />
+            <span>Enquiries</span>
+            {activeTab === 'enquiries' && isPlaying && (
+              <div className="absolute bottom-0 left-0 right-0 h-[2px] bg-white/25">
+                <div
+                  className="h-full bg-white transition-all duration-75 ease-linear"
+                  style={{ width: `${tabProgress}%` }}
+                />
+              </div>
+            )}
+          </button>
         </div>
 
         <div className="flex items-center gap-1.5">
@@ -1014,7 +1035,7 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
                 spark={m.spark}
                 isMilestone={isMilestone}
                 isLoaded={isLoaded}
-                active={activeTab === m.tabTarget && (m.tabTarget !== 'ads' || m.icon === 'target')}
+                active={activeTab === m.tabTarget}
                 onClick={() => handleTabClick(m.tabTarget)}
               />
             </motion.div>
@@ -1110,7 +1131,7 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
                             </div>
                             <div className="w-[5rem] sm:w-[7rem] shrink-0 min-w-0">
                               <div className="text-[7.75px] sm:text-[8.75px] font-bold text-slate-900 truncate leading-tight">{f.short_name}</div>
-                              <div className="text-[6.5px] sm:text-[7px] text-slate-400 truncate leading-tight" title={f.highlight}>{f.highlight}</div>
+                              <div className="text-[6.5px] sm:text-[7px] text-slate-400 truncate leading-tight" title={f.clients.join(", ")}>{f.clients.slice(0, 2).join(", ")}{f.clients.length > 2 ? ` +${f.clients.length - 2} more` : ""}</div>
                             </div>
                             <div className="flex-1 h-3.5 sm:h-4 bg-slate-100 rounded-full overflow-hidden relative">
                               <motion.div
@@ -1190,7 +1211,7 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
                 {/* Stat tiles with mini visuals */}
                 <div className="shrink-0 grid grid-cols-4 gap-1.5">
                   <div className={`${CARD} p-1.5 flex items-center gap-1.5`}>
-                    <RadialGauge value={94.2} color="#10b981" display="Ex." size="w-11 h-11 sm:w-14 sm:h-14" />
+                    <RadialGauge value={94.2} color="#10b981" display="94%" size="w-11 h-11 sm:w-14 sm:h-14" />
                     <div className="min-w-0">
                       <div className="text-[7.5px] text-slate-400 font-medium">Local Visibility (Sample)</div>
                       <div className="text-[10.25px] sm:text-[11px] font-black text-slate-900">Illustrative</div>
@@ -1331,6 +1352,112 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
                     <div className="flex items-center gap-2 mt-1 text-[7px] sm:text-[7.5px] text-slate-500">
                       <span className="flex items-center gap-0.5"><span className="w-1.5 h-1.5 rounded-sm bg-emerald-500" /> Top positions</span>
                       <span className="flex items-center gap-0.5"><span className="w-1.5 h-1.5 rounded-sm bg-blue-500" /> Rank #2</span>
+                    </div>
+                  </div>
+                </div>
+              </motion.div>
+            )}
+
+            {/* TAB 5: ENQUIRIES — summary, channels, live feed, services */}
+            {activeTab === 'enquiries' && (
+              <motion.div
+                key="tab-enquiries"
+                initial={{ opacity: 0, y: 8 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -8 }}
+                transition={{ duration: 0.2 }}
+                className="h-full flex flex-col gap-1.5"
+              >
+                <div className="shrink-0 flex items-center gap-1.5 px-0.5">
+                  <span className="w-2 h-2 rounded-full bg-indigo-600" />
+                  <h3 className="text-[11px] sm:text-[12px] font-bold text-slate-900">Enquiry Tracking & Follow-up</h3>
+                  <span className="ml-auto text-[7.5px] font-bold text-slate-500">Sample data</span>
+                </div>
+
+                <div className="shrink-0 grid grid-cols-4 gap-1.5">
+                  {[
+                    { label: 'Total Enquiries', value: String(adsStats.total_leads), note: '+26% vs last month', color: 'text-indigo-700' },
+                    { label: 'Qualified', value: '64%', note: 'Matched to service', color: 'text-emerald-700' },
+                    { label: 'First Response', value: '< 2 hrs', note: 'Target time', color: 'text-blue-700' },
+                    { label: 'Booked Calls', value: String(adsStats.consultations_booked), note: 'From enquiries', color: 'text-purple-700' },
+                  ].map((t) => (
+                    <div key={t.label} className={`${CARD} p-1.5 sm:p-2`}>
+                      <div className="text-[7.5px] sm:text-[7.75px] font-medium text-slate-400">{t.label}</div>
+                      <div className={`text-[12px] sm:text-[14px] font-black ${t.color}`}>{t.value}</div>
+                      <div className="text-[6.5px] text-slate-500">{t.note}</div>
+                    </div>
+                  ))}
+                </div>
+
+                <div className="flex-1 min-h-0 grid grid-cols-3 gap-1.5">
+                  <div className={`${CARD} p-2 flex flex-col`}>
+                    <div className="text-[9.25px] font-bold text-slate-900 mb-1">By Channel</div>
+                    <div className="flex-1 flex flex-col justify-around">
+                      {adsStats.lead_types.map((l, i) => {
+                        const IconComp = ICONS[l.icon] || Phone;
+                        const color = LEAD_COLORS[i % LEAD_COLORS.length];
+                        return (
+                          <div key={i}>
+                            <div className="flex items-center justify-between text-[8px] font-bold text-slate-800">
+                              <span className="flex items-center gap-1"><IconComp size={8.5} style={{ color }} />{l.type.replace(/\b(Inbound|Direct|Appointment|Inquiries)\b\s?/g, '').trim()}</span>
+                              <span className="font-mono">{l.count}</span>
+                            </div>
+                            <div className="h-1.5 mt-0.5 rounded-full bg-slate-100 overflow-hidden">
+                              <motion.div className="h-full rounded-full" style={{ background: color }} initial={{ width: 0 }} animate={{ width: `${l.pct}%` }} transition={{ duration: 0.8, ease: EASE }} />
+                            </div>
+                          </div>
+                        );
+                      })}
+                    </div>
+                  </div>
+
+                  <div className={`${CARD} p-2 flex flex-col`}>
+                    <div className="flex items-center justify-between mb-1">
+                      <span className="text-[9.25px] font-bold text-slate-900">Recent Enquiries</span>
+                      <span className="flex items-center gap-0.5 text-[6.5px] font-bold text-emerald-600"><span className="w-1 h-1 rounded-full bg-emerald-500 animate-pulse" />LIVE</span>
+                    </div>
+                    <div className="flex-1 flex flex-col justify-around">
+                      {[
+                        { who: 'Website form', what: 'SEO audit request', when: '2m', tag: 'New', tagCls: 'bg-blue-50 text-blue-700' },
+                        { who: 'WhatsApp', what: 'Website redesign quote', when: '18m', tag: 'Replied', tagCls: 'bg-emerald-50 text-emerald-700' },
+                        { who: 'Phone call', what: 'Google Ads setup', when: '1h', tag: 'Booked', tagCls: 'bg-purple-50 text-purple-700' },
+                        { who: 'Website form', what: 'Social media plan', when: '3h', tag: 'Qualified', tagCls: 'bg-amber-50 text-amber-700' },
+                      ].map((r, i) => (
+                        <motion.div key={i} initial={{ opacity: 0, x: -6 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.1 + i * 0.1 }} className="flex items-center gap-1.5">
+                          <div className="min-w-0 flex-1">
+                            <div className="text-[7.75px] font-bold text-slate-800 truncate">{r.what}</div>
+                            <div className="text-[6.5px] text-slate-500">{r.who} · {r.when} ago</div>
+                          </div>
+                          <span className={`text-[6.5px] font-bold px-1 py-0.5 rounded ${r.tagCls}`}>{r.tag}</span>
+                        </motion.div>
+                      ))}
+                    </div>
+                  </div>
+
+                  <div className={`${CARD} p-2 flex flex-col`}>
+                    <div className="flex items-center justify-between mb-1">
+                      <span className="text-[9.25px] font-bold text-slate-900">Monthly Enquiries</span>
+                      <span className="text-[6.5px] font-bold text-indigo-600">Potential ▸ Aug</span>
+                    </div>
+                    <div className="flex-1 flex items-end gap-1 pt-2">
+                      {[
+                        { m: 'Mar', v: 48 }, { m: 'Apr', v: 62 }, { m: 'May', v: 71 },
+                        { m: 'Jun', v: 86 }, { m: 'Jul', v: 120 }, { m: 'Aug', v: 160, potential: true },
+                      ].map((d, i) => (
+                        <div key={d.m} className="flex-1 flex flex-col items-center justify-end h-full">
+                          <span className={`text-[6.5px] font-mono font-bold mb-0.5 ${d.potential ? 'text-indigo-600' : 'text-slate-700'}`}>{d.v}</span>
+                          <motion.div
+                            className={`w-full rounded-t ${d.potential ? 'border border-dashed border-indigo-400 bg-indigo-100' : 'bg-gradient-to-t from-indigo-600 to-blue-500'}`}
+                            initial={{ height: 0 }}
+                            animate={{ height: `${(d.v / 160) * 78}%` }}
+                            transition={{ duration: 0.7, delay: i * 0.07, ease: EASE }}
+                          />
+                          <span className="text-[6.5px] text-slate-500 mt-0.5">{d.m}</span>
+                        </div>
+                      ))}
+                    </div>
+                    <div className="mt-1 pt-1 border-t border-slate-100 text-[6.5px] text-slate-500 text-center">
+                      Dashed bar = potential next month (illustrative target)
                     </div>
                   </div>
                 </div>
@@ -1585,9 +1712,9 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
                       <span className="text-[7.5px] font-bold text-emerald-700 bg-emerald-50 px-1 rounded-full">Sample ROAS</span>
                     </div>
                     <div className="grid grid-cols-3 gap-1">
-                      <RadialGauge value={60} color="#10b981" display="Ex." label="Local Search" />
+                      <RadialGauge value={72} color="#10b981" display="72%" label="Local Visibility" />
                       <RadialGauge value={adsStats.conversion_rate} max={40} color="#2563eb" display={`${adsStats.conversion_rate}%`} label="Lead → Enquiry" />
-                      <RadialGauge value={60} color="#f59e0b" display="Ex." label="Sample" />
+                      <RadialGauge value={64} color="#f59e0b" display="64%" label="Qualified Rate" />
                     </div>
                   </div>
 
@@ -1615,7 +1742,7 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
                     <div>
                       <div className="flex items-center justify-between text-[8.25px] sm:text-[8.75px] mb-0.5">
                         <span className="font-bold text-slate-800">Clients by Field</span>
-                        <button type="button" onClick={() => handleTabClick('fields')} className="text-blue-600 font-bold hover:underline cursor-pointer text-[7.5px]">{totalFieldCount}+ Total →</button>
+                        <button type="button" onClick={() => handleTabClick('fields')} className="text-blue-600 font-bold hover:underline cursor-pointer text-[7.5px]">{clientsByField.length} Sectors →</button>
                       </div>
                       <div className="flex h-3.5 sm:h-4 rounded-full overflow-hidden gap-[1px]">
                         {clientsByField.map((f, i) => (
@@ -1663,7 +1790,7 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
           </span>
         </div>
         <div className="shrink-0 font-mono text-[6.5px] text-slate-400 hidden sm:block">
-          VERIFIED DATA • PUNE & PCMC
+          SAMPLE DATA • PUNE & PCMC
         </div>
       </div>
 

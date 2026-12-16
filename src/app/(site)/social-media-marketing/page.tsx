@@ -1,9 +1,9 @@
 "use client";
+import FaqAccordion from '@/components/ui/FaqAccordion';
 
 import React, { useState, useRef, useEffect } from 'react';
 import Link from 'next/link';
 import { motion, AnimatePresence, useInView } from 'framer-motion';
-import ClientShowcaseSection from '@/components/services/ClientShowcaseSection';
 import {
   Instagram,
   Share2,
@@ -1141,20 +1141,6 @@ export default function SocialMediaMarketingPage() {
         </section>
 
 
-        {/* ========================================================================= */}
-        {/* SECTION 8: CLIENT SUCCESS SHOWCASE (SAME AS SEO PAGE) */}
-        {/* ========================================================================= */}
-        <ClientShowcaseSection
-          badgeText="Selected Work, Shown with Client Permission"
-          headingPrefix="Businesses Across Industries"
-          headingGradient="Work With Codigix Infotech"
-          subtitle="Selected projects are shown only with client permission, with the business context and work delivered explained."
-          strategicAdvantageTitle="How We Create Content"
-          strategicAdvantageSubtitle="Planned, relevant and consistent content across platforms."
-          guaranteeTitle="Content Standard"
-          guaranteeQuote='"Content is planned around your brand and audience, using authentic visuals and approved assets, with permissions obtained and material relationships disclosed where required."'
-        />
-
 
         {/* ========================================================================= */}
         {/* SECTION 9: TOOLS & TECHNOLOGIES & KPIS WE TRACK */}
@@ -1217,82 +1203,7 @@ export default function SocialMediaMarketingPage() {
         {/* ========================================================================= */}
         {/* SECTION 10: FAQ (RESPONSIVE 2-COLUMN GRID) */}
         {/* ========================================================================= */}
-        <section className="py-16 sm:py-24 max-w-7xl m-auto">
-          <div className="text-center max-w-3xl mx-auto space-y-4 mb-12">
-            <span className="inline-block px-3.5 py-1 rounded-full bg-pink-50 border border-pink-200 text-pink-700 text-xs font-bold uppercase tracking-wider">
-              Got Questions?
-            </span>
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1a1053] tracking-tight">
-              FAQ : <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Frequently Asked Questions</span>
-            </h2>
-            <p className="text-slate-600 text-sm sm:text-base">
-              Everything you need to know about our social media process and reporting.
-            </p>
-          </div>
-
-          {/* 2-Column Responsive Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 lg:gap-5 items-start   mx-auto">
-            {faqs.map((faq, idx) => {
-              const isOpen = openFaqs.includes(idx);
-              return (
-                <div
-                  key={idx}
-                  className={`rounded-2xl border transition-all duration-200 overflow-hidden ${isOpen
-                    ? 'border-pink-300 bg-white shadow-xs ring-2 ring-pink-500/10'
-                    : 'border-slate-200/80 bg-slate-50/60 hover:bg-white hover:border-slate-300'
-                    }`}
-                >
-                  <button
-                    type="button"
-                    onClick={() => toggleFaq(idx)}
-                    className="w-full flex items-center justify-between p-4 sm:p-5 text-left font-bold text-[#1a1053] text-sm sm:text-base hover:text-pink-600 transition-colors gap-3 cursor-pointer"
-                  >
-                    <span className="leading-snug">{faq.q}</span>
-                    <div className={`w-7 h-7 rounded-full flex items-center justify-center shrink-0 transition-all duration-300 ${isOpen ? 'bg-pink-600 text-white rotate-180' : 'bg-white border border-slate-200 text-slate-500'
-                      }`}>
-                      <ChevronDown size={15} />
-                    </div>
-                  </button>
-                  <AnimatePresence initial={false}>
-                    {isOpen && (
-                      <motion.div
-                        initial={{ opacity: 0, height: 0 }}
-                        animate={{ opacity: 1, height: 'auto' }}
-                        exit={{ opacity: 0, height: 0 }}
-                        transition={{ duration: 0.22 }}
-                        className="overflow-hidden"
-                      >
-                        <div className="px-4 sm:px-5 pb-5 text-xs sm:text-sm font-light text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
-                          {faq.a}
-                        </div>
-                      </motion.div>
-                    )}
-                  </AnimatePresence>
-                </div>
-              );
-            })}
-          </div>
-
-          {/* Quick Contact Card Below FAQ */}
-          <div className="mt-10 max-w-4xl mx-auto p-5 sm:p-6 rounded-2xl bg-gradient-to-r from-pink-50 via-rose-50 to-purple-50 border border-pink-200/80 flex flex-col sm:flex-row items-center justify-between gap-4">
-            <div className="flex items-center gap-3.5 text-center sm:text-left">
-              <div className="w-10 h-10 rounded-xl bg-pink-600 text-white flex items-center justify-center shrink-0 shadow-sm">
-                <Instagram size={18} />
-              </div>
-              <div>
-                <h4 className="text-sm font-bold text-[#1a1053]">Need a content direction review?</h4>
-                <p className="text-xs text-slate-600">Our team will review your current social profiles and outline practical content improvements.</p>
-              </div>
-            </div>
-            <Link
-              href="/contact"
-              className="inline-flex items-center gap-2 py-2.5 px-5 rounded-xl bg-[#e20b27] hover:bg-red-700 text-white font-bold text-xs shrink-0 shadow-sm transition-colors"
-            >
-              <PhoneCall size={14} />
-              <span>Talk to Our Team</span>
-            </Link>
-          </div>
-        </section>
+        <FaqAccordion faqs={faqs} subtitle="Everything you need to know about our social media process and reporting." />
 
 
         {/* ========================================================================= */}
