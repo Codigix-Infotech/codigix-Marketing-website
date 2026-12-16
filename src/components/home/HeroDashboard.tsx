@@ -804,152 +804,58 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
       </AnimatePresence>
 
       {/* 1. Top Application Bar */}
-      <div className="flex items-center justify-between px-2.5 sm:px-3 py-1.5 bg-[#0c1222] text-white border-b border-slate-800 text-[9px] sm:text-[10px] shrink-0">
-        <div className="flex items-center gap-2">
+      <div className="flex items-center justify-between gap-3 px-3 py-2 bg-white text-slate-900 border-b border-slate-200 shrink-0 whitespace-nowrap">
+        <div className="flex items-center gap-2.5 min-w-0">
           <div className="flex items-center gap-1">
             <span className="w-2 h-2 rounded-full bg-rose-500/90" />
             <span className="w-2 h-2 rounded-full bg-amber-400/90" />
             <span className="w-2 h-2 rounded-full bg-emerald-400/90" />
           </div>
-          <span className="font-bold text-slate-100 hidden sm:flex items-center gap-1.5 tracking-tight text-[9px]">
-            <Activity size={11} className="text-emerald-400 animate-pulse" />
-            <span>Codigix Infotech Dashboard</span>
+          <span className="hidden sm:flex items-center gap-1.5 text-[10px] font-bold tracking-tight text-[#1a1053]">
+            <Activity size={12} className="text-emerald-500" />
+            Codigix Dashboard
           </span>
         </div>
 
-        {/* Tab Navigation Segmented Controller with Auto-Play */}
-        <div className="flex items-center bg-slate-800/90 rounded-lg p-0.5 border border-slate-700/80 text-[7px] sm:text-[8px]">
-          {/* Auto-Play Pause/Resume Button */}
-          <button
-            type="button"
-            onClick={() => setIsPlaying(prev => !prev)}
-            title={isPlaying ? "Pause automatic tab tour" : "Resume automatic tab tour"}
-            className="px-1.5 py-0.5 rounded text-[7px] font-semibold text-slate-300 hover:text-white flex items-center gap-1 transition-colors cursor-pointer border-r border-slate-700/80 mr-0.5 pr-1.5"
-          >
-            {isPlaying ? (
-              <Pause size={7.5} className="text-amber-400" />
-            ) : (
-              <Play size={7.5} className="text-emerald-400" />
-            )}
-            <span className="text-[6.5px] font-bold uppercase tracking-wider text-slate-300">
-              {isPlaying ? (isHovered ? 'Paused' : 'Auto') : 'Play'}
-            </span>
-          </button>
-
-          <button
-            type="button"
-            onClick={() => handleTabClick('overview')}
-            className={`relative px-2 py-0.5 rounded-md transition-all font-semibold cursor-pointer flex items-center gap-1 overflow-hidden ${
-              activeTab === 'overview'
-                ? 'bg-blue-600 text-white shadow-xs'
-                : 'text-slate-400 hover:text-white'
-            }`}
-          >
-            <BarChart2 size={8.5} />
-            <span>Overview</span>
-            {activeTab === 'overview' && isPlaying && (
-              <div className="absolute bottom-0 left-0 right-0 h-[2px] bg-white/25">
-                <div
-                  className="h-full bg-white transition-all duration-75 ease-linear"
-                  style={{ width: `${tabProgress}%` }}
-                />
-              </div>
-            )}
-          </button>
-
-          <button
-            type="button"
-            onClick={() => handleTabClick('fields')}
-            className={`relative px-2 py-0.5 rounded-md transition-all font-semibold cursor-pointer flex items-center gap-1 overflow-hidden ${
-              activeTab === 'fields'
-                ? 'bg-blue-600 text-white shadow-xs'
-                : 'text-slate-400 hover:text-white'
-            }`}
-          >
-            <Building2 size={8.5} />
-            <span>Clients by Field</span>
-            {activeTab === 'fields' && isPlaying && (
-              <div className="absolute bottom-0 left-0 right-0 h-[2px] bg-white/25">
-                <div
-                  className="h-full bg-white transition-all duration-75 ease-linear"
-                  style={{ width: `${tabProgress}%` }}
-                />
-              </div>
-            )}
-          </button>
-
-          <button
-            type="button"
-            onClick={() => handleTabClick('gmb')}
-            className={`relative px-2 py-0.5 rounded-md transition-all font-semibold cursor-pointer flex items-center gap-1 overflow-hidden ${
-              activeTab === 'gmb'
-                ? 'bg-emerald-600 text-white shadow-xs'
-                : 'text-slate-400 hover:text-white'
-            }`}
-          >
-            <MapPin size={8.5} />
-            <span>GMB Ranks</span>
-            {activeTab === 'gmb' && isPlaying && (
-              <div className="absolute bottom-0 left-0 right-0 h-[2px] bg-white/25">
-                <div
-                  className="h-full bg-white transition-all duration-75 ease-linear"
-                  style={{ width: `${tabProgress}%` }}
-                />
-              </div>
-            )}
-          </button>
-
-          <button
-            type="button"
-            onClick={() => handleTabClick('ads')}
-            className={`relative px-2 py-0.5 rounded-md transition-all font-semibold cursor-pointer flex items-center gap-1 overflow-hidden ${
-              activeTab === 'ads'
-                ? 'bg-purple-600 text-white shadow-xs'
-                : 'text-slate-400 hover:text-white'
-            }`}
-          >
-            <Target size={8.5} />
-            <span>Ads Leads</span>
-            {activeTab === 'ads' && isPlaying && (
-              <div className="absolute bottom-0 left-0 right-0 h-[2px] bg-white/25">
-                <div
-                  className="h-full bg-white transition-all duration-75 ease-linear"
-                  style={{ width: `${tabProgress}%` }}
-                />
-              </div>
-            )}
-          </button>
-
-          <button
-            type="button"
-            onClick={() => handleTabClick('enquiries')}
-            className={`relative px-2 py-0.5 rounded-md transition-all font-semibold cursor-pointer flex items-center gap-1 overflow-hidden ${
-              activeTab === 'enquiries'
-                ? 'bg-indigo-600 text-white shadow-xs'
-                : 'text-slate-400 hover:text-white'
-            }`}
-          >
-            <Phone size={8.5} />
-            <span>Enquiries</span>
-            {activeTab === 'enquiries' && isPlaying && (
-              <div className="absolute bottom-0 left-0 right-0 h-[2px] bg-white/25">
-                <div
-                  className="h-full bg-white transition-all duration-75 ease-linear"
-                  style={{ width: `${tabProgress}%` }}
-                />
-              </div>
-            )}
-          </button>
+        {/* Tab navigation with auto-play */}
+        <div className="flex items-center gap-0.5 rounded-xl border border-slate-200 bg-slate-100 p-0.5 text-[8.5px]">
+          {([
+            { id: 'overview', label: 'Overview', Icon: BarChart2, on: 'bg-blue-600' },
+            { id: 'fields', label: 'Clients', Icon: Building2, on: 'bg-sky-600' },
+            { id: 'gmb', label: 'Local', Icon: MapPin, on: 'bg-emerald-600' },
+            { id: 'ads', label: 'Ads', Icon: Target, on: 'bg-purple-600' },
+            { id: 'enquiries', label: 'Enquiries', Icon: Phone, on: 'bg-indigo-600' },
+          ] as const).map(({ id, label, Icon, on }) => {
+            const active = activeTab === id;
+            return (
+              <button
+                key={id}
+                type="button"
+                onClick={() => handleTabClick(id)}
+                className={`relative flex items-center gap-1.5 overflow-hidden rounded-lg px-2.5 py-1 font-semibold transition-all cursor-pointer ${
+                  active ? `${on} text-white shadow-md` : 'text-slate-600 hover:bg-white hover:text-slate-900'
+                }`}
+              >
+                <Icon size={9.5} />
+                <span>{label}</span>
+                {active && isPlaying && (
+                  <span className="absolute inset-x-0 bottom-0 h-[2px] bg-white/25">
+                    <span className="block h-full bg-white transition-all duration-75 ease-linear" style={{ width: `${tabProgress}%` }} />
+                  </span>
+                )}
+              </button>
+            );
+          })}
         </div>
 
-        <div className="flex items-center gap-1.5">
+        <div className="flex items-center gap-2">
           {/* Delivered vs Milestones mode */}
-          <div className="flex items-center bg-slate-800/90 rounded-lg p-0.5 border border-slate-700/80 text-[7px]">
+          <div className="flex items-center rounded-lg border border-slate-200 bg-slate-100 p-0.5 text-[8px]">
             <button
               type="button"
               onClick={() => setDashboardMode('last-month')}
-              className={`px-1.5 py-0.5 rounded font-bold cursor-pointer transition-all ${
-                dashboardMode === 'last-month' ? 'bg-slate-700 text-white' : 'text-slate-400'
+              className={`rounded-md px-2 py-1 font-bold cursor-pointer transition-all ${
+                dashboardMode === 'last-month' ? 'bg-white text-slate-900 shadow-sm' : 'text-slate-600 hover:text-slate-900'
               }`}
             >
               Delivered
@@ -957,8 +863,8 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
             <button
               type="button"
               onClick={() => setDashboardMode('next-month')}
-              className={`px-1.5 py-0.5 rounded font-bold cursor-pointer transition-all ${
-                dashboardMode === 'next-month' ? 'bg-purple-600 text-white' : 'text-slate-400'
+              className={`rounded-md px-2 py-1 font-bold cursor-pointer transition-all ${
+                dashboardMode === 'next-month' ? 'bg-purple-600 text-white' : 'text-slate-600 hover:text-slate-900'
               }`}
             >
               Milestones
@@ -969,13 +875,13 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
             type="button"
             onClick={handleResync}
             title="Click to re-sync live telemetry"
-            className="flex items-center gap-1 bg-emerald-950/80 hover:bg-emerald-900 text-emerald-300 border border-emerald-500/40 px-1.5 py-0.5 rounded-full text-[7.5px] font-semibold cursor-pointer"
+            className="flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-2 py-1 text-[8px] font-bold text-emerald-700 hover:bg-emerald-100 cursor-pointer"
           >
             <span className="relative flex h-1.5 w-1.5">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-              <span className="relative inline-flex rounded-full h-1.5 w-1.5 bg-emerald-500"></span>
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
+              <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-emerald-500" />
             </span>
-            <span>LIVE</span>
+            LIVE
           </button>
         </div>
       </div>
@@ -991,6 +897,7 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
             {activeTab === 'gmb' && "LOCAL SEARCH: Illustrative example of local profile reporting (sample data)"}
             {activeTab === 'ads' && "PAID ADVERTISING: Illustrative example of campaign reporting (sample data)"}
             {activeTab === 'overview' && "OVERVIEW: Illustrative sample of how reports are structured. Not client results."}
+            {activeTab === 'enquiries' && "ENQUIRIES: Illustrative example of enquiry tracking and follow-up (sample data)"}
           </span>
         </div>
         <div className="flex items-center gap-1.5 text-[6.5px] font-mono text-slate-500 shrink-0">
@@ -1771,25 +1678,25 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
       {/* 4. Bottom Live Activity / Milestone Ticker */}
       <div className={`border-t px-3 py-1 flex items-center justify-between text-[7px] sm:text-[7.5px] transition-colors ${
         isMilestone
-          ? 'bg-slate-950 text-purple-200 border-purple-900/50'
-          : 'bg-[#0c1222] text-slate-300 border-slate-800'
+          ? 'bg-purple-50 text-purple-800 border-purple-200'
+          : 'bg-slate-50 text-slate-700 border-slate-200'
       }`}>
         <div className="flex items-center gap-2 truncate">
           <span className={`inline-flex items-center gap-1 font-bold uppercase tracking-wider shrink-0 ${
-            isMilestone ? 'text-purple-400' : 'text-emerald-400'
+            isMilestone ? 'text-purple-600' : 'text-emerald-600'
           }`}>
             <span className={`w-1.5 h-1.5 rounded-full animate-pulse ${
-              isMilestone ? 'bg-purple-400' : 'bg-emerald-400'
+              isMilestone ? 'bg-purple-500' : 'bg-emerald-500'
             }`} />
             {isMilestone ? 'Targets' : 'Live'}
           </span>
-          <span className="text-slate-400 truncate">
+          <span className="text-slate-600 truncate">
             {isMilestone
               ? 'Illustrative sample data • Not client results'
               : 'Illustrative sample data • Not client results'}
           </span>
         </div>
-        <div className="shrink-0 font-mono text-[6.5px] text-slate-400 hidden sm:block">
+        <div className="shrink-0 font-mono text-[6.5px] text-slate-500 hidden sm:block">
           SAMPLE DATA • PUNE & PCMC
         </div>
       </div>

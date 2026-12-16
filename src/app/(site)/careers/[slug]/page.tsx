@@ -94,7 +94,7 @@ export default async function JobPage({ params }: Props) {
             <ArrowLeft size={15} /> All positions
           </Link>
           {job.department && <p className="text-xs font-bold uppercase tracking-wider text-primary-accent mb-3">{job.department}</p>}
-          <h1 className="text-3xl md:text-5xl font-semibold text-[#1a1053] tracking-tight mb-6">{job.title}</h1>
+          <h1 className="text-3xl md:text-4xl font-semibold text-[#1a1053] tracking-tight mb-6">{job.title}</h1>
           <div className="flex flex-wrap gap-3 text-sm">
             {[
               job.location && { icon: MapPin, text: job.location },

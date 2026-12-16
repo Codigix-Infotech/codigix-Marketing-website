@@ -21,8 +21,8 @@ export default function Page() {
   return (
     <ServicePageTemplate
       eyebrow="Technology, Automation & Digital Solutions"
-      headline="Make Everyday Digital Workflows More Connected"
-      accent="Digital Workflows More Connected"
+      headline="Connect Your Everyday Digital Workflows"
+      accent="Everyday Digital Workflows"
       intro="Businesses often use multiple tools to manage enquiries, information and routine tasks. We assess workflow requirements and explore practical website integrations, automation and digital process improvements within the agreed technical scope."
       badges={[
         { icon: 'map', label: 'Discovery', value: 'Process Mapping' },

@@ -21,8 +21,8 @@ export default function Page() {
   return (
     <ServicePageTemplate
       eyebrow="Video Production & Marketing Content"
-      headline="Explain Your Business Through Clear, Engaging Video"
-      accent="Clear, Engaging Video"
+      headline="Explain Your Business Through Engaging Video"
+      accent="Engaging Video"
       intro="Video can help explain a product, introduce a service, document an event or communicate a business update. We support planning and production of platform-appropriate video content."
       badges={[
         { icon: 'sparkles', label: 'Planning', value: 'Concept & Script' },

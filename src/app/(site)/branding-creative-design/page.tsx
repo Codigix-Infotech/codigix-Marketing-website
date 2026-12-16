@@ -22,8 +22,8 @@ export default function Page() {
   return (
     <ServicePageTemplate
       eyebrow="Branding, Creative Design & Content"
-      headline="Give Your Brand a Clear and Consistent Voice"
-      accent="Clear and Consistent Voice"
+      headline="Give Your Brand a Clear, Consistent Voice"
+      accent="Clear, Consistent Voice"
       intro="A consistent brand experience helps customers recognise and understand a business. We support visual and written communication across digital touchpoints, using the brand's positioning, audience and objectives as the starting point."
       badges={[
         { icon: 'compass', label: 'Direction', value: 'Brand Discovery' },
@@ -31,7 +31,30 @@ export default function Page() {
         { icon: 'share', label: 'Creative', value: 'Campaign Design' },
         { icon: 'pen', label: 'Content', value: 'Copy & Planning' },
       ]}
-      whatWeDoTitle="Branding, Creative Design & Content Services"
+      whatWeDoLead="Branding, Creative Design"
+      whatWeDoTitle="& Content Services"
+      whatWeDoIntro="From brand direction to everyday creative, planned around your audience and objectives."
+      feature={{
+        badge: 'Brand Consistency',
+        title: 'More Than a Logo —',
+        accent: 'A Consistent Brand Experience',
+        lead: 'A brand should be recognisable and clear at every touchpoint:',
+        points: [
+          { big: 'Clear', small: 'A defined audience, offer and message' },
+          { big: 'Consistent', small: 'Matching visual and written style across channels' },
+          { big: 'Authentic', small: 'Approved assets and permitted content only' },
+        ],
+        body: "We support visual and written communication across digital touchpoints, starting from the brand's positioning, audience and objectives.",
+        note: 'Note: We obtain permission for people, locations, music, footage and trademarks where needed.',
+        checklistTitle: 'Brand Asset Checklist',
+        checklist: [
+          { label: 'Positioning & Messaging', value: 'Agreed' },
+          { label: 'Visual Assets', value: 'Organised' },
+          { label: 'Platform Formats', value: 'Adapted' },
+          { label: 'Permissions', value: 'Where needed' },
+        ],
+        tags: ['Clear Direction', 'Consistent Assets', 'Authentic Content'],
+      }}
       items={items}
       stageFocus={[
         'Understand the brand, audience, offer and objectives.',

@@ -486,10 +486,10 @@ export default function ServicesPage() {
               </div>
 
               {/* Main Headline */}
-              <h1 className="text-3xl sm:text-5xl lg:text-[54px] xl:text-6xl font-extrabold text-[#1a1053] tracking-tight leading-[1.12]">
-                Digital Marketing and <br />
+              <h1 className="text-3xl sm:text-4xl lg:text-[2.6rem] font-extrabold text-[#1a1053] tracking-tight leading-[1.12]">
+                Digital Marketing and Technology <br />
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">
-                  Technology Services That Work Together
+                  Services That Work Together
                 </span>
               </h1>
 

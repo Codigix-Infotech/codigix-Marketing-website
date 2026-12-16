@@ -48,7 +48,7 @@ export default function LegalPage({ title, intro, path, updated, sections, conta
           style={{ backgroundImage: 'linear-gradient(#e5e7eb 1px, transparent 1px), linear-gradient(90deg, #e5e7eb 1px, transparent 1px)', backgroundSize: '40px 40px' }}
         />
         <div className="container mx-auto px-4 relative z-10 px-2 sm:px-4 lg:px-6 max-w-3xl">
-          <h1 className="text-3xl md:text-5xl font-semibold text-[#1a1053] tracking-tight mb-4">{title}</h1>
+          <h1 className="text-3xl md:text-4xl font-semibold text-[#1a1053] tracking-tight mb-4">{title}</h1>
           <p className="text-slate-500 leading-relaxed">{intro}</p>
           <p className="mt-4 text-sm text-slate-400">Last updated: {updated}</p>
         </div>

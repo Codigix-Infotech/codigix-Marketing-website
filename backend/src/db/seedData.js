@@ -34,7 +34,7 @@ export const settings = {
     phone_secondary: '+91 84462 76449',
     whatsapp: '+919876543210',
     email: 'info@codigix.co',
-    careers_email: 'careers@codigix.com',
+    careers_email: 'hr@codigix.co',
     working_hours: 'Mon – Sat, 10:00 AM – 7:00 PM',
     map_embed_url: 'https://maps.google.com/maps?q=Bramha+Sky+Uzuri,+Masulkar+Colony,+Pimpri-Chinchwad,+Pune,+Maharashtra+411018&t=&z=16&ie=UTF8&iwloc=&output=embed',
     services: [

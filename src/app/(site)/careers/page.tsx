@@ -4,10 +4,8 @@ import CareersHero from '@/components/careers/CareersHero';
 import CultureAndPerks from '@/components/careers/CultureAndPerks';
 import MarketingDisciplines from '@/components/careers/MarketingDisciplines';
 import OpenRolesSection from '@/components/careers/OpenRolesSection';
-import DayInTheLife from '@/components/careers/DayInTheLife';
 import HiringProcess from '@/components/careers/HiringProcess';
 import CareersFaq from '@/components/careers/CareersFaq';
-import CtaSection from '@/components/home/CtaSection';
 import ApplicationForm from '@/components/forms/ApplicationForm';
 import { getJobs, getSettings } from '@/lib/api';
 import { SITE_URL } from '@/lib/config';
@@ -50,30 +48,26 @@ export default async function CareersPage() {
       {/* 4. The 5 Core Digital Marketing Disciplines */}
       <MarketingDisciplines />
 
-      {/* 5. A Day in the Life of a Codigix Digital Marketer */}
-      <DayInTheLife />
-
-      {/* 6. 4-Step Transparent Hiring Blueprint */}
-      <HiringProcess />
-
-      {/* 7. Fast-Track & General Application Section */}
-      <section id="apply" className="py-20 lg:py-28 bg-slate-50 border-t border-slate-200/80">
-        <div className="container mx-auto px-4 max-w-4xl">
-          <div className="bg-white rounded-3xl p-8 sm:p-12 border border-slate-200/80 shadow-[0_10px_40px_rgba(0,0,0,0.04)]">
-            <div className="text-center max-w-2xl mx-auto mb-10">
+      {/* Hiring process + application form, side by side */}
+      <section id="apply" className="scroll-mt-24 py-14 lg:py-20 bg-[#fafbfe] border-t border-slate-200/80">
+        <div className="container mx-auto px-4 sm:px-6 max-w-6xl">
+          <div className="grid lg:grid-cols-[2fr_3fr] gap-8 lg:gap-12 items-start">
+            <div className="lg:sticky lg:top-28">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 text-xs font-bold uppercase tracking-wider text-[#1a1053] mb-3">
                 <Sparkles size={13} className="text-[#e20b27]" />
-                Send Your Profile
+                Hiring process
               </div>
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#1a1053] tracking-tight mb-3">
+              <h2 className="text-2xl sm:text-3xl text-[#1a1053] tracking-tight mb-3">
                 Interested in Working With Us?
               </h2>
-              <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
+              <p className="text-slate-600 text-sm sm:text-base leading-relaxed mb-8">
                 Send us your resume and examples of your work. We only publish verified, open vacancies, but we are glad to hear from people whose skills match our work.
               </p>
 
+              <HiringProcess />
+
               {/* Direct Contact Pills */}
-              <div className="flex flex-wrap items-center justify-center gap-3 mt-6">
+              <div className="flex flex-wrap items-center gap-3 mt-8">
                 {contact.careers_email && (
                   <a
                     href={`mailto:${contact.careers_email}`}
@@ -97,8 +91,9 @@ export default async function CareersPage() {
               </div>
             </div>
 
-            {/* Application Form */}
-            <ApplicationForm />
+            <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/80 shadow-[0_10px_40px_rgba(0,0,0,0.04)]">
+              <ApplicationForm />
+            </div>
           </div>
         </div>
       </section>
@@ -106,8 +101,6 @@ export default async function CareersPage() {
       {/* 8. Candidate Questions & FAQs */}
       <CareersFaq />
 
-      {/* 9. Final Agency Conversion CTA */}
-      <CtaSection />
     </div>
   );
 }

@@ -1,151 +1,55 @@
 "use client";
-
 import React from 'react';
 import { motion } from 'framer-motion';
-import Link from 'next/link';
-import {
-  Sparkles,
-  TrendingUp,
-  ArrowRight,
-  ShieldCheck,
-  Trophy,
-  Users,
-  Compass,
-  Zap,
-  Award,
-} from 'lucide-react';
+import { ArrowRight, TrendingUp, Search, Video, Layout } from 'lucide-react';
+
+const areas = [
+  { icon: Search, label: 'SEO & Content' },
+  { icon: TrendingUp, label: 'Performance Marketing' },
+  { icon: Video, label: 'Social, Creative & Video' },
+  { icon: Layout, label: 'Web & Technology' },
+];
 
 export default function CareersHero() {
   return (
-    <section className="relative pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden bg-gradient-to-b from-[#0c0728] via-[#1a1053] to-[#110834] text-white">
-      {/* Background Grid Pattern */}
+    <section className="relative overflow-hidden border-b border-slate-200/70 bg-[#fafbfe] pt-32 pb-14 lg:pt-36 lg:pb-16">
       <div
-        className="absolute inset-0 z-0 pointer-events-none opacity-[0.08]"
-        style={{
-          backgroundImage:
-            'linear-gradient(#ffffff 1px, transparent 1px), linear-gradient(90deg, #ffffff 1px, transparent 1px)',
-          backgroundSize: '48px 48px',
-        }}
+        className="pointer-events-none absolute inset-0 opacity-40"
+        style={{ backgroundImage: 'linear-gradient(#e5e7eb 1px, transparent 1px), linear-gradient(90deg, #e5e7eb 1px, transparent 1px)', backgroundSize: '40px 40px' }}
       />
-
-      {/* Atmospheric Ambient Glow Orbs */}
-      <div className="absolute -top-32 -right-32 w-[600px] h-[600px] bg-[#e20b27]/25 rounded-full blur-[140px] pointer-events-none" />
-      <div className="absolute top-1/4 -left-32 w-[550px] h-[550px] bg-indigo-500/25 rounded-full blur-[130px] pointer-events-none" />
-      <div className="absolute bottom-[-10%] right-1/4 w-[450px] h-[450px] bg-purple-500/20 rounded-full blur-[120px] pointer-events-none" />
-
-      {/* Floating Geometric Rings */}
-      <div className="absolute top-24 right-[10%] w-80 h-80 border border-white/5 rounded-full pointer-events-none hidden lg:block" />
-      <div className="absolute top-12 right-[8%] w-[420px] h-[420px] border border-dashed border-white/5 rounded-full pointer-events-none hidden lg:block" />
-
-      <div className="container mx-auto px-4  relative z-10">
-        <div className="flex flex-col items-center text-center max-w-3xl mx-auto">
-          {/* Top Hiring Beacon */}
-          <motion.div
-            initial={{ opacity: 0, y: -12 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5 }}
-            className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/15 shadow-inner mb-6"
-          >
-            <span className="relative flex h-2 w-2">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#ff5266] opacity-75" />
-              <span className="relative inline-flex rounded-full h-2 w-2 bg-[#e20b27]" />
-            </span>
-            <span className="text-xs font-bold tracking-wider uppercase text-slate-200">
-              Careers at Codigix Infotech
-            </span>
-          </motion.div>
-
-          {/* Main Headline */}
-          <motion.h1
-            initial={{ opacity: 0, y: 15 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.1 }}
-            className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.12] mb-6 text-white"
-          >
+      <div className="container relative mx-auto max-w-4xl px-4 text-center sm:px-6">
+        <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
+          <span className="mb-5 inline-flex items-center gap-2 rounded-full border border-blue-200/80 bg-white px-4 py-1.5 text-xs font-bold tracking-wide text-blue-700 shadow-sm">
+            <span className="h-2 w-2 rounded-full bg-emerald-500" />
+            Careers at Codigix Infotech
+          </span>
+          <h1 className="mb-4 text-3xl tracking-tight text-[#1a1053] sm:text-4xl lg:text-[2.6rem]">
             Build, Create and Grow{' '}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-300 via-indigo-200 to-[#ff7582]">
-              with Codigix Infotech
-            </span>
-          </motion.h1>
-
-          {/* Subtitle */}
-          <motion.p
-            initial={{ opacity: 0, y: 15 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.2 }}
-            className="text-base sm:text-lg text-indigo-100/80 leading-relaxed max-w-2xl mb-10"
-          >
-            We value people who enjoy solving problems, learning new tools and creating useful digital experiences. Explore current opportunities and find out how your skills could contribute to our marketing and technology work.
-          </motion.p>
-
-          {/* Action CTAs */}
-          <motion.div
-            initial={{ opacity: 0, scale: 0.95 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.5, delay: 0.25 }}
-            className="flex flex-wrap items-center justify-center gap-4 mb-14"
-          >
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">with Codigix Infotech</span>
+          </h1>
+          <p className="mx-auto mb-7 max-w-2xl text-base leading-relaxed text-slate-700 sm:text-lg">
+            We value people who enjoy solving problems, learning new tools and creating useful digital experiences. See where your skills could fit.
+          </p>
+          <div className="mb-8 flex flex-wrap items-center justify-center gap-3">
             <a
               href="#open-roles"
-              className="px-7 py-3.5 rounded-full bg-[#e20b27] hover:bg-[#c20921] text-white font-bold text-sm uppercase tracking-wider transition-all duration-300 shadow-lg shadow-[#e20b27]/25 flex items-center gap-2 group"
+              className="group inline-flex items-center gap-2 rounded-full bg-[#1a1053] px-7 py-3.5 text-sm font-bold text-white shadow-lg transition-all hover:bg-[#e20b27]"
             >
-              <span>Explore Open Roles</span>
-              <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
+              Explore Open Roles <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
             </a>
             <a
-              href="#culture"
-              className="px-7 py-3.5 rounded-full bg-white/10 hover:bg-white/20 text-white font-semibold text-sm border border-white/20 backdrop-blur-md transition-all duration-300"
+              href="#apply"
+              className="rounded-full border border-slate-300 bg-white px-7 py-3.5 text-sm font-bold text-[#1a1053] transition-colors hover:border-indigo-300 hover:bg-indigo-50/40"
             >
-              Our Culture & Expectations
+              Send Your Profile
             </a>
-          </motion.div>
-        </div>
-
-        {/* 4 Bottom Key Trust & Growth Metrics */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.35 }}
-          className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 max-w-4xl mx-auto pt-8 border-t border-white/10"
-        >
-          <div className="bg-white/5 backdrop-blur-md rounded-2xl p-4 sm:p-5 border border-white/10 flex items-center gap-3.5">
-            <div className="w-11 h-11 rounded-xl bg-blue-500/20 text-blue-300 flex items-center justify-center shrink-0">
-              <TrendingUp size={22} />
-            </div>
-            <div className="text-left">
-              <div className="text-xl font-extrabold text-white leading-tight">SEO</div>
-              <div className="text-xs text-indigo-200/70">&amp; Content</div>
-            </div>
           </div>
-
-          <div className="bg-white/5 backdrop-blur-md rounded-2xl p-4 sm:p-5 border border-white/10 flex items-center gap-3.5">
-            <div className="w-11 h-11 rounded-xl bg-emerald-500/20 text-emerald-300 flex items-center justify-center shrink-0">
-              <Trophy size={22} />
-            </div>
-            <div className="text-left">
-              <div className="text-xl font-extrabold text-white leading-tight">Performance</div>
-              <div className="text-xs text-indigo-200/70">Marketing</div>
-            </div>
-          </div>
-
-          <div className="bg-white/5 backdrop-blur-md rounded-2xl p-4 sm:p-5 border border-white/10 flex items-center gap-3.5">
-            <div className="w-11 h-11 rounded-xl bg-purple-500/20 text-purple-300 flex items-center justify-center shrink-0">
-              <Award size={22} />
-            </div>
-            <div className="text-left">
-              <div className="text-xl font-extrabold text-white leading-tight">Social</div>
-              <div className="text-xs text-indigo-200/70">Media &amp; Creative</div>
-            </div>
-          </div>
-
-          <div className="bg-white/5 backdrop-blur-md rounded-2xl p-4 sm:p-5 border border-white/10 flex items-center gap-3.5">
-            <div className="w-11 h-11 rounded-xl bg-rose-500/20 text-rose-300 flex items-center justify-center shrink-0">
-              <Zap size={22} />
-            </div>
-            <div className="text-left">
-              <div className="text-xl font-extrabold text-white leading-tight">Web</div>
-              <div className="text-xs text-indigo-200/70">&amp; Technology</div>
-            </div>
+          <div className="flex flex-wrap items-center justify-center gap-2">
+            {areas.map(({ icon: Icon, label }) => (
+              <span key={label} className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3.5 py-1.5 text-xs font-semibold text-[#1a1053] shadow-sm">
+                <Icon size={13} className="text-indigo-500" /> {label}
+              </span>
+            ))}
           </div>
         </motion.div>
       </div>

@@ -576,10 +576,10 @@ export default function BestSeoServicesPage() {
           </div>
 
           {/* Main Title */}
-          <h1 className="text-4xl sm:text-5xl lg:text-[64px] font-extrabold text-[#1a1053] tracking-tight leading-[1.1] mb-6 max-w-4xl">
-            Make Your Website <br className="hidden lg:block" /> Easier to Discover
-            <span className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27] mt-3">
-              Search Visibility Built on Quality
+          <h1 className="text-3xl sm:text-4xl lg:text-[2.6rem] font-extrabold text-[#1a1053] tracking-tight leading-[1.2] mb-6 max-w-4xl">
+            Make Your Website
+            <span className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27] mt-2 pb-1">
+              Easier to Discover
             </span>
           </h1>
 

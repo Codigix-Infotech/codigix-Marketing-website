@@ -544,10 +544,10 @@ export default function SocialMediaMarketingPage() {
           </div>
 
           {/* Main Title */}
-          <h1 className="text-4xl sm:text-5xl lg:text-[64px] font-extrabold text-[#1a1053] tracking-tight leading-[1.1] mb-6 max-w-4xl relative z-20">
-            Build a Consistent and <br className="hidden lg:block" /> Relevant Social Media Presence
-            <span className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27] mt-3">
-              Planned, Creative and Consistent
+          <h1 className="text-3xl sm:text-4xl lg:text-[2.6rem] font-extrabold text-[#1a1053] tracking-tight leading-[1.2] mb-6 max-w-4xl relative z-20">
+            A Consistent, Relevant
+            <span className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27] mt-2 pb-1">
+              Social Media Presence
             </span>
           </h1>
 

@@ -5,22 +5,23 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { MapPin, Navigation, Clock, Copy, Check, ExternalLink, Plus, Phone, Mail } from 'lucide-react';
 import type { ContactSettings } from '@/lib/types';
 
-const LAT = 18.6298;
-const LNG = 73.7997;
-const ADDRESS = 'Office No. 309, Bramha Sky Uzuri, Old BP Road, Masulkar Colony, Pimpri-Chinchwad, Pune, Maharashtra 411018';
 
 export default function ContactMapAccordion({ contact }: { contact: ContactSettings }) {
   const [open, setOpen] = useState<number | null>(0);
   const [copied, setCopied] = useState<string | null>(null);
   const [view, setView] = useState<'m' | 'k'>('m');
 
-  const query = encodeURIComponent('Bramha Sky Uzuri, Masulkar Colony, Pimpri-Chinchwad, Pune 411018');
+  const ADDRESS = [contact.address_line1, contact.address_line2, contact.city, contact.state && contact.postal_code ? `${contact.state} ${contact.postal_code}` : contact.state || contact.postal_code]
+    .filter(Boolean)
+    .join(', ');
+
+  const query = encodeURIComponent(`Codigix Infotech, ${ADDRESS}`);
   const customEmbed = Boolean(contact.map_embed_url);
   const embed = contact.map_embed_url || `https://maps.google.com/maps?q=${query}&t=${view}&z=17&ie=UTF8&output=embed`;
   const googleMaps = `https://www.google.com/maps/search/?api=1&query=${query}`;
-  const directions = `https://www.google.com/maps/dir/?api=1&destination=${LAT},${LNG}`;
-  const appleMaps = `https://maps.apple.com/?daddr=${LAT},${LNG}&q=Codigix%20Infotech`;
-  const osm = `https://www.openstreetmap.org/?mlat=${LAT}&mlon=${LNG}#map=17/${LAT}/${LNG}`;
+  const directions = `https://www.google.com/maps/dir/?api=1&destination=${query}`;
+  const appleMaps = `https://maps.apple.com/?daddr=${query}`;
+  const osm = `https://www.openstreetmap.org/search?query=${query}`;
 
   const copy = (key: string, text: string) => {
     if (typeof navigator !== 'undefined' && navigator.clipboard) {
@@ -67,10 +68,6 @@ export default function ContactMapAccordion({ contact }: { contact: ContactSetti
           <a href={osm} target="_blank" rel="noopener noreferrer" className={linkCls}>
             <span>OpenStreetMap</span><ExternalLink size={15} />
           </a>
-          <button type="button" onClick={() => copy('coords', `${LAT}, ${LNG}`)} className={linkCls}>
-            <span className="font-mono text-xs">{LAT}° N, {LNG}° E</span>
-            {copied === 'coords' ? <span className="inline-flex items-center gap-1 text-emerald-600"><Check size={15} /> Copied</span> : <Copy size={15} />}
-          </button>
         </div>
       ),
     },

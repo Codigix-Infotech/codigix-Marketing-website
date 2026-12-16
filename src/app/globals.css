@@ -362,7 +362,7 @@ h2,
 h1 span,
 h2 span {
   font-weight: 500 !important;
-  letter-spacing: -0.012em !important;
+  letter-spacing: -0.015em !important;
 }
 
 /* ---------------------------------------------------------------------------
@@ -473,4 +473,39 @@ table {
   html {
     font-size: 15px;
   }
+}
+/* Heading font: Plus Jakarta Sans replaces the former sharp serif site-wide. */
+h1,
+h2,
+.font-serif {
+  font-family: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* ---------- Line height: comfortable, consistent rhythm site-wide ---------- */
+body {
+  line-height: 1.65;
+}
+
+p,
+li {
+  line-height: 1.7;
+}
+
+h1 {
+  line-height: 1.2 !important;
+}
+
+h2 {
+  line-height: 1.25 !important;
+}
+
+h3,
+h4 {
+  line-height: 1.35;
+}
+
+/* Gradient-clipped heading text must not cut off descenders (g, y, p). */
+h1 .bg-clip-text:not(.inline-block),
+h2 .bg-clip-text:not(.inline-block) {
+  padding-bottom: 0.08em;
 }

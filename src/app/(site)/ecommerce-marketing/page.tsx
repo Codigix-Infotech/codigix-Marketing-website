@@ -536,9 +536,9 @@ export default function EcommerceMarketingPage() {
           </div>
 
           {/* Main Title */}
-          <h1 className="text-4xl sm:text-5xl lg:text-[64px] font-extrabold text-[#1a1053] tracking-tight leading-[1.1] mb-6 max-w-4xl relative z-20">
-            Create a Better <br className="hidden lg:block" /> Experience for
-            <span className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27] mt-3">
+          <h1 className="text-3xl sm:text-4xl lg:text-[2.6rem] font-extrabold text-[#1a1053] tracking-tight leading-[1.2] mb-6 max-w-4xl relative z-20">
+            A Better Experience for
+            <span className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27] mt-2 pb-1">
               Online Shoppers.
             </span>
           </h1>

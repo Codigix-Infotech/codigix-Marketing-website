@@ -176,7 +176,7 @@ export default function HeroSection({ dashboard }: { dashboard?: HeroDashboardDa
                   </div>
 
                   {/* Main Headline with Animated Categories - Stable Height & No Layout Jump */}
-                  <h1 className="text-3xl sm:text-5xl lg:text-[3.2rem] xl:text-[3rem]  leading-[1.12] text-[#1a1053] tracking-tight mb-5">
+                  <h1 className="text-3xl sm:text-4xl lg:text-[2.4rem] xl:text-[2.6rem] leading-[1.18] text-[#1a1053] tracking-tight mb-4">
                      Build Your Business with Smarter Digital Marketing and Technology for <br />
                      <span className="relative inline-flex items-center h-[1.24em] overflow-hidden align-middle">
                         <AnimatePresence mode="popLayout">
@@ -196,31 +196,12 @@ export default function HeroSection({ dashboard }: { dashboard?: HeroDashboardDa
                   </h1>
 
                   {/* Subtitle Paragraph */}
-                  <p className="text-base sm:text-lg text-slate-600 mb-7 max-w-xl font-light leading-relaxed">
-                     From building your online presence to reaching the right audience, Codigix Infotech combines strategy, creative communication and technology to support businesses at every stage of their digital journey.
+                  <p className="text-base text-slate-700 mb-8 max-w-lg leading-relaxed">
+                     Codigix Infotech combines strategy, creative communication and technology to support your business at every stage of its digital journey.
                   </p>
 
-                  {/* Proof Strip */}
-                  <div className="grid grid-cols-3 w-full max-w-xl mb-8 rounded-2xl bg-white/80 backdrop-blur-sm border border-slate-200/80 shadow-[0_4px_20px_-8px_rgba(26,16,83,0.12)] divide-x divide-slate-200/80">
-                     {[
-                        { icon: Globe, value: 'Strategy', label: 'Business-first', tint: 'text-blue-600 bg-blue-50' },
-                        { icon: ShieldCheck, value: 'Clarity', label: 'Transparent', tint: 'text-emerald-600 bg-emerald-50' },
-                        { icon: TrendingUp, value: 'Tech', label: 'Built for you', tint: 'text-[#e20b27] bg-rose-50' },
-                     ].map(({ icon: Icon, value, label, tint }) => (
-                        <div key={label} className="flex items-center gap-2.5 px-3 sm:px-4 py-3">
-                           <div className={`hidden 2xl:flex w-9 h-9 rounded-xl items-center justify-center shrink-0 ${tint}`}>
-                              <Icon size={17} />
-                           </div>
-                           <div className="leading-tight min-w-0">
-                              <div className="text-md sm:text-xl font-bold text-[#1a1053] tracking-tight">{value}</div>
-                              <div className="text-[10.5px] sm:text-xs text-slate-500 truncate">{label}</div>
-                           </div>
-                        </div>
-                     ))}
-                  </div>
-
                   {/* Action CTA Buttons */}
-                  <div className="flex flex-col sm:flex-row items-center gap-3 sm:gap-5 w-full mb-8">
+                  <div className="flex flex-col sm:flex-row items-center gap-3 sm:gap-5 w-full">
                      <a
                         href="/contact"
                         className="group inline-flex items-center justify-center gap-3 pl-7 pr-2 py-2 w-full sm:w-auto bg-[#1a1053] hover:bg-[#26186b] text-white rounded-full font-medium text-[15px] shadow-[0_10px_25px_rgba(26,16,83,0.25)] hover:shadow-[0_14px_35px_rgba(26,16,83,0.35)] hover:-translate-y-0.5 active:translate-y-0 transition-all duration-300"
@@ -238,25 +219,8 @@ export default function HeroSection({ dashboard }: { dashboard?: HeroDashboardDa
                         </span>
                         <span className="flex flex-col items-start leading-tight">
                            <span>Explore Our Services</span>
-                           <span className="text-[11px] font-normal text-slate-500">Strategy-led. Transparent. Built around your business.</span>
                         </span>
                      </a>
-                  </div>
-
-                  {/* Our services */}
-                  <div className="flex flex-wrap items-center gap-2">
-                     <span className="text-[10px] font-semibold uppercase tracking-[0.14em] text-slate-400 mr-1">Our services</span>
-                     {[
-                        { icon: TrendingUp, label: 'SEO', color: 'text-emerald-600' },
-                        { icon: MapPin, label: 'Paid Advertising', color: 'text-blue-600' },
-                        { icon: Link2, label: 'Websites', color: 'text-purple-600' },
-                        { icon: Instagram, label: 'Social Media', color: 'text-pink-600' },
-                        { icon: Youtube, label: 'Video & Content', color: 'text-[#e20b27]' },
-                     ].map(({ icon: Icon, label, color }) => (
-                        <span key={label} className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white border border-slate-200/80 text-[11px] font-medium text-slate-700 shadow-[0_1px_2px_rgba(15,23,42,0.04)]">
-                           <Icon size={12} className={color} /> {label}
-                        </span>
-                     ))}
                   </div>
 
                </motion.div>

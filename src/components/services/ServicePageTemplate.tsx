@@ -23,6 +23,18 @@ export interface ServiceItem { title: string; desc?: string; icon: ServiceIconNa
 export interface ServiceBadge { icon: ServiceIconName; label: string; value: string }
 export interface ServiceFaq { q: string; a: string }
 export interface ServiceRelated { href: string; label: string }
+export interface ServiceFeature {
+  badge: string;
+  title: string;
+  accent: string;
+  lead: string;
+  points: { big: string; small: string }[];
+  body: string;
+  note?: string;
+  checklistTitle: string;
+  checklist: { label: string; value: string }[];
+  tags: string[];
+}
 
 interface Props {
   eyebrow: string;
@@ -32,6 +44,10 @@ interface Props {
   intro: string;
   badges: ServiceBadge[];
   whatWeDoTitle?: string;
+  /** Dark first line above the gradient title, e.g. "Comprehensive". */
+  whatWeDoLead?: string;
+  whatWeDoIntro?: string;
+  feature?: ServiceFeature;
   items: ServiceItem[];
   /** One-line focus for each of the six stages (Discover … Improve). */
   stageFocus: [string, string, string, string, string, string];
@@ -67,7 +83,7 @@ const fade = { initial: { opacity: 0, y: 24 }, whileInView: { opacity: 1, y: 0 }
 
 /** Shared layout for the service pages: hero, what we do, how we work, note, FAQ, related services, CTA. */
 export default function ServicePageTemplate({
-  eyebrow, headline, accent, intro, badges, whatWeDoTitle = 'What We Do', items, stageFocus, note, faqs, related, schema,
+  eyebrow, headline, accent, intro, badges, whatWeDoTitle = 'What We Do', whatWeDoLead, whatWeDoIntro, feature, items, stageFocus, note, faqs, related, schema,
 }: Props) {
   const [openFaq, setOpenFaq] = useState<number | null>(0);
   const lead = accent && headline.endsWith(accent) ? headline.slice(0, headline.length - accent.length).trimEnd() : headline;
@@ -114,7 +130,7 @@ export default function ServicePageTemplate({
               <span className="w-2 h-2 rounded-full bg-[#e20b27]" />
               {eyebrow}
             </span>
-            <h1 className="mt-6 mx-auto max-w-4xl text-4xl sm:text-5xl lg:text-[60px] font-extrabold text-[#1a1053] tracking-tight leading-[1.1]">
+            <h1 className="mt-6 mx-auto max-w-4xl text-3xl sm:text-4xl lg:text-[2.6rem] font-extrabold text-[#1a1053] tracking-tight leading-[1.1]">
               {lead}
               {tail && (
                 <span className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27] mt-3">{tail}</span>
@@ -142,8 +158,10 @@ export default function ServicePageTemplate({
               What We Do
             </div>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#1a1053] tracking-tight leading-[1.15]">
+              {whatWeDoLead && <span className="block">{whatWeDoLead}</span>}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">{whatWeDoTitle}</span>
             </h2>
+            {whatWeDoIntro && <p className="mt-4 text-slate-600 leading-relaxed">{whatWeDoIntro}</p>}
           </motion.div>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
@@ -200,6 +218,59 @@ export default function ServicePageTemplate({
         </div>
       </section>
 
+      {/* FEATURE */}
+      {feature && (
+        <section className="py-16 lg:py-20 bg-gradient-to-b from-[#f4f7fc] to-white border-t border-slate-200/70">
+          <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-[1360px]">
+            <motion.div {...fade} className="rounded-3xl bg-white border border-slate-200/80 shadow-[0_20px_60px_rgba(26,16,83,0.06)] p-6 sm:p-10 lg:p-14 grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
+              <div>
+                <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-xs font-semibold uppercase tracking-wider">
+                  <Sparkles className="w-3.5 h-3.5" />
+                  {feature.badge}
+                </div>
+                <h2 className="mt-5 text-3xl sm:text-4xl font-extrabold text-[#1a1053] tracking-tight leading-[1.15]">
+                  {feature.title}
+                  <span className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">{feature.accent}</span>
+                </h2>
+                <p className="mt-5 font-bold text-[#1a1053]">{feature.lead}</p>
+                <div className="mt-4 grid grid-cols-1 sm:grid-cols-3 gap-3">
+                  {feature.points.map((pt, i) => (
+                    <div key={pt.big} className="rounded-2xl border border-slate-200/80 bg-[#fafcff] p-4">
+                      <p className={`text-2xl font-extrabold ${['text-indigo-600', 'text-[#e20b27]', 'text-emerald-600'][i % 3]}`}>{pt.big}</p>
+                      <p className="mt-1 text-xs text-slate-500 leading-snug">{pt.small}</p>
+                    </div>
+                  ))}
+                </div>
+                <p className="mt-5 text-slate-600 leading-relaxed">{feature.body}</p>
+                {feature.note && <p className="mt-3 text-xs text-slate-500 leading-relaxed">{feature.note}</p>}
+                <div className="mt-5 flex flex-wrap gap-2">
+                  {feature.tags.map((t, i) => (
+                    <span key={t} className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-[11px] font-semibold border ${['bg-indigo-50 text-indigo-700 border-indigo-100', 'bg-emerald-50 text-emerald-700 border-emerald-100', 'bg-rose-50 text-[#e20b27] border-rose-100'][i % 3]}`}>
+                      <CheckCircle2 className="w-3.5 h-3.5" aria-hidden /> {t}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              <div className="rounded-3xl bg-gradient-to-br from-[#0e0a30] via-[#1a1053] to-[#201060] p-6 sm:p-8 shadow-2xl border border-indigo-500/20">
+                <div className="flex items-center justify-between pb-4 border-b border-white/10">
+                  <p className="text-[11px] font-bold uppercase tracking-widest text-indigo-100">{feature.checklistTitle}</p>
+                  <span className="text-[10px] font-bold px-2 py-0.5 rounded bg-emerald-400/15 text-emerald-300 border border-emerald-400/20">Checklist</span>
+                </div>
+                <ul className="mt-4 space-y-3">
+                  {feature.checklist.map((c) => (
+                    <li key={c.label} className="flex items-center justify-between gap-3 rounded-xl bg-white/5 border border-white/10 px-4 py-3">
+                      <span className="text-sm text-white font-medium">{c.label}</span>
+                      <span className="text-xs font-mono font-bold text-emerald-300">{c.value}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </motion.div>
+          </div>
+        </section>
+      )}
+
       {/* HOW WE WORK */}
       <section className="py-20 lg:py-24 bg-gradient-to-b from-[#f4f7fc] to-white border-y border-slate-200/70">
         <div className="container mx-auto px-4 sm:px-6 max-w-6xl">
@@ -212,7 +283,9 @@ export default function ServicePageTemplate({
             {STAGES.map((s, i) => {
               const Icon = s.icon;
               return (
-                <motion.li key={s.name} {...fade} transition={{ duration: 0.45, delay: (i % 3) * 0.07 }} className="relative p-6 rounded-2xl bg-white border border-slate-200/80 shadow-sm">
+                <motion.li key={s.name} {...fade} transition={{ duration: 0.45, delay: (i % 3) * 0.07 }} className="group relative p-6 rounded-2xl bg-white border border-slate-200/80 shadow-sm hover:-translate-y-0.5 hover:border-indigo-300 hover:shadow-[0_10px_30px_rgba(99,102,241,0.10)] transition-all duration-300 overflow-hidden">
+                  <span className="absolute top-0 left-0 h-1 w-full bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27] opacity-0 group-hover:opacity-100 transition-opacity" aria-hidden />
+                  <span className="absolute top-3 right-4 text-5xl font-black text-slate-100 select-none" aria-hidden>{String(i + 1).padStart(2, '0')}</span>
                   <div className="flex items-center gap-3">
                     <div className="w-10 h-10 rounded-full bg-[#1a1053] text-white flex items-center justify-center">
                       <Icon className="w-4 h-4" />

@@ -35,7 +35,7 @@ export default function NewsletterPage() {
         <span className="inline-flex items-center gap-2 rounded-full border border-slate-200/90 bg-white px-3.5 py-1.5 text-xs font-semibold tracking-wide text-[#1a1053] shadow-sm">
           <Mail size={13} className="text-blue-600" /> Newsletter
         </span>
-        <h1 className="mt-4 text-3xl font-semibold leading-[1.15] tracking-tight text-[#1a1053] sm:text-4xl lg:text-5xl">
+        <h1 className="mt-4 text-3xl font-semibold leading-[1.15] tracking-tight text-[#1a1053] sm:text-4xl">
           Ideas for Better{' '}
           <span className="bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27] bg-clip-text text-transparent">Digital Business</span>
         </h1>

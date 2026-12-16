@@ -39,10 +39,10 @@ export default function WorkHero() {
             Our Work
           </span>
 
-          <h1 className="mb-6 font-serif text-4xl leading-[1.1] tracking-tight text-[#1a1053] lg:text-6xl">
+          <h1 className="mb-6 font-serif text-3xl leading-[1.15] tracking-tight text-[#1a1053] sm:text-4xl lg:text-[2.6rem]">
             Practical Digital Work.
             <span className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">
-              Clear Scope. Measurable Learning.
+              Clear Scope. Honest Outcomes.
             </span>
           </h1>
 

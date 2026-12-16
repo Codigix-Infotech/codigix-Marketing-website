@@ -1,6 +1,7 @@
 import 'server-only';
 import { API_URL } from './config';
 import { defaultClients, defaultDashboard, defaultSettings, defaultVideos } from './defaults';
+import { CURRENT_JOBS } from './jobs-data';
 import type {
   BlogCategory,
   BlogDetailResponse,
@@ -63,6 +64,16 @@ export async function getSettings(): Promise<PublicSettings> {
         contactMerged.address_line1 = defaultSettings.contact.address_line1;
         contactMerged.address_line2 = defaultSettings.contact.address_line2;
         contactMerged.postal_code = defaultSettings.contact.postal_code;
+      }
+      // Seed placeholders (the sample phone numbers) are never published; fall back to the real details.
+      for (const key of ['phone', 'phone_secondary', 'whatsapp'] as const) {
+        const digits = String(contactMerged[key] || '').replace(/\D/g, '');
+        if (digits.endsWith('9876543210') || digits.endsWith('8446276449')) {
+          contactMerged[key] = defaultSettings.contact[key];
+        }
+      }
+      if (contactMerged.careers_email === 'careers@codigix.com') {
+        contactMerged.careers_email = defaultSettings.contact.careers_email;
       }
       return {
         site: merge(defaultSettings.site, data.site),
@@ -172,14 +183,24 @@ export const getBlogSitemap = () =>
   );
 
 /* ---------------- Careers ---------------- */
+// Only the current openings are listed; admin-panel edits to these slugs override the built-in copy.
 export const getJobs = () =>
-  safe(async () => (await get<{ data: JobSummary[] }>('/jobs', ['jobs'])).data, [], 'jobs');
+  safe(
+    async () => {
+      const remote = (await get<{ data: JobSummary[] }>('/jobs', ['jobs'])).data;
+      return CURRENT_JOBS.map((j) => remote.find((r) => r.slug === j.slug) || j) as JobSummary[];
+    },
+    CURRENT_JOBS as JobSummary[],
+    'jobs'
+  );
 
 export async function getJob(slug: string): Promise<Job | null> {
+  const builtIn = CURRENT_JOBS.find((j) => j.slug === slug) || null;
+  if (!CURRENT_JOBS.some((j) => j.slug === slug)) return null;
   try {
     return (await get<{ data: Job }>(`/jobs/${encodeURIComponent(slug)}`, ['jobs'])).data;
   } catch (err) {
     if (!(err instanceof NotFoundError)) console.warn(`[api] job ${slug} unavailable:`, (err as Error).message);
-    return null;
+    return builtIn;
   }
 }

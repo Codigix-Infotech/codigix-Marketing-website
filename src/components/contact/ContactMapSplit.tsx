@@ -22,8 +22,10 @@ interface ContactMapSplitProps {
   clients?: any[];
 }
 
-const ADDRESS = 'Office No. 309, Bramha Sky Uzuri, Old BP Road, Masulkar Colony, Pimpri-Chinchwad, Pune, Maharashtra 411018';
-const DIRECTIONS = 'https://www.google.com/maps/dir/?api=1&destination=18.6298,73.7997';
+const buildAddress = (c: ContactSettings) =>
+  [c.address_line1, c.address_line2, c.city, c.state && c.postal_code ? `${c.state} ${c.postal_code}` : c.state || c.postal_code]
+    .filter(Boolean)
+    .join(', ');
 
 const steps = [
   { n: '01', title: 'You send an enquiry', text: 'Tell us about your business and what you want to improve.' },
@@ -33,6 +35,8 @@ const steps = [
 
 export default function ContactMapSplit({ contact }: ContactMapSplitProps) {
   const [copied, setCopied] = useState(false);
+  const ADDRESS = buildAddress(contact);
+  const DIRECTIONS = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(`Codigix Infotech, ${ADDRESS}`)}`;
 
   const phone = contact.phone || '';
   const whatsapp = (contact.whatsapp || phone).replace(/[^\d]/g, '');
@@ -72,7 +76,7 @@ export default function ContactMapSplit({ contact }: ContactMapSplitProps) {
             </span>
             Pune office open Mon–Sat, 10:00 AM – 7:00 PM
           </span>
-          <h1 className="mb-4 font-serif text-4xl leading-[1.1] tracking-tight text-[#1a1053] lg:text-6xl">
+          <h1 className="mb-4 font-serif text-3xl leading-[1.15] tracking-tight text-[#1a1053] sm:text-4xl lg:text-[2.6rem]">
             Let&apos;s Talk About Your{' '}
             <span className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">
               Business Goals.

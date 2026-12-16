@@ -24,7 +24,15 @@ const defaultRoles: JobSummary[] = [];
 const roleSkills: Record<string, string[]> = {};
 
 export default function OpenRolesSection({ jobs }: OpenRolesSectionProps) {
-  const mergedJobs = jobs.length > 0 ? jobs : defaultRoles;
+  const rawJobs = jobs.length > 0 ? jobs : defaultRoles;
+  // The same vacancy can be entered twice in the CMS; show each role once.
+  const seen = new Set<string>();
+  const mergedJobs = rawJobs.filter((j) => {
+    const key = `${j.title}|${j.department}|${j.location}`.toLowerCase();
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
 
   const [selectedDept, setSelectedDept] = useState<string>('all');
   const [searchQuery, setSearchQuery] = useState<string>('');
@@ -43,7 +51,7 @@ export default function OpenRolesSection({ jobs }: OpenRolesSectionProps) {
 
   return (
     <section id="open-roles" className="py-12 lg:py-16 bg-slate-50/80 border-b border-slate-200/70 relative">
-      <div className="container mx-auto px-4 ">
+      <div className="container mx-auto max-w-6xl px-4 sm:px-6">
         {/* Compact Header & Search Bar */}
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
           <div>
@@ -53,7 +61,7 @@ export default function OpenRolesSection({ jobs }: OpenRolesSectionProps) {
                 Current Openings ({filteredJobs.length})
               </h2>
             </div>
-            <p className="text-xs sm:text-sm text-slate-500">
+            <p className="text-xs sm:text-sm text-slate-700">
               Verified, currently open positions
             </p>
           </div>
@@ -91,102 +99,59 @@ export default function OpenRolesSection({ jobs }: OpenRolesSectionProps) {
           })}
         </div>
 
-        {/* Space-Efficient 2-Column Job Cards Grid */}
+        {/* Job listings: one scannable row per role */}
         {filteredJobs.length > 0 ? (
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            {filteredJobs.map((job) => {
-              const skills = roleSkills[job.title] || [];
-              return (
-                <div
-                  key={job.id}
-                  className="group relative bg-white rounded-2xl p-5 sm:p-6 border border-slate-200/90 shadow-[0_2px_12px_rgba(0,0,0,0.02)] hover:shadow-lg hover:border-indigo-300 hover:-translate-y-1 transition-all duration-200 flex flex-col justify-between overflow-hidden"
-                >
-                  {/* Subtle top hover line */}
-                  <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27] opacity-0 group-hover:opacity-100 transition-opacity duration-200" />
+          <div className="overflow-hidden rounded-2xl border border-slate-200/90 bg-white shadow-sm divide-y divide-slate-100">
+            {filteredJobs.map((job) => (
+              <Link
+                key={job.id}
+                href={`/careers/${job.slug}`}
+                className="group relative flex flex-col gap-4 px-5 py-5 transition-colors hover:bg-indigo-50/40 sm:flex-row sm:items-center sm:gap-6 sm:px-7"
+              >
+                <span className="absolute inset-y-0 left-0 w-1 bg-gradient-to-b from-blue-600 via-indigo-600 to-[#e20b27] opacity-0 transition-opacity group-hover:opacity-100" />
 
-                  <div>
-                    {/* Top Row: Department & Work Mode / Salary */}
-                    <div className="flex items-center justify-between gap-2 mb-2.5">
-                      {job.department && (
-                        <span className="text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-indigo-50 text-[#1a1053] border border-indigo-100">
-                          {job.department}
-                        </span>
-                      )}
-                      <div className="flex items-center gap-1.5">
-                        {job.work_mode && (
-                          <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200/60">
-                            {job.work_mode}
-                          </span>
-                        )}
-                        {job.salary_range && (
-                          <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-rose-50 text-[#e20b27] border border-rose-100 hidden sm:inline-block">
-                            {job.salary_range}
-                          </span>
-                        )}
-                      </div>
-                    </div>
-
-                    {/* Job Title */}
-                    <h3 className="text-base sm:text-lg font-bold text-[#1a1053] group-hover:text-[#e20b27] transition-colors leading-snug mb-2">
-                      <Link href={`/careers/${job.slug}`} className="focus:outline-none">
-                        {job.title}
-                      </Link>
-                    </h3>
-
-                    {/* Concise Summary (2 lines max) */}
-                    {job.summary && (
-                      <p className="text-slate-500 text-xs sm:text-sm leading-relaxed mb-3.5 line-clamp-2">
-                        {job.summary}
-                      </p>
+                <div className="min-w-0 flex-1">
+                  <div className="mb-1.5 flex flex-wrap items-center gap-2">
+                    {job.department && (
+                      <span className="rounded-full border border-indigo-100 bg-indigo-50 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#1a1053]">
+                        {job.department}
+                      </span>
                     )}
-
-                    {/* Compact Meta Row */}
-                    <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-[11px] text-slate-500 font-medium mb-3.5">
-                      {job.location && (
-                        <span className="inline-flex items-center gap-1">
-                          <MapPin size={12} className="text-slate-400" />
-                          {job.location.split(',')[0]}
-                        </span>
-                      )}
-                      {job.experience && (
-                        <span className="inline-flex items-center gap-1">
-                          <Briefcase size={12} className="text-slate-400" />
-                          {job.experience}
-                        </span>
-                      )}
-                      {job.openings > 1 && (
-                        <span className="inline-flex items-center gap-1 text-emerald-700 font-semibold">
-                          <Users size={12} />
-                          {job.openings} Openings
-                        </span>
-                      )}
-                    </div>
+                    {job.work_mode && (
+                      <span className="rounded-full border border-emerald-200/70 bg-emerald-50 px-2.5 py-0.5 text-[10px] font-semibold text-emerald-700">
+                        {job.work_mode}
+                      </span>
+                    )}
                   </div>
-
-                  {/* Card Bottom: Skill Tags & Quick Apply Button */}
-                  <div className="pt-3 border-t border-slate-100 flex items-center justify-between gap-2 mt-auto">
-                    <div className="flex flex-wrap gap-1">
-                      {skills.slice(0, 3).map((skill) => (
-                        <span
-                          key={skill}
-                          className="text-[10px] font-medium text-slate-500 bg-slate-100 px-2 py-0.5 rounded"
-                        >
-                          #{skill}
-                        </span>
-                      ))}
-                    </div>
-
-                    <Link
-                      href={`/careers/${job.slug}`}
-                      className="inline-flex items-center gap-1 px-3.5 py-1.5 rounded-full bg-slate-100 group-hover:bg-[#1a1053] group-hover:text-white text-[#1a1053] text-xs font-bold transition-all duration-200 shrink-0"
-                    >
-                      <span>Apply</span>
-                      <ArrowUpRight size={13} className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                    </Link>
+                  <h3 className="mb-1 text-lg font-bold leading-snug text-[#1a1053] transition-colors group-hover:text-[#e20b27]">
+                    {job.title}
+                  </h3>
+                  {job.summary && <p className="mb-2.5 line-clamp-1 text-sm text-slate-700">{job.summary}</p>}
+                  <div className="flex flex-wrap items-center gap-x-5 gap-y-1 text-xs font-medium text-slate-600">
+                    {job.location && (
+                      <span className="inline-flex items-center gap-1.5"><MapPin size={13} className="text-slate-400" />{job.location.split(',')[0]}</span>
+                    )}
+                    {job.experience && (
+                      <span className="inline-flex items-center gap-1.5"><Briefcase size={13} className="text-slate-400" />{job.experience}</span>
+                    )}
+                    {job.openings > 1 && (
+                      <span className="inline-flex items-center gap-1.5 font-semibold text-emerald-700"><Users size={13} />{job.openings} openings</span>
+                    )}
                   </div>
                 </div>
-              );
-            })}
+
+                <div className="flex shrink-0 items-center justify-between gap-4 sm:flex-col sm:items-end sm:gap-2">
+                  {job.salary_range && (
+                    <span className="rounded-full border border-rose-100 bg-rose-50 px-3 py-1 text-[11px] font-semibold text-[#e20b27]">
+                      {job.salary_range}
+                    </span>
+                  )}
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-[#1a1053] px-5 py-2 text-sm font-bold text-white transition-all group-hover:bg-[#e20b27]">
+                    Apply <ArrowRight size={14} className="transition-transform group-hover:translate-x-0.5" />
+                  </span>
+                </div>
+              </Link>
+            ))}
           </div>
         ) : (
           <div className="text-center bg-white rounded-2xl p-8 border border-slate-200">

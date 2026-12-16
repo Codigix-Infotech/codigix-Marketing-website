@@ -32,7 +32,7 @@ export default function AboutHero() {
                 </span>
               </div>
 
-              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#1a1053] tracking-tight leading-[1.15]">
+              <h1 className="text-3xl sm:text-4xl lg:text-[2.6rem] font-semibold text-[#1a1053] tracking-tight leading-[1.15]">
                 About <br className="hidden md:block" />
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">
                   Codigix Infotech

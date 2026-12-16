@@ -1,35 +1,73 @@
 'use client';
 
 import { useRef, useState } from 'react';
-import { CheckCircle2, FileText, Loader2, UploadCloud } from 'lucide-react';
+import {
+  Briefcase, Building2, CheckCircle2, FileText, Link2, Linkedin, Loader2, Mail, Phone, Send, UploadCloud, User, X,
+  type LucideIcon,
+} from 'lucide-react';
 import { submitPublic } from '@/lib/public-client';
 
-const input =
-  'w-full bg-slate-50 border border-slate-200 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white transition-all';
-const label = 'block text-xs font-bold text-slate-500 mb-1';
 const MAX_MB = 5;
+
+const inputCls =
+  'w-full rounded-xl border border-slate-300 bg-white py-3 pl-11 pr-4 text-sm text-slate-900 placeholder:text-slate-500 shadow-sm transition-all focus:border-indigo-500 focus:outline-none focus:ring-4 focus:ring-indigo-500/10';
+const labelCls = 'mb-1.5 block text-xs font-bold uppercase tracking-wider text-slate-700';
+
+function Field({
+  id, label, icon: Icon, required, children,
+}: { id: string; label: string; icon: LucideIcon; required?: boolean; children: React.ReactNode }) {
+  return (
+    <div>
+      <label htmlFor={id} className={labelCls}>
+        {label}
+        {required && <span className="text-[#e20b27]"> *</span>}
+      </label>
+      <div className="relative">
+        <Icon size={17} className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-slate-500" aria-hidden />
+        {children}
+      </div>
+    </div>
+  );
+}
+
+function Group({ title }: { title: string }) {
+  return (
+    <div className="flex items-center gap-3 pt-1">
+      <span className="h-px w-6 bg-[#e20b27]" />
+      <h3 className="!text-[11px] !font-extrabold uppercase !tracking-widest !text-[#e20b27]">{title}</h3>
+      <span className="h-px flex-1 bg-slate-200" />
+    </div>
+  );
+}
 
 export default function ApplicationForm({ jobId, jobTitle }: { jobId?: number; jobTitle?: string }) {
   const [state, setState] = useState<'idle' | 'loading' | 'done'>('idle');
   const [error, setError] = useState('');
   const [fileName, setFileName] = useState('');
+  const [fileSize, setFileSize] = useState('');
+  const [cover, setCover] = useState('');
   const fileRef = useRef<HTMLInputElement>(null);
+
+  function clearFile() {
+    if (fileRef.current) fileRef.current.value = '';
+    setFileName('');
+    setFileSize('');
+  }
 
   function onFile(e: React.ChangeEvent<HTMLInputElement>) {
     const file = e.target.files?.[0];
     setError('');
-    if (!file) return setFileName('');
+    if (!file) return clearFile();
     if (!/\.(pdf|docx?)$/i.test(file.name)) {
       setError('Resume must be a PDF, DOC or DOCX file');
-      e.target.value = '';
-      return setFileName('');
+      return clearFile();
     }
     if (file.size > MAX_MB * 1024 * 1024) {
       setError(`Resume must be smaller than ${MAX_MB} MB`);
-      e.target.value = '';
-      return setFileName('');
+      return clearFile();
     }
     setFileName(file.name);
+    setFileSize(file.size > 1024 * 1024 ? `${(file.size / 1024 / 1024).toFixed(1)} MB` : `${Math.max(1, Math.round(file.size / 1024))} KB`);
   }
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
@@ -43,7 +81,8 @@ export default function ApplicationForm({ jobId, jobTitle }: { jobId?: number; j
       await submitPublic('/jobs/apply', data);
       setState('done');
       form.reset();
-      setFileName('');
+      clearFile();
+      setCover('');
     } catch (err) {
       setError((err as Error).message);
       setState('idle');
@@ -52,62 +91,99 @@ export default function ApplicationForm({ jobId, jobTitle }: { jobId?: number; j
 
   if (state === 'done') {
     return (
-      <div className="text-center py-10" role="status">
-        <CheckCircle2 size={48} className="mx-auto text-emerald-500 mb-4" />
-        <h3 className="text-xl font-semibold text-[#1a1053] mb-2">Application received!</h3>
-        <p className="text-slate-500">
-          Thanks for applying{jobTitle ? ` for ${jobTitle}` : ''}. Our team reviews every application and will contact you if there's a fit.
+      <div className="py-10 text-center" role="status">
+        <span className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-emerald-50 text-emerald-500">
+          <CheckCircle2 size={36} />
+        </span>
+        <h3 className="mb-2 !text-xl !font-semibold !text-[#1a1053]">Application received!</h3>
+        <p className="mx-auto max-w-md text-slate-700">
+          Thanks for applying{jobTitle ? ` for ${jobTitle}` : ''}. Our team reviews every application and will contact you if there&apos;s a fit.
         </p>
       </div>
     );
   }
 
   return (
-    <form onSubmit={onSubmit} className="space-y-4">
+    <form onSubmit={onSubmit} className="space-y-5">
       <input type="text" name="website_url" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-        <div>
-          <label htmlFor="app-name" className={label}>Full Name *</label>
-          <input id="app-name" name="name" required maxLength={160} autoComplete="name" className={input} />
-        </div>
-        <div>
-          <label htmlFor="app-email" className={label}>Email *</label>
-          <input id="app-email" name="email" type="email" required autoComplete="email" className={input} />
-        </div>
-        <div>
-          <label htmlFor="app-phone" className={label}>Phone</label>
-          <input id="app-phone" name="phone" type="tel" maxLength={40} autoComplete="tel" className={input} />
-        </div>
-        <div>
-          <label htmlFor="app-exp" className={label}>Total Experience</label>
-          <input id="app-exp" name="experience" maxLength={80} placeholder="e.g. 2 years" className={input} />
-        </div>
-        <div>
-          <label htmlFor="app-company" className={label}>Current Company</label>
-          <input id="app-company" name="current_company" maxLength={160} className={input} />
-        </div>
-        <div>
-          <label htmlFor="app-linkedin" className={label}>LinkedIn URL</label>
-          <input id="app-linkedin" name="linkedin_url" type="url" placeholder="https://linkedin.com/in/…" className={input} />
-        </div>
+
+      <Group title="About you" />
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+        <Field id="app-name" label="Full name" icon={User} required>
+          <input id="app-name" name="name" required maxLength={160} autoComplete="name" placeholder="Your full name" className={inputCls} />
+        </Field>
+        <Field id="app-email" label="Email" icon={Mail} required>
+          <input id="app-email" name="email" type="email" required autoComplete="email" placeholder="you@example.com" className={inputCls} />
+        </Field>
+        <Field id="app-phone" label="Phone" icon={Phone}>
+          <input id="app-phone" name="phone" type="tel" maxLength={40} autoComplete="tel" placeholder="Optional" className={inputCls} />
+        </Field>
+        <Field id="app-linkedin" label="LinkedIn" icon={Linkedin}>
+          <input id="app-linkedin" name="linkedin_url" type="url" placeholder="linkedin.com/in/yourname" className={inputCls} />
+        </Field>
       </div>
-      <div>
-        <label htmlFor="app-portfolio" className={label}>Portfolio / Work Samples URL</label>
-        <input id="app-portfolio" name="portfolio_url" type="url" placeholder="https://…" className={input} />
+
+      <Group title="Your experience" />
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+        <Field id="app-exp" label="Total experience" icon={Briefcase}>
+          <input id="app-exp" name="experience" maxLength={80} placeholder="e.g. 2 years" className={inputCls} />
+        </Field>
+        <Field id="app-company" label="Current company" icon={Building2}>
+          <input id="app-company" name="current_company" maxLength={160} placeholder="Where you work now" className={inputCls} />
+        </Field>
       </div>
+      <Field id="app-portfolio" label="Portfolio / work samples" icon={Link2}>
+        <input id="app-portfolio" name="portfolio_url" type="url" placeholder="https://your-portfolio.com" className={inputCls} />
+      </Field>
+
+      <Group title="Your application" />
       <div>
-        <label htmlFor="app-cover" className={label}>Why do you want to join Codigix?</label>
-        <textarea id="app-cover" name="cover_letter" rows={4} maxLength={5000} className={input} />
+        <div className="mb-1.5 flex items-center justify-between">
+          <label htmlFor="app-cover" className={`${labelCls} !mb-0`}>Why do you want to join Codigix?</label>
+          <span className="text-xs text-slate-600">{cover.length}/5000</span>
+        </div>
+        <textarea
+          id="app-cover"
+          name="cover_letter"
+          rows={4}
+          maxLength={5000}
+          value={cover}
+          onChange={(e) => setCover(e.target.value)}
+          placeholder="Tell us a little about yourself and the kind of work you enjoy…"
+          className="w-full resize-y rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 placeholder:text-slate-500 shadow-sm transition-all focus:border-indigo-500 focus:outline-none focus:ring-4 focus:ring-indigo-500/10"
+        />
       </div>
+
       <div>
-        <span className={label}>Resume * (PDF, DOC, DOCX · max {MAX_MB} MB)</span>
-        <label
-          htmlFor="app-resume"
-          className="flex items-center gap-3 cursor-pointer border-2 border-dashed border-slate-200 hover:border-indigo-400 rounded-xl px-4 py-5 bg-slate-50/60 transition-colors"
-        >
-          {fileName ? <FileText className="text-indigo-600 shrink-0" /> : <UploadCloud className="text-slate-400 shrink-0" />}
-          <span className="text-sm text-slate-600 truncate">{fileName || 'Click to upload your resume'}</span>
-        </label>
+        <span className={labelCls}>
+          Resume <span className="text-[#e20b27]">*</span>{' '}
+          <span className="font-medium normal-case tracking-normal text-slate-600">(PDF, DOC or DOCX, max {MAX_MB} MB)</span>
+        </span>
+        {fileName ? (
+          <div className="flex items-center gap-3 rounded-xl border border-emerald-200 bg-emerald-50/60 px-4 py-3.5">
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white text-emerald-600 shadow-sm">
+              <FileText size={20} />
+            </span>
+            <div className="min-w-0 flex-1">
+              <p className="truncate text-sm font-semibold text-slate-900">{fileName}</p>
+              <p className="text-xs text-slate-600">{fileSize} · ready to upload</p>
+            </div>
+            <button type="button" onClick={clearFile} aria-label="Remove file" className="rounded-full p-1.5 text-slate-500 transition-colors hover:bg-white hover:text-[#e20b27]">
+              <X size={16} />
+            </button>
+          </div>
+        ) : (
+          <label
+            htmlFor="app-resume"
+            className="flex cursor-pointer flex-col items-center gap-1.5 rounded-xl border-2 border-dashed border-slate-300 bg-slate-50/70 px-4 py-6 text-center transition-colors hover:border-indigo-400 hover:bg-indigo-50/40"
+          >
+            <span className="flex h-11 w-11 items-center justify-center rounded-full bg-white text-indigo-600 shadow-sm">
+              <UploadCloud size={22} />
+            </span>
+            <span className="text-sm font-semibold text-[#1a1053]">Click to upload your resume</span>
+            <span className="text-xs text-slate-600">PDF, DOC or DOCX up to {MAX_MB} MB</span>
+          </label>
+        )}
         <input
           ref={fileRef}
           id="app-resume"
@@ -119,18 +195,24 @@ export default function ApplicationForm({ jobId, jobTitle }: { jobId?: number; j
           className="sr-only"
         />
       </div>
-      <p className="text-xs text-slate-500 leading-snug">
-        Please share only information relevant to your application, and do not include unnecessary sensitive personal information. Your details are used only to assess your application, in line with our <a href="/privacy" className="underline">Privacy Policy</a>.
-      </p>
-      {error && <p role="alert" className="text-sm text-red-600 bg-red-50 border border-red-100 rounded-lg px-4 py-2">{error}</p>}
+
+      {error && (
+        <p role="alert" className="rounded-xl border border-red-100 bg-red-50 px-4 py-2.5 text-sm text-red-700">{error}</p>
+      )}
+
       <button
         type="submit"
         disabled={state === 'loading'}
-        className="w-full bg-primary-text hover:bg-primary-accent text-white font-bold py-3 rounded-xl transition-colors disabled:opacity-70 inline-flex items-center justify-center gap-2"
+        className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#1a1053] to-[#2a1a85] py-3.5 text-sm font-bold text-white shadow-lg shadow-[#1a1053]/20 transition-all hover:shadow-xl hover:brightness-110 disabled:opacity-70"
       >
-        {state === 'loading' && <Loader2 size={18} className="animate-spin" />}
+        {state === 'loading' ? <Loader2 size={18} className="animate-spin" /> : <Send size={16} />}
         {state === 'loading' ? 'Submitting…' : 'Submit Application'}
       </button>
+
+      <p className="text-center text-xs leading-relaxed text-slate-600">
+        Please share only information relevant to your application, and do not include unnecessary sensitive personal information. Your details are used only to assess your application, in line with our{' '}
+        <a href="/privacy" className="underline hover:text-[#1a1053]">Privacy Policy</a>.
+      </p>
     </form>
   );
 }
