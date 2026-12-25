@@ -105,35 +105,35 @@ export default function ApplicationForm({ jobId, jobTitle }: { jobId?: number; j
 
   return (
     <form onSubmit={onSubmit} className="space-y-5">
-      <input type="text" name="website_url" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
+      <input aria-label="Website url" type="text" name="website_url" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
 
       <Group title="About you" />
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
         <Field id="app-name" label="Full name" icon={User} required>
-          <input id="app-name" name="name" required maxLength={160} autoComplete="name" placeholder="Your full name" className={inputCls} />
+          <input aria-label="Your full name" id="app-name" name="name" required maxLength={160} autoComplete="name" placeholder="Your full name" className={inputCls} />
         </Field>
         <Field id="app-email" label="Email" icon={Mail} required>
-          <input id="app-email" name="email" type="email" required autoComplete="email" placeholder="you@example.com" className={inputCls} />
+          <input aria-label="You@example.com" id="app-email" name="email" type="email" required autoComplete="email" placeholder="you@example.com" className={inputCls} />
         </Field>
         <Field id="app-phone" label="Phone" icon={Phone}>
-          <input id="app-phone" name="phone" type="tel" maxLength={40} autoComplete="tel" placeholder="Optional" className={inputCls} />
+          <input aria-label="Optional" id="app-phone" name="phone" type="tel" maxLength={40} autoComplete="tel" placeholder="Optional" className={inputCls} />
         </Field>
         <Field id="app-linkedin" label="LinkedIn" icon={Linkedin}>
-          <input id="app-linkedin" name="linkedin_url" type="url" placeholder="linkedin.com/in/yourname" className={inputCls} />
+          <input aria-label="Linkedin.com/in/yourname" id="app-linkedin" name="linkedin_url" type="url" placeholder="linkedin.com/in/yourname" className={inputCls} />
         </Field>
       </div>
 
       <Group title="Your experience" />
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
         <Field id="app-exp" label="Total experience" icon={Briefcase}>
-          <input id="app-exp" name="experience" maxLength={80} placeholder="e.g. 2 years" className={inputCls} />
+          <input aria-label="E.g. 2 years" id="app-exp" name="experience" maxLength={80} placeholder="e.g. 2 years" className={inputCls} />
         </Field>
         <Field id="app-company" label="Current company" icon={Building2}>
-          <input id="app-company" name="current_company" maxLength={160} placeholder="Where you work now" className={inputCls} />
+          <input aria-label="Where you work now" id="app-company" name="current_company" maxLength={160} placeholder="Where you work now" className={inputCls} />
         </Field>
       </div>
       <Field id="app-portfolio" label="Portfolio / work samples" icon={Link2}>
-        <input id="app-portfolio" name="portfolio_url" type="url" placeholder="https://your-portfolio.com" className={inputCls} />
+        <input aria-label="Https://your portfolio.com" id="app-portfolio" name="portfolio_url" type="url" placeholder="https://your-portfolio.com" className={inputCls} />
       </Field>
 
       <Group title="Your application" />
@@ -142,7 +142,7 @@ export default function ApplicationForm({ jobId, jobTitle }: { jobId?: number; j
           <label htmlFor="app-cover" className={`${labelCls} !mb-0`}>Why do you want to join Codigix?</label>
           <span className="text-xs text-slate-600">{cover.length}/5000</span>
         </div>
-        <textarea
+        <textarea aria-label="Cover letter"
           id="app-cover"
           name="cover_letter"
           rows={4}
@@ -184,7 +184,7 @@ export default function ApplicationForm({ jobId, jobTitle }: { jobId?: number; j
             <span className="text-xs text-slate-600">PDF, DOC or DOCX up to {MAX_MB} MB</span>
           </label>
         )}
-        <input
+        <input aria-label="Resume"
           ref={fileRef}
           id="app-resume"
           name="resume"

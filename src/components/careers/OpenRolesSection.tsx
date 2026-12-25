@@ -69,7 +69,7 @@ export default function OpenRolesSection({ jobs }: OpenRolesSectionProps) {
           {/* Quick Search */}
           <div className="relative w-full sm:w-64 shrink-0">
             <Search size={15} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 pointer-events-none" />
-            <input
+            <input aria-label="Search by role or skill…"
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}

@@ -124,7 +124,7 @@ export default function BookMeetingModal({ services }: { services?: string[] }) 
               </div>
             ) : (
               <form onSubmit={submit} className="px-6 pb-5 pt-4">
-                <input type="text" name="website_url" tabIndex={-1} autoComplete="off" value={form.website_url} onChange={set('website_url')} className="hidden" aria-hidden="true" />
+                <input aria-label="Website url" type="text" name="website_url" tabIndex={-1} autoComplete="off" value={form.website_url} onChange={set('website_url')} className="hidden" aria-hidden="true" />
 
                 <div className="grid gap-x-8 gap-y-4 md:grid-cols-2">
                   {/* Left: what & when */}
@@ -183,18 +183,18 @@ export default function BookMeetingModal({ services }: { services?: string[] }) 
                     </div>
                     <div>
                       <label className={labelCls} htmlFor="bm-msg">Anything we should know?</label>
-                      <textarea id="bm-msg" rows={2} maxLength={3000} value={form.message} onChange={set('message')} className={`${inputCls} resize-none`} placeholder="Goals, current challenges, questions…" />
+                      <textarea aria-label="Goals, current challenges, questions…" id="bm-msg" rows={2} maxLength={3000} value={form.message} onChange={set('message')} className={`${inputCls} resize-none`} placeholder="Goals, current challenges, questions…" />
                     </div>
                   </div>
 
                   {/* Right: who */}
                   <div className="space-y-3.5">
-                    <div><label className={labelCls} htmlFor="bm-name">Full name <span className="text-[#e20b27]">*</span></label><input id="bm-name" required maxLength={160} value={form.name} onChange={set('name')} className={inputCls} placeholder="Your name" /></div>
-                    <div><label className={labelCls} htmlFor="bm-email">Email <span className="text-[#e20b27]">*</span></label><input id="bm-email" type="email" required value={form.email} onChange={set('email')} className={inputCls} placeholder="you@company.com" /></div>
-                    <div><label className={labelCls} htmlFor="bm-phone">Phone / WhatsApp <span className="text-[#e20b27]">*</span></label><input id="bm-phone" type="tel" required maxLength={40} value={form.phone} onChange={set('phone')} className={inputCls} placeholder="+91 …" /></div>
+                    <div><label className={labelCls} htmlFor="bm-name">Full name <span className="text-[#e20b27]">*</span></label><input aria-label="Your name" id="bm-name" required maxLength={160} value={form.name} onChange={set('name')} className={inputCls} placeholder="Your name" /></div>
+                    <div><label className={labelCls} htmlFor="bm-email">Email <span className="text-[#e20b27]">*</span></label><input aria-label="You@company.com" id="bm-email" type="email" required value={form.email} onChange={set('email')} className={inputCls} placeholder="you@company.com" /></div>
+                    <div><label className={labelCls} htmlFor="bm-phone">Phone / WhatsApp <span className="text-[#e20b27]">*</span></label><input aria-label="+91 …" id="bm-phone" type="tel" required maxLength={40} value={form.phone} onChange={set('phone')} className={inputCls} placeholder="+91 …" /></div>
                     <div className="grid grid-cols-2 gap-3">
-                      <div><label className={labelCls} htmlFor="bm-company">Company / clinic</label><input id="bm-company" maxLength={160} value={form.company} onChange={set('company')} className={inputCls} placeholder="Business name" /></div>
-                      <div><label className={labelCls} htmlFor="bm-desig">Your role</label><input id="bm-desig" maxLength={120} value={form.designation} onChange={set('designation')} className={inputCls} placeholder="e.g. Owner" /></div>
+                      <div><label className={labelCls} htmlFor="bm-company">Company / clinic</label><input aria-label="Business name" id="bm-company" maxLength={160} value={form.company} onChange={set('company')} className={inputCls} placeholder="Business name" /></div>
+                      <div><label className={labelCls} htmlFor="bm-desig">Your role</label><input aria-label="E.g. owner" id="bm-desig" maxLength={120} value={form.designation} onChange={set('designation')} className={inputCls} placeholder="e.g. Owner" /></div>
                     </div>
                   </div>
                 </div>

@@ -177,7 +177,7 @@ export default function BlogHero({
                 size={18}
                 className="absolute left-5 text-indigo-200/60 pointer-events-none"
               />
-              <input
+              <input aria-label="Search seo guides, ad strategy, websites, e commerce…"
                 id="hero-blog-search"
                 name="q"
                 defaultValue={searchQuery}

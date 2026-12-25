@@ -120,7 +120,7 @@ export default function ContactForm({
   return (
     <form onSubmit={onSubmit} className="space-y-6">
       {/* Honeypot: hidden from people, filled by bots */}
-      <input type="text" name="website_url" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
+      <input aria-label="Website url" type="text" name="website_url" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
 
       <div className="flex items-start justify-between gap-4">
         <div>
@@ -139,16 +139,16 @@ export default function ContactForm({
         </legend>
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
           <Field id="first_name" label="Name *" icon={User}>
-            <input id="first_name" name="first_name" required maxLength={120} autoComplete="name" className={field} placeholder="Your full name" />
+            <input aria-label="Your full name" id="first_name" name="first_name" required maxLength={120} autoComplete="name" className={field} placeholder="Your full name" />
           </Field>
           <Field id="company" label="Business / Organisation" icon={Building2}>
-            <input id="company" name="company" maxLength={160} autoComplete="organization" className={field} placeholder="Your business name" />
+            <input aria-label="Your business name" id="company" name="company" maxLength={160} autoComplete="organization" className={field} placeholder="Your business name" />
           </Field>
           <Field id="email" label="Work Email *" icon={Mail}>
-            <input id="email" name="email" type="email" required autoComplete="email" className={field} placeholder="you@company.com" />
+            <input aria-label="You@company.com" id="email" name="email" type="email" required autoComplete="email" className={field} placeholder="you@company.com" />
           </Field>
           <Field id="phone" label="Phone (optional)" icon={Phone}>
-            <input id="phone" name="phone" type="tel" maxLength={40} autoComplete="tel" className={field} placeholder="Optional" />
+            <input aria-label="Optional" id="phone" name="phone" type="tel" maxLength={40} autoComplete="tel" className={field} placeholder="Optional" />
           </Field>
         </div>
       </fieldset>
@@ -160,7 +160,7 @@ export default function ContactForm({
         </legend>
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
           <Field id="industry" label="Industry" icon={Briefcase}>
-            <select id="industry" name="industry" className={`${field} appearance-none pr-10`} defaultValue="">
+            <select aria-label="Industry" id="industry" name="industry" className={`${field} appearance-none pr-10`} defaultValue="">
               <option value="">Select industry</option>
               {INDUSTRIES.map((s) => (
                 <option key={s} value={s}>{s}</option>
@@ -169,7 +169,7 @@ export default function ContactForm({
             <ChevronDown size={16} className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-slate-400" />
           </Field>
           <Field id="service" label="Service of Interest" icon={Layers}>
-            <select id="service" name="service" className={`${field} appearance-none pr-10`} defaultValue="">
+            <select aria-label="Service" id="service" name="service" className={`${field} appearance-none pr-10`} defaultValue="">
               <option value="">Select service</option>
               {services.map((s) => (
                 <option key={s} value={s}>{s}</option>
@@ -213,7 +213,7 @@ export default function ContactForm({
             </label>
             <span className="text-[11px] text-slate-400">{brief.length}/{MAX_MESSAGE}</span>
           </div>
-          <textarea
+          <textarea aria-label="Message"
             id="message"
             name="message"
             rows={5}
