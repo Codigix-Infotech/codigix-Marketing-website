@@ -6,7 +6,7 @@ import FaqAccordion from '@/components/ui/FaqAccordion';
 export default function FaqSection() {
   const faqs = [
     {
-      question: "Do you work only with healthcare organizations?",
+      question: "Do you work only with healthcare organizations in Pimpri-Chinchwad?",
       answer: "No. Codigix Infotech works across healthcare institutions, enterprises, and commercial businesses. For healthcare engagements we follow NMC ethical communication principles (and NDC or AYUSH guidelines where relevant), prioritize accurate institutional information, and align data handling with the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023 (and 2025 Rules)."
     },
     {
@@ -26,7 +26,7 @@ export default function FaqSection() {
   return (
     <FaqAccordion
       faqs={faqs.map((f) => ({ q: f.question, a: f.answer }))}
-      subtitle="Everything you need to know about partnering with Codigix."
+      subtitle="Everything you need to know about partnering with Codigix Infotech, a digital marketing agency in Pimpri-Chinchwad."
     />
   );
 }

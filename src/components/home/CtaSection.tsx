@@ -7,7 +7,7 @@ import { openBookMeeting } from '@/components/forms/BookMeetingModal';
 import Link from 'next/link';
 
 const STEPS = [
-  { icon: MessageSquareText, title: 'Tell us your goals', text: 'Share your business, audience and what you want to improve.' },
+  { icon: MessageSquareText, title: 'Tell us your goals', text: 'Share your business, audience and what you want to improve in SEO, Google Ads or social media.' },
   { icon: SearchCheck, title: 'We review & advise', text: 'Our team reviews your enquiry and suggests a suitable approach.' },
   { icon: Route, title: 'Agree a clear plan', text: 'Scope, timelines and reporting agreed before work begins.' },
 ];
@@ -29,7 +29,7 @@ export default function CtaSection() {
         <div className="relative grid items-center gap-10 px-6 py-12 sm:px-10 lg:grid-cols-[1.05fr_1fr] lg:px-14 lg:py-14">
           <div>
             <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-xs font-semibold !text-white">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#e20b27]" /> Plan Your Next Digital Step
+              <span className="h-1.5 w-1.5 rounded-full bg-[#e20b27]" /> Plan Your Next Digital Marketing Step in Pimpri-Chinchwad
             </span>
             <h2 className="mt-5 text-3xl font-medium leading-[1.12] !text-white sm:text-4xl lg:text-[44px]">
               Let&apos;s Talk About <br />
@@ -43,7 +43,7 @@ export default function CtaSection() {
                 Let&apos;s Discuss Your Goals <ArrowRight size={16} className="transition-transform group-hover:translate-x-0.5" />
               </Link>
               <button type="button" onClick={openBookMeeting} className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 px-6 py-3 text-sm font-semibold !text-white transition hover:bg-white/20">
-                <CalendarCheck size={16} /> Book a Business Meeting
+                <CalendarCheck size={16} /> Book a Digital Marketing Consultation in Pune
               </button>
               <Link href="/services" className="text-sm font-medium !text-white/90 underline-offset-4 hover:underline">
                 Explore Our Services →

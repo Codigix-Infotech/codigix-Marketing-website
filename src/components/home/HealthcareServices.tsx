@@ -36,7 +36,7 @@ export default function HealthcareServices() {
             <div className="flex items-center gap-1.5 rounded-full bg-gradient-to-r from-[#1a1053] to-[#382f7c] px-3.5 py-1 text-[11px] font-medium uppercase tracking-wider text-white shadow-sm">
               <Stethoscope size={11} /> Healthcare
             </div>
-            <h3 className="text-xl font-semibold text-[#1a1053]">Healthcare Specialities We Work With</h3>
+            <h3 className="text-xl font-semibold text-[#1a1053]">Healthcare Specialities We Serve in Pimpri-Chinchwad</h3>
           </div>
           <Link href="/contact-us" className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-[#1a1053] transition hover:text-[#e20b27]">
             Compliance-reviewed healthcare work <ArrowRight size={14} />
