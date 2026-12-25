@@ -1,4 +1,5 @@
 "use client";
+import PageAnswers from "@/components/growzen/PageAnswers";
 import FaqAccordion from '@/components/ui/FaqAccordion';
 
 import React, { useState, useRef, useEffect } from 'react';
@@ -1240,6 +1241,7 @@ export default function PaidAdvertisementsPage() {
         </section>
 
       </div>
+      <PageAnswers path="/paid-advertisements-ppc" />
     </div>
   );
 }

@@ -214,6 +214,87 @@
     "page_sha": "373b85370341",
     "updated": "2026-12-25"
   },
+  "/newsletter": {
+    "at": "2026-12-25",
+    "skipped": "very little text on the page"
+  },
+  "/paid-advertisements-ppc": {
+    "answer": "This page explains the paid advertising services of Codigix Infotech Pvt. Ltd. in Pimpri-Chinchwad, covering Google Search and Display ads, Meta ads, YouTube ads and campaign setup with a transparent, policy-aware process. It is for businesses and organizations that want accurate, transparent paid campaigns.",
+    "faq": [
+      {
+        "a": "Codigix Infotech offers Google Search and Display campaigns, Meta (Facebook and Instagram) campaigns, YouTube ads, and campaign setup with keyword and audience structure. Each service is built around factual, policy-aligned messaging.",
+        "q": "What paid advertising services does Codigix Infotech offer?"
+      },
+      {
+        "a": "The company provides transparent reporting on ad spend, and its fees are service-based and agreed in advance.",
+        "q": "How does Codigix Infotech handle ad reporting and fees?"
+      },
+      {
+        "a": "Yes. Campaigns are reviewed against platform advertising policies, and sector-specific rules where they apply, before launch.",
+        "q": "Are campaigns reviewed before they launch?"
+      },
+      {
+        "a": "Codigix Infotech Pvt. Ltd. is located in Pimpri-Chinchwad, Pune, with its office at MIDC, Pimpri Colony.",
+        "q": "Where is Codigix Infotech located?"
+      }
+    ],
+    "page_sha": "02c9875d3a57",
+    "updated": "2026-12-25"
+  },
+  "/services": {
+    "answer": "This page lists the digital marketing and technology services offered by Codigix Infotech Pvt. Ltd., including SEO, Google Ads, social media, branding, website development and healthcare communication. It is for business owners and decision-makers in Pune and Pimpri-Chinchwad who want connected digital activities planned around their goals.",
+    "faq": [
+      {
+        "a": "Codigix Infotech offers search engine optimization, Google Ads and Meta Ads management, social media marketing, branding and creative design, website design and development, e-commerce marketing, video production, and technology and automation solutions. Healthcare communication services are also listed.",
+        "q": "What services does Codigix Infotech offer?"
+      },
+      {
+        "a": "The services are aimed at businesses across industries that want to plan and execute connected digital activities. The page also notes that healthcare organisations are served with a compliance-reviewed approach.",
+        "q": "Who is Codigix Infotech's digital marketing service for?"
+      },
+      {
+        "a": "Codigix Infotech Pvt. Ltd. is located in Pimpri-Chinchwad, Pune, and describes itself as a digital marketing agency in PCMC serving Pune and Pimpri-Chinchwad.",
+        "q": "Where is Codigix Infotech located?"
+      },
+      {
+        "a": "Yes. The page lists AI Search Optimization, described as improving a brand's visibility across ChatGPT, Gemini and Google AI Overviews through structured data, clear content architecture and authoritative business information.",
+        "q": "Does Codigix Infotech provide AI search optimization?"
+      },
+      {
+        "a": "The page says work starts with business-first discovery, with clear scope, timelines and deliverables and transparent reporting. Paid campaigns are described with defined objectives, clear budgets and transparent reporting.",
+        "q": "How does Codigix Infotech approach reporting and scope?"
+      }
+    ],
+    "page_sha": "eb3441eb66a8",
+    "updated": "2026-12-25"
+  },
+  "/social-media-marketing": {
+    "answer": "This page describes Codigix Infotech's social media marketing services for brands in Pimpri-Chinchwad, covering platform planning, content calendars, post and short-form video creative, community guidelines and monthly reviews. It is aimed at business owners who want a consistent, relevant social media presence.",
+    "faq": [
+      {
+        "a": "Codigix Infotech offers platform and audience planning, content pillars and calendars, post, carousel, story and short-form video creative, captions and publishing coordination, community management guidelines, and monthly content and performance reviews. Paid social coordination is also included where appropriate.",
+        "q": "What social media marketing services does Codigix Infotech offer?"
+      },
+      {
+        "a": "The service is aimed at businesses in Pimpri-Chinchwad that want to share useful information, present products and services, and communicate updates through a consistent, relevant social media presence.",
+        "q": "Who is social media marketing from Codigix Infotech for?"
+      },
+      {
+        "a": "Codigix Infotech works with agreed guidelines for responding to comments and messages, with clear escalation workflows for anything that needs the business team to handle.",
+        "q": "How does Codigix Infotech handle comments and messages on social media?"
+      },
+      {
+        "a": "The team uses authentic visuals and approved assets, obtains permissions for people, locations, music, footage, trademarks and user-generated content, and does not fabricate testimonials, followers, reviews or engagement.",
+        "q": "How does Codigix Infotech approach content authenticity?"
+      },
+      {
+        "a": "Codigix Infotech Pvt. Ltd. is located in Pimpri-Chinchwad, Pune, at Office No 514, 5th Floor, Brahma Sky Uzuri, MIDC, Pimpri Colony, Pimpri-Chinchwad 411018.",
+        "q": "Where is Codigix Infotech located?"
+      }
+    ],
+    "page_sha": "aa25f0409e83",
+    "updated": "2026-12-25"
+  },
   "_meta": {
     "site": "https://preview.codigix.co"
   }

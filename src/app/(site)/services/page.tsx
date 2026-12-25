@@ -1,4 +1,5 @@
 "use client";
+import PageAnswers from "@/components/growzen/PageAnswers";
 import FaqAccordion from '@/components/ui/FaqAccordion';
 
 import React, { useState, useEffect, useRef } from 'react';
@@ -1676,6 +1677,7 @@ export default function ServicesPage() {
       {/* ============================================================ */}
 
 
+      <PageAnswers path="/services" />
     </div>
   );
 }
