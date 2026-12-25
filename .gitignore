@@ -7,8 +7,6 @@ out
 next-env.d.ts
 backend/node_modules
 backend/.env
-backend/uploads/*
-!backend/uploads/.gitkeep
 backend/private_uploads/**
 backend/data/
 
