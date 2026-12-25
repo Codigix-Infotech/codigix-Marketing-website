@@ -1,12 +1,14 @@
 {
-  "src/app/(site)/about-us/page.tsx": "b07cf7384755fbb1",
+  "src/app/(site)/about-us/page.tsx": "6abb7eaf204ce446",
   "src/app/(site)/ai-search-optimization/page.tsx": "a07e4b5fc1e7aee9",
-  "src/app/(site)/best-seo-services-in-pcmc/page.tsx": "1c7362591f44adba",
+  "src/app/(site)/best-seo-services-in-pcmc/page.tsx": "a876fcc8365c76ba",
   "src/app/(site)/blog/[slug]/page.tsx": "bcc50ff830b388dd",
   "src/app/(site)/blog/category/[slug]/page.tsx": "490ab3befc4ed21d",
   "src/app/(site)/blog/page.tsx": "75a893d6049d35d4",
   "src/app/(site)/branding-creative-design/page.tsx": "7b05c162b65b2c49",
   "src/app/(site)/careers/[slug]/page.tsx": "acac72653707e4bd",
   "src/app/(site)/careers/page.tsx": "3b54bba09cfd4a59",
-  "src/app/(site)/contact-us/page.tsx": "b81010b459b7d1fb"
+  "src/app/(site)/contact-us/page.tsx": "323cab93ec92dad8",
+  "src/app/(site)/cookies/page.tsx": "45730b945c8c5ec5",
+  "src/app/(site)/disclaimer/page.tsx": "c58ef485ec5a083f"
 }

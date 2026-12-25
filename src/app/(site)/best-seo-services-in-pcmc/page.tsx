@@ -42,15 +42,15 @@ import {
 const whatWeDoList = [
   {
     num: "01",
-    title: "Google Business Profile & listing accuracy",
-    desc: "Accurate location, hours, departments, and service details across the areas you serve in Pimpri-Chinchwad and Pune so people can find correct information.",
+    title: "Google Business Profile management & listing accuracy",
+    desc: "Accurate location, hours, and service details across the areas you serve in Pimpri-Chinchwad and Pune so people can find correct information.",
     icon: MapPin,
     color: "from-blue-600 to-indigo-600",
     bg: "bg-blue-50 text-blue-600 border-blue-200"
   },
   {
     num: "02",
-    title: "Technical Site Audits & Architecture",
+    title: "Technical SEO Audits & Website Architecture",
     desc: "Clean URL structure, indexation health, internal linking, mobile responsiveness, and page speed optimization.",
     icon: Layers,
     color: "from-emerald-600 to-teal-600",

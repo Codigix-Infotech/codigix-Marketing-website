@@ -6,7 +6,7 @@ import { pageMetadata } from '@/lib/page-seo';
 export const generateMetadata = () =>
   pageMetadata({
     title: 'Disclaimer | Codigix Infotech',
-    description: 'Important information about the scope of Codigix Infotech services, informational content and results.',
+    description: 'Important information about the scope of Codigix Infotech digital marketing services in Pimpri-Chinchwad, informational content and results.',
     path: '/disclaimer',
   });
 
