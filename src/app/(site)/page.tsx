@@ -1,3 +1,4 @@
+import PageAnswers from "@/components/growzen/PageAnswers";
 import HeroSection from "@/components/home/HeroSection";
 import ServicesOverview from "@/components/home/ServicesOverview";
 import AiSearchHighlight from "@/components/home/AiSearchHighlight";
@@ -45,6 +46,7 @@ export default async function Home() {
       <ClientLogos clients={clients} />
       <InsightsSection posts={blogs.data} />
       <CtaSection />
+      <PageAnswers path="/" />
     </div>
   );
 }
