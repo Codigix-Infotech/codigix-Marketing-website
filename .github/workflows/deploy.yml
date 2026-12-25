@@ -28,8 +28,16 @@ jobs:
             echo "Navigating to project directory..."
             cd /var/www/codigix-Marketing-website
 
+            echo "Server working tree status before pull:"
+            git status --short | head -20 || true
+
+            # Local edits on the server (if any) are stashed, not deleted, so the pull can't be blocked.
+            if [ -n "$(git status --porcelain --untracked-files=no)" ]; then
+              git stash push -m "auto-stash before deploy $(date +%F-%H%M%S)"
+            fi
+
             echo "Pulling latest changes from Git..."
-            git pull origin main
+            git pull --ff-only origin main
 
             echo "Installing frontend dependencies & building Next.js..."
             npm ci || npm i
