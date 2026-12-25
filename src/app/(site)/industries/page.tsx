@@ -168,7 +168,7 @@ export default function IndustriesPage() {
               8 Sector Groups
             </span>
             <h2 className="font-serif tracking-tight text-3xl text-[#1a1053] lg:text-5xl">
-              Where we <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">support businesses across industries</span>
+              Where we <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">support businesses across industries in Pimpri-Chinchwad and Pune</span>
             </h2>
             <p className="mt-3 text-lg text-slate-700">Find your sector to see how Codigix Infotech plans digital marketing, SEO, website and enquiry journeys around your customers in Pune and Pimpri-Chinchwad.</p>
           </div>

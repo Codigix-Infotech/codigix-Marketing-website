@@ -16,10 +16,10 @@ export default function WhyCodigixSection() {
   const [activeNode, setActiveNode] = useState<number | null>(null);
 
   const points = [
-    "Business-first discovery before recommending channels.",
+    "Business-first discovery before recommending SEO, Google Ads or social media channels.",
     "Integrated thinking across marketing, creative and technology.",
     "Clear scope, timelines and deliverables.",
-    "Reporting that distinguishes activity, platform metrics and business outcomes.",
+    "Reporting that distinguishes activity, platform metrics and business outcomes for your digital marketing campaigns.",
     "Content and campaigns adapted to the relevant industry and audience.",
     "Review processes for privacy, accuracy, permissions and regulated-sector requirements."
   ];
@@ -120,7 +120,7 @@ export default function WhyCodigixSection() {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-blue-600"></span>
               </span>
-              <span>Why Partner With Us</span>
+              <span>Why Partner With Codigix Infotech in Pimpri-Chinchwad</span>
             </div>
             <motion.h2
               initial={{ opacity: 0, transform: "translate(0px, 20px)" }}
