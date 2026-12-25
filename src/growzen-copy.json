@@ -8,11 +8,11 @@
   "src/app/(site)/branding-creative-design/page.tsx": "7b05c162b65b2c49",
   "src/app/(site)/careers/[slug]/page.tsx": "acac72653707e4bd",
   "src/app/(site)/careers/page.tsx": "70bfa9135efda38a",
-  "src/app/(site)/contact-us/page.tsx": "0baa548f767a2df2",
+  "src/app/(site)/contact-us/page.tsx": "6c915b30f5d7f645",
   "src/app/(site)/cookies/page.tsx": "45730b945c8c5ec5",
   "src/app/(site)/disclaimer/page.tsx": "c58ef485ec5a083f",
   "src/app/(site)/ecommerce-marketing/page.tsx": "f708215625336204",
-  "src/app/(site)/industries/page.tsx": "b0422e61f03d0434",
+  "src/app/(site)/industries/page.tsx": "ace99d4994bde8d5",
   "src/app/(site)/medical-content-marketing/page.tsx": "3656ee570555a58c",
   "src/app/(site)/newsletter/page.tsx": "369bceca492a1da3",
   "src/app/(site)/newsletter/unsubscribe/page.tsx": "db280e5c57535f21",
@@ -33,5 +33,8 @@
   "src/components/home/ClientVisuals.tsx": "2c5bc06696216b3d",
   "src/components/home/CtaSection.tsx": "c176a6f478103517",
   "src/components/home/FaqSection.tsx": "cd1fe7760184406e",
-  "src/components/home/HealthcareServices.tsx": "35e906eed1e9bbd2"
+  "src/components/home/HealthcareServices.tsx": "35e906eed1e9bbd2",
+  "src/components/home/HealthcareSpecialities.tsx": "0acbc90f49ad08db",
+  "src/components/home/HeroDashboard.tsx": "7da0f29a41f61267",
+  "src/components/home/HeroSection.tsx": "496e3d6e9006ca67"
 }

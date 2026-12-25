@@ -218,7 +218,7 @@ export default function HeroSection({ dashboard }: { dashboard?: HeroDashboardDa
                            <Play size={16} className="fill-current ml-0.5" />
                         </span>
                         <span className="flex flex-col items-start leading-tight">
-                           <span>Explore Our Services</span>
+                           <span>Explore Our Digital Marketing Services in Pimpri-Chinchwad</span>
                         </span>
                      </a>
                   </div>
@@ -252,7 +252,7 @@ export default function HeroSection({ dashboard }: { dashboard?: HeroDashboardDa
                         <Link2 size={14} />
                      </div>
                      <div className="leading-tight">
-                        <div className="text-[13px] font-extrabold text-[#1a1053]">Search Visibility</div>
+                        <div className="text-[13px] font-extrabold text-[#1a1053]">SEO and Local SEO Visibility</div>
                         <div className="text-[9.5px] font-medium text-slate-500">SEO &amp; local business information</div>
                      </div>
                   </motion.div>
@@ -336,7 +336,7 @@ export default function HeroSection({ dashboard }: { dashboard?: HeroDashboardDa
                      </div>
                      <div className="flex flex-col">
                         <div className="flex items-center gap-1.5">
-                           <span className="text-[11px] font-semibold tracking-wide text-white">Transparent Reporting</span>
+                           <span className="text-[11px] font-semibold tracking-wide text-white">Transparent Performance Reporting</span>
                            <span className="flex h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
                         </div>
                         <span className="text-[9px] text-slate-300 font-light">Clear scope, timelines and deliverables</span>

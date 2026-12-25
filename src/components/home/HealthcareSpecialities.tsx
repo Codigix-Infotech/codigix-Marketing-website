@@ -116,7 +116,7 @@ export default function HealthcareSpecialities() {
 
             <motion.h2 variants={{ hidden: { opacity: 0, transform: "translate(0px, 15px)" }, visible: { opacity: 1, transform: "translate(0px, 0px)" } }} className="text-4xl lg:text-5xl font-semibold text-[#1a1053] leading-[1.18] tracking-tight mb-6">
               Digital Systems & Information <br />
-              for Every <span className="font-semibold text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Healthcare Organization</span>
+              for Every <span className="font-semibold text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Healthcare Digital Marketing in Pimpri-Chinchwad</span>
             </motion.h2>
 
             <motion.p variants={{ hidden: { opacity: 0, transform: "translate(0px, 15px)" }, visible: { opacity: 1, transform: "translate(0px, 0px)" } }} className="text-[15px] text-slate-500 max-w-lg font-light leading-relaxed">
@@ -241,7 +241,7 @@ export default function HealthcareSpecialities() {
           </div>
 
           <Link href="/services" className="group flex items-center gap-2 text-sm font-semibold text-[#1a1053] hover:text-primary-accent transition-colors shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-accent rounded-lg px-2 py-1 relative">
-            <span>Explore All Healthcare Solutions</span>
+            <span>Explore All Healthcare SEO and Digital Marketing Services</span>
             <ChevronRight size={16} className="transition-transform duration-300 group-hover:translate-x-1" />
             <span className="absolute -bottom-1 left-2 right-8 h-[2px] bg-primary-accent scale-x-0 origin-left transition-transform duration-300 group-hover:scale-x-100" />
           </Link>

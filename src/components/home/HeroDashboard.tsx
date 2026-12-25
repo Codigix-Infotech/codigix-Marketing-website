@@ -735,7 +735,7 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
                 </div>
                 <span className="font-mono text-[#1a1053] font-bold tracking-wider text-[7.5px] sm:text-[8.5px] uppercase flex items-center gap-1.5 ml-1">
                   <Activity size={10} className="text-emerald-600 animate-pulse" />
-                  <span>Codigix Infotech Reporting Dashboard</span>
+                  <span>Codigix Infotech Performance Dashboard</span>
                 </span>
               </div>
               <div className="flex items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-50 border border-emerald-300/80 text-emerald-800 text-[7px] font-mono font-semibold">
@@ -1016,7 +1016,7 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
                   {/* Ranked horizontal bars */}
                   <div className={`${CARD} col-span-8 p-2 flex flex-col`}>
                     <div className="flex items-center justify-between mb-1">
-                      <span className="text-[9.25px] sm:text-[10.25px] font-bold text-slate-800">Practices Catered & Signature Win</span>
+                      <span className="text-[9.25px] sm:text-[10.25px] font-bold text-slate-800">Industries Served & Signature Win</span>
                       <span className="text-[7.5px] text-slate-400 font-mono">HOVER TO EXPLORE</span>
                     </div>
                     <div className="flex-1 flex flex-col justify-between gap-1">
@@ -1120,7 +1120,7 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
                   <div className={`${CARD} p-1.5 flex items-center gap-1.5`}>
                     <RadialGauge value={94.2} color="#10b981" display="94%" size="w-11 h-11 sm:w-14 sm:h-14" />
                     <div className="min-w-0">
-                      <div className="text-[7.5px] text-slate-400 font-medium">Local Visibility (Sample)</div>
+                      <div className="text-[7.5px] text-slate-400 font-medium">Local Visibility (Illustrative)</div>
                       <div className="text-[10.25px] sm:text-[11px] font-black text-slate-900">Illustrative</div>
                     </div>
                   </div>
@@ -1143,7 +1143,7 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
                   <div className={`${CARD} p-1.5 flex flex-col justify-between`}>
                     <div className="flex items-center justify-between">
                       <div className="text-[7.5px] text-slate-400 font-medium">Avg. Doctor Rating</div>
-                      <span className="text-[7.5px] text-slate-400">2,800+ reviews</span>
+                      <span className="text-[7.5px] text-slate-400">Review volume shown is illustrative</span>
                     </div>
                     <div className="text-[12px] sm:text-[14px] font-black text-slate-900 leading-none">4.9<span className="text-[8.25px] text-slate-400 font-bold">/5</span></div>
                     <div className="flex gap-0.5">
