@@ -10,7 +10,7 @@ const DEPLOYED_AT = new Date();
 
 const staticPages: { path: string; changeFrequency: MetadataRoute.Sitemap[number]['changeFrequency']; priority: number }[] = [
   { path: '', changeFrequency: 'weekly', priority: 1 },
-  { path: '/about', changeFrequency: 'monthly', priority: 0.8 },
+  { path: '/about-us', changeFrequency: 'monthly', priority: 0.8 },
   { path: '/services', changeFrequency: 'monthly', priority: 0.8 },
   { path: '/best-seo-services-in-pcmc', changeFrequency: 'monthly', priority: 0.8 },
   { path: '/paid-advertisements-ppc', changeFrequency: 'monthly', priority: 0.8 },
@@ -21,11 +21,12 @@ const staticPages: { path: string; changeFrequency: MetadataRoute.Sitemap[number
   { path: '/branding-creative-design', changeFrequency: 'monthly', priority: 0.8 },
   { path: '/video-production', changeFrequency: 'monthly', priority: 0.8 },
   { path: '/technology-automation', changeFrequency: 'monthly', priority: 0.8 },
+  { path: '/ai-search-optimization', changeFrequency: 'monthly', priority: 0.8 },
   { path: '/industries', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/work', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/blog', changeFrequency: 'daily', priority: 0.8 },
   { path: '/careers', changeFrequency: 'weekly', priority: 0.6 },
-  { path: '/contact', changeFrequency: 'yearly', priority: 0.7 },
+  { path: '/contact-us', changeFrequency: 'yearly', priority: 0.7 },
   { path: '/privacy', changeFrequency: 'yearly', priority: 0.3 },
   { path: '/terms', changeFrequency: 'yearly', priority: 0.3 },
   { path: '/cookies', changeFrequency: 'yearly', priority: 0.3 },

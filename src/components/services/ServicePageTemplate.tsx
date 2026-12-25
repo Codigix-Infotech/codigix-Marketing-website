@@ -19,7 +19,7 @@ const ICONS = {
 } as const;
 export type ServiceIconName = keyof typeof ICONS;
 
-export interface ServiceItem { title: string; desc?: string; icon: ServiceIconName }
+export interface ServiceItem { title: string; desc?: string; icon: ServiceIconName; href?: string }
 export interface ServiceBadge { icon: ServiceIconName; label: string; value: string }
 export interface ServiceFaq { q: string; a: string }
 export interface ServiceRelated { href: string; label: string }
@@ -55,6 +55,11 @@ interface Props {
   faqs: ServiceFaq[];
   related: ServiceRelated[];
   schema?: object;
+  children?: React.ReactNode;
+  afterProcess?: React.ReactNode;
+  processSection?: React.ReactNode;
+  hero?: React.ReactNode;
+  whatWeDoSection?: React.ReactNode;
 }
 
 const STAGES = [
@@ -83,7 +88,7 @@ const fade = { initial: { opacity: 0, y: 24 }, whileInView: { opacity: 1, y: 0 }
 
 /** Shared layout for the service pages: hero, what we do, how we work, note, FAQ, related services, CTA. */
 export default function ServicePageTemplate({
-  eyebrow, headline, accent, intro, badges, whatWeDoTitle = 'What We Do', whatWeDoLead, whatWeDoIntro, feature, items, stageFocus, note, faqs, related, schema,
+  eyebrow, headline, accent, intro, badges, whatWeDoTitle = 'What We Do', whatWeDoLead, whatWeDoIntro, feature, items, stageFocus, note, faqs, related, schema, children, afterProcess, processSection, hero, whatWeDoSection,
 }: Props) {
   const [openFaq, setOpenFaq] = useState<number | null>(0);
   const lead = accent && headline.endsWith(accent) ? headline.slice(0, headline.length - accent.length).trimEnd() : headline;
@@ -94,7 +99,7 @@ export default function ServicePageTemplate({
       {schema && <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(schema)} />}
 
       {/* HERO */}
-      <section className="relative pt-36 pb-24 lg:pt-44 lg:pb-32 bg-gradient-to-b from-[#f8fafe] via-white to-[#f4f7fc] overflow-hidden border-b border-slate-200/80">
+      {hero ?? (<section className="relative pt-36 pb-24 lg:pt-44 lg:pb-32 bg-gradient-to-b from-[#f8fafe] via-white to-[#f4f7fc] overflow-hidden border-b border-slate-200/80">
         <div
           className="absolute inset-0 z-0 pointer-events-none opacity-[0.03]"
           style={{ backgroundImage: 'linear-gradient(#1a1053 1px, transparent 1px), linear-gradient(90deg, #1a1053 1px, transparent 1px)', backgroundSize: '36px 36px' }}
@@ -138,7 +143,7 @@ export default function ServicePageTemplate({
             </h1>
             <p className="mt-6 text-base sm:text-lg text-slate-600 leading-relaxed max-w-3xl mx-auto">{intro}</p>
             <div className="mt-9 flex flex-col sm:flex-row items-center justify-center gap-4">
-              <Link href="/contact" className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-[#1a1053] text-white font-bold text-sm shadow-lg hover:bg-[#241570] transition-colors">
+              <Link href="/contact-us" className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-[#1a1053] text-white font-bold text-sm shadow-lg hover:bg-[#241570] transition-colors">
                 Let&apos;s Discuss Your Goals <ArrowRight className="w-4 h-4" />
               </Link>
               <a href="#what-we-do" className="inline-flex items-center justify-center px-8 py-4 rounded-full border border-slate-300 bg-white text-[#1a1053] font-bold text-sm hover:border-indigo-300 hover:bg-indigo-50/40 transition-colors">
@@ -147,10 +152,10 @@ export default function ServicePageTemplate({
             </div>
           </motion.div>
         </div>
-      </section>
+      </section>)}
 
       {/* WHAT WE DO */}
-      <section id="what-we-do" className="py-20 lg:py-28 relative bg-white">
+      {whatWeDoSection ?? (<section id="what-we-do" className="py-20 lg:py-28 relative bg-white">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-[1360px]">
           <motion.div {...fade} className="text-center max-w-3xl mx-auto mb-16">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-700 text-xs font-semibold uppercase tracking-wider mb-4">
@@ -184,6 +189,7 @@ export default function ServicePageTemplate({
                         {item.title}
                       </h3>
                       {item.desc && <p className="mt-1 text-sm text-slate-600 leading-relaxed">{item.desc}</p>}
+                      {item.href && <Link href={item.href} className="mt-2 inline-flex items-center gap-1 text-sm font-semibold text-indigo-700 hover:text-[#e20b27]">Learn more <ArrowRight className="w-3.5 h-3.5" /></Link>}
                     </div>
                   </motion.li>
                 );
@@ -208,7 +214,7 @@ export default function ServicePageTemplate({
                   ))}
                 </ul>
                 <div className="mt-7 pt-6 border-t border-white/10">
-                  <Link href="/contact" className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-white px-6 py-3.5 font-bold text-sm text-[#1a1053] hover:bg-indigo-50 transition-colors">
+                  <Link href="/contact-us" className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-white px-6 py-3.5 font-bold text-sm text-[#1a1053] hover:bg-indigo-50 transition-colors">
                     Request a Discussion <ArrowRight className="w-4 h-4" />
                   </Link>
                 </div>
@@ -216,7 +222,7 @@ export default function ServicePageTemplate({
             </motion.aside>
           </div>
         </div>
-      </section>
+      </section>)}
 
       {/* FEATURE */}
       {feature && (
@@ -271,8 +277,10 @@ export default function ServicePageTemplate({
         </section>
       )}
 
+      {children}
+
       {/* HOW WE WORK */}
-      <section className="py-20 lg:py-24 bg-gradient-to-b from-[#f4f7fc] to-white border-y border-slate-200/70">
+      {processSection ?? (<section className="py-20 lg:py-24 bg-gradient-to-b from-[#f4f7fc] to-white border-y border-slate-200/70">
         <div className="container mx-auto px-4 sm:px-6 max-w-6xl">
           <motion.div {...fade} className="text-center max-w-2xl mx-auto mb-14">
             <p className="text-xs font-bold uppercase tracking-widest text-[#e20b27]">Our Process</p>
@@ -301,7 +309,9 @@ export default function ServicePageTemplate({
             })}
           </ol>
         </div>
-      </section>
+      </section>)}
+
+      {afterProcess}
 
       <FaqAccordion faqs={faqs.map((f) => ({ q: f.q, a: f.a }))} />
 
@@ -331,7 +341,7 @@ export default function ServicePageTemplate({
             <div className="relative">
               <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">Tell Us About Your Business</h2>
               <p className="mt-3 text-indigo-100/80 max-w-xl mx-auto">Share your objectives and we will discuss scope, timelines and next steps.</p>
-              <Link href="/contact" className="mt-8 inline-flex items-center gap-2 rounded-full bg-white px-8 py-4 font-bold text-[#1a1053] hover:bg-indigo-50 transition-colors">
+              <Link href="/contact-us" className="mt-8 inline-flex items-center gap-2 rounded-full bg-white px-8 py-4 font-bold text-[#1a1053] hover:bg-indigo-50 transition-colors">
                 Let&apos;s Discuss Your Goals <ArrowRight className="w-4 h-4" />
               </Link>
             </div>

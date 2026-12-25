@@ -74,10 +74,10 @@ export default function ContactMapAccordion({ contact }: { contact: ContactSetti
     {
       icon: Clock,
       title: 'Office Hours & Contact',
-      hint: 'Mon – Sat, 10:00 AM – 7:00 PM',
+      hint: 'Mon – Sat, 9:30 AM – 6:30 PM',
       body: (
         <div className="space-y-2.5 text-sm text-slate-600">
-          <p>Monday to Saturday, 10:00 AM – 7:00 PM. Please contact us before visiting so the right person is available.</p>
+          <p>Monday to Saturday, 9:30 AM – 6:30 PM. Please contact us before visiting so the right person is available.</p>
           {contact.phone && (
             <a href={`tel:${contact.phone.replace(/[^+\d]/g, '')}`} className={linkCls}>
               <span className="inline-flex items-center gap-2"><Phone size={15} /> {contact.phone}</span>

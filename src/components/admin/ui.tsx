@@ -222,7 +222,7 @@ export const STATUS_TONES: Record<string, BadgeTone> = {
   published: 'green', open: 'green', subscribed: 'green', hired: 'green', replied: 'green', active: 'green',
   draft: 'gray', closed: 'gray', archived: 'gray', unsubscribed: 'gray', inactive: 'gray',
   scheduled: 'blue', reviewing: 'blue', read: 'blue',
-  new: 'amber', shortlisted: 'purple', rejected: 'red',
+  new: 'amber', shortlisted: 'purple', rejected: 'red', confirmed: 'blue', completed: 'green', cancelled: 'gray',
   sending: 'blue', sent: 'green', failed: 'red',
 };
 

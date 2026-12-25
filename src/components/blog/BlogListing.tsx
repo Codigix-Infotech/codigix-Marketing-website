@@ -173,7 +173,7 @@ export default function BlogListing({
               {/* Cover Image Half */}
               <Link
                 href={`/blog/${featured.slug}`}
-                className="lg:col-span-7 relative min-h-[300px] lg:min-h-[460px] bg-slate-900 overflow-hidden block"
+                className="lg:col-span-7 relative aspect-video bg-slate-900 overflow-hidden block"
                 tabIndex={-1}
                 aria-hidden="true"
               >
@@ -347,7 +347,7 @@ export default function BlogListing({
 
                 <div className="relative z-10 pt-4 border-t border-white/10">
                   <Link
-                    href="/contact"
+                    href="/contact-us"
                     className="inline-flex items-center justify-between w-full px-5 py-3 rounded-full bg-white text-[#1a1053] hover:bg-[#e20b27] hover:text-white font-bold text-xs uppercase tracking-wider transition-all duration-300 shadow-lg"
                   >
                     <span>Contact Our Team</span>

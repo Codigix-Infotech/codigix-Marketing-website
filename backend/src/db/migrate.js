@@ -18,6 +18,8 @@ const addedColumns = [
   ['subscribers', 'name', 'VARCHAR(120) NULL', 'TEXT'],
   ['subscribers', 'welcome_sent_at', 'DATETIME NULL', 'TEXT'],
   ['blogs', 'notified_at', 'DATETIME NULL', 'TEXT'],
+  ['clients', 'map_url', 'VARCHAR(500) NULL', 'TEXT'],
+  ['videos', 'instagram_id', 'VARCHAR(40) NULL', 'TEXT'],
   ['newsletters', 'include_posts', 'TINYINT(1) NOT NULL DEFAULT 0', 'INTEGER NOT NULL DEFAULT 0'],
 ];
 

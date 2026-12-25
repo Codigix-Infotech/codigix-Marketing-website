@@ -64,7 +64,7 @@ export default function AboutCta() {
             {/* Right Action Box */}
             <div className="w-full lg:w-auto shrink-0 flex flex-col sm:flex-row lg:flex-col gap-3.5">
               <Link
-                href="/contact"
+                href="/contact-us"
                 className="px-8 py-4 text-sm font-semibold text-white bg-[#e20b27] hover:bg-rose-700 rounded-full shadow-lg shadow-rose-900/40 transition-all flex items-center justify-center gap-2.5 text-center group"
               >
                 <span>Schedule a Discovery Call</span>

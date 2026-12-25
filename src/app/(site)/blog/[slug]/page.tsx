@@ -279,7 +279,7 @@ export default async function BlogPostPage({ params }: Props) {
         <div className="max-w-6xl mx-auto grid lg:grid-cols-[minmax(0,1fr)_300px] gap-12 xl:gap-16">
           <article id="article-body" className="min-w-0 max-w-[46rem]">
             {post.cover_image && (
-              <figure className="mb-8 rounded-2xl overflow-hidden bg-slate-100 aspect-[16/7] max-h-[300px] w-full ring-1 ring-slate-900/5">
+              <figure className="mb-8 rounded-2xl overflow-hidden bg-slate-100 aspect-video w-full ring-1 ring-slate-900/5">
                 <img src={mediaUrl(post.cover_image)} alt={post.cover_image_alt || post.title} className="w-full h-full object-cover" fetchPriority="high" />
               </figure>
             )}
@@ -430,7 +430,7 @@ export default async function BlogPostPage({ params }: Props) {
                 <p className="relative text-[11px] font-bold uppercase tracking-widest text-white/60 mb-3">Editorial standards</p>
                 <p className="relative text-xl font-bold leading-snug text-white mb-2">Questions about this article?</p>
                 <p className="relative text-sm text-white/75 leading-relaxed mb-5">Our content is for general information only. We cite sources and disclose AI assistance and commercial relationships where required. Get in touch with our team to discuss your digital priorities.</p>
-                <Link href="/contact" className="relative inline-flex w-full items-center justify-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-semibold text-[#1a1053] hover:bg-[#e20b27] hover:text-white transition-colors">
+                <Link href="/contact-us" className="relative inline-flex w-full items-center justify-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-semibold text-[#1a1053] hover:bg-[#e20b27] hover:text-white transition-colors">
                   Contact our team <ArrowRight size={15} />
                 </Link>
               </section>

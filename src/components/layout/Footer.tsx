@@ -3,7 +3,7 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { useLenis } from 'lenis/react';
-import { Facebook, Twitter, Linkedin, Instagram, Youtube, MapPin, Phone, Mail, ArrowUp, ArrowRight } from 'lucide-react';
+import { Facebook, Twitter, Linkedin, Instagram, Youtube, MapPin, Phone, Mail, ArrowUp, ArrowRight, ExternalLink } from 'lucide-react';
 import Logo from '@/components/ui/Logo';
 import type { PublicSettings } from '@/lib/types';
 import { submitPublic } from '@/lib/public-client';
@@ -31,6 +31,10 @@ export default function Footer({ settings }: { settings: PublicSettings }) {
     contact.address_line2,
     [contact.city, contact.state, contact.country].filter(Boolean).join(', ') + (contact.postal_code ? ` ${contact.postal_code}` : ''),
   ].filter((l) => l && l.trim());
+
+  const mapQuery = encodeURIComponent(`${site.name || 'Codigix Infotech'}, ${addressLines.join(', ')}`);
+  const gmbUrl = contact.gmb_url || 'https://share.google/Q6o0tG7Vp5i8zst8b';
+  const dirUrl = `https://www.google.com/maps/dir/?api=1&destination=${mapQuery}`;
 
   const socials = [
     { icon: <Linkedin size={18} />, href: social.linkedin, label: 'LinkedIn' },
@@ -139,13 +143,13 @@ export default function Footer({ settings }: { settings: PublicSettings }) {
             <ul className="flex flex-col gap-3.5">
               {[
                 { name: 'Home', href: '/' },
-                { name: 'About Us', href: '/about' },
+                { name: 'About Us', href: '/about-us' },
                 { name: 'Services', href: '/services' },
                 { name: 'Industries', href: '/industries' },
                 { name: 'Our Work', href: '/work' },
                 { name: 'Insights', href: '/blog' },
                 { name: 'Careers', href: '/careers' },
-                { name: 'Contact', href: '/contact' }
+                { name: 'Contact', href: '/contact-us' }
               ].map((link) => (
                 <li key={link.name}>
                   <Link href={link.href} className="text-[14px] text-slate-500 hover:text-primary-accent transition-colors font-light flex items-center gap-2 group">
@@ -162,6 +166,7 @@ export default function Footer({ settings }: { settings: PublicSettings }) {
             <h4 className="font-semibold text-primary-text mb-6 text-sm tracking-wider uppercase">Services</h4>
             <ul className="flex flex-col gap-3.5">
               {[
+                { name: 'AI Search Optimization (New)', href: '/ai-search-optimization' },
                 { name: 'Search Engine Optimization (SEO)', href: '/best-seo-services-in-pcmc' },
                 { name: 'Paid Advertising (PPC)', href: '/paid-advertisements-ppc' },
                 { name: 'Social Media Marketing', href: '/social-media-marketing' },
@@ -190,11 +195,11 @@ export default function Footer({ settings }: { settings: PublicSettings }) {
                 <div className="w-8 h-8 rounded-full bg-white shadow-sm border border-slate-100 flex items-center justify-center text-primary-accent shrink-0 group-hover:bg-primary-accent group-hover:text-white transition-colors">
                   <MapPin size={14} />
                 </div>
-                <span className="leading-relaxed mt-1">
+                <a href={dirUrl} target="_blank" rel="noopener noreferrer" aria-label="Open our address in Google Maps" className="leading-relaxed mt-1 hover:text-primary-accent transition-colors">
                   {addressLines.map((line, i) => (
                     <React.Fragment key={i}>{i > 0 && <br />}{line}</React.Fragment>
                   ))}
-                </span>
+                </a>
               </li>
               {contact.phone ? (
                 <li className="flex items-center gap-4 text-[14px] text-slate-500 font-light group">
@@ -209,6 +214,13 @@ export default function Footer({ settings }: { settings: PublicSettings }) {
                   <Mail size={14} />
                 </div>
                 <a href={`mailto:${contact.email}`} className="hover:text-primary-accent transition-colors">{contact.email}</a>
+              </li>
+              <li className="flex items-center gap-4 text-[14px] text-slate-500 font-light group">
+                <div className="w-8 h-8 rounded-full bg-white shadow-sm border border-slate-100 flex items-center justify-center text-[13px] font-bold text-blue-600 shrink-0 group-hover:bg-blue-600 group-hover:text-white transition-colors">G</div>
+                <span className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                  <a href={gmbUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 hover:text-primary-accent transition-colors">Google Business Profile <ExternalLink size={11} /></a>
+                  {contact.gmb_review_url ? <a href={contact.gmb_review_url} target="_blank" rel="noopener noreferrer" className="hover:text-primary-accent transition-colors">Write a review</a> : null}
+                </span>
               </li>
             </ul>
           </div>

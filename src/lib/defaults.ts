@@ -35,8 +35,9 @@ export const defaultSettings: PublicSettings = {
     whatsapp: '+91 70665 56768',
     email: 'info@codigix.co',
     careers_email: 'hr@codigix.co',
-    working_hours: 'Mon – Sat, 10:00 AM – 7:00 PM',
+    working_hours: 'Mon – Sat, 9:30 AM – 6:30 PM',
     map_embed_url: '',
+    gmb_url: 'https://share.google/Q6o0tG7Vp5i8zst8b',
     services: [
       'Search Engine Optimization (SEO)',
       'Paid Advertising / Performance Marketing (PPC)',

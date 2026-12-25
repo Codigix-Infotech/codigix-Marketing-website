@@ -49,12 +49,12 @@ transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
             className={`${rest.length ? 'md:col-span-7' : 'md:col-span-12'}`}
           >
             <Link href={`/blog/${featured.slug}`} className="group flex flex-col gap-4">
-              <div className="relative w-full h-[280px] md:h-[400px] rounded-2xl overflow-hidden bg-slate-100 shadow-sm">
+              <div className="relative w-full aspect-video rounded-2xl overflow-hidden bg-slate-100 shadow-sm">
                 {featured.cover_image && (
                   <img
                     src={mediaUrl(featured.cover_image)}
                     alt={featured.cover_image_alt || featured.title}
-                    className="w-full h-full object-cover grayscale opacity-85 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700 ease-out"
+                    className="w-full h-full object-cover group-hover:scale-[1.03] transition-all duration-700 ease-out"
                   />
                 )}
               </div>
@@ -89,13 +89,13 @@ transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
                   transition={{ delay: 0.15 + (idx * 0.15), duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
                 >
                   <Link href={`/blog/${article.slug}`} className="group flex flex-col gap-3">
-                    <div className="relative w-full h-[200px] md:h-[220px] rounded-2xl overflow-hidden bg-slate-100 shadow-sm">
+                    <div className="relative w-full aspect-video rounded-2xl overflow-hidden bg-slate-100 shadow-sm">
                       {article.cover_image && (
                         <img
                           src={mediaUrl(article.cover_image)}
                           alt={article.cover_image_alt || article.title}
                           loading="lazy"
-                          className="w-full h-full object-cover grayscale opacity-85 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700 ease-out"
+                          className="w-full h-full object-cover group-hover:scale-[1.03] transition-all duration-700 ease-out"
                         />
                       )}
                     </div>

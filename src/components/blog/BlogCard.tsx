@@ -23,7 +23,7 @@ export default function BlogCard({ post, priority = false }: { post: BlogSummary
       {/* Cover Image Container */}
       <Link
         href={`/blog/${post.slug}`}
-        className="block relative aspect-[16/10] bg-slate-900 overflow-hidden"
+        className="block relative aspect-video bg-slate-900 overflow-hidden"
         tabIndex={-1}
         aria-hidden="true"
       >
@@ -32,7 +32,7 @@ export default function BlogCard({ post, priority = false }: { post: BlogSummary
             src={mediaUrl(post.cover_image)}
             alt={post.cover_image_alt || post.title}
             loading={priority ? 'eager' : 'lazy'}
-            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+            className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700 ease-out"
           />
         ) : (
           <div className="w-full h-full bg-gradient-to-br from-[#1a1053] via-indigo-950 to-slate-900 flex items-center justify-center">

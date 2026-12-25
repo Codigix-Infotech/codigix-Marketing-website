@@ -11,7 +11,7 @@ export const generateMetadata = () =>
     title: 'Contact Codigix Infotech | Digital Marketing & Technology, Pune',
     description:
       'Tell Codigix Infotech about your business goals. Our Pune team can discuss SEO, paid advertising, social media, websites, e-commerce and technology support. Please do not send patient records through general enquiries.',
-    path: '/contact',
+    path: '/contact-us',
   });
 
 export default async function ContactPage() {

@@ -17,6 +17,7 @@ import {
   faqsRouter,
   jobsRouter,
   messagesRouter,
+  meetingsRouter,
   subscribersRouter,
   testimonialsRouter,
   videosRouter,
@@ -88,6 +89,7 @@ router.use('/testimonials', testimonialsRouter);
 router.use('/faqs', faqsRouter);
 router.use('/jobs', jobsRouter);
 router.use('/messages', messagesRouter);
+router.use('/meetings', meetingsRouter);
 router.use('/subscribers', subscribersRouter);
 router.use('/newsletters', newslettersRouter);
 router.use('/users', usersRouter);

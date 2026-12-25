@@ -1,5 +1,6 @@
 import HeroSection from "@/components/home/HeroSection";
 import ServicesOverview from "@/components/home/ServicesOverview";
+import AiSearchHighlight from "@/components/home/AiSearchHighlight";
 import IndustriesSection from "@/components/home/IndustriesSection";
 import ClientVisuals from "@/components/home/ClientVisuals";
 import PortfolioSection from "@/components/home/PortfolioSection";
@@ -37,6 +38,7 @@ export default async function Home() {
         <IndustriesSection />
       </section>
       <ServicesOverview />
+      <AiSearchHighlight />
       <PortfolioSection />
       <ProcessSection />
       <WhyCodigixSection />

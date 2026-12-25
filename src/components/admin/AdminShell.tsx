@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import {
-  BarChart3, Briefcase, ChevronDown, ExternalLink, FileText, FolderTree, Gauge, HelpCircle, ImageIcon, Inbox, LayoutDashboard,
+  BarChart3, Briefcase, CalendarCheck, ChevronDown, ExternalLink, FileText, FolderTree, Gauge, HelpCircle, ImageIcon, Inbox, LayoutDashboard,
   LogOut, Mail, Menu, MessageSquareQuote, PlaySquare, Settings, UserCircle, Users, UsersRound, X, Building2, UserCheck,
   Send,
   type LucideIcon,
@@ -41,6 +41,7 @@ const NAV: { heading: string; items: NavItem[] }[] = [
     heading: 'Leads',
     items: [
       { href: '/admin/messages', label: 'Contact Messages', icon: Inbox, badge: 'newMessages' },
+      { href: '/admin/meetings', label: 'Meeting Requests', icon: CalendarCheck },
       { href: '/admin/subscribers', label: 'Subscribers', icon: Mail },
       { href: '/admin/newsletters', label: 'Newsletters', icon: Send },
     ],

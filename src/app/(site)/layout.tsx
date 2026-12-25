@@ -5,6 +5,7 @@ import MotionProvider from "@/components/layout/MotionProvider";
 import SmoothScroll from "@/components/layout/SmoothScroll";
 import NavigationProgress from "@/components/layout/NavigationProgress";
 import { getSettings } from "@/lib/api";
+import BookMeetingModal from "@/components/forms/BookMeetingModal";
 
 export default async function SiteLayout({ children }: { children: React.ReactNode }) {
   const settings = await getSettings();
@@ -18,6 +19,7 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
         <Navbar />
         <main className="site-main">{children}</main>
         <Footer settings={settings} />
+        <BookMeetingModal services={settings.contact?.services} />
       </MotionProvider>
     </SmoothScroll>
   );

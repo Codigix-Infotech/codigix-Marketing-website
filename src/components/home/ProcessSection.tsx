@@ -197,7 +197,7 @@ export default function ProcessSection() {
           whileInView={{ opacity: 1, transform: "translate(0px, 0px)" }}
           viewport={{ once: true }}
           transition={{ delay: 0.3, duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-          className="hidden lg:flex absolute top-12 left-4 xl:left-10 z-30 pointer-events-none"
+          className="hidden lg:flex absolute top-12 left-4 xl:left-10 z-50 pointer-events-none"
         >
           <motion.div
             animate={{ transform: ["translate(0px, 0px)", "translate(0px, -8px)", "translate(0px, 0px)"] }}
@@ -223,7 +223,7 @@ export default function ProcessSection() {
           whileInView={{ opacity: 1, transform: "translate(0px, 0px)" }}
           viewport={{ once: true }}
           transition={{ delay: 0.35, duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-          className="hidden lg:flex absolute bottom-24 xl:bottom-28 left-4 xl:left-10 z-30 pointer-events-none"
+          className="hidden lg:flex absolute bottom-24 xl:bottom-28 left-4 xl:left-10 z-50 pointer-events-none"
         >
           <motion.div
             animate={{ transform: ["translate(0px, 0px)", "translate(0px, 8px)", "translate(0px, 0px)"] }}
@@ -249,7 +249,7 @@ export default function ProcessSection() {
           whileInView={{ opacity: 1, transform: "translate(0px, 0px)" }}
           viewport={{ once: true }}
           transition={{ delay: 0.35, duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-          className="hidden lg:flex absolute top-12 right-4 xl:right-10 z-30 pointer-events-none"
+          className="hidden lg:flex absolute top-12 right-4 xl:right-10 z-50 pointer-events-none"
         >
           <motion.div
             animate={{ transform: ["translate(0px, 0px)", "translate(0px, -8px)", "translate(0px, 0px)"] }}
@@ -275,7 +275,7 @@ export default function ProcessSection() {
           whileInView={{ opacity: 1, transform: "translate(0px, 0px)" }}
           viewport={{ once: true }}
           transition={{ delay: 0.35, duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-          className="hidden lg:flex absolute bottom-24 xl:bottom-28 right-4 xl:right-10 z-30 pointer-events-none"
+          className="hidden lg:flex absolute bottom-24 xl:bottom-28 right-4 xl:right-10 z-50 pointer-events-none"
         >
           <motion.div
             animate={{ transform: ["translate(0px, 0px)", "translate(0px, 8px)", "translate(0px, 0px)"] }}
@@ -296,7 +296,7 @@ export default function ProcessSection() {
         </motion.div>
 
         {/* The Massive Globe / Arc Animation (Top) */}
-        <div className="relative w-full max-w-[1200px] h-[550px] hidden md:flex justify-center overflow-hidden">
+        <div className="relative z-0 w-full max-w-[1200px] h-[550px] hidden md:flex justify-center overflow-hidden">
 
           {/* The Large Arc Circle Container */}
           <div className="absolute top-[60px] left-1/2 -translate-x-1/2 w-[1000px] h-[1000px]">

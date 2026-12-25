@@ -114,8 +114,17 @@ export async function getDashboard(): Promise<HeroDashboardData> {
 export const getClients = () =>
   safe(async () => (await get<{ data: Client[] }>('/clients', ['clients'])).data, defaultClients, 'clients');
 
+// Featured on the home video carousel, shown first, whatever the CMS list holds.
+const FEATURED_VIDEOS: Video[] = [
+  { id: 9001, youtube_id: 'KYnZkQZXyx0', category: 'Client Testimonial', title: 'Client Testimonial', subtitle: 'In Their Own Words', description: 'A client shares their experience of working with Codigix Infotech.', duration: null },
+  { id: 9002, youtube_id: 'gPN2Y-ujxcY', category: 'Client Testimonial', title: 'Client Testimonial', subtitle: 'Client Experience', description: 'Another client shares their experience of working with Codigix Infotech.', duration: null },
+];
+
 export const getVideos = () =>
-  safe(async () => (await get<{ data: Video[] }>('/videos', ['videos'])).data, defaultVideos, 'videos');
+  safe(async () => (await get<{ data: Video[] }>('/videos', ['videos'])).data, defaultVideos, 'videos').then((list) => [
+    ...FEATURED_VIDEOS,
+    ...list.filter((v) => !FEATURED_VIDEOS.some((f) => ((f.youtube_id && f.youtube_id === v.youtube_id) || (f.instagram_id && f.instagram_id === v.instagram_id)))),
+  ]);
 
 export const getTestimonials = () =>
   safe(async () => (await get<{ data: Testimonial[] }>('/testimonials', ['testimonials'])).data, [], 'testimonials');

@@ -32,6 +32,8 @@ export interface ContactSettings {
   careers_email?: string;
   working_hours?: string;
   map_embed_url?: string;
+  gmb_url?: string;
+  gmb_review_url?: string;
   services?: string[];
 }
 
@@ -155,6 +157,7 @@ export interface Client {
   location?: string | null;
   logo?: string | null;
   website?: string | null;
+  map_url?: string | null;
   industry?: string | null;
   is_healthcare: boolean;
   show_on_map: boolean;
@@ -165,6 +168,7 @@ export interface Client {
 export interface Video {
   id: number;
   youtube_id: string;
+  instagram_id?: string | null;
   category?: string | null;
   title: string;
   subtitle?: string | null;

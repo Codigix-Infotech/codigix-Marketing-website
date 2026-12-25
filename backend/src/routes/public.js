@@ -12,6 +12,7 @@ import { badRequest, notFound } from '../utils/httpError.js';
 import { publicBlogsRouter } from './blogs.js';
 import { mailConfigured } from '../services/mailer.js';
 import { newToken, sendWelcome } from '../services/newsletter.js';
+import { notifyMeeting } from '../services/meetings.js';
 
 const router = Router();
 
@@ -40,7 +41,7 @@ router.get('/dashboard', async (_req, res) => {
 
 router.get('/clients', async (req, res) => {
   const rows = await query(
-    `SELECT id, name, location, logo, website, industry, is_healthcare, show_on_map, map_x, map_y
+    `SELECT id, name, location, logo, website, map_url, industry, is_healthcare, show_on_map, map_x, map_y
      FROM clients WHERE is_active = 1 ${req.query.map === '1' ? 'AND show_on_map = 1' : ''}
      ORDER BY sort_order ASC, id ASC`
   );
@@ -55,7 +56,7 @@ router.get('/clients', async (req, res) => {
 
 router.get('/videos', async (_req, res) => {
   const rows = await query(
-    'SELECT id, youtube_id, category, title, subtitle, description, duration, thumbnail FROM videos WHERE is_active = 1 ORDER BY sort_order ASC, id ASC'
+    'SELECT id, youtube_id, instagram_id, category, title, subtitle, description, duration, thumbnail FROM videos WHERE is_active = 1 ORDER BY sort_order ASC, id ASC'
   );
   res.json({ data: rows });
 });
@@ -155,6 +156,39 @@ router.post('/contact', formLimiter, async (req, res) => {
   record.user_agent = String(req.headers['user-agent'] || '').slice(0, 500);
   await query('INSERT INTO contact_messages SET ?', [record]);
   res.status(201).json({ ok: true, message: "Thanks! We've received your message and will get back to you within one business day." });
+});
+
+router.post('/meetings', formLimiter, async (req, res) => {
+  if (isBot(req.body)) return res.status(201).json({ ok: true });
+  const record = buildRecord(
+    {
+      name: { type: 'string', required: true, max: 160, label: 'Name' },
+      email: { type: 'email', required: true, label: 'Email' },
+      phone: { type: 'string', required: true, max: 40, label: 'Phone' },
+      company: { type: 'string', max: 160 },
+      designation: { type: 'string', max: 120 },
+      meeting_date: { type: 'string', required: true, max: 10, label: 'Preferred date' },
+      meeting_time: { type: 'string', required: true, max: 40, label: 'Preferred time' },
+      meeting_mode: { type: 'string', max: 40 },
+      message: { type: 'text', max: 3000 },
+      source_page: { type: 'string', max: 255 },
+    },
+    req.body
+  );
+  const services = (Array.isArray(req.body?.services) ? req.body.services : [])
+    .map((x) => String(x).trim().slice(0, 120))
+    .filter(Boolean)
+    .slice(0, 12);
+  if (!services.length) throw badRequest('Please select at least one service');
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(record.meeting_date)) throw badRequest('Please choose a valid date');
+  const today = new Date().toISOString().slice(0, 10);
+  if (record.meeting_date < today) throw badRequest('Please choose a date that is today or later');
+  record.services = services.join(', ');
+  record.meeting_mode = record.meeting_mode || 'Online (Google Meet)';
+  record.ip = req.ip?.slice(0, 64) || null;
+  await query('INSERT INTO meeting_requests SET ?', [record]);
+  notifyMeeting(record).catch((err) => console.error('[meetings] notify failed:', err.message));
+  res.status(201).json({ ok: true, message: "Thank you! Your meeting request has been received. We'll confirm the schedule by email shortly." });
 });
 
 router.post('/newsletter', formLimiter, async (req, res) => {

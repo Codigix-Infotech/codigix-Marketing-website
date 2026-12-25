@@ -32,7 +32,7 @@ export default function FaqAccordion({
   ctaTitle = 'Still have questions?',
   ctaText = 'Tell us about your business and we will point you in the right direction.',
   ctaLabel = 'Talk to Our Team',
-  ctaHref = '/contact',
+  ctaHref = '/contact-us',
   id,
 }: FaqAccordionProps) {
   const [open, setOpen] = useState<number | null>(0);

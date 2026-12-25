@@ -8,6 +8,7 @@ import {
   ChevronRight, Users, Shield, Link2, Heart, Baby, Microscope,
   Scale, Tractor, Utensils, Star, PhoneCall, Plus
 } from 'lucide-react';
+import HealthcareServices from "@/components/home/HealthcareServices";
 import Link from 'next/link';
 
 function AnimatedCounter({ to }: { to: number }) {
@@ -39,7 +40,6 @@ function AnimatedCounter({ to }: { to: number }) {
 
 export default function IndustriesSection() {
   const specialities = [
-    { name: "Healthcare", Icon: Stethoscope, color: "text-pink-500", bg: "bg-pink-50" },
     { name: "Retail & E-commerce", Icon: Sparkles, color: "text-orange-500", bg: "bg-orange-50" },
     { name: "Education & Training", Icon: Brain, color: "text-blue-500", bg: "bg-blue-50" },
     { name: "Real Estate & Infrastructure", Icon: Building2, color: "text-emerald-500", bg: "bg-emerald-50" },
@@ -193,6 +193,8 @@ export default function IndustriesSection() {
           </motion.div>
         </div>
 
+        <HealthcareServices />
+
         {/* Primary Healthcare Specialities Strip */}
         <div className="mb-6 flex items-center justify-between">
           <div className="flex items-center gap-3">
@@ -212,7 +214,7 @@ export default function IndustriesSection() {
             {[...specialities, ...specialities].map((spec, idx) => (
               <div
                 key={idx}
-                className="w-[180px] lg:w-[200px] shrink-0 bg-white rounded-2xl p-5 border border-slate-100 shadow-[0_4px_20px_rgba(0,0,0,0.02)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] hover:-translate-y-1 hover:border-blue-300 transition-all duration-300 group/card cursor-pointer flex flex-col justify-between min-h-[140px]"
+                className={`w-[180px] lg:w-[200px] shrink-0 bg-white rounded-2xl p-5 border border-slate-100 shadow-[0_4px_20px_rgba(0,0,0,0.02)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] hover:-translate-y-1 hover:border-blue-300 transition-all duration-300 group/card cursor-pointer flex flex-col justify-between min-h-[140px]`}
               >
                 <div className="flex justify-between items-start mb-4">
                   <div className={`w-14 h-14 rounded-full ${spec.bg} ${spec.color} flex items-center justify-center transition-transform duration-300 group-hover/card:scale-110`}>
@@ -256,7 +258,7 @@ export default function IndustriesSection() {
               </div>
             </div>
             <div className="flex flex-col sm:flex-row gap-3 shrink-0">
-              <Link href="/contact" className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-bold text-[#1a1053] hover:bg-indigo-50 transition-colors">
+              <Link href="/contact-us" className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-bold text-[#1a1053] hover:bg-indigo-50 transition-colors">
                 <PhoneCall size={16} className="text-[#e20b27]" /> Let&apos;s Talk
               </Link>
               <Link href="/industries" className="group inline-flex items-center justify-center gap-2 rounded-full border border-white/30 px-7 py-3.5 text-sm font-semibold text-white hover:bg-white/10 transition-colors">

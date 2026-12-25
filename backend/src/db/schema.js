@@ -183,6 +183,27 @@ export const schema = [
     CONSTRAINT fk_applications_job FOREIGN KEY (job_id) REFERENCES jobs(id) ON DELETE SET NULL
   ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci`,
 
+  `CREATE TABLE IF NOT EXISTS meeting_requests (
+    id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(160) NOT NULL,
+    email VARCHAR(190) NOT NULL,
+    phone VARCHAR(40) NOT NULL,
+    company VARCHAR(160) NULL,
+    designation VARCHAR(120) NULL,
+    services TEXT NOT NULL,
+    meeting_date DATE NOT NULL,
+    meeting_time VARCHAR(40) NOT NULL,
+    meeting_mode VARCHAR(40) NOT NULL DEFAULT 'Online (Google Meet)',
+    message TEXT NULL,
+    source_page VARCHAR(255) NULL,
+    status ENUM('new','confirmed','completed','cancelled') NOT NULL DEFAULT 'new',
+    notes TEXT NULL,
+    ip VARCHAR(64) NULL,
+    created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    updated_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    KEY idx_meetings_status (status)
+  ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci`,
+
   `CREATE TABLE IF NOT EXISTS contact_messages (
     id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
     first_name VARCHAR(120) NOT NULL,

@@ -594,7 +594,7 @@ export default function BestSeoServicesPage() {
           {/* CTA Buttons */}
           <div className="flex flex-wrap items-center justify-center gap-4 relative z-20">
             <Link
-              href="/contact"
+              href="/contact-us"
               className="inline-flex items-center justify-center gap-3 px-8 py-4 bg-[#1a1053] hover:bg-[#281878] text-white rounded-full font-semibold text-base transition-all shadow-[0_10px_25px_-5px_rgba(26,16,83,0.25)] hover:shadow-[0_15px_30px_-5px_rgba(26,16,83,0.35)] transform hover:-translate-y-0.5"
             >
               <span>Let's Discuss Your Goals</span>
@@ -1275,7 +1275,7 @@ export default function BestSeoServicesPage() {
                 {/* Compact CTA Button */}
                 <div>
                   <Link
-                    href="/contact"
+                    href="/contact-us"
                     className="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27] hover:from-blue-500 hover:to-[#ff1f3d] text-white font-bold text-xs text-center flex items-center justify-center gap-2 shadow-md shadow-blue-600/20 hover:scale-[1.01] active:scale-[0.99] transition-all cursor-pointer"
                   >
                     <span>Let's Discuss Your Goals</span>

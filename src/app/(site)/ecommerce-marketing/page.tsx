@@ -551,7 +551,7 @@ export default function EcommerceMarketingPage() {
           {/* CTA Buttons */}
           <div className="flex flex-wrap items-center justify-center gap-4 relative z-20">
             <Link
-              href="/contact"
+              href="/contact-us"
               className="inline-flex items-center justify-center gap-3 px-8 py-4 bg-[#1a1053] hover:bg-[#281878] text-white rounded-full font-semibold text-base transition-all shadow-[0_10px_25px_-5px_rgba(26,16,83,0.25)] hover:shadow-[0_15px_30px_-5px_rgba(26,16,83,0.35)] transform hover:-translate-y-0.5"
             >
               <span>Let’s Discuss Your Goals</span>
@@ -1118,7 +1118,7 @@ export default function EcommerceMarketingPage() {
               </div>
               <div className="pt-4">
                 <Link
-                  href="/contact"
+                  href="/contact-us"
                   className="inline-flex items-center gap-2 text-xs font-bold px-4 py-2.5 rounded-lg bg-[#e20b27] hover:bg-red-700 text-white transition-colors"
                 >
                   <span>Let’s Discuss Your Goals</span>

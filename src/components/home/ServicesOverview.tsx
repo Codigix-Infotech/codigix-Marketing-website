@@ -2,8 +2,9 @@
 
 import React, { useRef, useState, useEffect } from 'react';
 import Link from 'next/link';
+import AiOrbitLogos from './AiOrbitLogos';
 import { motion, AnimatePresence, useInView } from 'framer-motion';
-import { Search, Zap, Instagram, ShoppingCart, FileText, Code2, Layout, ArrowRight, ChevronLeft, ChevronRight, Sparkles, MapPin } from 'lucide-react';
+import { Bot, Search, Zap, Instagram, ShoppingCart, FileText, Code2, Layout, ArrowRight, ChevronLeft, ChevronRight, Sparkles, MapPin } from 'lucide-react';
 
 const CYCLE_DURATION_MS = 4600; // 4.6s comfortable reading time per capability
 
@@ -15,6 +16,15 @@ export default function ServicesOverview() {
   const inView = useInView(scrollRef, { amount: 0.2 });
 
   const services = [
+    {
+      title: "AI Search Optimization",
+      description: "Improve your brand's visibility across ChatGPT, Gemini and Google AI Overviews through structured data, clear content architecture and authoritative business information.",
+      icon: <Bot strokeWidth={1.8} />,
+      accentColor: "from-blue-600 to-[#e20b27]",
+      badge: "New",
+      gradient: "from-blue-600 via-indigo-600 to-[#e20b27]",
+      href: "/ai-search-optimization"
+    },
     {
       title: "SEO & Local SEO",
       description: "Improve the structure, relevance and discoverability of your website through technical SEO, content planning and accurate local business information.",
@@ -264,7 +274,6 @@ export default function ServicesOverview() {
                       initial: { opacity: 0 },
                       visible: { opacity: 1, transition: { delay: idx * 0.08, duration: 0.45, ease: [0.22, 1, 0.36, 1] } }
                     }}
-                    onMouseEnter={() => setActiveIndex(idx)}
                     onClick={() => setActiveIndex(idx)}
                     className={`service-card-item relative shrink-0 w-[220px] sm:w-[230px] rounded-[2rem] p-6 flex flex-col items-center text-center cursor-pointer transition-all duration-500 ease-out select-none bg-white ${
                       isActive
@@ -292,8 +301,8 @@ export default function ServicesOverview() {
                         fill="none" 
                         stroke={`url(#grad-service-${idx})`} 
                         strokeWidth="2.5"
-                        strokeDasharray="1400 1400"
-                        animate={{ strokeDashoffset: isActive ? [1400, 0] : idx < activeIndex ? 0 : 1400 }}
+                        strokeDasharray="3000 3000"
+                        animate={{ strokeDashoffset: isActive ? [3000, 0] : 3000 }}
                         transition={{ duration: isActive ? 4.6 : 0, ease: "linear" }}
                       />
                     </svg>
@@ -310,6 +319,21 @@ export default function ServicesOverview() {
                     </div>
 
                     {/* Icon Container with Crisp Elevated Lighting */}
+                    {service.badge === "New" ? (
+                      <AiOrbitLogos>
+                    <Link
+                      href={service.href}
+                      className={`relative z-10 w-16 h-16 rounded-2xl flex items-center justify-center transition-all duration-500 shadow-sm ${
+                        isActive
+                          ? `bg-gradient-to-br ${service.accentColor} text-white scale-110 shadow-lg shadow-blue-500/20`
+                          : 'bg-slate-100/90 text-slate-600 group-hover:bg-blue-50 group-hover:text-blue-600 group-hover:scale-105'
+                      }`}
+                      aria-label={service.title}
+                    >
+                      {React.cloneElement(service.icon as React.ReactElement, { size: 26 })}
+                    </Link>
+                      </AiOrbitLogos>
+                    ) : (
                     <Link
                       href={service.href}
                       className={`relative z-10 w-16 h-16 rounded-2xl flex items-center justify-center mb-5 transition-all duration-500 shadow-sm ${
@@ -321,6 +345,7 @@ export default function ServicesOverview() {
                     >
                       {React.cloneElement(service.icon as React.ReactElement, { size: 26 })}
                     </Link>
+                    )}
 
                     {/* Service Title */}
                     <h3 className={`relative z-10 text-[15px] font-semibold mb-2.5 leading-snug transition-colors duration-300 ${

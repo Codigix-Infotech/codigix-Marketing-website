@@ -198,7 +198,7 @@ export default function IndustriesPage() {
                       <h3 className={`mb-3 font-serif font-semibold tracking-tight leading-snug text-[#1a1053] ${wide ? 'text-2xl' : 'text-xl'}`}>{i.headline}</h3>
                       <p className="mb-6 text-[15px] leading-relaxed text-slate-800">{i.description}</p>
                       <div className={`mt-auto flex-wrap items-center gap-3 ${wide ? 'hidden lg:flex' : 'hidden'}`}>
-                        <Link href="/contact" className="inline-flex items-center gap-2 rounded-full bg-[#1a1053] px-5 py-2.5 text-sm font-bold text-white shadow-md transition-all hover:bg-[#e20b27] hover:gap-3">
+                        <Link href="/contact-us" className="inline-flex items-center gap-2 rounded-full bg-[#1a1053] px-5 py-2.5 text-sm font-bold text-white shadow-md transition-all hover:bg-[#e20b27] hover:gap-3">
                           Discuss your business <ArrowRight size={15} />
                         </Link>
                         {i.href && (
@@ -226,7 +226,7 @@ export default function IndustriesPage() {
                     </div>
 
                     <div className={`mt-auto flex flex-col gap-3 border-t border-slate-100 pt-5 ${wide ? 'mt-5 lg:hidden' : 'mt-5'}`}>
-                      <Link href="/contact" className="inline-flex items-center justify-center gap-2 rounded-full bg-[#1a1053] px-5 py-2.5 text-sm font-bold text-white shadow-md transition-all hover:bg-[#e20b27]">
+                      <Link href="/contact-us" className="inline-flex items-center justify-center gap-2 rounded-full bg-[#1a1053] px-5 py-2.5 text-sm font-bold text-white shadow-md transition-all hover:bg-[#e20b27]">
                         Discuss your business <ArrowRight size={15} />
                       </Link>
                       {i.href && (

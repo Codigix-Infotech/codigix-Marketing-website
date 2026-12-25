@@ -74,7 +74,7 @@ export default function ContactMapSplit({ contact }: ContactMapSplitProps) {
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-600" />
             </span>
-            Pune office open Mon–Sat, 10:00 AM – 7:00 PM
+            Pune office open Mon–Sat, 9:30 AM – 6:30 PM
           </span>
           <h1 className="mb-4 font-serif text-3xl leading-[1.15] tracking-tight text-[#1a1053] sm:text-4xl lg:text-[2.6rem]">
             Let&apos;s Talk About Your{' '}

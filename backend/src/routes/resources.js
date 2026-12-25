@@ -16,6 +16,7 @@ export const clientsRouter = createCrudRouter({
     location: { type: 'string', max: 160 },
     logo: { type: 'string', max: 500 },
     website: { type: 'url', label: 'Website' },
+    map_url: { type: 'url', label: 'Google Maps link' },
     industry: { type: 'string', max: 120 },
     is_healthcare: { type: 'bool', default: 0 },
     show_on_map: { type: 'bool', default: 1 },
@@ -40,7 +41,8 @@ export const clientsRouter = createCrudRouter({
 export const videosRouter = createCrudRouter({
   table: 'videos',
   fields: {
-    youtube_id: { type: 'string', required: true, max: 200, label: 'YouTube URL or ID' },
+    youtube_id: { type: 'string', max: 200, label: 'YouTube URL or ID' },
+    instagram_id: { type: 'string', max: 200, label: 'Instagram reel URL' },
     category: { type: 'string', max: 120 },
     title: { type: 'string', required: true, max: 255 },
     subtitle: { type: 'string', max: 255 },
@@ -57,11 +59,23 @@ export const videosRouter = createCrudRouter({
   sortable: ['title', 'sort_order'],
   tags: ['videos'],
   beforeSave(record) {
-    if (record.youtube_id !== undefined) {
+    const hasYt = record.youtube_id !== undefined && String(record.youtube_id || '').trim() !== '';
+    const hasIg = record.instagram_id !== undefined && String(record.instagram_id || '').trim() !== '';
+    if (hasYt) {
       const id = extractYoutubeId(record.youtube_id);
       if (!id) throw badRequest('Could not find a valid YouTube video id in that URL');
       record.youtube_id = id;
+    } else if (record.youtube_id !== undefined) {
+      record.youtube_id = '';
     }
+    if (hasIg) {
+      const m = String(record.instagram_id).match(/instagram\.com\/(?:reels?|p|tv)\/([A-Za-z0-9_-]+)/i) || String(record.instagram_id).trim().match(/^([A-Za-z0-9_-]{6,})$/);
+      if (!m) throw badRequest('Could not find a valid Instagram reel id in that URL');
+      record.instagram_id = m[1];
+    } else if (record.instagram_id !== undefined) {
+      record.instagram_id = null;
+    }
+    if (!hasYt && !hasIg && !record.id && record.youtube_id !== undefined) throw badRequest('Add a YouTube link or an Instagram reel link');
   },
 });
 
@@ -166,6 +180,20 @@ export const messagesRouter = createCrudRouter({
   defaultOrder: 'created_at DESC',
   sortable: ['status'],
   exportColumns: ['id', 'created_at', 'status', 'first_name', 'last_name', 'email', 'phone', 'company', 'service', 'message', 'source_page', 'notes'],
+});
+
+export const meetingsRouter = createCrudRouter({
+  table: 'meeting_requests',
+  fields: {
+    status: { type: 'enum', values: ['new', 'confirmed', 'completed', 'cancelled'] },
+    notes: { type: 'text', max: 5000 },
+  },
+  allow: { create: false },
+  searchable: ['name', 'email', 'phone', 'company', 'services'],
+  filterable: ['status'],
+  defaultOrder: 'created_at DESC',
+  sortable: ['status', 'meeting_date'],
+  exportColumns: ['id', 'created_at', 'status', 'name', 'email', 'phone', 'company', 'designation', 'services', 'meeting_date', 'meeting_time', 'meeting_mode', 'message', 'source_page', 'notes'],
 });
 
 export const subscribersRouter = createCrudRouter({

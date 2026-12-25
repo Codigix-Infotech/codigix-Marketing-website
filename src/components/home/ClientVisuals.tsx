@@ -2,7 +2,7 @@
 
 import React, { useRef, useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowRight, ArrowLeft, Play, Youtube, Video } from 'lucide-react';
+import { ArrowRight, ArrowLeft, Play, Youtube, Video, Instagram } from 'lucide-react';
 import Link from 'next/link';
 import type { Video as VideoItem } from '@/lib/types';
 import { defaultVideos } from '@/lib/defaults';
@@ -53,7 +53,7 @@ const VideoCard = ({ video, isActive, onActivate }: any) => {
           {isPlaying ? (
             <div className="relative w-full h-full bg-black">
               <iframe
-                src={`https://www.youtube-nocookie.com/embed/${video.youtube_id}?autoplay=1&rel=0&modestbranding=1&playsinline=1`}
+                src={video.instagram_id ? `https://www.instagram.com/reel/${video.instagram_id}/embed` : `https://www.youtube-nocookie.com/embed/${video.youtube_id}?autoplay=1&rel=0&modestbranding=1&playsinline=1`}
                 title={video.title}
                 className="w-full h-full object-cover border-0"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -70,25 +70,33 @@ const VideoCard = ({ video, isActive, onActivate }: any) => {
           ) : (
             <>
               {/* High-res YouTube Thumbnail */}
-              <img
-                src={mediaUrl(video.thumbnail) || `https://img.youtube.com/vi/${video.youtube_id}/hqdefault.jpg`}
-                alt={video.title}
-                className="object-cover w-full h-full opacity-90 transition-transform duration-700 group-hover:scale-105"
-              />
+              {video.instagram_id && !video.thumbnail ? (
+                <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-[#1a1053] via-indigo-600 to-[#e20b27] transition-transform duration-700 group-hover:scale-105">
+                  <Instagram size={54} className="text-white/25" />
+                </div>
+              ) : (
+                <img
+                  src={mediaUrl(video.thumbnail) || `https://img.youtube.com/vi/${video.youtube_id}/hqdefault.jpg`}
+                  alt={video.title}
+                  className="object-cover w-full h-full opacity-90 transition-transform duration-700 group-hover:scale-105"
+                />
+              )}
 
               {/* Subtle Gradient Overlay for text readability */}
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent pointer-events-none" />
 
               {/* YouTube Shorts Indicator Badge */}
               <div className="absolute top-3 left-3 bg-[#e20b27]/90 text-white text-[9px] font-semibold px-2 py-0.5 rounded-full flex items-center gap-1 shadow-sm">
-                <Youtube size={10} fill="white" />
-                <span>Shorts</span>
+                {video.instagram_id ? <Instagram size={10} /> : <Youtube size={10} fill="white" />}
+                <span>{video.instagram_id ? 'Reel' : 'Shorts'}</span>
               </div>
 
               {/* Duration Badge */}
-              <div className="absolute top-3 right-3 bg-black/50 backdrop-blur-sm text-white text-[10px] font-normal px-2 py-0.5 rounded-full border border-white/10">
-                {video.duration}
-              </div>
+              {video.duration && (
+                <div className="absolute top-3 right-3 bg-black/50 backdrop-blur-sm text-white text-[10px] font-normal px-2 py-0.5 rounded-full border border-white/10">
+                  {video.duration}
+                </div>
+              )}
 
               {/* Subtle, Compact Play Icon in Center (Non-intrusive) */}
               <div className="absolute inset-0 flex items-center justify-center pointer-events-none">

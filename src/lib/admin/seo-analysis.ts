@@ -39,7 +39,7 @@ export function analyzeSeo(p: SeoInput): { score: number; checks: SeoCheck[]; wo
 
   const text = stripHtml(p.content || '');
   const words = text ? text.split(' ').length : 0;
-  const kw = norm(p.focus_keyword.trim());
+  const kw = norm((p.focus_keyword || '').trim());
   const seoTitle = p.meta_title || p.title;
   const metaDesc = p.meta_description || p.excerpt;
   const kwRe = kw ? new RegExp(`(^|[^a-z0-9])${escapeRe(kw)}([^a-z0-9]|$)`, 'gi') : null;

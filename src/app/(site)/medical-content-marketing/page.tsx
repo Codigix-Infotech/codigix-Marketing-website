@@ -455,7 +455,7 @@ export default function MedicalContentMarketingPage() {
         {/* CTA Buttons */}
         <div className="flex flex-wrap items-center justify-center gap-4 relative z-20">
           <Link
-            href="/contact"
+            href="/contact-us"
             className="inline-flex items-center justify-center gap-3 px-8 py-4 bg-[#1a1053] hover:bg-[#281878] text-white rounded-full font-semibold text-base transition-all shadow-[0_10px_25px_-5px_rgba(26,16,83,0.25)] hover:shadow-[0_15px_30px_-5px_rgba(26,16,83,0.35)] transform hover:-translate-y-0.5"
           >
             <span>Let’s Discuss Your Goals</span>
@@ -553,7 +553,7 @@ export default function MedicalContentMarketingPage() {
 
                   <div className="pt-4 border-t border-white/10">
                     <Link
-                      href="/contact"
+                      href="/contact-us"
                       className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-full bg-white text-[#1a1053] hover:bg-purple-50 font-bold text-sm shadow-md transition-all"
                     >
                       <span>Discuss Your Requirements</span>
@@ -1161,7 +1161,7 @@ export default function MedicalContentMarketingPage() {
 
             <div className="relative z-10 shrink-0">
               <Link
-                href="/contact"
+                href="/contact-us"
                 className="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-gradient-to-r from-[#e20b27] to-[#b8061e] hover:from-[#c20920] hover:to-[#e20b27] text-white font-bold text-sm shadow-xl shadow-red-500/25 hover:shadow-red-500/40 hover:scale-105 transition-all"
               >
                 <span>Let’s Discuss Your Goals</span>

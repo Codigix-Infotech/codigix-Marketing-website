@@ -128,7 +128,7 @@ export default function SettingsPage() {
                 {text('contact', 'phone', 'Primary phone', { placeholder: '+91 …', type: 'tel' })}
                 {text('contact', 'phone_secondary', 'Secondary phone', { type: 'tel' })}
                 {text('contact', 'whatsapp', 'WhatsApp number', { placeholder: '+91 …', hint: 'Shows a WhatsApp link on the contact page.' })}
-                {text('contact', 'working_hours', 'Working hours', { placeholder: 'Mon – Sat, 10 AM – 7 PM' })}
+                {text('contact', 'working_hours', 'Working hours', { placeholder: 'Mon – Sat, 9:30 AM – 6:30 PM' })}
                 {text('contact', 'email', 'General email', { type: 'email' })}
                 {text('contact', 'careers_email', 'Careers email', { type: 'email' })}
               </div>
@@ -137,6 +137,10 @@ export default function SettingsPage() {
                   placeholder: 'https://www.google.com/maps/embed?pb=…',
                   hint: 'In Google Maps: Share → Embed a map → copy only the src="…" link. Shows a map on the contact page.',
                 })}
+              </div>
+              <div className="pt-4 border-t border-slate-100 grid sm:grid-cols-2 gap-4">
+                {text('contact', 'gmb_url', 'Google Business Profile link', { placeholder: 'https://g.page/… or https://maps.app.goo.gl/…', hint: 'Used by the “View our Google profile” button in the footer.' })}
+                {text('contact', 'gmb_review_url', 'Google review link', { placeholder: 'https://g.page/r/…/review', hint: 'Optional. Adds a “Write a review” button.' })}
               </div>
               <Field label="Services in the contact form dropdown" className="pt-4 border-t border-slate-100">
                 <StringListEditor value={data.contact.services || []} onChange={(v) => set('contact', 'services', v)} placeholder="Service name" addLabel="Add service" />

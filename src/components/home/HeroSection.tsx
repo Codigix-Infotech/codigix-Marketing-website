@@ -203,7 +203,7 @@ export default function HeroSection({ dashboard }: { dashboard?: HeroDashboardDa
                   {/* Action CTA Buttons */}
                   <div className="flex flex-col sm:flex-row items-center gap-3 sm:gap-5 w-full">
                      <a
-                        href="/contact"
+                        href="/contact-us"
                         className="group inline-flex items-center justify-center gap-3 pl-7 pr-2 py-2 w-full sm:w-auto bg-[#1a1053] hover:bg-[#26186b] text-white rounded-full font-medium text-[15px] shadow-[0_10px_25px_rgba(26,16,83,0.25)] hover:shadow-[0_14px_35px_rgba(26,16,83,0.35)] hover:-translate-y-0.5 active:translate-y-0 transition-all duration-300"
                      >
                         <span>Let&apos;s Discuss Your Goals</span>

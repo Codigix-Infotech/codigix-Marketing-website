@@ -166,6 +166,24 @@ export const sqliteSchema = [
     notes TEXT,
     ${ts}`),
 
+  table('meeting_requests', `
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    name TEXT NOT NULL,
+    email TEXT NOT NULL,
+    phone TEXT NOT NULL,
+    company TEXT,
+    designation TEXT,
+    services TEXT NOT NULL,
+    meeting_date TEXT NOT NULL,
+    meeting_time TEXT NOT NULL,
+    meeting_mode TEXT NOT NULL DEFAULT 'Online (Google Meet)',
+    message TEXT,
+    source_page TEXT,
+    status TEXT NOT NULL DEFAULT 'new' CHECK (status IN ('new','confirmed','completed','cancelled')),
+    notes TEXT,
+    ip TEXT,
+    ${ts}`),
+
   table('contact_messages', `
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     first_name TEXT NOT NULL,
@@ -218,7 +236,7 @@ export const sqliteSchema = [
     uploaded_by INTEGER,
     created_at TEXT NOT NULL DEFAULT (datetime('now'))`),
 
-  ...['users', 'blog_categories', 'blogs', 'clients', 'videos', 'testimonials', 'faqs', 'jobs', 'job_applications', 'contact_messages', 'subscribers', 'newsletters'].map(touch),
+  ...['users', 'blog_categories', 'blogs', 'clients', 'videos', 'testimonials', 'faqs', 'jobs', 'job_applications', 'contact_messages', 'meeting_requests', 'subscribers', 'newsletters'].map(touch),
   `CREATE TRIGGER IF NOT EXISTS trg_settings_updated AFTER UPDATE ON settings
     FOR EACH ROW WHEN NEW.updated_at = OLD.updated_at
     BEGIN UPDATE settings SET updated_at = datetime('now') WHERE "key" = NEW."key"; END`,

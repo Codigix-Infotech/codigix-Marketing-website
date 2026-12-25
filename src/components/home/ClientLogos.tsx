@@ -164,7 +164,7 @@ export default function ClientLogos({ clients = defaultClients }: { clients?: Cl
             const pos = nodePositions[idx];
             const isActive = activeIndex === idx;
             const isFaded = activeIndex !== null && !isActive;
-            const navHref = logo.website && logo.website.trim() !== '' ? logo.website : '#portfolio';
+            const navHref = logo.map_url && logo.map_url.trim() !== '' ? logo.map_url : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent([logo.name, logo.location, 'Pune'].filter(Boolean).join(' '))}`;
             const isExternal = /^https?:\/\//i.test(navHref);
 
             return (
@@ -229,11 +229,7 @@ export default function ClientLogos({ clients = defaultClients }: { clients?: Cl
                       </span>
                     )}
                     <span className="text-[9px] text-blue-400 font-medium mt-1 flex items-center gap-1">
-                      {isExternal ? (
-                        <>Visit Website <ExternalLink size={10} /></>
-                      ) : (
-                        <>View Case Study <ArrowDown size={10} /></>
-                      )}
+                      View on Google Maps <ExternalLink size={10} />
                     </span>
                   </div>
                 </Link>

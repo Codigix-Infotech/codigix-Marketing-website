@@ -1,6 +1,8 @@
 // Legacy / alias URLs that used to render a duplicate copy of a service page.
 // A permanent redirect consolidates their ranking signals onto one canonical URL.
 const serviceAliases = {
+  '/about': '/about-us',
+  '/contact': '/contact-us',
   '/content-marketing': '/medical-content-marketing',
   '/services/content': '/medical-content-marketing',
   '/services/medical-content-marketing': '/medical-content-marketing',

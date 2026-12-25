@@ -10,7 +10,7 @@ export const generateMetadata = () =>
     title: 'About Codigix Infotech | Digital Marketing & Technology, Pune',
     description:
       'Codigix Infotech is a Pune-based digital marketing and technology company supporting businesses with online visibility, brand communication, websites, campaigns and digital solutions.',
-    path: '/about',
+    path: '/about-us',
   });
 
 export default function AboutPage() {

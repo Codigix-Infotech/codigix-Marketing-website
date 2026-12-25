@@ -53,7 +53,7 @@ export default function WorkHero() {
 
           <div className="flex flex-col items-center justify-center gap-3 sm:flex-row">
             <Link
-              href="/contact"
+              href="/contact-us"
               className="inline-flex items-center gap-2 rounded-full bg-[#1a1053] px-7 py-3 text-sm font-semibold text-white shadow-lg shadow-[#1a1053]/20 transition-colors hover:bg-[#2a1a7a]"
             >
               Discuss Your Project <ArrowRight size={16} />

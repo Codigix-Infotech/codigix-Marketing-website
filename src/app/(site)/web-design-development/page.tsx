@@ -507,7 +507,7 @@ export default function WebDesignDevelopmentPage() {
           {/* CTA Buttons */}
           <div className="flex flex-wrap items-center justify-center gap-4 relative z-20">
             <Link
-              href="/contact"
+              href="/contact-us"
               className="inline-flex items-center justify-center gap-3 px-8 py-4 bg-[#1a1053] hover:bg-[#281878] text-white rounded-full font-semibold text-base transition-all shadow-[0_10px_25px_-5px_rgba(26,16,83,0.25)] hover:shadow-[0_15px_30px_-5px_rgba(26,16,83,0.35)] transform hover:-translate-y-0.5"
             >
               <span>Let’s Discuss Your Goals</span>
@@ -606,7 +606,7 @@ export default function WebDesignDevelopmentPage() {
 
                   <div className="pt-4 border-t border-white/10">
                     <Link
-                      href="/contact"
+                      href="/contact-us"
                       className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-full bg-white text-[#1a1053] hover:bg-indigo-50 font-bold text-sm shadow-md transition-all"
                     >
                       <span>Request a Walkthrough</span>
@@ -1160,7 +1160,7 @@ export default function WebDesignDevelopmentPage() {
                 </p>
               </div>
               <a
-                href="/contact"
+                href="/contact-us"
                 className="relative mt-10 inline-flex w-fit items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-semibold text-[#1a1053] hover:bg-slate-100 transition-colors"
               >
                 Discuss Your Website

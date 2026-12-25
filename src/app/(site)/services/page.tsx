@@ -45,10 +45,11 @@ import {
   Building2,
   Lock,
   Plus,
-  Minus
+  Minus,
+  Bot
 } from 'lucide-react';
 
-type ServiceCategory = 'all' | 'organic' | 'paid' | 'branding' | 'ecommerce' | 'web';
+type ServiceCategory = 'all' | 'ai' | 'organic' | 'paid' | 'branding' | 'ecommerce' | 'web';
 
 interface ServiceItem {
   id: string;
@@ -70,6 +71,24 @@ interface ServiceItem {
 }
 
 const servicesData: ServiceItem[] = [
+  {
+    id: "ai-search",
+    category: "ai",
+    number: "New",
+    title: "AI Search Optimization",
+    subtitle: "GEO, AEO, AIO & SXO for AI-Powered Search",
+    desc: "Improve your brand's visibility across ChatGPT, Gemini and Google AI Overviews through structured data, clear content architecture and authoritative business information.",
+    href: "/ai-search-optimization",
+    icon: Bot,
+    gradient: "from-blue-600 via-indigo-600 to-[#e20b27]",
+    badge: "New Service",
+    badgeBg: "bg-indigo-50 text-indigo-700 border-indigo-200",
+    tagColor: "text-indigo-600",
+    readTime: "3 min read",
+    highlights: ["Structured Data & Schema", "Clear Content Architecture", "Authoritative Business Information"],
+    metric: "GEO · AEO · AIO · SXO",
+    metricLabel: "No Guaranteed Citations"
+  },
   {
     id: "seo",
     category: "organic",
@@ -518,7 +537,7 @@ export default function ServicesPage() {
               {/* Dual Action Buttons */}
               <div className="flex flex-wrap items-center gap-4 pt-4">
                 <Link
-                  href="/contact"
+                  href="/contact-us"
                   className="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-[#1a1053] hover:bg-[#281878] text-white font-semibold text-sm shadow-[0_10px_25px_-5px_rgba(26,16,83,0.25)] hover:shadow-[0_15px_30px_-5px_rgba(26,16,83,0.35)] transition-all transform hover:-translate-y-0.5"
                 >
                   <span>Let's Discuss Your Goals</span>
@@ -644,7 +663,7 @@ export default function ServicesPage() {
                       <ShieldCheck className="w-4 h-4 text-emerald-600" />
                       Transparent Reporting
                     </span>
-                    <Link href="/contact" className="font-bold text-[#e20b27] hover:underline">
+                    <Link href="/contact-us" className="font-bold text-[#e20b27] hover:underline">
                       Discuss Your Project →
                     </Link>
                   </div>
@@ -849,13 +868,13 @@ export default function ServicesPage() {
 
             <div className="flex flex-col sm:flex-row items-center gap-3 w-full lg:w-auto shrink-0">
               <Link
-                href="/contact"
+                href="/contact-us"
                 className="w-full sm:w-auto text-center px-6 py-3 rounded-full bg-[#e20b27] hover:bg-[#c00920] text-white font-bold text-xs sm:text-sm shadow-md shadow-rose-950/20 hover:scale-105 transition-all"
               >
                 Let's Discuss Your Goals →
               </Link>
               <a
-                href="/contact"
+                href="/contact-us"
                 className="w-full sm:w-auto text-center px-5 py-3 rounded-full bg-slate-50 hover:bg-slate-100 border border-slate-200 text-[#1a1053] font-bold text-xs sm:text-sm transition-all"
               >
                 Tell Us About Your Business
@@ -1556,7 +1575,7 @@ export default function ServicesPage() {
                     {/* CTA Button Block */}
                     <div className="pt-2">
                       <Link
-                        href="/contact"
+                        href="/contact-us"
                         className="w-full flex items-center justify-center gap-2 py-3.5 px-6 rounded-xl bg-[#1a1053] hover:bg-[#e20b27] text-white font-bold text-xs sm:text-sm shadow-sm hover:shadow-md transition-all duration-300 group"
                       >
                         <span>Discuss {roiSpecialties[selectedSpecialty].name}</span>

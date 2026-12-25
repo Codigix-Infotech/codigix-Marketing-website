@@ -23,17 +23,26 @@ import {
   ArrowRight,
   Sparkles,
   PhoneCall,
-  Plus
+  Plus,
+  CalendarCheck
 } from 'lucide-react';
+import { openBookMeeting } from '@/components/forms/BookMeetingModal';
 import Logo from '@/components/ui/Logo';
 
 interface NavItem {
   label: string;
   href: string;
   hasDropdown?: boolean;
+  isNew?: boolean;
 }
 
 const serviceItems = [
+  {
+    title: "AI Search Optimization (New)",
+    href: "/ai-search-optimization",
+    icon: Sparkles,
+    color: "text-violet-600 bg-violet-50 border-violet-200/60"
+  },
   {
     title: "Search Engine Optimization (SEO)",
     href: "/best-seo-services-in-pcmc",
@@ -151,13 +160,14 @@ export default function Navbar() {
 
   const navLinks: NavItem[] = [
     { label: "Home", href: "/" },
-    { label: "About Us", href: "/about" },
+    { label: "About Us", href: "/about-us" },
     { label: "Services", href: "/services", hasDropdown: true },
+    { label: "AI Search", href: "/ai-search-optimization", isNew: true },
     { label: "Industries", href: "/industries" },
     { label: "Our Work", href: "/work" },
     { label: "Insights", href: "/blog" },
     { label: "Careers", href: "/careers" },
-    { label: "Contact", href: "/contact" },
+    { label: "Contact", href: "/contact-us" },
   ];
 
   return (
@@ -242,6 +252,7 @@ export default function Navbar() {
                     }`}
                 >
                   <span>{item.label}</span>
+                  {item.isNew && <span className="absolute -top-1 -right-1 rounded-full bg-[#e20b27] px-1.5 py-px text-[8px] font-bold uppercase leading-tight tracking-wide text-white">New</span>}
                 </Link>
               );
             })}
@@ -249,13 +260,16 @@ export default function Navbar() {
 
           {/* Right Action & Mobile Toggle */}
           <div className="flex items-center gap-3 shrink-0">
-            <Link
-              href="/contact"
-              className="hidden sm:inline-flex items-center justify-center gap-2 px-6 h-11 bg-gradient-to-r from-[#1a1053] to-[#2b1b80] text-white rounded-full font-medium text-[13.5px] shadow-[0_4px_16px_rgba(26,16,83,0.15)] hover:shadow-[0_6px_20px_rgba(26,16,83,0.25)] hover:-translate-y-0.5 transition-all duration-300 group"
+            <button
+              type="button"
+              onClick={openBookMeeting}
+              className="group relative hidden sm:inline-flex h-11 items-center gap-2.5 overflow-hidden rounded-full bg-gradient-to-r from-[#1a1053] via-[#2b1b80] to-[#3a1a8a] pl-1.5 pr-5 text-[13.5px] font-semibold !text-white shadow-[0_6px_20px_rgba(26,16,83,0.28)] ring-1 ring-white/10 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_10px_28px_rgba(26,16,83,0.38)]"
             >
-              <span>Discuss Your Business Goals</span>
-              <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
-            </Link>
+              <span aria-hidden className="pointer-events-none absolute inset-y-0 -left-10 w-10 -skew-x-12 bg-white/25 opacity-0 transition-all duration-700 group-hover:left-full group-hover:opacity-100" />
+              <span className="grid h-8 w-8 place-items-center rounded-full bg-[#e20b27] shadow-inner"><CalendarCheck size={15} /></span>
+              <span>Book a Business Meeting</span>
+              <ArrowRight size={14} className="transition-transform group-hover:translate-x-1" />
+            </button>
 
             {/* Mobile Hamburger Toggle Button */}
             <button
@@ -394,14 +408,14 @@ export default function Navbar() {
 
               {/* Mobile Drawer Footer */}
               <div className="pt-6 border-t border-slate-100 flex flex-col gap-3 mt-6">
-                <Link
-                  href="/contact"
-                  onClick={() => setMobileMenuOpen(false)}
-                  className="w-full flex items-center justify-center gap-2 py-3.5 bg-[#1a1053] text-white rounded-full font-medium text-sm shadow-md"
+                <button
+                  type="button"
+                  onClick={() => { setMobileMenuOpen(false); openBookMeeting(); }}
+                  className="w-full flex items-center justify-center gap-2 py-3.5 bg-gradient-to-r from-[#1a1053] to-[#3a1a8a] !text-white rounded-full font-semibold text-sm shadow-md"
                 >
-                  <PhoneCall size={16} />
-                  <span>Discuss Your Business Goals</span>
-                </Link>
+                  <CalendarCheck size={16} />
+                  <span>Book a Business Meeting</span>
+                </button>
                 <p className="text-center text-[11px] text-slate-400 font-light">
                   Pune, Maharashtra • Digital Marketing + Technology for Business Growth
                 </p>
