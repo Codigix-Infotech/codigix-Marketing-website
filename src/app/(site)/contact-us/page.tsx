@@ -9,9 +9,9 @@ import { jsonLd } from '@/lib/seo';
 
 export const generateMetadata = () =>
   pageMetadata({
-    title: 'Contact Codigix Infotech | Digital Marketing Agency in Pimpri-Chinchwad',
+    title: 'Contact Codigix Infotech | Digital Marketing Company in Pune',
     description:
-      'Looking for a digital marketing agency in Pimpri-Chinchwad? Send us a short enquiry and our Pune-based team will review it and suggest a next step.',
+      'Looking for a digital marketing agency in Pimpri-Chinchwad? Send us a short enquiry and our team will review it and suggest a next step for SEO, Google Business Profile management and Google Ads.',
     path: '/contact-us',
   });
 

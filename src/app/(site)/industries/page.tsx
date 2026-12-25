@@ -4,9 +4,9 @@ import { pageMetadata } from '@/lib/page-seo';
 
 export const generateMetadata = () =>
   pageMetadata({
-    title: 'Industries We Work With | Codigix Infotech',
+    title: 'Industries We Work With | Codigix Infotech Pimpri-Chinchwad',
     description:
-      'See how our digital marketing agency plans SEO, paid ads and websites around the way customers in your industry search and enquire. Talk to our Pimpri-Chinchwad team.',
+      'See how our digital marketing agency in Pimpri-Chinchwad plans SEO, paid ads and websites around the way customers in your industry search and enquire. Talk to our team.',
     path: '/industries',
   });
 
@@ -169,7 +169,7 @@ export default function IndustriesPage() {
             <h2 className="font-serif tracking-tight text-3xl text-[#1a1053] lg:text-5xl">
               Where we <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">support businesses</span>
             </h2>
-            <p className="mt-3 text-lg text-slate-700">Find your sector to see how we plan the marketing, website and enquiry journey around your customers.</p>
+            <p className="mt-3 text-lg text-slate-700">Find your sector to see how Codigix Infotech plans digital marketing, website and enquiry journeys around your customers in Pune and Pimpri-Chinchwad.</p>
           </div>
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-6">
             {industries.map((i, idx) => {

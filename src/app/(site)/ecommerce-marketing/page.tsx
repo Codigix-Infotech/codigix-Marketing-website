@@ -87,7 +87,7 @@ const whatWeDoList = [
   {
     num: "06",
     title: "Analytics & Consent-Aware Measurement",
-    desc: "Analytics and tracking configured around your goals, with consent-aware measurement setup.",
+    desc: "Analytics and tracking configured around your goals, with consent-aware measurement setup for your business.",
     icon: BarChart3,
     color: "from-cyan-600 to-blue-600",
     bg: "bg-cyan-50 text-cyan-600 border-cyan-200"
@@ -137,7 +137,7 @@ const ecommerceServicesIncluded = [
   {
     title: "E-Commerce SEO",
     subtitle: "Product Discoverability",
-    desc: "Technical and on-page SEO for category and product pages. We do not guarantee rankings.",
+    desc: "Technical and on-page SEO for category and product pages, to help the right shoppers find your products.",
     icon: Search,
     color: "text-blue-600 bg-blue-50 border-blue-200/70",
     pill: "Organic Search",
@@ -711,7 +711,7 @@ export default function EcommerceMarketingPage() {
                 </div>
 
                 <div className="space-y-3 pt-2">
-                  <p className="text-sm font-bold text-[#1a1053]">At Codigix Infotech, we build:</p>
+                  <p className="text-sm font-bold text-[#1a1053]">At Codigix Infotech Pvt. Ltd. in Pimpri-Chinchwad, we build:</p>
                   <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                     <li className="flex items-center gap-2.5 text-sm text-slate-700 font-medium">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0" />
@@ -1114,7 +1114,7 @@ export default function EcommerceMarketingPage() {
                   <Sparkles className="w-3.5 h-3.5" /> E-Commerce Discovery Call
                 </span>
                 <h3 className="text-lg font-bold text-white">Need a Store Review?</h3>
-                <p className="text-xs text-slate-300">We review your product listings, checkout experience, and catalog structure and suggest next steps.</p>
+                <p className="text-xs text-slate-300">We review your product listings, checkout experience and catalogue structure, then suggest next steps.</p>
               </div>
               <div className="pt-4">
                 <Link

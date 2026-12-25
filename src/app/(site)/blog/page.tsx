@@ -12,10 +12,10 @@ type SearchParams = { page?: string; tag?: string; q?: string };
 export async function generateMetadata({ searchParams }: { searchParams: SearchParams }): Promise<Metadata> {
   const { seo } = await getSettings();
   const page = Number(searchParams.page) || 1;
-  const title = page > 1 ? `${seo.blog_title} – Page ${page}` : seo.blog_title || 'Insights & Blog | Digital Marketing Agency in Pimpri-Chinchwad';
+  const title = page > 1 ? `${seo.blog_title} – Page ${page}` : seo.blog_title || 'Digital Marketing Agency in Pimpri-Chinchwad | Codigix Infotech';
   const description =
     seo.blog_description ||
-    'Practical guides and insights on digital marketing, SEO, Google Business Profile, websites and online growth from Codigix Infotech in Pimpri-Chinchwad, Pune.';
+    'Practical guides on digital marketing, SEO, Google Business Profile, website development and online growth from Codigix Infotech Pvt. Ltd. in Pimpri-Chinchwad, Pune.';
   // Search and tag result pages are thin/duplicate content: keep them out of the index.
   const filtered = Boolean(searchParams.q || searchParams.tag);
   const image = absoluteUrl(seo.default_og_image || '/logo.png');
