@@ -8,11 +8,11 @@
   "src/app/(site)/branding-creative-design/page.tsx": "7b05c162b65b2c49",
   "src/app/(site)/careers/[slug]/page.tsx": "acac72653707e4bd",
   "src/app/(site)/careers/page.tsx": "70bfa9135efda38a",
-  "src/app/(site)/contact-us/page.tsx": "72105e412d8ebdf4",
+  "src/app/(site)/contact-us/page.tsx": "3cf9c402e7704823",
   "src/app/(site)/cookies/page.tsx": "45730b945c8c5ec5",
   "src/app/(site)/disclaimer/page.tsx": "c58ef485ec5a083f",
   "src/app/(site)/ecommerce-marketing/page.tsx": "f708215625336204",
-  "src/app/(site)/industries/page.tsx": "9490ba25ff86d2c2",
+  "src/app/(site)/industries/page.tsx": "45d6862b77e74f57",
   "src/app/(site)/medical-content-marketing/page.tsx": "3656ee570555a58c",
   "src/app/(site)/newsletter/page.tsx": "369bceca492a1da3",
   "src/app/(site)/newsletter/unsubscribe/page.tsx": "db280e5c57535f21",
@@ -27,5 +27,8 @@
   "src/app/(site)/web-design-development/page.tsx": "031fa89ded7b4279",
   "src/app/(site)/work/page.tsx": "c5e7ee5690885f4d",
   "src/components/home/AboutSection.tsx": "4b20a3c99b54ec7e",
-  "src/components/home/AiOrbitLogos.tsx": "0345fd09bd010253"
+  "src/components/home/AiOrbitLogos.tsx": "0345fd09bd010253",
+  "src/components/home/AiSearchHighlight.tsx": "c445ed86a8fd620d",
+  "src/components/home/ClientLogos.tsx": "699cd44a0353860f",
+  "src/components/home/ClientVisuals.tsx": "2c5bc06696216b3d"
 }
