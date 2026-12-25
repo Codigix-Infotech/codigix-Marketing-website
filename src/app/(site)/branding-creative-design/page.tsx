@@ -2,8 +2,8 @@ import ServicePageTemplate, { type ServiceItem } from '@/components/services/Ser
 import { pageMetadata, serviceJsonLd } from '@/lib/page-seo';
 
 const PATH = '/branding-creative-design';
-const TITLE = 'Branding, Creative Design & Content Services';
-const DESCRIPTION = 'We support visual and written brand communication across digital touchpoints, from brand direction to campaign creative and content.';
+const TITLE = 'Branding, Creative Design & Content Services in Pimpri-Chinchwad';
+const DESCRIPTION = 'Codigix Infotech supports visual and written brand communication across digital touchpoints, from brand direction to campaign creative and content for businesses in Pune and Pimpri-Chinchwad.';
 
 export const generateMetadata = () => pageMetadata({ title: TITLE, description: DESCRIPTION, path: PATH });
 
@@ -18,11 +18,11 @@ const items: ServiceItem[] = [
 ];
 
 export default function Page() {
-  const schema = serviceJsonLd({ name: 'Branding, Creative Design & Content', serviceType: 'Branding and creative design', description: DESCRIPTION, path: PATH });
+  const schema = serviceJsonLd({ name: 'Branding, Creative Design & Content', serviceType: 'Branding and creative design services', description: DESCRIPTION, path: PATH });
   return (
     <ServicePageTemplate
       eyebrow="Branding, Creative Design & Content"
-      headline="Give Your Brand a Clear, Consistent Voice"
+      headline="Give Your Brand a Clear, Consistent Voice with Codigix Infotech"
       accent="Clear, Consistent Voice"
       intro="A consistent brand experience helps customers recognise and understand a business. We support visual and written communication across digital touchpoints, using the brand's positioning, audience and objectives as the starting point."
       badges={[
