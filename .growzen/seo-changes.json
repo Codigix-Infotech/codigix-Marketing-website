@@ -587,6 +587,24 @@
       "note": "Edited the metadata in src/app/(site)/contact-us/page.tsx (description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
       "applied_at": "2026-12-25T19:27:44.561095+00:00",
       "verified_at": null
+    },
+    {
+      "url": "https://preview.codigix.co/best-seo-services-in-pcmc",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "description": "Explore our SEO services in PCMC, including technical audits, keyword research, on-page work and local SEO to help your website get found. Contact us to discuss your goals.",
+        "focus_keyword": "best seo services in pcmc",
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "SEO Services | Search Visibility & Local SEO | Codigix Infotech",
+        "description": "Technical SEO audits, keyword research, on-page optimisation, content planning and local SEO to help your website be understood and discovered. Rankings cannot be guaranteed.",
+        "_file": "src/app/(site)/best-seo-services-in-pcmc/layout.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/best-seo-services-in-pcmc/layout.tsx (description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-25T19:51:46.760008+00:00",
+      "verified_at": null
     }
   ]
 }
