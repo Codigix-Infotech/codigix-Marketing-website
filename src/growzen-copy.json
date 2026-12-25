@@ -12,5 +12,10 @@
   "src/app/(site)/cookies/page.tsx": "45730b945c8c5ec5",
   "src/app/(site)/disclaimer/page.tsx": "c58ef485ec5a083f",
   "src/app/(site)/ecommerce-marketing/page.tsx": "b455497ea9b88f89",
-  "src/app/(site)/industries/page.tsx": "348bc783c9dd48c5"
+  "src/app/(site)/industries/page.tsx": "348bc783c9dd48c5",
+  "src/app/(site)/medical-content-marketing/page.tsx": "1a84a76fe24ffe23",
+  "src/app/(site)/newsletter/page.tsx": "369bceca492a1da3",
+  "src/app/(site)/newsletter/unsubscribe/page.tsx": "db280e5c57535f21",
+  "src/app/(site)/page.tsx": "b8fd0ba4bb467a42",
+  "src/app/(site)/paid-advertisements-ppc/page.tsx": "13d3dd351b72a9d9"
 }

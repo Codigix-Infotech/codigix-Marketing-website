@@ -44,7 +44,7 @@ import {
 const whatWeDoList = [
   {
     num: "01",
-    title: "Google Search & Display Campaigns",
+    title: "Google Ads Search & Display Campaigns",
     desc: "Policy-compliant search and display campaigns with clear, truthful messaging that describes services, departments, and facilities factually.",
     icon: Search,
     color: "from-blue-600 to-indigo-600",
@@ -52,7 +52,7 @@ const whatWeDoList = [
   },
   {
     num: "02",
-    title: "Meta (Facebook & Instagram) Campaigns",
+    title: "Meta Ads (Facebook & Instagram) Campaigns",
     desc: "Awareness and institutional-update campaigns on Instagram and Facebook, with transparent audience disclosures and educational, non-promotional framing.",
     icon: Instagram,
     color: "from-pink-600 to-purple-600",
@@ -134,7 +134,7 @@ const whatYouGetCards = [
 const ppcAdTypes = [
   {
     title: "Google Search Ads",
-    subtitle: "Search-Based Visibility",
+    subtitle: "Search Engine Optimization and Search-Based Visibility",
     desc: "Factual search ads that present accurate organization, department, and location details to people already looking for that information.",
     icon: Search,
     color: "text-blue-600 bg-blue-50 border-blue-200/70",
@@ -1114,7 +1114,7 @@ export default function PaidAdvertisementsPage() {
                 <span className="text-xs font-bold text-amber-400 uppercase tracking-wider flex items-center gap-1.5">
                   <Sparkles className="w-3.5 h-3.5" /> Campaign Discovery Call
                 </span>
-                <h3 className="text-lg font-bold text-white">Need a campaign policy review?</h3>
+                <h3 className="text-lg font-bold text-white">Need a Google Ads policy review in Pimpri-Chinchwad?</h3>
                 <p className="text-xs text-slate-300">We review your messaging, audience settings, and landing pages for accuracy and policy alignment.</p>
               </div>
               <div className="pt-4">

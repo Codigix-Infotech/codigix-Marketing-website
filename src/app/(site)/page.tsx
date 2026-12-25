@@ -16,8 +16,8 @@ import { pageMetadata } from "@/lib/page-seo";
 export async function generateMetadata() {
   const { seo } = await getSettings();
   return pageMetadata({
-    title: "Marketing Companies for Small Businesses in Pune",
-    description: "Looking for a marketing partner for your small business? See how Codigix combines SEO, ads, websites and content to drive calls and enquiries. Get in touch.",
+    title: "Digital Marketing Agency for Small Businesses in Pimpri-Chinchwad",
+    description: "Looking for a digital marketing partner for your small business in Pimpri-Chinchwad? See how Codigix Infotech combines SEO, Google Ads, websites and content to drive calls and enquiries. Get in touch.",
     path: "/",
   });
 }
