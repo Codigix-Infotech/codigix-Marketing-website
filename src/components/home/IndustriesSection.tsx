@@ -201,7 +201,7 @@ export default function IndustriesSection() {
             <div className="bg-gradient-to-r from-[#1a1053] to-[#382f7c] text-white text-[11px] font-medium uppercase tracking-wider py-1 px-3.5 rounded-full flex items-center gap-1.5 shadow-sm">
               <Star size={11} className="text-amber-400 fill-amber-400" /> Industries
             </div>
-            <h3 className="text-xl font-semibold text-[#1a1053]">Industries We Work With</h3>
+            <h3 className="text-xl font-semibold text-[#1a1053]">Industries We Serve in Pune and Pimpri-Chinchwad</h3>
           </div>
           <span className="text-xs font-light text-slate-400 hidden sm:inline-block">
             Strategy adapted to each sector
@@ -251,7 +251,7 @@ export default function IndustriesSection() {
                 <div className="inline-block bg-white/10 text-white/80 text-[11px] font-medium uppercase tracking-wider py-1 px-3 rounded-full border border-white/15 mb-3">
                   Cross-Industry Work
                 </div>
-                <h3 className="text-2xl font-semibold text-white leading-tight">Marketing + Technology for Every Kind of Business</h3>
+                <h3 className="text-2xl font-semibold text-white leading-tight">Digital Marketing and Technology for Businesses in Pimpri-Chinchwad</h3>
                 <p className="mt-2 text-sm font-light text-slate-300 leading-relaxed">
                   Have a specialised business? Tell us about your audience and objectives and we will suggest a suitable mix of services.
                 </p>
