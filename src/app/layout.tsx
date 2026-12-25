@@ -113,7 +113,9 @@ export default async function RootLayout({
           dangerouslySetInnerHTML={ld(jsonLd)}
         />
       </head>
-      <body className="font-sans">{children}</body>
+      <body className="font-sans">{children}
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Codigix Infotech Pvt. Ltd.", "url": "https://preview.codigix.co/", "telephone": "+91 7066556768", "address": {"@type": "PostalAddress", "streetAddress": "Office No: 514, 5th Floor, JRG3+PQG Brahma Sky Uzuri, MIDC, Pimpri Colony,, Pimpri-Chinchwad, Pune,, Pimpri-Chinchwad, 411018", "addressLocality": "Pimpri-Chinchwad"}, "description": "Codigix Infotech Pvt. Ltd. is a digital marketing agency in PCMC, providing digital marketing services in Pune and Pimpri-Chinchwad to businesses across industries. Our services include search engine optimization (SEO), local SEO, Google Business Profile management, performance marketing, Google Ads"}) }} />
+      </body>
     </html>
   );
 }
