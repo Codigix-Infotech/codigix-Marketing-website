@@ -2,7 +2,7 @@ import ServicePageTemplate, { type ServiceItem } from '@/components/services/Ser
 import { pageMetadata, serviceJsonLd } from '@/lib/page-seo';
 
 const PATH = '/technology-automation';
-const TITLE = 'Technology & Digital Workflow Solutions | Codigix Infotech';
+const TITLE = 'Workflow Automation Services Pune | Codigix Infotech';
 const DESCRIPTION = 'We assess workflow requirements and explore practical website integrations, automation and digital process improvements within the agreed technical scope.';
 
 export const generateMetadata = () => pageMetadata({ title: TITLE, description: DESCRIPTION, path: PATH });
@@ -30,7 +30,7 @@ export default function Page() {
         { icon: 'bell', label: 'Automation', value: 'Routine Workflows' },
         { icon: 'chart', label: 'Reporting', value: 'Analytics Setup' },
       ]}
-      whatWeDoTitle="Technology & Digital Workflow Solutions"
+      whatWeDoTitle="Digital Workflow Solutions in Pimpri-Chinchwad"
       items={items}
       stageFocus={[
         'Map the current workflow and what the business needs from it.',

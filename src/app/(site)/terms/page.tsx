@@ -7,7 +7,7 @@ import { pageMetadata } from '@/lib/page-seo';
 export const generateMetadata = () =>
   pageMetadata({
     title: 'Terms of Service | Codigix Infotech',
-    description: 'The terms that apply when you use the Codigix Infotech website, including content ownership, acceptable use and limitation of liability.',
+    description: 'The terms that apply when you use the Codigix Infotech website in Pimpri-Chinchwad, including content ownership, acceptable use and limitation of liability.',
     path: '/terms',
   });
 

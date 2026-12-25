@@ -94,7 +94,7 @@ const servicesData: ServiceItem[] = [
     id: "seo",
     category: "organic",
     number: "01",
-    title: "Search Engine Optimization (SEO)",
+    title: "Search Engine Optimization (SEO) for Pimpri-Chinchwad Businesses",
     subtitle: "Technical SEO, Content & Local Search",
     desc: "Improve the structure, relevance and discoverability of your website through technical SEO, content planning and accurate local business information.",
     href: "/best-seo-services-in-pcmc",
@@ -549,7 +549,7 @@ export default function ServicesPage() {
                   href="#services-grid"
                   className="inline-flex items-center gap-2 px-6 py-4 rounded-full bg-white hover:bg-slate-50 text-[#1a1053] border border-slate-200 font-semibold text-sm shadow-xs transition-all"
                 >
-                  <span>Explore Our Services</span>
+                  <span>Explore Our Digital Marketing Services</span>
                   <ChevronDown className="w-4 h-4" />
                 </a>
               </div>
@@ -567,7 +567,7 @@ export default function ServicesPage() {
                   <div className="flex items-center gap-1 text-slate-800">
                     <span className="text-xs font-bold">Strategy-led. Transparent. Built around your business.</span>
                   </div>
-                  <p className="text-xs text-slate-500 font-light">Pune-based digital marketing and technology team</p>
+                  <p className="text-xs text-slate-500 font-light">Pimpri-Chinchwad digital marketing and technology team</p>
                 </div>
               </div>
 

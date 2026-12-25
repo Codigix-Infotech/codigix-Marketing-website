@@ -17,5 +17,10 @@
   "src/app/(site)/newsletter/page.tsx": "369bceca492a1da3",
   "src/app/(site)/newsletter/unsubscribe/page.tsx": "db280e5c57535f21",
   "src/app/(site)/page.tsx": "b8fd0ba4bb467a42",
-  "src/app/(site)/paid-advertisements-ppc/page.tsx": "08c55718a24af32e"
+  "src/app/(site)/paid-advertisements-ppc/page.tsx": "08c55718a24af32e",
+  "src/app/(site)/privacy/page.tsx": "8dfa3fd38ddfd61b",
+  "src/app/(site)/services/page.tsx": "548278d3f225b318",
+  "src/app/(site)/social-media-marketing/page.tsx": "cf182c18788a7a15",
+  "src/app/(site)/technology-automation/page.tsx": "0dc163e2cf629c9a",
+  "src/app/(site)/terms/page.tsx": "f97664c982c215ff"
 }

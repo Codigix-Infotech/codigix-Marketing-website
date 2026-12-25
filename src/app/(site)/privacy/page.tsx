@@ -7,7 +7,7 @@ import { pageMetadata } from '@/lib/page-seo';
 export const generateMetadata = () =>
   pageMetadata({
     title: 'Privacy Policy | Codigix Infotech',
-    description: 'How Codigix Infotech collects, uses and protects personal information collected through this website, with reference to applicable Indian law.',
+    description: 'How Codigix Infotech in Pimpri-Chinchwad collects, uses and protects personal information collected through this website, with reference to applicable Indian law.',
     path: '/privacy',
   });
 

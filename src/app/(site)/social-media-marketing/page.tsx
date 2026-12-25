@@ -573,7 +573,7 @@ export default function SocialMediaMarketingPage() {
               href="#strategy"
               className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white border border-slate-200 hover:bg-slate-50 text-[#1a1053] rounded-full font-semibold text-base shadow-xs transition-all"
             >
-              <span>Explore Our Process</span>
+              <span>Explore Our Social Media Marketing Process</span>
               <ChevronDown size={18} />
             </a>
           </div>
@@ -715,7 +715,7 @@ export default function SocialMediaMarketingPage() {
 
                 <p className="text-slate-600 text-base sm:text-lg leading-relaxed">
                   Good social content needs a plan. <br className="hidden sm:inline" />
-                  <strong className="text-[#1a1053] font-bold">We treat it as a channel for useful, relevant and consistent communication.</strong>
+                  <strong className="text-[#1a1053] font-bold">We treat it as a channel for useful, relevant and consistent communication with businesses in Pimpri-Chinchwad and Pune.</strong>
                 </p>
 
                 <div className="p-4 rounded-xl bg-pink-50 border-l-4 border-pink-500 text-pink-950 text-sm font-semibold">
@@ -723,7 +723,7 @@ export default function SocialMediaMarketingPage() {
                 </div>
 
                 <div className="space-y-3 pt-2">
-                  <p className="text-sm font-bold text-[#1a1053]">At Codigix Infotech, we focus on:</p>
+                  <p className="text-sm font-bold text-[#1a1053]">At Codigix Infotech Pvt. Ltd., we focus on:</p>
                   <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                     <li className="flex items-center gap-2.5 text-sm text-slate-700 font-medium">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0" />
