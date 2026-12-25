@@ -18,7 +18,7 @@ export default function ServicesOverview() {
   const services = [
     {
       title: "AI Search Optimization",
-      description: "Improve your brand's visibility across ChatGPT, Gemini and Google AI Overviews through structured data, clear content architecture and authoritative business information.",
+      description: "Improve your brand's visibility across ChatGPT, Gemini and Google AI Overviews through structured data, clear content architecture and authoritative business information from Codigix Infotech in Pimpri-Chinchwad.",
       icon: <Bot strokeWidth={1.8} />,
       accentColor: "from-blue-600 to-[#e20b27]",
       badge: "New",
@@ -27,7 +27,7 @@ export default function ServicesOverview() {
     },
     {
       title: "SEO & Local SEO",
-      description: "Improve the structure, relevance and discoverability of your website through technical SEO, content planning and accurate local business information.",
+      description: "Improve the structure, relevance and discoverability of your website through technical SEO, content planning, local SEO and Google Business Profile management in Pune and Pimpri-Chinchwad.",
       icon: <Search strokeWidth={1.8} />,
       accentColor: "from-emerald-600 to-teal-600",
       badge: "Search",
@@ -36,7 +36,7 @@ export default function ServicesOverview() {
     },
     {
       title: "Paid Advertising",
-      description: "Plan and manage Google and Meta campaigns with defined objectives, clear budgets, relevant audiences and transparent reporting.",
+      description: "Plan and manage Google Ads and Meta Ads campaigns with defined objectives, clear budgets, relevant audiences and transparent reporting.",
       icon: <Zap strokeWidth={1.8} />,
       accentColor: "from-amber-600 to-orange-600",
       badge: "Campaigns",
@@ -45,7 +45,7 @@ export default function ServicesOverview() {
     },
     {
       title: "Social Media Marketing",
-      description: "Build a consistent social presence through content strategy, creative development, publishing and community management.",
+      description: "Build a consistent social media marketing presence through content strategy, creative development, publishing and community management.",
       icon: <Instagram strokeWidth={1.8} />,
       accentColor: "from-pink-600 to-rose-600",
       badge: "Social",

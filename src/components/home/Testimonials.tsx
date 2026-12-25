@@ -16,7 +16,7 @@ export default function Testimonials() {
     },
     {
       title: "Authenticity & AI Transparency",
-      text: "We do not use fabricated reviews or deceptive synthetic personas, and we apply clear source disclosures whenever AI tools assist in content or media creation.",
+      text: "We do not use fabricated reviews or deceptive synthetic personas, and we apply clear source disclosures whenever AI tools assist in content or media creation at Codigix Infotech in Pimpri-Chinchwad.",
     },
     {
       title: "Data Protection First",
