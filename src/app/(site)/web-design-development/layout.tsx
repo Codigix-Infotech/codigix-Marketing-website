@@ -3,7 +3,7 @@ import { pageMetadata, serviceJsonLd } from '@/lib/page-seo';
 
 // Its metadata and structured data live here.
 const PATH = '/web-design-development';
-const TITLE = 'Website Design & Development Services | Codigix Infotech';
+const TITLE = 'Website Design & Development Services';
 const DESCRIPTION = "Responsive, user-focused websites planned around usability, content structure, performance, maintainability and appropriate privacy practices.";
 
 export const generateMetadata = () =>
