@@ -45,8 +45,8 @@ import {
 const whatWeDoList = [
   {
     num: "01",
-    title: "Google Ads Search & Display Campaigns",
-    desc: "Policy-compliant search and display campaigns with clear, truthful messaging that describes services, departments, and facilities factually.",
+    title: "Google Ads Search & Display Campaigns in Pune",
+    desc: "Policy-compliant search and display campaigns with clear, truthful messaging that describes your services and offerings factually, from Codigix Infotech in Pimpri-Chinchwad.",
     icon: Search,
     color: "from-blue-600 to-indigo-600",
     bg: "bg-blue-50 text-blue-600 border-blue-200"
@@ -97,7 +97,7 @@ const whatYouGetCards = [
   {
     icon: Zap,
     title: "Truthful, Factual Messaging",
-    desc: "Ad copy that describes your organization, departments, and services accurately, without exaggeration or unsubstantiated claims.",
+    desc: "Ad copy that describes your business and services accurately, without exaggeration or unsubstantiated claims.",
     stat: "Factual",
     statLabel: "Ad Copy Standard",
     color: "from-blue-600 to-indigo-600",
@@ -135,8 +135,8 @@ const whatYouGetCards = [
 const ppcAdTypes = [
   {
     title: "Google Search Ads",
-    subtitle: "Search Engine Optimization and Search-Based Visibility",
-    desc: "Factual search ads that present accurate organization, department, and location details to people already looking for that information.",
+    subtitle: "Search Engine Optimization (SEO) and Google Business Profile Visibility",
+    desc: "Factual search ads that present accurate business and location details to people already searching for digital marketing services in Pimpri-Chinchwad and Pune.",
     icon: Search,
     color: "text-blue-600 bg-blue-50 border-blue-200/70",
     pill: "Search",
@@ -1115,7 +1115,7 @@ export default function PaidAdvertisementsPage() {
                 <span className="text-xs font-bold text-amber-400 uppercase tracking-wider flex items-center gap-1.5">
                   <Sparkles className="w-3.5 h-3.5" /> Campaign Discovery Call
                 </span>
-                <h3 className="text-lg font-bold text-white">Need a Google Ads policy review in Pimpri-Chinchwad?</h3>
+                <h3 className="text-lg font-bold text-white">Need a Google Ads policy review in Pimpri-Chinchwad? Codigix Infotech can help.</h3>
                 <p className="text-xs text-slate-300">We review your messaging, audience settings, and landing pages for accuracy and policy alignment.</p>
               </div>
               <div className="pt-4">

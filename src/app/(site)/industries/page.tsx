@@ -5,9 +5,9 @@ import { pageMetadata } from '@/lib/page-seo';
 
 export const generateMetadata = () =>
   pageMetadata({
-    title: 'Industries We Work With | Codigix Infotech Pimpri-Chinchwad',
+    title: 'Industries We Serve | Digital Marketing in Pimpri-Chinchwad',
     description:
-      'See how our digital marketing agency in Pimpri-Chinchwad plans SEO, paid ads and websites around the way customers in your industry search and enquire. Talk to our team.',
+      'See how Codigix Infotech, a digital marketing company in Pimpri-Chinchwad, plans SEO, Google Ads and websites around how customers in your industry search and enquire.',
     path: '/industries',
   });
 

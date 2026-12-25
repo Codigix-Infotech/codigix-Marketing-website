@@ -699,7 +699,7 @@ export default function MedicalContentMarketingPage() {
               What You Get
             </div>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1a1053] tracking-tight">
-              What You Get With Our <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Healthcare Communication Support</span>
+              What You Get With Our <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Healthcare Digital Marketing Support in Pimpri-Chinchwad</span>
             </h2>
             <p className="mt-3 text-slate-600 text-base">
               Clear, factual information that your own reviewers approve before it goes live.

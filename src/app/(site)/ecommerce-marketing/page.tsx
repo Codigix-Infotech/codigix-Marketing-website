@@ -712,7 +712,7 @@ export default function EcommerceMarketingPage() {
                 </div>
 
                 <div className="space-y-3 pt-2">
-                  <p className="text-sm font-bold text-[#1a1053]">At Codigix Infotech Pvt. Ltd. in Pimpri-Chinchwad, we build:</p>
+                  <p className="text-sm font-bold text-[#1a1053]">At Codigix Infotech in Pimpri-Chinchwad, we build:</p>
                   <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                     <li className="flex items-center gap-2.5 text-sm text-slate-700 font-medium">
                       <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0" />
@@ -1115,7 +1115,7 @@ export default function EcommerceMarketingPage() {
                   <Sparkles className="w-3.5 h-3.5" /> E-Commerce Discovery Call
                 </span>
                 <h3 className="text-lg font-bold text-white">Need a Store Review?</h3>
-                <p className="text-xs text-slate-300">We review your product listings, checkout experience and catalogue structure, then suggest next steps.</p>
+                <p className="text-xs text-slate-300">We review your product listings, checkout experience and catalogue structure, then suggest next steps for your Pune and Pimpri-Chinchwad business.</p>
               </div>
               <div className="pt-4">
                 <Link
