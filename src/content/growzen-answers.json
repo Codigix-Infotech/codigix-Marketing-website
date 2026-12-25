@@ -145,6 +145,75 @@
     "page_sha": "648fc0e1c26a",
     "updated": "2026-12-25"
   },
+  "/ecommerce-marketing": {
+    "answer": "This page explains Codigix Infotech's e-commerce marketing services for online stores, covering store structure, product catalogue content, e-commerce SEO, product campaigns, storefront UX and consent-aware analytics. It is built for businesses in Pune and Pimpri-Chinchwad that sell products online.",
+    "faq": [
+      {
+        "a": "Codigix Infotech offers store structure and product-page planning, product catalogue content and image coordination, e-commerce SEO, paid product campaign setup where eligible and suitable, storefront UX recommendations, and analytics with consent-aware measurement. Marketplace content support is also available where it falls within scope.",
+        "q": "What e-commerce services does Codigix Infotech offer?"
+      },
+      {
+        "a": "It is for businesses running online stores that want a clear product presentation, accurate listings, simple navigation and measurable marketing. The agency serves businesses in Pune and Pimpri-Chinchwad.",
+        "q": "Who is the e-commerce marketing service for?"
+      },
+      {
+        "a": "Codigix Infotech Pvt. Ltd. is located at Office No. 514, 5th Floor, Brahma Sky Uzuri, MIDC, Pimpri Colony, Pimpri-Chinchwad, Pune, 411018.",
+        "q": "Where is Codigix Infotech located?"
+      }
+    ],
+    "page_sha": "0602513e84f5",
+    "updated": "2026-12-25"
+  },
+  "/industries": {
+    "answer": "This page explains how Codigix Infotech Pvt. Ltd., a digital marketing agency in Pimpri-Chinchwad, plans websites, search, paid ads, social media and video for eight sector groups. It is for business owners in healthcare, retail, education, real estate, hospitality, professional services, B2B and agro or tourism who want an online presence that brings enquiries.",
+    "faq": [
+      {
+        "a": "Codigix Infotech works with healthcare, retail and e-commerce, education and training, real estate and infrastructure, hospitality, catering and events, professional services, manufacturing and B2B and technology, and agro, tourism and lifestyle businesses.",
+        "q": "What industries does Codigix Infotech work with?"
+      },
+      {
+        "a": "For healthcare, Codigix Infotech typically delivers websites, factual content workflows, privacy-aware enquiry forms and technical SEO. All healthcare content is reviewed against applicable professional and sector rules before it is published.",
+        "q": "What services does Codigix Infotech offer for healthcare?"
+      },
+      {
+        "a": "The approach has three steps: first it understands the business, including audience, goals and any sector rules, then it shapes the right mix of websites, content, search, campaigns and automation, and finally it builds and measures results against metrics defined at the start.",
+        "q": "How does Codigix Infotech approach a new client?"
+      },
+      {
+        "a": "Codigix Infotech Pvt. Ltd. is located at Office No 514, 5th Floor, Brahma Sky Uzuri, MIDC, Pimpri Colony, Pimpri-Chinchwad, Pune, 411018.",
+        "q": "Where is Codigix Infotech located?"
+      }
+    ],
+    "page_sha": "178b0023c7c6",
+    "updated": "2026-12-25"
+  },
+  "/medical-content-marketing": {
+    "answer": "This page explains Codigix Infotech's healthcare communication support, covering factual institutional websites, source-referenced educational content and pre-publication review for hospitals and clinics. It is written for healthcare organisations that need accurate, verifiable and privacy-conscious digital communication.",
+    "faq": [
+      {
+        "a": "Codigix supports healthcare organisations with website structure, factual institutional information, educational content workflows and digital assets. These are reviewed against applicable professional, privacy and platform requirements.",
+        "q": "What does Codigix Infotech offer healthcare organisations?"
+      },
+      {
+        "a": "Codigix checks the qualification and registration details your team supplies against what appears on the site. Verification stays with the practitioner.",
+        "q": "Does Codigix verify credentials for doctors or hospitals?"
+      },
+      {
+        "a": "Final approval rests with your qualified team, and legal review is obtained where needed. Content is published only after your approval.",
+        "q": "Who approves healthcare content before it is published?"
+      },
+      {
+        "a": "No. The page states that Codigix does not promise patient acquisition, appointments or revenue, and does not structure remuneration around patient referrals.",
+        "q": "Does Codigix promise patient appointments or revenue?"
+      },
+      {
+        "a": "Codigix Infotech Pvt. Ltd. is based in Pimpri-Chinchwad, Pune, at Office No 514, 5th Floor, Brahma Sky Uzuri, MIDC, Pimpri Colony.",
+        "q": "Where is Codigix Infotech located?"
+      }
+    ],
+    "page_sha": "373b85370341",
+    "updated": "2026-12-25"
+  },
   "_meta": {
     "site": "https://preview.codigix.co"
   }

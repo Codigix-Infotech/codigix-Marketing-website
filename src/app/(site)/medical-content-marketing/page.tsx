@@ -1,4 +1,5 @@
 "use client";
+import PageAnswers from "@/components/growzen/PageAnswers";
 import FaqAccordion from '@/components/ui/FaqAccordion';
 
 import React, { useState, useRef, useEffect } from 'react';
@@ -1173,6 +1174,7 @@ export default function MedicalContentMarketingPage() {
         </div>
       </section>
 
+      <PageAnswers path="/medical-content-marketing" />
     </div>
   );
 }

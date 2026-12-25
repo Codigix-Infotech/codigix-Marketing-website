@@ -1,3 +1,4 @@
+import PageAnswers from "@/components/growzen/PageAnswers";
 import Link from 'next/link';
 import { ArrowRight, Stethoscope, ShoppingBag, GraduationCap, Building2, UtensilsCrossed, Briefcase, Factory, Mountain, SearchCheck, PenTool, Cpu, ShieldCheck, Check, type LucideIcon } from 'lucide-react';
 import { pageMetadata } from '@/lib/page-seo';
@@ -331,6 +332,7 @@ export default function IndustriesPage() {
           </div>
         </div>
       </section>
+      <PageAnswers path="/industries" />
     </div>
   );
 }

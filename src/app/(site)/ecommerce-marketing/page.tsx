@@ -1,4 +1,5 @@
 "use client";
+import PageAnswers from "@/components/growzen/PageAnswers";
 import FaqAccordion from '@/components/ui/FaqAccordion';
 
 import React, { useState, useRef, useEffect } from 'react';
@@ -1195,6 +1196,7 @@ export default function EcommerceMarketingPage() {
         <FaqAccordion faqs={faqs} subtitle="Everything you need to know about our e-commerce SEO, catalog, marketplace, and storefront services." />
 
       </div>
+      <PageAnswers path="/ecommerce-marketing" />
     </div>
   );
 }
