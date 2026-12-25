@@ -15,8 +15,8 @@ import { pageMetadata } from "@/lib/page-seo";
 export async function generateMetadata() {
   const { seo } = await getSettings();
   return pageMetadata({
-    title: "Codigix Infotech | Digital Marketing & Technology Services",
-    description: "Codigix Infotech helps businesses build digital visibility and better online experiences through SEO, paid advertising, social media, branding, websites, e-commerce and technology solutions.",
+    title: "Marketing Companies for Small Businesses in Pune",
+    description: "Looking for a marketing partner for your small business? See how Codigix combines SEO, ads, websites and content to drive calls and enquiries. Get in touch.",
     path: "/",
   });
 }
