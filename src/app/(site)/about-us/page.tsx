@@ -1,3 +1,4 @@
+import PageAnswers from "@/components/growzen/PageAnswers";
 import React from 'react';
 import AboutHero from '@/components/about/AboutHero';
 import WhoWeAre from '@/components/about/WhoWeAre';
@@ -20,6 +21,7 @@ export default function AboutPage() {
       <WhoWeAre />
       <OurJourney />
       <WhyChooseUs />
+      <PageAnswers path="/about-us" />
     </div>
   );
 }
