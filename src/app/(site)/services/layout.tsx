@@ -4,9 +4,9 @@ import { SITE_URL } from '@/lib/config';
 
 export const generateMetadata = () =>
   pageMetadata({
-    title: 'Digital Marketing and Technology Services That Work Together | Codigix Infotech',
+    title: 'Local Digital Marketing Services Built Around Your Goals',
     description:
-      'SEO, paid advertising, social media, branding, websites, e-commerce, video and technology services from Codigix Infotech, planned around your business requirements.',
+      'Looking for digital marketing services near you in Pimpri-Chinchwad? Explore SEO, Google Ads, social media and websites planned around your goals. Get in touch today.',
     path: '/services',
   });
 
