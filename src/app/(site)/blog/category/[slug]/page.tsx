@@ -16,7 +16,7 @@ async function findCategory(slug: string) {
 
 export async function generateMetadata({ params, searchParams }: Props): Promise<Metadata> {
   const [{ category }, { seo }] = await Promise.all([findCategory(params.slug), getSettings()]);
-  if (!category) return { title: 'Category not found', robots: { index: false } };
+  if (!category) return { title: 'Digital marketing services in Pimpri-Chinchwad', robots: { index: false } };
   const page = Number(searchParams.page) || 1;
   const title = (category.meta_title || `${category.name} Articles`) + (page > 1 ? ` – Page ${page}` : '');
   const description = category.meta_description || category.description || `Latest ${category.name} insights from Codigix.`;

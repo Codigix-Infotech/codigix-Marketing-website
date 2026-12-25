@@ -41,8 +41,8 @@ import {
 const whatWeDoList = [
   {
     num: "01",
-    title: "Local profile & listing accuracy",
-    desc: "Accurate location, hours, departments, and service details across the locations you serve so people can find correct information.",
+    title: "Google Business Profile & listing accuracy",
+    desc: "Accurate location, hours, departments, and service details across the areas you serve in Pimpri-Chinchwad and Pune so people can find correct information.",
     icon: MapPin,
     color: "from-blue-600 to-indigo-600",
     bg: "bg-blue-50 text-blue-600 border-blue-200"

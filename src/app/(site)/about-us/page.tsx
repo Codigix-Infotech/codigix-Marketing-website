@@ -7,9 +7,9 @@ import { pageMetadata } from '@/lib/page-seo';
 
 export const generateMetadata = () =>
   pageMetadata({
-    title: 'Online Marketing Company in Pune: Who We Are',
+    title: 'Digital Marketing Agency in Pimpri-Chinchwad: Who We Are',
     description:
-      'From SEO and paid ads to websites and campaigns, we bring marketing and technology together. Explore our story and reach out for a practical plan.',
+      'From SEO and Google Business Profile management to Google Ads and website development, Codigix Infotech brings marketing and technology together. Explore our story and reach out for a practical plan.',
     path: '/about-us',
   });
 

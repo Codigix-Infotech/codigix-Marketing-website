@@ -429,7 +429,7 @@ export default async function BlogPostPage({ params }: Props) {
                 <div aria-hidden="true" className="absolute -right-10 -top-10 w-36 h-36 rounded-full bg-[#e20b27]/25 blur-2xl" />
                 <p className="relative text-[11px] font-bold uppercase tracking-widest text-white/60 mb-3">Editorial standards</p>
                 <p className="relative text-xl font-bold leading-snug text-white mb-2">Questions about this article?</p>
-                <p className="relative text-sm text-white/75 leading-relaxed mb-5">Our content is for general information only. We cite sources and disclose AI assistance and commercial relationships where required. Get in touch with our team to discuss your digital priorities.</p>
+                <p className="relative text-sm text-white/75 leading-relaxed mb-5">Our content is for general information only. We cite sources and disclose AI assistance and commercial relationships where required. Get in touch with Codigix Infotech in Pimpri-Chinchwad to discuss your SEO, Google Business Profile and digital marketing priorities.</p>
                 <Link href="/contact-us" className="relative inline-flex w-full items-center justify-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-semibold text-[#1a1053] hover:bg-[#e20b27] hover:text-white transition-colors">
                   Contact our team <ArrowRight size={15} />
                 </Link>

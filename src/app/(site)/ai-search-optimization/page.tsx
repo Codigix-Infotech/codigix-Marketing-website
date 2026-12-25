@@ -10,7 +10,7 @@ import { pageMetadata, serviceJsonLd } from '@/lib/page-seo';
 
 const PATH = '/ai-search-optimization';
 const TITLE = 'AI Search Optimization: ChatGPT, Gemini & AI Overviews';
-const DESCRIPTION = "Answer Engine Optimization, GEO, AIO and SXO work together to help AI tools recommend your business. No guaranteed rankings or citations. Get in touch to start.";
+const DESCRIPTION = "Answer Engine Optimization, GEO, AIO and SXO work together to help AI tools recommend your business. No guaranteed rankings or citations. Get in touch with Codigix Infotech in Pimpri-Chinchwad to start.";
 
 export const generateMetadata = () => pageMetadata({ title: TITLE, description: DESCRIPTION, path: PATH });
 
@@ -27,7 +27,7 @@ export default function Page() {
   return (
     <ServicePageTemplate
       eyebrow="New · AI Search Optimization"
-      headline="Be Visible in ChatGPT, Gemini and AI Overviews"
+      headline="Be Visible in ChatGPT, Gemini and AI Overviews from Pimpri-Chinchwad"
       accent="ChatGPT, Gemini and AI Overviews"
       intro="Improve your brand's visibility across ChatGPT, Gemini and Google AI Overviews through structured data, clear content architecture and authoritative business information."
       badges={[
@@ -37,7 +37,7 @@ export default function Page() {
         { icon: 'chart', label: 'Reporting', value: 'Visibility Tracking' },
       ]}
       whatWeDoTitle="Four Approaches to AI Search"
-      whatWeDoIntro="People now find businesses through AI assistants and answer engines as well as search engines. Each approach below has a different objective, and together they make a business discoverable, understandable, trustworthy and able to convert visitors."
+      whatWeDoIntro="People now find businesses through AI assistants and answer engines as well as search engines. Codigix Infotech, a digital marketing company in Pimpri-Chinchwad, approaches this in four ways. Each has a different objective, and together they make a business discoverable, understandable, trustworthy and able to convert visitors."
       items={items}
       stageFocus={[
         'Review how your business appears in AI tools and search today.',
@@ -49,7 +49,7 @@ export default function Page() {
       ]}
       note={{ title: 'Honest expectations', body: 'AI tools and search engines decide what they show, and answers can vary between runs. We improve clarity, structure, quality and experience and report the trend. We do not guarantee rankings, citations or placement in AI answers.' }}
       faqs={[
-        { q: 'Is this different from SEO?', a: 'SEO is still the foundation. These approaches build on it for AI assistants, answer engines and AI-powered search, and add measurement of visibility inside AI answers.' },
+        { q: 'Is this different from SEO services?', a: 'SEO is still the foundation. These approaches build on it for AI assistants, answer engines and AI-powered search, and add measurement of visibility inside AI answers.' },
         { q: 'Can you guarantee we will appear in ChatGPT, Gemini or AI Overviews?', a: 'No. These tools decide what to show, and answers can differ between runs. We improve clarity, structure and trust signals and report honestly.' },
         { q: 'Do we need all four approaches?', a: 'Not necessarily. After a review we recommend what fits your goals and budget.' },
         { q: 'Are the dashboard numbers real client results?', a: 'No. The dashboard uses sample data to explain how each measure is calculated.' },
@@ -72,7 +72,7 @@ export default function Page() {
               <div className="mx-auto mb-10 max-w-2xl text-center">
                 <p className="text-xs font-bold uppercase tracking-widest text-[#e20b27]">Sample dashboard</p>
                 <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-[#1a1053] sm:text-4xl">What the tracking looks like</h2>
-                <p className="mt-3 text-slate-600">Explore the sample dashboard to see prompts, citations and competitors.</p>
+                <p className="mt-3 text-slate-600">Explore the sample dashboard from Codigix Infotech to see prompts, citations and competitors.</p>
               </div>
               <AiVisibilityDashboard />
               <p className="mt-3 text-center text-xs text-slate-500">Sample data for illustration only. Not a client result and not a promise of future performance.</p>
