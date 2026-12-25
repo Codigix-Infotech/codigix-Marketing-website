@@ -295,6 +295,56 @@
     "page_sha": "aa25f0409e83",
     "updated": "2026-12-25"
   },
+  "/web-design-development": {
+    "answer": "This page explains the website design and development services of Codigix Infotech Pvt. Ltd., covering discovery, UI/UX design, responsive development, CMS-based and custom builds, and technical SEO foundations. It is for businesses in Pimpri-Chinchwad and Pune that want a clear, fast and maintainable website.",
+    "faq": [
+      {
+        "a": "Codigix Infotech plans and develops responsive websites, covering business requirement discovery, information architecture, UI/UX design, front-end development, CMS-based or custom development, and launch. Services also include forms, integrations and technical SEO foundations.",
+        "q": "What website services does Codigix Infotech offer?"
+      },
+      {
+        "a": "The company builds business and corporate websites, service and landing pages, e-commerce websites, portfolio and product websites, and CMS-based or custom websites. The right type depends on the business requirements.",
+        "q": "What types of websites does Codigix Infotech build?"
+      },
+      {
+        "a": "Yes. The page describes mobile-first, responsive layouts built with attention to performance so pages load quickly and stay usable on mobile devices.",
+        "q": "Are the websites mobile friendly?"
+      },
+      {
+        "a": "Codigix Infotech Pvt. Ltd. is based in Pimpri-Chinchwad, Pune, and serves businesses in Pune and Pimpri-Chinchwad.",
+        "q": "Where is Codigix Infotech located?"
+      }
+    ],
+    "page_sha": "088abcfb030f",
+    "updated": "2026-12-25"
+  },
+  "/work": {
+    "answer": "This page shows selected work from Codigix Infotech Pvt. Ltd., a digital marketing agency in Pimpri-Chinchwad, covering websites, campaigns, content and digital experiences. It is for business owners and decision-makers across industries, including healthcare, who want clear scope and honest measured outcomes.",
+    "faq": [
+      {
+        "a": "The page shows selected projects that explain the business context, the work delivered and the measurement approach. Examples include websites, campaigns, content and digital experiences.",
+        "q": "What kind of work does Codigix Infotech show on this page?"
+      },
+      {
+        "a": "Codigix Infotech works with businesses across industries, including manufacturing, hospitality, tourism and professional services. Healthcare engagements follow a separate compliance review.",
+        "q": "Which industries does Codigix Infotech work with?"
+      },
+      {
+        "a": "Nothing is published without written client approval. The agency also states scope, deliverables and exclusions upfront.",
+        "q": "How does Codigix Infotech handle client approval of its work?"
+      },
+      {
+        "a": "Each project states its baseline, period and source for the metrics used. Correlation is never presented as causation.",
+        "q": "How does Codigix Infotech measure outcomes?"
+      },
+      {
+        "a": "Codigix Infotech Pvt. Ltd. is based in Pimpri-Chinchwad, Pune, and its team works with businesses across industries and locations.",
+        "q": "Where is Codigix Infotech located?"
+      }
+    ],
+    "page_sha": "763054df6285",
+    "updated": "2026-12-25"
+  },
   "_meta": {
     "site": "https://preview.codigix.co"
   }

@@ -1,4 +1,5 @@
 "use client";
+import PageAnswers from "@/components/growzen/PageAnswers";
 import FaqAccordion from '@/components/ui/FaqAccordion';
 
 import React, { useState, useRef, useEffect } from 'react';
@@ -1206,6 +1207,7 @@ export default function WebDesignDevelopmentPage() {
       {/* ============================================================ */}
       <FaqAccordion faqs={faqs} subtitle="Everything you need to know about our website design, performance and privacy practices." ctaTitle="Have specific questions about your website?" ctaText="Speak directly with our web architecture team." />
 
+      <PageAnswers path="/web-design-development" />
     </div>
   );
 }

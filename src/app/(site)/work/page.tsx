@@ -1,3 +1,4 @@
+import PageAnswers from "@/components/growzen/PageAnswers";
 import WorkHero from '@/components/work/WorkHero';
 import ClientShowcaseSection from '@/components/services/ClientShowcaseSection';
 import { pageMetadata } from '@/lib/page-seo';
@@ -76,6 +77,7 @@ export default function WorkPage() {
           </div>
         </div>
       </section>
+      <PageAnswers path="/work" />
     </div>
   );
 }
