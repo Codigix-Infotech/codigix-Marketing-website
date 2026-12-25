@@ -551,44 +551,6 @@
       "verified_at": null
     },
     {
-      "url": "https://preview.codigix.co/contact-us",
-      "status": "applied",
-      "method": "git",
-      "fields": {
-        "description": "Looking for a digital marketing agency in Pimpri-Chinchwad? Send us a short enquiry and our Pune-based team will review it and suggest a next step.",
-        "focus_keyword": "contact digital marketing agency pimpri chinchwad",
-        "jsonld": [
-          {
-            "@context": "https://schema.org",
-            "@type": "BreadcrumbList",
-            "itemListElement": [
-              {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Home",
-                "item": "https://preview.codigix.co/"
-              },
-              {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "Contact Codigix Infotech | Digital Marketing Agency in Pimpri",
-                "item": "https://preview.codigix.co/contact-us/"
-              }
-            ]
-          }
-        ],
-        "analytics_id": "G-VNLKRRX8F5"
-      },
-      "before": {
-        "title": "Contact Codigix Infotech | Digital Marketing Agency in Pimpri-Chinchwad",
-        "description": "Looking for a digital marketing company in Pimpri-Chinchwad? Send us a short enquiry and our team will review it and suggest a next step.",
-        "_file": "src/app/(site)/contact-us/page.tsx"
-      },
-      "note": "Edited the metadata in src/app/(site)/contact-us/page.tsx (description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-25T19:27:44.561095+00:00",
-      "verified_at": null
-    },
-    {
       "url": "https://preview.codigix.co/best-seo-services-in-pcmc",
       "status": "applied",
       "method": "git",
@@ -647,6 +609,24 @@
       },
       "note": "Edited the metadata in src/app/(site)/medical-content-marketing/layout.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
       "applied_at": "2026-12-25T19:52:09.911915+00:00",
+      "verified_at": null
+    },
+    {
+      "url": "https://preview.codigix.co/contact-us",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "description": "Looking for a digital marketing agency in Pimpri-Chinchwad? Send us a short enquiry and our Pune-based team will review it and suggest a next step.",
+        "focus_keyword": "contact digital marketing agency pimpri chinchwad",
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "Contact Codigix Infotech | Digital Marketing Agency in Pimpri-Chinchwad",
+        "description": "Looking for a digital marketing agency in Pimpri-Chinchwad? Send us a short enquiry and our team will review it and suggest a next step for SEO, Google Business Profile and Google Ads.",
+        "_file": "src/app/(site)/contact-us/page.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/contact-us/page.tsx (description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-25T20:14:18.700046+00:00",
       "verified_at": null
     }
   ]
