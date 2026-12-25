@@ -79,7 +79,7 @@ export default function AiSearchHighlight() {
                 ))}
               </svg>
               <span className="absolute bottom-0 top-0 left-1/2 w-px bg-gradient-to-b from-indigo-300 via-indigo-600 to-indigo-300 sm:hidden" />
-              <span className="relative grid h-20 w-20 place-items-center rounded-full bg-white shadow-[0_0_0_8px_rgba(255,255,255,0.12)]"><img src="/codigix-mark.png" alt="Codigix" className="h-11 w-auto" /></span>
+              <span className="relative grid h-20 w-20 place-items-center rounded-full bg-white shadow-[0_0_0_8px_rgba(255,255,255,0.12)]"><img loading="lazy" decoding="async" src="/codigix-mark.png" alt="Codigix" className="h-11 w-auto" /></span>
             </div>
 
             <div className="space-y-3">

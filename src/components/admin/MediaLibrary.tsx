@@ -222,7 +222,7 @@ export function ImageField({ value, onChange, folder = 'general', aspect = 'aspe
       <div className={cx('relative rounded-lg border border-slate-200 bg-slate-50 overflow-hidden', compact ? 'w-28 h-28' : aspect)}>
         {value ? (
           <>
-            <img src={mediaUrl(value)} alt="" className={cx('w-full h-full', compact ? 'object-contain p-2' : 'object-cover')} />
+            <img loading="lazy" decoding="async" src={mediaUrl(value)} alt="" className={cx('w-full h-full', compact ? 'object-contain p-2' : 'object-cover')} />
             <button
               type="button"
               onClick={() => onChange('')}

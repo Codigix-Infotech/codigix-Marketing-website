@@ -117,7 +117,7 @@ function ImageModal({ editor, open, onClose, folder }: { editor: Editor; open: b
       >
         <div className="space-y-4">
           {src ? (
-            <img src={mediaUrl(src)} alt="" className="w-full max-h-60 object-contain rounded-lg bg-slate-50 border border-slate-200" />
+            <img loading="lazy" decoding="async" src={mediaUrl(src)} alt="" className="w-full max-h-60 object-contain rounded-lg bg-slate-50 border border-slate-200" />
           ) : (
             <div className="flex gap-2">
               <label className="flex-1">

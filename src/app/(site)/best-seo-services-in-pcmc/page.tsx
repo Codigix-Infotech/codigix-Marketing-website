@@ -1822,7 +1822,7 @@ export default function BestSeoServicesPage() {
                       >
                         {/* Visual Photography Header with Big, Full Image */}
                         <div className="relative h-48 sm:h-52 w-full overflow-hidden bg-slate-100">
-                          <img
+                          <img width="800" height="1000" loading="lazy" decoding="async"
                             src={client.coverImage}
                             alt={client.name}
                             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
@@ -1859,7 +1859,7 @@ export default function BestSeoServicesPage() {
                             {/* Client Identity: Real Logo & Name */}
                             <div className="flex items-center gap-2.5 mb-2.5">
                               <div className="w-10 h-10 rounded-xl bg-white border border-slate-200/90 shadow-2xs p-1 flex items-center justify-center shrink-0 overflow-hidden relative group-hover:scale-105 group-hover:shadow-sm transition-all duration-300">
-                                <img
+                                <img width="800" height="1000"
                                   src={client.logo}
                                   alt={client.name}
                                   className="w-full h-full object-contain relative z-10"

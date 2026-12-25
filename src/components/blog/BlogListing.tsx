@@ -178,7 +178,7 @@ export default function BlogListing({
                 aria-hidden="true"
               >
                 {featured.cover_image ? (
-                  <img
+                  <img width="800" height="1000" loading="lazy" decoding="async"
                     src={mediaUrl(featured.cover_image)}
                     alt={featured.cover_image_alt || featured.title}
                     className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
@@ -270,7 +270,7 @@ export default function BlogListing({
                 <div className="pt-6 border-t border-slate-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                   <div className="flex items-center gap-3">
                     {featured.author_avatar ? (
-                      <img
+                      <img loading="lazy" decoding="async"
                         src={mediaUrl(featured.author_avatar)}
                         alt={featured.author_name || 'Author'}
                         className="w-10 h-10 rounded-full object-cover ring-2 ring-slate-100 shrink-0"

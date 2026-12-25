@@ -76,14 +76,14 @@ export default function AiVisibilityMap() {
                   ))}
                 </svg>
                 <div className="absolute left-1/2 top-[156px] flex -translate-x-1/2 -translate-y-1/2 flex-col items-center">
-                  <span className="grid h-28 w-28 place-items-center rounded-full bg-white shadow-[0_0_0_10px_rgba(26,16,83,0.06),0_12px_30px_rgba(26,16,83,0.15)] ring-1 ring-slate-200"><img src="/codigix-mark.png" alt="Codigix" className="h-16 w-auto" /></span>
+                  <span className="grid h-28 w-28 place-items-center rounded-full bg-white shadow-[0_0_0_10px_rgba(26,16,83,0.06),0_12px_30px_rgba(26,16,83,0.15)] ring-1 ring-slate-200"><img loading="lazy" decoding="async" src="/codigix-mark.png" alt="Codigix" className="h-16 w-auto" /></span>
                   <span className="mt-4 whitespace-nowrap rounded-full bg-[#1a1053] px-3 py-1 text-[11px] font-semibold text-white">Improved by Codigix</span>
                 </div>
               </div>
               {/* mobile: vertical flow */}
               <div className="flex flex-col items-center py-1 lg:hidden">
                 <span className="h-8 w-0.5 bg-gradient-to-b from-indigo-300 to-indigo-600" />
-                <span className="grid h-24 w-24 place-items-center rounded-full bg-white shadow-[0_0_0_8px_rgba(26,16,83,0.06)] ring-1 ring-slate-200"><img src="/codigix-mark.png" alt="Codigix" className="h-14 w-auto" /></span>
+                <span className="grid h-24 w-24 place-items-center rounded-full bg-white shadow-[0_0_0_8px_rgba(26,16,83,0.06)] ring-1 ring-slate-200"><img loading="lazy" decoding="async" src="/codigix-mark.png" alt="Codigix" className="h-14 w-auto" /></span>
                 <span className="mt-3 rounded-full bg-[#1a1053] px-3 py-1 text-[11px] font-semibold text-white">Improved by Codigix</span>
                 <span className="mt-2 h-8 w-0.5 bg-gradient-to-b from-[#1a1053] to-[#e20b27]" />
               </div>

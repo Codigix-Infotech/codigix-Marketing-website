@@ -216,7 +216,7 @@ export default function MeetOurTeam() {
                 >
                   {member.name.replace(/^Dr\.?\s+/i, '').split(/\s+/).map((w) => w[0]).slice(0, 2).join('')}
                 </div>
-                <img
+                <img width="800" height="1000"
                   src={member.image}
                   alt={member.name}
                   loading="lazy"

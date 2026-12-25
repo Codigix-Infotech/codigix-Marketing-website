@@ -143,7 +143,7 @@ export default function IndustriesSection() {
                     <Building2 size={22} className="text-white" />
                   </div>
                   <div>
-                    <h4 className="text-[15px] font-semibold text-[#1a1053] leading-tight">Digital Growth Hub</h4>
+                    <h3 className="text-[15px] font-semibold text-[#1a1053] leading-tight">Digital Growth Hub</h3>
                     <p className="text-xs text-slate-400 font-light">Marketing + Technology</p>
                   </div>
                 </div>
@@ -224,9 +224,9 @@ export default function IndustriesSection() {
                     <ChevronRight size={14} className="transition-transform duration-300 group-hover/card:translate-x-0.5" />
                   </div>
                 </div>
-                <h4 className="font-medium text-[13px] text-[#1a1053] leading-tight pr-2 group-hover/card:text-blue-600 transition-colors duration-300">
+                <h3 className="font-medium text-[13px] text-[#1a1053] leading-tight pr-2 group-hover/card:text-blue-600 transition-colors duration-300">
                   {spec.name}
-                </h4>
+                </h3>
               </div>
             ))}
           </div>

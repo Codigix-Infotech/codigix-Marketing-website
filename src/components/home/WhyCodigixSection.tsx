@@ -185,7 +185,7 @@ export default function WhyCodigixSection() {
             >
               <div className="w-18 h-18 bg-white rounded-full flex flex-col items-center justify-center shadow-inner overflow-hidden relative">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src="/apple-touch-icon.png" alt="Codigix" className="w-12 h-12 object-contain" />
+                <img loading="lazy" decoding="async" src="/apple-touch-icon.png" alt="Codigix" className="w-12 h-12 object-contain" />
               </div>
 
               {/* Status Badge */}

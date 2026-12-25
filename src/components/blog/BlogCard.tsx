@@ -28,7 +28,7 @@ export default function BlogCard({ post, priority = false }: { post: BlogSummary
         aria-hidden="true"
       >
         {post.cover_image ? (
-          <img
+          <img width="800" height="1000"
             src={mediaUrl(post.cover_image)}
             alt={post.cover_image_alt || post.title}
             loading={priority ? 'eager' : 'lazy'}
@@ -115,7 +115,7 @@ export default function BlogCard({ post, priority = false }: { post: BlogSummary
         <div className="mt-auto pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
           <div className="flex items-center gap-2.5 min-w-0">
             {post.author_avatar ? (
-              <img
+              <img loading="lazy" decoding="async"
                 src={mediaUrl(post.author_avatar)}
                 alt={post.author_name || 'Author'}
                 className="w-9 h-9 rounded-full object-cover ring-2 ring-slate-100 shrink-0"

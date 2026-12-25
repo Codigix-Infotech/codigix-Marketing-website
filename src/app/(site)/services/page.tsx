@@ -590,7 +590,7 @@ export default function ServicesPage() {
                       </div>
                       <div>
                         <div className="flex items-center gap-1.5">
-                          <h4 className="font-bold text-[#1a1053] text-base">Digital Systems Hub</h4>
+                          <h2 className="font-bold text-[#1a1053] text-base">Digital Systems Hub</h2>
                           <BadgeCheck className="w-4 h-4 text-blue-600 fill-blue-50" />
                         </div>
                         <p className="text-xs text-slate-500 font-light">Marketing + Technology Services</p>
@@ -1016,9 +1016,9 @@ export default function ServicesPage() {
                   Phase {ecosystemSteps[activeEcosystemStep].step}
                 </span>
 
-                <h4 className="text-xs sm:text-sm font-extrabold text-[#1a1053] leading-tight mt-0.5 line-clamp-1">
+                <h2 className="text-xs sm:text-sm font-extrabold text-[#1a1053] leading-tight mt-0.5 line-clamp-1">
                   {ecosystemSteps[activeEcosystemStep].service}
-                </h4>
+                </h2>
 
                 <span className="text-[9px] sm:text-[10px] font-semibold text-emerald-600 mt-1 flex items-center gap-1">
                   <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />

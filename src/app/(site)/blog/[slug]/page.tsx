@@ -154,7 +154,7 @@ export default async function BlogPostPage({ params }: Props) {
 
   const Avatar = ({ size }: { size: 'sm' | 'lg' }) =>
     post.author_avatar ? (
-      <img
+      <img loading="lazy" decoding="async"
         src={mediaUrl(post.author_avatar)}
         alt={authorName}
         className={`${size === 'sm' ? 'w-12 h-12' : 'w-16 h-16'} rounded-full object-cover ring-2 ring-white shadow-sm shrink-0`}
@@ -280,7 +280,7 @@ export default async function BlogPostPage({ params }: Props) {
           <article id="article-body" className="min-w-0 max-w-[46rem]">
             {post.cover_image && (
               <figure className="mb-8 rounded-2xl overflow-hidden bg-slate-100 aspect-video w-full ring-1 ring-slate-900/5">
-                <img src={mediaUrl(post.cover_image)} alt={post.cover_image_alt || post.title} className="w-full h-full object-cover" fetchPriority="high" />
+                <img width="800" height="1000" src={mediaUrl(post.cover_image)} alt={post.cover_image_alt || post.title} className="w-full h-full object-cover" fetchPriority="high" />
               </figure>
             )}
             {/* Contents — mobile / tablet */}

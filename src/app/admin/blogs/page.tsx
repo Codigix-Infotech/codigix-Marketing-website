@@ -224,7 +224,7 @@ function BlogList() {
                     <td className="px-3 py-3">
                       <div className="flex items-center gap-3 min-w-[280px]">
                         <div className="w-16 h-11 rounded-lg bg-slate-100 overflow-hidden shrink-0">
-                          {r.cover_image && <img src={mediaUrl(r.cover_image)} alt="" className="w-full h-full object-cover" />}
+                          {r.cover_image && <img loading="lazy" decoding="async" src={mediaUrl(r.cover_image)} alt="" className="w-full h-full object-cover" />}
                         </div>
                         <div className="min-w-0">
                           <Link href={`/admin/blogs/${r.id}`} className="font-semibold text-slate-800 hover:text-indigo-600 line-clamp-1">

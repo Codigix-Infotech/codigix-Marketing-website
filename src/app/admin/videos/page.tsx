@@ -21,7 +21,7 @@ export default function VideosPage() {
             label: 'Video',
             render: (r) => (
               <span className="flex items-center gap-3">
-                <img src={mediaUrl(r.thumbnail) || (r.youtube_id ? `https://img.youtube.com/vi/${r.youtube_id}/mqdefault.jpg` : '/codigix-mark.png')} alt="" className="w-24 h-14 rounded-lg object-cover bg-slate-100 shrink-0" />
+                <img loading="lazy" decoding="async" src={mediaUrl(r.thumbnail) || (r.youtube_id ? `https://img.youtube.com/vi/${r.youtube_id}/mqdefault.jpg` : '/codigix-mark.png')} alt="" className="w-24 h-14 rounded-lg object-cover bg-slate-100 shrink-0" />
                 <span>
                   <span className="block font-semibold text-slate-800">{r.title}</span>
                   <span className="block text-xs text-slate-500">{r.subtitle}</span>

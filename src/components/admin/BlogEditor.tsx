@@ -146,7 +146,7 @@ function SocialPreview({ form }: { form: BlogForm }) {
       <p className="text-xs font-semibold text-slate-500 mb-2 flex items-center gap-1.5"><Share2 size={13} /> Facebook / LinkedIn / WhatsApp preview</p>
       <div className="max-w-[500px] rounded-lg border border-slate-200 overflow-hidden bg-white">
         <div className="aspect-[1.91/1] bg-slate-100">
-          {image ? <img src={mediaUrl(image)} alt="" className="w-full h-full object-cover" /> : <div className="w-full h-full flex items-center justify-center text-xs text-slate-400">No image — add a cover or social image</div>}
+          {image ? <img loading="lazy" decoding="async" src={mediaUrl(image)} alt="" className="w-full h-full object-cover" /> : <div className="w-full h-full flex items-center justify-center text-xs text-slate-400">No image — add a cover or social image</div>}
         </div>
         <div className="px-3 py-2.5 bg-[#f0f2f5]">
           <p className="text-[11px] uppercase text-slate-500">{siteHost}</p>

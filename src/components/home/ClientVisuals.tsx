@@ -75,7 +75,7 @@ const VideoCard = ({ video, isActive, onActivate }: any) => {
                   <Instagram size={54} className="text-white/25" />
                 </div>
               ) : (
-                <img
+                <img width="800" height="1000" loading="lazy" decoding="async"
                   src={mediaUrl(video.thumbnail) || `https://img.youtube.com/vi/${video.youtube_id}/hqdefault.jpg`}
                   alt={video.title}
                   className="object-cover w-full h-full opacity-90 transition-transform duration-700 group-hover:scale-105"

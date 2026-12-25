@@ -51,7 +51,7 @@ transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
             <Link href={`/blog/${featured.slug}`} className="group flex flex-col gap-4">
               <div className="relative w-full aspect-video rounded-2xl overflow-hidden bg-slate-100 shadow-sm">
                 {featured.cover_image && (
-                  <img
+                  <img width="800" height="1000" loading="lazy" decoding="async"
                     src={mediaUrl(featured.cover_image)}
                     alt={featured.cover_image_alt || featured.title}
                     className="w-full h-full object-cover group-hover:scale-[1.03] transition-all duration-700 ease-out"
@@ -91,7 +91,7 @@ transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
                   <Link href={`/blog/${article.slug}`} className="group flex flex-col gap-3">
                     <div className="relative w-full aspect-video rounded-2xl overflow-hidden bg-slate-100 shadow-sm">
                       {article.cover_image && (
-                        <img
+                        <img width="800" height="1000"
                           src={mediaUrl(article.cover_image)}
                           alt={article.cover_image_alt || article.title}
                           loading="lazy"
