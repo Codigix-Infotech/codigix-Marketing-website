@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "host": "preview.codigix.co",
+  "changes": [
+    {
+      "url": "https://preview.codigix.co/",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "title": "Marketing Companies for Small Businesses in Pune",
+        "description": "Looking for a marketing partner for your small business? See how Codigix combines SEO, ads, websites and content to drive calls and enquiries. Get in touch.",
+        "focus_keyword": "digital marketing agency in pimpri chinchwad",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "LocalBusiness",
+            "@id": "https://preview.codigix.co/#business",
+            "name": "Codigix Infotech Pvt. Ltd.",
+            "url": "https://preview.codigix.co/",
+            "image": "https://preview.codigix.co/logo.webp",
+            "telephone": "+91 7066556768",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Office No: 514, 5th Floor, JRG3+PQG Brahma Sky Uzuri, MIDC, Pimpri Colony,, Pimpri-Chinchwad, Pune,, Pimpri-Chinchwad, 411018",
+              "addressLocality": "Pimpri-Chinchwad",
+              "addressCountry": "IN"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 18.6268125,
+              "longitude": 73.80443749999999
+            }
+          }
+        ],
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "Codigix Infotech | Digital Marketing & Technology Services",
+        "description": "Codigix Infotech helps businesses build digital visibility and better online experiences through SEO, paid advertising, social media, branding, websites, e-commerce and technology solutions.",
+        "_file": "src/app/(site)/page.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-25T19:23:11.675830+00:00",
+      "verified_at": null
+    }
+  ]
+}
