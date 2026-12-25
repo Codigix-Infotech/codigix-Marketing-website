@@ -1,3 +1,4 @@
+import PageAnswers from "@/components/growzen/PageAnswers";
 import React from 'react';
 import { Mail, MessageSquare, Sparkles, ArrowDown } from 'lucide-react';
 import CareersHero from '@/components/careers/CareersHero';
@@ -101,6 +102,7 @@ export default async function CareersPage() {
       {/* 8. Candidate Questions & FAQs */}
       <CareersFaq />
 
+      <PageAnswers path="/careers" />
     </div>
   );
 }

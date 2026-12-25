@@ -1,3 +1,4 @@
+import PageAnswers from "@/components/growzen/PageAnswers";
 import React from 'react';
 import { getClients, getSettings } from '@/lib/api';
 import ContactMapSplit from '@/components/contact/ContactMapSplit';
@@ -44,6 +45,7 @@ export default async function ContactPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(business)} />
       <ContactMapSplit contact={contact} clients={clients} />
       <ContactMapAccordion contact={contact} />
+      <PageAnswers path="/contact-us" />
     </div>
   );
 }

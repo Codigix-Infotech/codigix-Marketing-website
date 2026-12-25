@@ -1,3 +1,4 @@
+import PageAnswers from "@/components/growzen/PageAnswers";
 import type { Metadata } from 'next';
 import BlogHero from '@/components/blog/BlogHero';
 import CtaSection from '@/components/home/CtaSection';
@@ -84,6 +85,7 @@ export default async function BlogPage({ searchParams }: { searchParams: SearchP
         basePath="/blog"
       />
       <CtaSection />
+      <PageAnswers path="/blog" />
     </div>
   );
 }
