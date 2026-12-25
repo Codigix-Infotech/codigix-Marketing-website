@@ -102,6 +102,25 @@
       "note": "Edited the metadata in src/app/(site)/services/layout.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
       "applied_at": "2026-12-25T19:23:25.835689+00:00",
       "verified_at": null
+    },
+    {
+      "url": "https://preview.codigix.co/web-design-development",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "title": "Website Design & Development Services",
+        "description": "Responsive, user-focused websites planned around usability, content structure, performance, maintainability and appropriate privacy practices.",
+        "focus_keyword": "website development company pune",
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "Website Design & Development Services | Codigix Infotech",
+        "description": "Responsive, user-focused websites planned around usability, content structure, performance, maintainability and appropriate privacy practices.",
+        "_file": "src/app/(site)/web-design-development/layout.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/web-design-development/layout.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-25T19:23:44.356869+00:00",
+      "verified_at": null
     }
   ]
 }
