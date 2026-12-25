@@ -1,3 +1,4 @@
+import PageAnswers from "@/components/growzen/PageAnswers";
 import React from 'react';
 import { getClients, getSettings } from '@/lib/api';
 import ContactMapSplit from '@/components/contact/ContactMapSplit';
@@ -8,9 +9,9 @@ import { jsonLd } from '@/lib/seo';
 
 export const generateMetadata = () =>
   pageMetadata({
-    title: 'Contact Codigix Infotech | Digital Marketing & Technology, Pune',
+    title: 'Contact Codigix Infotech | Digital Marketing Agency in Pimpri-Chinchwad',
     description:
-      'Looking for a digital marketing agency in Pimpri-Chinchwad? Send us a short enquiry and our Pune-based team will review it and suggest a next step.',
+      'Looking for a digital marketing agency in Pimpri-Chinchwad? Send us a short enquiry and our team will review it and suggest a next step for SEO, Google Business Profile and Google Ads.',
     path: '/contact-us',
   });
 
@@ -44,6 +45,7 @@ export default async function ContactPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(business)} />
       <ContactMapSplit contact={contact} clients={clients} />
       <ContactMapAccordion contact={contact} />
+      <PageAnswers path="/contact-us" />
     </div>
   );
 }

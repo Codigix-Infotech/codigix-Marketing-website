@@ -1,3 +1,4 @@
+import PageAnswers from "@/components/growzen/PageAnswers";
 import type { Metadata } from 'next';
 import BlogHero from '@/components/blog/BlogHero';
 import CtaSection from '@/components/home/CtaSection';
@@ -11,10 +12,10 @@ type SearchParams = { page?: string; tag?: string; q?: string };
 export async function generateMetadata({ searchParams }: { searchParams: SearchParams }): Promise<Metadata> {
   const { seo } = await getSettings();
   const page = Number(searchParams.page) || 1;
-  const title = page > 1 ? `${seo.blog_title} – Page ${page}` : seo.blog_title || 'Insights & Blog | Digital Marketing & Technology';
+  const title = page > 1 ? `${seo.blog_title} – Page ${page}` : seo.blog_title || 'Insights & Blog | Digital Marketing Agency in Pimpri-Chinchwad';
   const description =
     seo.blog_description ||
-    'Practical guides and insights on digital marketing, SEO, websites, e-commerce, video and technology for businesses across industries.';
+    'Practical guides and insights on digital marketing, SEO, Google Business Profile, websites and online growth from Codigix Infotech in Pimpri-Chinchwad, Pune.';
   // Search and tag result pages are thin/duplicate content: keep them out of the index.
   const filtered = Boolean(searchParams.q || searchParams.tag);
   const image = absoluteUrl(seo.default_og_image || '/logo.png');
@@ -84,6 +85,7 @@ export default async function BlogPage({ searchParams }: { searchParams: SearchP
         basePath="/blog"
       />
       <CtaSection />
+      <PageAnswers path="/blog" />
     </div>
   );
 }
