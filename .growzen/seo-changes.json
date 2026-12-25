@@ -605,6 +605,49 @@
       "note": "Edited the metadata in src/app/(site)/best-seo-services-in-pcmc/layout.tsx (description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
       "applied_at": "2026-12-25T19:51:46.760008+00:00",
       "verified_at": null
+    },
+    {
+      "url": "https://preview.codigix.co/medical-content-marketing",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "title": "Medical Marketing Companies: Content Support for Clinics",
+        "description": "Our medical content marketing workflow checks claims, patient information and permissions before anything goes live. Contact Codigix to talk through your healthcare communication needs.",
+        "focus_keyword": "healthcare communication support",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Have a specific healthcare area in mind?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "We plan the work for your area and review it against the rules that apply to it."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Ready to Discuss Healthcare Communication?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Connect with our team to discuss your requirements and the review process."
+                }
+              }
+            ]
+          }
+        ],
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "Healthcare Website & Communication Support | Codigix Infotech",
+        "description": "Website structure, factual institutional information and educational content workflows for healthcare organisations, reviewed against applicable professional, privacy and platform requirements.",
+        "_file": "src/app/(site)/medical-content-marketing/layout.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/medical-content-marketing/layout.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-25T19:52:09.911915+00:00",
+      "verified_at": null
     }
   ]
 }
