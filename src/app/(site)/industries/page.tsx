@@ -6,7 +6,7 @@ export const generateMetadata = () =>
   pageMetadata({
     title: 'Industries We Work With | Codigix Infotech',
     description:
-      'Digital marketing and technology services adapted to the audience, operating model and regulatory environment of businesses across healthcare, retail, education, real estate, hospitality, professional services, manufacturing and more.',
+      'See how our digital marketing agency plans SEO, paid ads and websites around the way customers in your industry search and enquire. Talk to our Pimpri-Chinchwad team.',
     path: '/industries',
   });
 

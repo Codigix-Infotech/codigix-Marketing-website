@@ -4,9 +4,9 @@ import { pageMetadata } from '@/lib/page-seo';
 
 export const generateMetadata = () =>
   pageMetadata({
-    title: 'Our Work | Codigix Infotech',
+    title: 'Digital Marketing Portfolio Pune',
     description:
-      'How Codigix Infotech documents websites, campaigns, content and digital projects: business context, work delivered and measurement approach, without overstating the agency\'s contribution.',
+      'Browse our digital marketing portfolio in Pune, covering websites, campaigns and content with clear scope and measured outcomes. Review the work and contact us.',
     path: '/work',
   });
 

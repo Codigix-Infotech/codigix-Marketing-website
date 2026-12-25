@@ -14,9 +14,9 @@ import { pageMetadata } from '@/lib/page-seo';
 
 export const generateMetadata = () =>
   pageMetadata({
-    title: 'Careers | Build, Create and Grow with Codigix Infotech',
+    title: 'Digital Marketing Jobs in Pune: Open Roles at Codigix',
     description:
-      'Explore opportunities at Codigix Infotech, a Pune-based digital marketing and technology company, and find out how your skills could contribute to our marketing and technology work.',
+      'Explore digital marketing jobs at Codigix in Pune, from SEO Executive to SEO Manager. Review each role and apply online in minutes.',
     path: '/careers',
   });
 

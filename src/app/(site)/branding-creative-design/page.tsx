@@ -2,7 +2,7 @@ import ServicePageTemplate, { type ServiceItem } from '@/components/services/Ser
 import { pageMetadata, serviceJsonLd } from '@/lib/page-seo';
 
 const PATH = '/branding-creative-design';
-const TITLE = 'Branding, Creative Design & Content Services | Codigix Infotech';
+const TITLE = 'Branding, Creative Design & Content Services';
 const DESCRIPTION = 'We support visual and written brand communication across digital touchpoints, from brand direction to campaign creative and content.';
 
 export const generateMetadata = () => pageMetadata({ title: TITLE, description: DESCRIPTION, path: PATH });

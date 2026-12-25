@@ -3,8 +3,8 @@ import { pageMetadata, serviceJsonLd } from '@/lib/page-seo';
 
 // Its metadata and structured data live here.
 const PATH = '/social-media-marketing';
-const TITLE = 'Social Media Marketing & Management | Codigix Infotech';
-const DESCRIPTION = "Plan and manage a consistent, relevant social media presence through content strategy, creative development, publishing and community management.";
+const TITLE = 'Social Media Marketing Services for Pimpri-Chinchwad Brands';
+const DESCRIPTION = "From Instagram marketing to community guidelines, our social media services keep your brand relevant and consistent. Book a call to explore options.";
 
 export const generateMetadata = () =>
   pageMetadata({ title: TITLE, description: DESCRIPTION, path: PATH, keywords: ["social media marketing","social media management","social media content strategy"] });

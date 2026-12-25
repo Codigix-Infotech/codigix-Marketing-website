@@ -7,9 +7,9 @@ import { pageMetadata } from '@/lib/page-seo';
 
 export const generateMetadata = () =>
   pageMetadata({
-    title: 'About Codigix Infotech | Digital Marketing & Technology, Pune',
+    title: 'Online Marketing Company in Pune: Who We Are',
     description:
-      'Codigix Infotech is a Pune-based digital marketing and technology company supporting businesses with online visibility, brand communication, websites, campaigns and digital solutions.',
+      'From SEO and paid ads to websites and campaigns, we bring marketing and technology together. Explore our story and reach out for a practical plan.',
     path: '/about-us',
   });
 

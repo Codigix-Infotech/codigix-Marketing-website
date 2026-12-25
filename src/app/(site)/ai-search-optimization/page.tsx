@@ -9,8 +9,8 @@ import { GUIDE } from '@/components/services/ai-search-guide';
 import { pageMetadata, serviceJsonLd } from '@/lib/page-seo';
 
 const PATH = '/ai-search-optimization';
-const TITLE = 'AI Search Optimization: ChatGPT, Gemini & AI Overviews | Codigix Infotech';
-const DESCRIPTION = "Improve your brand's visibility across ChatGPT, Gemini and Google AI Overviews through structured data, clear content architecture and authoritative business information. No guaranteed rankings or citations.";
+const TITLE = 'AI Search Optimization: ChatGPT, Gemini & AI Overviews';
+const DESCRIPTION = "Answer Engine Optimization, GEO, AIO and SXO work together to help AI tools recommend your business. No guaranteed rankings or citations. Get in touch to start.";
 
 export const generateMetadata = () => pageMetadata({ title: TITLE, description: DESCRIPTION, path: PATH });
 

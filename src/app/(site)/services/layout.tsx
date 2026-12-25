@@ -4,9 +4,9 @@ import { SITE_URL } from '@/lib/config';
 
 export const generateMetadata = () =>
   pageMetadata({
-    title: 'Local Digital Marketing Services Built Around Your Goals',
+    title: 'Which Digital Marketing Agency Pune Businesses Trust?',
     description:
-      'Looking for digital marketing services near you in Pimpri-Chinchwad? Explore SEO, Google Ads, social media and websites planned around your goals. Get in touch today.',
+      'Compare SEO, performance marketing, social media and web services from a Pune-based team. See how we plan each engagement, then get in touch to start.',
     path: '/services',
   });
 

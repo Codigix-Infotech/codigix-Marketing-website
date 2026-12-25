@@ -10,7 +10,7 @@ export const generateMetadata = () =>
   pageMetadata({
     title: 'Contact Codigix Infotech | Digital Marketing & Technology, Pune',
     description:
-      'Tell Codigix Infotech about your business goals. Our Pune team can discuss SEO, paid advertising, social media, websites, e-commerce and technology support. Please do not send patient records through general enquiries.',
+      'Looking for a digital marketing agency in Pimpri-Chinchwad? Send us a short enquiry and our Pune-based team will review it and suggest a next step.',
     path: '/contact-us',
   });
 
