@@ -22,5 +22,10 @@
   "src/app/(site)/services/page.tsx": "548278d3f225b318",
   "src/app/(site)/social-media-marketing/page.tsx": "cf182c18788a7a15",
   "src/app/(site)/technology-automation/page.tsx": "0dc163e2cf629c9a",
-  "src/app/(site)/terms/page.tsx": "f97664c982c215ff"
+  "src/app/(site)/terms/page.tsx": "f97664c982c215ff",
+  "src/app/(site)/video-production/page.tsx": "5a7eee9113fef128",
+  "src/app/(site)/web-design-development/page.tsx": "031fa89ded7b4279",
+  "src/app/(site)/work/page.tsx": "c5e7ee5690885f4d",
+  "src/components/home/AboutSection.tsx": "4b20a3c99b54ec7e",
+  "src/components/home/AiOrbitLogos.tsx": "0345fd09bd010253"
 }

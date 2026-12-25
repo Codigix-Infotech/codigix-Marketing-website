@@ -2,8 +2,8 @@ import ServicePageTemplate, { type ServiceItem } from '@/components/services/Ser
 import { pageMetadata, serviceJsonLd } from '@/lib/page-seo';
 
 const PATH = '/video-production';
-const TITLE = 'Video Production Company in Pimpri-Chinchwad';
-const DESCRIPTION = 'Looking for a video production company in Pimpri-Chinchwad? Get concept development, scripting, editing and publishing advice for your business content. Get in touch.';
+const TITLE = 'Video Production Services in Pimpri-Chinchwad';
+const DESCRIPTION = 'Looking for video production in Pimpri-Chinchwad? Get concept development, scripting, editing and publishing advice for your business content from Codigix Infotech. Get in touch.';
 
 export const generateMetadata = () => pageMetadata({ title: TITLE, description: DESCRIPTION, path: PATH });
 
@@ -17,7 +17,7 @@ const items: ServiceItem[] = [
 ];
 
 export default function Page() {
-  const schema = serviceJsonLd({ name: 'Video Production & Marketing Content', serviceType: 'Video production', description: DESCRIPTION, path: PATH });
+  const schema = serviceJsonLd({ name: 'Video Production & Marketing Content', serviceType: 'Video production for businesses in Pune and Pimpri-Chinchwad', description: DESCRIPTION, path: PATH });
   return (
     <ServicePageTemplate
       eyebrow="Video Production & Marketing Content"

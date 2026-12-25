@@ -5,9 +5,9 @@ import { pageMetadata } from '@/lib/page-seo';
 
 export const generateMetadata = () =>
   pageMetadata({
-    title: 'Digital Marketing Portfolio Pune',
+    title: 'Digital Marketing Portfolio in Pimpri-Chinchwad',
     description:
-      'Browse our digital marketing portfolio in Pune, covering websites, campaigns and content with clear scope and measured outcomes. Review the work and contact us.',
+      'Browse our digital marketing portfolio in Pune and Pimpri-Chinchwad, covering websites, campaigns and content with clear scope and measured outcomes. Review the work and contact Codigix Infotech.',
     path: '/work',
   });
 
