@@ -42,6 +42,66 @@
       "note": "Edited the metadata in src/app/(site)/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
       "applied_at": "2026-12-25T19:23:11.675830+00:00",
       "verified_at": null
+    },
+    {
+      "url": "https://preview.codigix.co/services",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "title": "Local Digital Marketing Services Built Around Your Goals",
+        "description": "Looking for digital marketing services near you in Pimpri-Chinchwad? Explore SEO, Google Ads, social media and websites planned around your goals. Get in touch today.",
+        "focus_keyword": "digital marketing services pune",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "name": "Local Digital Marketing Services Built Around Your Goals",
+            "url": "https://preview.codigix.co/services",
+            "provider": {
+              "@type": "LocalBusiness",
+              "name": "Codigix Infotech Pvt. Ltd.",
+              "url": "https://preview.codigix.co/"
+            },
+            "description": "Looking for digital marketing services near you in Pimpri-Chinchwad? Explore SEO, Google Ads, social media and websites planned around your goals. Get in touch today.",
+            "image": "https://preview.codigix.co/logo.webp",
+            "areaServed": {
+              "@type": "City",
+              "name": "Pimpri-Chinchwad"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Not sure which service mix fits your organization?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Tell us about your business and objectives. We can review your current digital presence and discuss a suitable scope of work, timeline and next steps."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Still have questions?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Tell us about your business and we will point you in the right direction."
+                }
+              }
+            ]
+          }
+        ],
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "Digital Marketing and Technology Services That Work Together | Codigix Infotech",
+        "description": "SEO, paid advertising, social media, branding, websites, e-commerce, video and technology services from Codigix Infotech, planned around your business requirements.",
+        "_file": "src/app/(site)/services/layout.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/services/layout.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-25T19:23:25.835689+00:00",
+      "verified_at": null
     }
   ]
 }
