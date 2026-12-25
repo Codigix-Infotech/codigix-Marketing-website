@@ -585,12 +585,12 @@
         "analytics_id": "G-VNLKRRX8F5"
       },
       "before": {
-        "title": "Industries We Serve | Codigix Infotech in Pimpri-Chinchwad",
-        "description": "See how Codigix Infotech, a digital marketing agency in Pimpri-Chinchwad, plans SEO, Google Ads and websites around the way customers in your industry search and enquire.",
+        "title": "Industries We Serve | Codigix Infotech Digital Marketing in Pimpri-Chinchwad",
+        "description": "See how Codigix Infotech, a digital marketing company in Pune and Pimpri-Chinchwad, plans SEO, paid ads and websites around the way customers in your industry search and enquire.",
         "_file": "src/app/(site)/industries/page.tsx"
       },
       "note": "Edited the metadata in src/app/(site)/industries/page.tsx (description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-25T21:39:39.913327+00:00",
+      "applied_at": "2026-12-25T21:01:13.604045+00:00",
       "verified_at": null
     },
     {
@@ -603,12 +603,12 @@
         "analytics_id": "G-VNLKRRX8F5"
       },
       "before": {
-        "title": "Contact Codigix Infotech | Digital Marketing Agency in Pimpri-Chinchwad",
-        "description": "Looking for a digital marketing company in Pimpri-Chinchwad? Send us a short enquiry and our team will review it and suggest a next step.",
+        "title": "Contact Codigix Infotech | Digital Marketing Company in Pune",
+        "description": "Looking for a digital marketing agency near you in Pimpri-Chinchwad? Send us a short enquiry and our team will review it and suggest a next step.",
         "_file": "src/app/(site)/contact-us/page.tsx"
       },
       "note": "Edited the metadata in src/app/(site)/contact-us/page.tsx (description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-25T21:39:40.028562+00:00",
+      "applied_at": "2026-12-25T22:19:40.791412+00:00",
       "verified_at": null
     }
   ]
