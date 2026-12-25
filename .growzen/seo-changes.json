@@ -567,7 +567,7 @@
           {
             "@context": "https://schema.org",
             "@type": "Service",
-            "name": "Industries We Serve | Digital Marketing in Pimpri-Chinchwad",
+            "name": "Industries We Serve",
             "url": "https://preview.codigix.co/industries",
             "provider": {
               "@type": "LocalBusiness",
@@ -585,12 +585,12 @@
         "analytics_id": "G-VNLKRRX8F5"
       },
       "before": {
-        "title": "Industries We Serve | Digital Marketing in Pimpri-Chinchwad",
-        "description": "See how our digital marketing agency in Pimpri-Chinchwad plans SEO, paid ads and websites around the way customers in your industry search and enquire. Talk to the Codigix Infotech team.",
+        "title": "Industries We Serve | Codigix Infotech in Pimpri-Chinchwad",
+        "description": "See how Codigix Infotech, a digital marketing agency in Pimpri-Chinchwad, plans SEO, Google Ads and websites around the way customers in your industry search and enquire.",
         "_file": "src/app/(site)/industries/page.tsx"
       },
       "note": "Edited the metadata in src/app/(site)/industries/page.tsx (description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-25T20:59:11.388548+00:00",
+      "applied_at": "2026-12-25T21:39:39.913327+00:00",
       "verified_at": null
     },
     {
@@ -604,11 +604,11 @@
       },
       "before": {
         "title": "Contact Codigix Infotech | Digital Marketing Agency in Pimpri-Chinchwad",
-        "description": "Looking for a digital marketing agency in Pimpri-Chinchwad? Send us a short enquiry and our team will review it and suggest a next step.",
+        "description": "Looking for a digital marketing company in Pimpri-Chinchwad? Send us a short enquiry and our team will review it and suggest a next step.",
         "_file": "src/app/(site)/contact-us/page.tsx"
       },
       "note": "Edited the metadata in src/app/(site)/contact-us/page.tsx (description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-25T21:01:13.969819+00:00",
+      "applied_at": "2026-12-25T21:39:40.028562+00:00",
       "verified_at": null
     }
   ]
