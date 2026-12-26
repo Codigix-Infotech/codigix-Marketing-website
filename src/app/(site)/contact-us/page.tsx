@@ -9,9 +9,9 @@ import { jsonLd } from '@/lib/seo';
 
 export const generateMetadata = () =>
   pageMetadata({
-    title: 'Digital Marketing Agency in Pimpri-Chinchwad, Pune',
+    title: 'Digital Marketing Company in Pimpri-Chinchwad, Pune',
     description:
-      'Looking for a digital marketing agency in Pimpri-Chinchwad? Send us a short enquiry and our Pune-based team will review it and suggest a next step.',
+      'Looking for a digital marketing agency in Pimpri-Chinchwad? Send us a short enquiry and our team will review it and suggest a next step covering SEO, Google Business Profile, Google Ads and social media marketing.',
     path: '/contact-us',
   });
 
