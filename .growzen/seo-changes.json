@@ -44,66 +44,6 @@
       "verified_at": null
     },
     {
-      "url": "https://preview.codigix.co/services",
-      "status": "applied",
-      "method": "git",
-      "fields": {
-        "title": "Which Digital Marketing Agency Pune Businesses Trust?",
-        "description": "Compare SEO, performance marketing, social media and web services from a Pune-based team. See how we plan each engagement, then get in touch to start.",
-        "focus_keyword": "digital marketing agency pune",
-        "jsonld": [
-          {
-            "@context": "https://schema.org",
-            "@type": "Service",
-            "name": "Which Digital Marketing Agency Pune Businesses Trust?",
-            "url": "https://preview.codigix.co/services",
-            "provider": {
-              "@type": "LocalBusiness",
-              "name": "Codigix Infotech Pvt. Ltd.",
-              "url": "https://preview.codigix.co/"
-            },
-            "description": "Compare SEO, performance marketing, social media and web services from a Pune-based team. See how we plan each engagement, then get in touch to start.",
-            "image": "https://preview.codigix.co/logo.webp",
-            "areaServed": {
-              "@type": "City",
-              "name": "Pimpri-Chinchwad"
-            }
-          },
-          {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "Not sure which service mix fits your organization?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Tell us about your business and objectives. We can review your current digital presence and discuss a suitable scope of work, timeline and next steps."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Still have questions?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Tell us about your business and we will point you in the right direction."
-                }
-              }
-            ]
-          }
-        ],
-        "analytics_id": "G-VNLKRRX8F5"
-      },
-      "before": {
-        "title": "Digital Marketing and Technology Services That Work Together | Codigix Infotech",
-        "description": "SEO, paid advertising, social media, branding, websites, e-commerce, video and technology services from Codigix Infotech, planned around your business requirements.",
-        "_file": "src/app/(site)/services/layout.tsx"
-      },
-      "note": "Edited the metadata in src/app/(site)/services/layout.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-25T19:23:30.028892+00:00",
-      "verified_at": null
-    },
-    {
       "url": "https://preview.codigix.co/branding-creative-design",
       "status": "applied",
       "method": "git",
@@ -1151,6 +1091,66 @@
         "title": "Website Design & Development Services | Codigix Infotech",
         "description": "Responsive, user-focused websites planned around usability, content structure, performance, maintainability and appropriate privacy practices.",
         "_file": "src/app/(site)/web-design-development/layout.tsx"
+      },
+      "note": "Put back what the page had before.",
+      "applied_at": null,
+      "verified_at": null
+    },
+    {
+      "url": "https://preview.codigix.co/services",
+      "status": "reverted",
+      "method": "git",
+      "fields": {
+        "title": "Which Digital Marketing Agency Pune Businesses Trust?",
+        "description": "Compare SEO, performance marketing, social media and web services from a Pune-based team. See how we plan each engagement, then get in touch to start.",
+        "focus_keyword": "digital marketing agency pune",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "name": "Which Digital Marketing Agency Pune Businesses Trust?",
+            "url": "https://preview.codigix.co/services",
+            "provider": {
+              "@type": "LocalBusiness",
+              "name": "Codigix Infotech Pvt. Ltd.",
+              "url": "https://preview.codigix.co/"
+            },
+            "description": "Compare SEO, performance marketing, social media and web services from a Pune-based team. See how we plan each engagement, then get in touch to start.",
+            "image": "https://preview.codigix.co/logo.webp",
+            "areaServed": {
+              "@type": "City",
+              "name": "Pimpri-Chinchwad"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Not sure which service mix fits your organization?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Tell us about your business and objectives. We can review your current digital presence and discuss a suitable scope of work, timeline and next steps."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Still have questions?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Tell us about your business and we will point you in the right direction."
+                }
+              }
+            ]
+          }
+        ],
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "Digital Marketing and Technology Services That Work Together | Codigix Infotech",
+        "description": "SEO, paid advertising, social media, branding, websites, e-commerce, video and technology services from Codigix Infotech, planned around your business requirements.",
+        "_file": "src/app/(site)/services/layout.tsx"
       },
       "note": "Put back what the page had before.",
       "applied_at": null,
