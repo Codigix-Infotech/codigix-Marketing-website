@@ -1180,6 +1180,25 @@
       "note": "Edited the metadata in src/app/(site)/work/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
       "applied_at": "2026-12-26T17:55:31.703935+00:00",
       "verified_at": null
+    },
+    {
+      "url": "https://codigix.co/",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "title": "Healthcare Digital Marketing Agency Pune",
+        "description": "Grow your practice with healthcare SEO, Google Ads and local visibility from a Pune-based team. Request a consultation and see how we can help.",
+        "focus_keyword": "healthcare digital marketing agency pune",
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "Healthcare Digital Marketing Agency in Pimpri-Chinchwad",
+        "description": "Grow your practice with healthcare SEO, Google Ads and local visibility from a Pimpri-Chinchwad-based team at Codigix Infotech. Request a consultation and see how we can help.",
+        "_file": "src/app/(site)/page.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-26T17:22:10.668451+00:00",
+      "verified_at": null
     }
   ]
 }
