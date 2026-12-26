@@ -2,7 +2,7 @@ import { jsonLd } from '@/lib/seo';
 import { pageMetadata, serviceJsonLd } from '@/lib/page-seo';
 
 const PATH = '/paid-advertisements-ppc';
-const TITLE = "Google Ads & Meta Ads Management";
+const TITLE = "Paid Advertising Services in Pimpri-Chinchwad for Google & Meta";
 const DESCRIPTION = "We plan, set up and manage Google and Meta campaigns around agreed objectives, budgets, audiences and landing pages, with transparent reporting.";
 
 export const generateMetadata = () =>

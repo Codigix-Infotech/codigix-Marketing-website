@@ -5,7 +5,7 @@ import { pageMetadata } from '@/lib/page-seo';
 
 export const generateMetadata = () =>
   pageMetadata({
-    title: 'Industries We Serve | Codigix Infotech Digital Marketing Agency in Pimpri-Chinchwad',
+    title: 'Digital Marketing Agency in Pimpri-Chinchwad by Sector',
     description:
       'See how our digital marketing agency plans SEO, paid ads and websites around the way customers in your industry search and enquire. Talk to our Pimpri-Chinchwad team.',
     path: '/industries',

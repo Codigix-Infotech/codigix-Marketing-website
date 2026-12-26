@@ -2,8 +2,8 @@ import ServicePageTemplate, { type ServiceItem } from '@/components/services/Ser
 import { pageMetadata, serviceJsonLd } from '@/lib/page-seo';
 
 const PATH = '/technology-automation';
-const TITLE = 'Workflow Automation Services Pune | Codigix Infotech';
-const DESCRIPTION = 'We assess workflow requirements and explore practical website integrations, automation and digital process improvements within the agreed technical scope.';
+const TITLE = 'Workflow Automation Services Pune';
+const DESCRIPTION = 'Find out where your workflows lose time and which website integrations and automations fit your scope. Talk to our team in Pune today.';
 
 export const generateMetadata = () => pageMetadata({ title: TITLE, description: DESCRIPTION, path: PATH });
 

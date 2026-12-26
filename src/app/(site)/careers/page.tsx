@@ -15,7 +15,7 @@ import { pageMetadata } from '@/lib/page-seo';
 
 export const generateMetadata = () =>
   pageMetadata({
-    title: 'Digital Marketing Jobs in Pimpri-Chinchwad: Open Roles at Codigix Infotech',
+    title: 'Digital Marketing Jobs in Pimpri-Chinchwad | Apply Now',
     description:
       'Explore digital marketing jobs at Codigix Infotech in Pimpri-Chinchwad, from SEO Executive to SEO Manager. Review each role and apply online.',
     path: '/careers',
