@@ -74,7 +74,7 @@ export default function Footer({ settings }: { settings: PublicSettings }) {
               <Mail size={20} />
             </span>
             <div>
-              <h3 className="text-lg sm:text-xl text-white font-semibold leading-tight">{site.newsletter_title || 'Ideas for Better Digital Business'}</h3>
+              <h3 className="text-lg sm:text-xl text-white font-semibold leading-tight">{site.newsletter_title || 'Ideas for Better Digital Business in Pimpri-Chinchwad'}</h3>
               <p className="text-slate-300 text-[13px] font-light leading-relaxed mt-1.5">
                 {site.newsletter_text}
               </p>
@@ -167,11 +167,11 @@ export default function Footer({ settings }: { settings: PublicSettings }) {
             <ul className="flex flex-col gap-3.5">
               {[
                 { name: 'AI Search Optimization (New)', href: '/ai-search-optimization' },
-                { name: 'Search Engine Optimization (SEO)', href: '/best-seo-services-in-pcmc' },
+                { name: 'Search Engine Optimization (SEO) Services', href: '/best-seo-services-in-pcmc' },
                 { name: 'Paid Advertising (PPC)', href: '/paid-advertisements-ppc' },
-                { name: 'Social Media Marketing', href: '/social-media-marketing' },
+                { name: 'Social Media Marketing Services', href: '/social-media-marketing' },
                 { name: 'Branding & Creative Design', href: '/branding-creative-design' },
-                { name: 'Website Design & Development', href: '/web-design-development' },
+                { name: 'Website Design & Development Company', href: '/web-design-development' },
                 { name: 'E-commerce Solutions', href: '/ecommerce-marketing' },
                 { name: 'Video Production', href: '/video-production' },
                 { name: 'Technology & Automation', href: '/technology-automation' },
@@ -195,7 +195,7 @@ export default function Footer({ settings }: { settings: PublicSettings }) {
                 <div className="w-8 h-8 rounded-full bg-white shadow-sm border border-slate-100 flex items-center justify-center text-primary-accent shrink-0 group-hover:bg-primary-accent group-hover:text-white transition-colors">
                   <MapPin size={14} />
                 </div>
-                <a href={dirUrl} target="_blank" rel="noopener noreferrer" aria-label="Open our address in Google Maps" className="leading-relaxed mt-1 hover:text-primary-accent transition-colors">
+                <a href={dirUrl} target="_blank" rel="noopener noreferrer" aria-label="Open our Pimpri-Chinchwad office in Google Maps" className="leading-relaxed mt-1 hover:text-primary-accent transition-colors">
                   {addressLines.map((line, i) => (
                     <React.Fragment key={i}>{i > 0 && <br />}{line}</React.Fragment>
                   ))}

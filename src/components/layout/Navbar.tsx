@@ -44,7 +44,7 @@ const serviceItems = [
     color: "text-violet-600 bg-violet-50 border-violet-200/60"
   },
   {
-    title: "Search Engine Optimization (SEO)",
+    title: "Search Engine Optimization (SEO) Services in Pimpri-Chinchwad",
     href: "/best-seo-services-in-pcmc",
     icon: Search,
     color: "text-emerald-600 bg-emerald-50 border-emerald-200/60"
@@ -68,7 +68,7 @@ const serviceItems = [
     color: "text-rose-600 bg-rose-50 border-rose-200/60"
   },
   {
-    title: "Website Design & Development",
+    title: "Website Design & Development in Pune",
     href: "/web-design-development",
     icon: Code2,
     color: "text-indigo-600 bg-indigo-50 border-indigo-200/60"
