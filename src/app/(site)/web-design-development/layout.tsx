@@ -3,8 +3,8 @@ import { pageMetadata, serviceJsonLd } from '@/lib/page-seo';
 
 // Its metadata and structured data live here.
 const PATH = '/web-design-development';
-const TITLE = 'Website Design and Development in Pune by Codigix';
-const DESCRIPTION = "Codigix builds fast, mobile-friendly websites for Pune and Pimpri-Chinchwad businesses, with SEO-ready structure and a design that turns visitors into enquiries.";
+const TITLE = 'Website Design & Development Services | Codigix Infotech';
+const DESCRIPTION = "Responsive, user-focused websites planned around usability, content structure, performance, maintainability and appropriate privacy practices.";
 
 export const generateMetadata = () =>
   pageMetadata({ title: TITLE, description: DESCRIPTION, path: PATH, keywords: ["website design and development","responsive website design","business website development"] });
