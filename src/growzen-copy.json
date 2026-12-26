@@ -1,6 +1,6 @@
 {
-  "src/app/(site)/about-us/page.tsx": "6abb7eaf204ce446",
-  "src/app/(site)/ai-search-optimization/page.tsx": "2f6d01181cee6fe6",
+  "src/app/(site)/about-us/page.tsx": "b53cb9e4113c9b39",
+  "src/app/(site)/ai-search-optimization/page.tsx": "69203a235f3ac4c6",
   "src/app/(site)/best-seo-services-in-pcmc/page.tsx": "a876fcc8365c76ba",
   "src/app/(site)/blog/[slug]/page.tsx": "bcc50ff830b388dd",
   "src/app/(site)/blog/category/[slug]/page.tsx": "490ab3befc4ed21d",
