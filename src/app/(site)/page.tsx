@@ -16,8 +16,8 @@ import { pageMetadata } from "@/lib/page-seo";
 export async function generateMetadata() {
   const { seo } = await getSettings();
   return pageMetadata({
-    title: "Healthcare Digital Marketing Agency Pune",
-    description: "Grow your practice with healthcare SEO, Google Ads and local visibility from a Pune-based team. Request a consultation and see how we can help.",
+    title: "Healthcare Digital Marketing Agency in Pimpri-Chinchwad",
+    description: "Grow your practice with healthcare SEO, Google Ads and local visibility from a Pimpri-Chinchwad-based team at Codigix Infotech. Request a consultation and see how we can help.",
     path: "/",
   });
 }

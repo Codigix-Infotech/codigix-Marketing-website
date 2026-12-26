@@ -5,7 +5,7 @@ import { pageMetadata } from '@/lib/page-seo';
 
 export const generateMetadata = () =>
   pageMetadata({
-    title: 'Digital Marketing Agency Pune: Scope, Work and Results',
+    title: 'Digital Marketing Agency in Pimpri-Chinchwad: Work and Results',
     description:
       'Wondering how a digital marketing agency in Pune works? Review real projects with stated baselines and periods, then request a conversation about your goals.',
     path: '/work',

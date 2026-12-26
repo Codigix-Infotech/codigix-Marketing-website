@@ -17,7 +17,7 @@ const items: ServiceItem[] = [
 ];
 
 export default function Page() {
-  const schema = serviceJsonLd({ name: 'Video Production & Marketing Content', serviceType: 'Digital marketing video production for businesses in Pune and Pimpri-Chinchwad', description: DESCRIPTION, path: PATH });
+  const schema = serviceJsonLd({ name: 'Video Production & Marketing Content', serviceType: 'Video production and marketing content for businesses in Pune and Pimpri-Chinchwad', description: DESCRIPTION, path: PATH });
   return (
     <ServicePageTemplate
       eyebrow="Video Production & Marketing Content"
