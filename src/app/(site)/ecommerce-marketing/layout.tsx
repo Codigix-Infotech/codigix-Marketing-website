@@ -3,8 +3,8 @@ import { pageMetadata, serviceJsonLd } from '@/lib/page-seo';
 
 // Its metadata and structured data live here.
 const PATH = '/ecommerce-marketing';
-const TITLE = 'E-commerce Marketing & Online Store Solutions | Codigix Infotech';
-const DESCRIPTION = "Improve storefront presentation and plan marketing around your catalogue and customers, from product pages and SEO to campaigns and analytics.";
+const TITLE = 'E-commerce Automation Company in Pune for Online Stores';
+const DESCRIPTION = "Plan your store structure, product pages and catalogue content with an e-commerce automation team in Pune. Book a call to discuss your goals.";
 
 export const generateMetadata = () =>
   pageMetadata({ title: TITLE, description: DESCRIPTION, path: PATH, keywords: ["e-commerce marketing","online store solutions","e-commerce SEO"] });
