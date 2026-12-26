@@ -4,9 +4,9 @@ import { SITE_URL } from '@/lib/config';
 
 export const generateMetadata = () =>
   pageMetadata({
-    title: 'Which Digital Marketing Agency Pune Businesses Trust?',
+    title: 'Digital Marketing and Technology Services That Work Together | Codigix Infotech',
     description:
-      'See how a Pune digital marketing agency plans SEO, Google Ads and social media for local businesses, and contact us to discuss your goals.',
+      'SEO, paid advertising, social media, branding, websites, e-commerce, video and technology services from Codigix Infotech, planned around your business requirements.',
     path: '/services',
   });
 
