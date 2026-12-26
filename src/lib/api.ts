@@ -116,8 +116,16 @@ export const getClients = () =>
 
 // Featured on the home video carousel, shown first, whatever the CMS list holds.
 const FEATURED_VIDEOS: Video[] = [
+  { id: 9007, youtube_id: '3vDgxXlpAms', category: 'Video', title: 'Codigix Infotech', subtitle: 'Short 1', description: 'A short video from Codigix Infotech.', duration: null },
   { id: 9001, youtube_id: 'KYnZkQZXyx0', category: 'Client Testimonial', title: 'Client Testimonial', subtitle: 'In Their Own Words', description: 'A client shares their experience of working with Codigix Infotech.', duration: null },
   { id: 9002, youtube_id: 'gPN2Y-ujxcY', category: 'Client Testimonial', title: 'Client Testimonial', subtitle: 'Client Experience', description: 'Another client shares their experience of working with Codigix Infotech.', duration: null },
+  { id: 9003, youtube_id: 'IHRSE75LEAI', category: 'Video', title: 'Codigix Infotech', subtitle: 'Short 2', description: 'A short video from Codigix Infotech.', duration: null },
+  { id: 9004, youtube_id: 'sfZ0Ne8wlBc', category: 'Video', title: 'Codigix Infotech', subtitle: 'Short 3', description: 'A short video from Codigix Infotech.', duration: null },
+  { id: 9005, youtube_id: 'kNmgcz2e8VY', category: 'Video', title: 'Codigix Infotech', subtitle: 'Short 4', description: 'A short video from Codigix Infotech.', duration: null },
+  { id: 9006, youtube_id: 'IbOtlJQ30SU', category: 'Video', title: 'Codigix Infotech', subtitle: 'Short 5', description: 'A short video from Codigix Infotech.', duration: null },
+  { id: 9008, youtube_id: 'hwrveOm4oJU', category: 'Video', title: 'Codigix Infotech', subtitle: 'Short 6', description: 'A short video from Codigix Infotech.', duration: null },
+  { id: 9009, youtube_id: 'jLnRbo7tjFI', category: 'Video', title: 'Codigix Infotech', subtitle: 'Short 7', description: 'A short video from Codigix Infotech.', duration: null },
+  { id: 9010, youtube_id: '4hVw8BSBNdU', category: 'Video', title: 'Codigix Infotech', subtitle: 'Short 8', description: 'A short video from Codigix Infotech.', duration: null },
 ];
 
 export const getVideos = () =>

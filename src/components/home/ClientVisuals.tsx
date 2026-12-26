@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useRef, useState, useEffect } from 'react';
-import { motion } from 'framer-motion';
+import { motion, useInView } from 'framer-motion';
 import { ArrowRight, ArrowLeft, Play, Youtube, Video, Instagram } from 'lucide-react';
 import Link from 'next/link';
 import type { Video as VideoItem } from '@/lib/types';
@@ -9,25 +9,83 @@ import { defaultVideos } from '@/lib/defaults';
 import { mediaUrl } from '@/lib/config';
 
 
-const VideoCard = ({ video, isActive, onActivate }: any) => {
-  const [isPlaying, setIsPlaying] = useState(false);
+/* YouTube IFrame API, loaded once, so a card can tell us when its video has finished. */
+let ytApi: Promise<any> | null = null;
+function loadYouTubeApi(): Promise<any> {
+  if (typeof window === 'undefined') return new Promise(() => {});
+  const w = window as any;
+  if (w.YT && w.YT.Player) return Promise.resolve(w.YT);
+  if (!ytApi) {
+    ytApi = new Promise((resolve) => {
+      const previous = w.onYouTubeIframeAPIReady;
+      w.onYouTubeIframeAPIReady = () => {
+        previous?.();
+        resolve(w.YT);
+      };
+      const tag = document.createElement('script');
+      tag.src = 'https://www.youtube.com/iframe_api';
+      tag.async = true;
+      document.head.appendChild(tag);
+    });
+  }
+  return ytApi;
+}
 
-  // Stop playing if card becomes inactive
+/** Muted autoplaying YouTube player that reports when the video ends (or fails to load). */
+function YouTubePlayer({ id, title, onEnded }: { id: string; title: string; onEnded: () => void }) {
+  const holder = useRef<HTMLDivElement>(null);
+  const endedRef = useRef(onEnded);
+  endedRef.current = onEnded;
+
   useEffect(() => {
-    if (!isActive && isPlaying) {
-      setIsPlaying(false);
-    }
-  }, [isActive, isPlaying]);
+    let player: any;
+    let cancelled = false;
+    loadYouTubeApi().then((YT) => {
+      if (cancelled || !holder.current) return;
+      const el = document.createElement('div');
+      holder.current.appendChild(el);
+      player = new YT.Player(el, {
+        host: 'https://www.youtube-nocookie.com',
+        videoId: id,
+        width: '100%',
+        height: '100%',
+        playerVars: { autoplay: 1, mute: 1, playsinline: 1, rel: 0, modestbranding: 1 },
+        events: {
+          onReady: (e: any) => {
+            e.target.mute();
+            e.target.playVideo();
+            const f = holder.current?.querySelector('iframe');
+            if (f) f.setAttribute('title', title);
+          },
+          onStateChange: (e: any) => {
+            if (e.data === 0) endedRef.current(); // 0 = ended
+          },
+          onError: () => endedRef.current(),
+        },
+      });
+    });
+    return () => {
+      cancelled = true;
+      try {
+        player?.destroy();
+      } catch {
+        /* already gone */
+      }
+    };
+  }, [id, title]);
 
+  return <div ref={holder} className="h-full w-full [&_iframe]:h-full [&_iframe]:w-full [&_iframe]:border-0" />;
+}
+
+const VideoCard = ({ video, isActive, isPlaying, onActivate, onPlay, onStop, onEnded }: any) => {
   const handlePlayClick = (e: React.MouseEvent) => {
     e.stopPropagation();
-    onActivate();
-    setIsPlaying(true);
+    onPlay();
   };
 
   const handleClosePlayer = (e: React.MouseEvent) => {
     e.stopPropagation();
-    setIsPlaying(false);
+    onStop();
   };
 
   return (
@@ -52,13 +110,17 @@ const VideoCard = ({ video, isActive, onActivate }: any) => {
 
           {isPlaying ? (
             <div className="relative w-full h-full bg-black">
-              <iframe
-                src={video.instagram_id ? `https://www.instagram.com/reel/${video.instagram_id}/embed` : `https://www.youtube-nocookie.com/embed/${video.youtube_id}?autoplay=1&rel=0&modestbranding=1&playsinline=1`}
-                title={video.title}
-                className="w-full h-full object-cover border-0"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                allowFullScreen
-              />
+              {video.instagram_id ? (
+                <iframe
+                  src={`https://www.instagram.com/reel/${video.instagram_id}/embed`}
+                  title={video.title}
+                  className="w-full h-full object-cover border-0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowFullScreen
+                />
+              ) : (
+                <YouTubePlayer id={video.youtube_id} title={video.title} onEnded={onEnded} />
+              )}
               {/* Floating Close / Minimize Button */}
               <button
                 onClick={handleClosePlayer}
@@ -129,7 +191,46 @@ const VideoCard = ({ video, isActive, onActivate }: any) => {
 export default function ClientVisuals({ videos = defaultVideos }: { videos?: VideoItem[] }) {
   const videosData = videos;
   const scrollRef = useRef<HTMLDivElement>(null);
-  const [activeVideo, setActiveVideo] = useState(videos[Math.min(2, videos.length - 1)]?.id ?? 0);
+  const [activeVideo, setActiveVideo] = useState(videos[0]?.id ?? 0);
+  const [playingId, setPlayingId] = useState<number | null>(null);
+  const sectionRef = useRef<HTMLElement>(null);
+  const inView = useInView(sectionRef, { amount: 0.4 });
+  const stoppedByUser = useRef(false);
+
+  // Only YouTube videos can report that they have finished, so those form the auto-play queue.
+  const queue = videosData.filter((v) => v.youtube_id && !v.instagram_id);
+
+  const centreCard = (id: number) => {
+    const box = scrollRef.current;
+    const idx = videosData.findIndex((v) => v.id === id);
+    const card = box?.children[idx] as HTMLElement | undefined;
+    if (box && card) box.scrollTo({ left: card.offsetLeft - (box.clientWidth - card.clientWidth) / 2, behavior: 'smooth' });
+  };
+
+  const playVideo = (id: number) => {
+    stoppedByUser.current = false;
+    setActiveVideo(id);
+    setPlayingId(id);
+    centreCard(id);
+  };
+
+  // Plays the next video in the queue (and wraps to the first after the last one).
+  const playNext = (fromId: number) => {
+    if (!queue.length) return;
+    const i = queue.findIndex((v) => v.id === fromId);
+    playVideo(queue[(i + 1) % queue.length].id);
+  };
+
+  // Start playing (muted) when the section scrolls into view; stop when it leaves.
+  useEffect(() => {
+    if (inView) {
+      if (playingId === null && !stoppedByUser.current && queue.length) playVideo(queue[0].id);
+    } else {
+      stoppedByUser.current = false;
+      if (playingId !== null) setPlayingId(null);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [inView]);
 
   const scroll = (direction: 'left' | 'right') => {
     if (scrollRef.current) {
@@ -139,7 +240,7 @@ export default function ClientVisuals({ videos = defaultVideos }: { videos?: Vid
   };
 
   return (
-    <section className="py-16 bg-[#f8f9ff] overflow-visible relative">
+    <section ref={sectionRef} className="py-16 bg-[#f8f9ff] overflow-visible relative">
       {/* Background abstract shapes */}
       <div className="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none">
         <div className="absolute -top-40 -left-40 w-[800px] h-[800px] bg-white rounded-full opacity-60 blur-3xl mix-blend-overlay" />
@@ -195,7 +296,7 @@ export default function ClientVisuals({ videos = defaultVideos }: { videos?: Vid
             <div className="flex justify-between items-center mb-6 pl-2 pr-2">
               <div className="flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-                <span className="text-xs font-light text-slate-500">Click any card to play video preview</span>
+                <span className="text-xs font-light text-slate-500">Videos play one by one, muted. Click a card to play it.</span>
               </div>
 
               <div className="flex gap-2 relative z-20">
@@ -218,7 +319,14 @@ export default function ClientVisuals({ videos = defaultVideos }: { videos?: Vid
                   key={video.id}
                   video={video}
                   isActive={activeVideo === video.id}
+                  isPlaying={playingId === video.id}
                   onActivate={() => setActiveVideo(video.id)}
+                  onPlay={() => playVideo(video.id)}
+                  onStop={() => {
+                    stoppedByUser.current = true;
+                    setPlayingId(null);
+                  }}
+                  onEnded={() => playNext(video.id)}
                 />
               ))}
             </div>
@@ -229,7 +337,7 @@ export default function ClientVisuals({ videos = defaultVideos }: { videos?: Vid
                 {videosData.map((v) => (
                   <button
                     key={v.id}
-                    onClick={() => setActiveVideo(v.id)}
+                    onClick={() => playVideo(v.id)}
                     className={`h-1.5 rounded-full transition-all duration-300 ${activeVideo === v.id ? 'w-6 bg-blue-600' : 'w-2 bg-slate-300 hover:bg-slate-400'}`}
                     aria-label={`Go to video ${v.id}`}
                   />
