@@ -281,70 +281,6 @@
       "verified_at": null
     },
     {
-      "url": "https://codigix.co/paid-advertisements-ppc",
-      "status": "applied",
-      "method": "git",
-      "fields": {
-        "title": "Paid Advertising Services in Pimpri-Chinchwad for Google & Meta",
-        "description": "We plan, set up and manage Google and Meta campaigns around agreed objectives, budgets, audiences and landing pages, with transparent reporting.",
-        "focus_keyword": "ppc management services in pimpri-chinchwad",
-        "canonical": "https://codigix.co/paid-advertisements-ppc/",
-        "og_title": "Paid Advertising Services in Pimpri-Chinchwad for Google & Meta",
-        "og_description": "We plan, set up and manage Google and Meta campaigns around agreed objectives, budgets, audiences and landing pages, with transparent reporting.",
-        "og_type": "website",
-        "og_url": "https://codigix.co/paid-advertisements-ppc/",
-        "og_site_name": "Codigix Infotech Pvt. Ltd.",
-        "twitter_card": "summary",
-        "twitter_title": "Paid Advertising Services in Pimpri-Chinchwad for Google & Meta",
-        "twitter_description": "We plan, set up and manage Google and Meta campaigns around agreed objectives, budgets, audiences and landing pages, with transparent reporting.",
-        "jsonld": [
-          {
-            "@context": "https://schema.org",
-            "@type": "Service",
-            "name": "Paid Advertising Services in Pimpri-Chinchwad for Google & Meta",
-            "url": "https://codigix.co/paid-advertisements-ppc",
-            "provider": {
-              "@type": "LocalBusiness",
-              "name": "Codigix Infotech Pvt. Ltd.",
-              "url": "https://codigix.co/"
-            },
-            "description": "We plan, set up and manage Google and Meta campaigns around agreed objectives, budgets, audiences and landing pages, with transparent reporting.",
-            "areaServed": {
-              "@type": "City",
-              "name": "Pimpri-Chinchwad"
-            }
-          },
-          {
-            "@context": "https://schema.org",
-            "@type": "BreadcrumbList",
-            "itemListElement": [
-              {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Home",
-                "item": "https://codigix.co/"
-              },
-              {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "Paid Advertising Services in Pimpri",
-                "item": "https://codigix.co/paid-advertisements-ppc/"
-              }
-            ]
-          }
-        ],
-        "analytics_id": "G-VNLKRRX8F5"
-      },
-      "before": {
-        "title": "",
-        "description": "",
-        "_file": "src/app/(site)/paid-advertisements-ppc/layout.tsx"
-      },
-      "note": "Edited the metadata in src/app/(site)/paid-advertisements-ppc/layout.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-26T09:34:58.583059+00:00",
-      "verified_at": null
-    },
-    {
       "url": "https://codigix.co/web-design-development",
       "status": "applied",
       "method": "git",
@@ -1252,6 +1188,56 @@
       },
       "note": "Edited the metadata in src/app/(site)/services/layout.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
       "applied_at": "2026-12-26T17:22:10.682079+00:00",
+      "verified_at": null
+    },
+    {
+      "url": "https://codigix.co/paid-advertisements-ppc",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "description": "Our paid advertising services cover Meta Ads on Facebook and Instagram, with clear audience settings and landing pages built for your campaigns. Contact us to start.",
+        "focus_keyword": "paid advertising services pimpri-chinchwad",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What Is Included In Our Paid Campaign Services?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "From search ads on Google to awareness campaigns on Facebook & Instagram, each is built around accurate, non-promotional information."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Still have questions?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Tell us about your business and we will point you in the right direction."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Ready to Plan Policy-Compliant Paid Campaigns?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Connect with our team to discuss clear, truthful, policy-compliant search and social campaigns for your organization."
+                }
+              }
+            ]
+          }
+        ],
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "Paid Advertising Services in Pimpri-Chinchwad for Google & Meta",
+        "description": "We plan, set up and manage Google and Meta campaigns around agreed objectives, budgets, audiences and landing pages, with transparent reporting.",
+        "_file": "src/app/(site)/paid-advertisements-ppc/layout.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/paid-advertisements-ppc/layout.tsx (description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-26T17:22:23.340760+00:00",
       "verified_at": null
     }
   ]
