@@ -409,70 +409,6 @@
       "verified_at": null
     },
     {
-      "url": "https://codigix.co/industries",
-      "status": "applied",
-      "method": "git",
-      "fields": {
-        "title": "Digital Marketing Agency in Pimpri-Chinchwad by Sector",
-        "description": "See how our digital marketing agency plans SEO, paid ads and websites around the way customers in your industry search and enquire. Talk to our Pimpri-Chinchwad team.",
-        "focus_keyword": "digital marketing agency in pimpri chinchwad",
-        "canonical": "https://codigix.co/industries/",
-        "og_title": "Digital Marketing Agency in Pimpri-Chinchwad by Sector",
-        "og_description": "See how our digital marketing agency plans SEO, paid ads and websites around the way customers in your industry search and enquire. Talk to our Pimpri-Chinchwad team.",
-        "og_type": "website",
-        "og_url": "https://codigix.co/industries/",
-        "og_site_name": "Codigix Infotech Pvt. Ltd.",
-        "twitter_card": "summary",
-        "twitter_title": "Digital Marketing Agency in Pimpri-Chinchwad by Sector",
-        "twitter_description": "See how our digital marketing agency plans SEO, paid ads and websites around the way customers in your industry search and enquire. Talk to our Pimpri-Chinchwad team.",
-        "jsonld": [
-          {
-            "@context": "https://schema.org",
-            "@type": "Service",
-            "name": "Digital Marketing Agency in Pimpri-Chinchwad by Sector",
-            "url": "https://codigix.co/industries",
-            "provider": {
-              "@type": "LocalBusiness",
-              "name": "Codigix Infotech Pvt. Ltd.",
-              "url": "https://codigix.co/"
-            },
-            "description": "See how our digital marketing agency plans SEO, paid ads and websites around the way customers in your industry search and enquire. Talk to our Pimpri-Chinchwad team.",
-            "areaServed": {
-              "@type": "City",
-              "name": "Pimpri-Chinchwad"
-            }
-          },
-          {
-            "@context": "https://schema.org",
-            "@type": "BreadcrumbList",
-            "itemListElement": [
-              {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Home",
-                "item": "https://codigix.co/"
-              },
-              {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "Digital Marketing Agency in Pimpri",
-                "item": "https://codigix.co/industries/"
-              }
-            ]
-          }
-        ],
-        "analytics_id": "G-VNLKRRX8F5"
-      },
-      "before": {
-        "title": "",
-        "description": "",
-        "_file": "src/app/(site)/industries/page.tsx"
-      },
-      "note": "Edited the metadata in src/app/(site)/industries/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-26T09:35:06.394954+00:00",
-      "verified_at": null
-    },
-    {
       "url": "https://codigix.co/medical-content-marketing",
       "status": "applied",
       "method": "git",
@@ -1212,6 +1148,44 @@
       },
       "note": "Edited the metadata in src/app/(site)/video-production/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
       "applied_at": "2026-12-26T17:22:41.068722+00:00",
+      "verified_at": null
+    },
+    {
+      "url": "https://codigix.co/industries",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "title": "Which Industries Our Paid Advertising Agency Serves",
+        "description": "Get paid advertising built around your industry in Pimpri-Chinchwad and Pune. Browse sector solutions and book a conversation with our team.",
+        "focus_keyword": "digital marketing agency pune",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "name": "Which Industries Our Paid Advertising Agency Serves",
+            "url": "https://codigix.co/industries",
+            "provider": {
+              "@type": "LocalBusiness",
+              "name": "Codigix Infotech Pvt. Ltd.",
+              "url": "https://codigix.co/"
+            },
+            "description": "Get paid advertising built around your industry in Pimpri-Chinchwad and Pune. Browse sector solutions and book a conversation with our team.",
+            "image": "https://codigix.co/logo.webp",
+            "areaServed": {
+              "@type": "City",
+              "name": "Pimpri-Chinchwad"
+            }
+          }
+        ],
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "Industries We Serve | Codigix Infotech Digital Marketing Agency in Pimpri-Chinchwad",
+        "description": "See how our digital marketing company in Pune plans SEO, Google Business Profile, paid ads and websites around the way customers in your industry search and enquire. Talk to our Pimpri-Chinchwad team.",
+        "_file": "src/app/(site)/industries/page.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/industries/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-26T17:23:00.282257+00:00",
       "verified_at": null
     }
   ]
