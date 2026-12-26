@@ -1210,6 +1210,49 @@
       "note": "Edited the metadata in src/app/(site)/careers/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
       "applied_at": "2026-12-26T17:21:42.908277+00:00",
       "verified_at": null
+    },
+    {
+      "url": "https://codigix.co/ecommerce-marketing",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "title": "E-commerce Automation Company in Pune for Online Stores",
+        "description": "Plan your store structure, product pages and catalogue content with an e-commerce automation team in Pune. Book a call to discuss your goals.",
+        "focus_keyword": "e-commerce marketing",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Need a Store Review?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "We review your product listings, checkout experience and catalogue structure, then suggest next steps for your Pune and Pimpri-Chinchwad business."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Still have questions?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Tell us about your business and we will point you in the right direction."
+                }
+              }
+            ]
+          }
+        ],
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "E-commerce Marketing & Online Store Solutions | Codigix Infotech",
+        "description": "Improve storefront presentation and plan marketing around your catalogue and customers, from product pages and SEO to campaigns and analytics.",
+        "_file": "src/app/(site)/ecommerce-marketing/layout.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/ecommerce-marketing/layout.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-26T17:21:54.400467+00:00",
+      "verified_at": null
     }
   ]
 }
