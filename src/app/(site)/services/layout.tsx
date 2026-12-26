@@ -6,7 +6,7 @@ export const generateMetadata = () =>
   pageMetadata({
     title: 'Which Digital Marketing Agency Pune Businesses Trust?',
     description:
-      'Compare SEO, performance marketing, social media and web services from a Pune-based team. See how we plan each engagement, then get in touch to start.',
+      'See how a Pune digital marketing agency plans SEO, Google Ads and social media for local businesses, and contact us to discuss your goals.',
     path: '/services',
   });
 

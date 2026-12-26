@@ -9,7 +9,7 @@ import { GUIDE } from '@/components/services/ai-search-guide';
 import { pageMetadata, serviceJsonLd } from '@/lib/page-seo';
 
 const PATH = '/ai-search-optimization';
-const TITLE = 'AI Search Optimization for Pune Businesses | Codigix';
+const TITLE = 'AI Search Optimization for Pune Businesses';
 const DESCRIPTION = "Get your business cited in ChatGPT, Gemini and Google AI Overviews. Codigix Infotech in Pimpri-Chinchwad optimizes your content and listings for AI-driven search results.";
 
 export const generateMetadata = () => pageMetadata({ title: TITLE, description: DESCRIPTION, path: PATH });

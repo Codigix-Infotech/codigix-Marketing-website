@@ -3,8 +3,8 @@ import { pageMetadata, serviceJsonLd } from '@/lib/page-seo';
 
 // Its metadata and structured data live here.
 const PATH = '/medical-content-marketing';
-const TITLE = 'Medical Marketing Companies: Content Support for Clinics';
-const DESCRIPTION = "Our medical content marketing workflow checks claims, patient information and permissions before anything goes live. Contact Codigix to talk through your healthcare communication needs.";
+const TITLE = 'Medical Marketing Companies: Content for Clinics';
+const DESCRIPTION = "Find how a medical marketing company in Pimpri-Chinchwad can build accurate, trust-building content that educates patients and helps your clinic get found online.";
 
 export const generateMetadata = () =>
   pageMetadata({ title: TITLE, description: DESCRIPTION, path: PATH, keywords: ["healthcare website support","healthcare communication","healthcare website design"] });

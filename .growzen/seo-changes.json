@@ -869,70 +869,6 @@
       "verified_at": null
     },
     {
-      "url": "https://codigix.co/ai-search-optimization",
-      "status": "applied",
-      "method": "git",
-      "fields": {
-        "title": "AI Search Optimization for Pune Businesses | Codigix",
-        "description": "Get your business cited in ChatGPT, Gemini and Google AI Overviews. Codigix Infotech in Pimpri-Chinchwad optimizes your content and listings for AI-driven search results.",
-        "focus_keyword": "ai search optimization",
-        "canonical": "https://codigix.co/ai-search-optimization/",
-        "og_title": "AI Search Optimization for Pune Businesses | Codigix",
-        "og_description": "Get your business cited in ChatGPT, Gemini and Google AI Overviews. Codigix Infotech in Pimpri-Chinchwad optimizes your content and listings for AI-driven search results.",
-        "og_type": "website",
-        "og_url": "https://codigix.co/ai-search-optimization/",
-        "og_site_name": "Codigix Infotech Pvt. Ltd.",
-        "twitter_card": "summary",
-        "twitter_title": "AI Search Optimization for Pune Businesses | Codigix",
-        "twitter_description": "Get your business cited in ChatGPT, Gemini and Google AI Overviews. Codigix Infotech in Pimpri-Chinchwad optimizes your content and listings for AI-driven search results.",
-        "jsonld": [
-          {
-            "@context": "https://schema.org",
-            "@type": "Service",
-            "name": "AI Search Optimization for Pune Businesses",
-            "url": "https://codigix.co/ai-search-optimization",
-            "provider": {
-              "@type": "LocalBusiness",
-              "name": "Codigix Infotech Pvt. Ltd.",
-              "url": "https://codigix.co/"
-            },
-            "description": "Get your business cited in ChatGPT, Gemini and Google AI Overviews. Codigix Infotech in Pimpri-Chinchwad optimizes your content and listings for AI-driven search results.",
-            "areaServed": {
-              "@type": "City",
-              "name": "Pimpri-Chinchwad"
-            }
-          },
-          {
-            "@context": "https://schema.org",
-            "@type": "BreadcrumbList",
-            "itemListElement": [
-              {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Home",
-                "item": "https://codigix.co/"
-              },
-              {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "AI Search Optimization for Pune Businesses",
-                "item": "https://codigix.co/ai-search-optimization/"
-              }
-            ]
-          }
-        ],
-        "analytics_id": "G-VNLKRRX8F5"
-      },
-      "before": {
-        "title": "",
-        "description": "",
-        "_file": "src/app/(site)/ai-search-optimization/page.tsx"
-      },
-      "note": "Edited the metadata in src/app/(site)/ai-search-optimization/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-26T09:35:05.651260+00:00",
-      "verified_at": null
-    },
-    {
       "url": "https://codigix.co/industries",
       "status": "applied",
       "method": "git",
@@ -1058,6 +994,166 @@
       },
       "note": "Edited the metadata in src/app/(site)/careers/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
       "applied_at": "2026-12-26T09:35:08.649247+00:00",
+      "verified_at": null
+    },
+    {
+      "url": "https://codigix.co/services",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "title": "Which Digital Marketing Agency Pune Businesses Trust?",
+        "description": "See how a Pune digital marketing agency plans SEO, Google Ads and social media for local businesses, and contact us to discuss your goals.",
+        "focus_keyword": "digital marketing agency pune",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "name": "Which Digital Marketing Agency Pune Businesses Trust?",
+            "url": "https://codigix.co/services",
+            "provider": {
+              "@type": "LocalBusiness",
+              "name": "Codigix Infotech Pvt. Ltd.",
+              "url": "https://codigix.co/"
+            },
+            "description": "See how a Pune digital marketing agency plans SEO, Google Ads and social media for local businesses, and contact us to discuss your goals.",
+            "image": "https://codigix.co/logo.webp",
+            "areaServed": {
+              "@type": "City",
+              "name": "Pimpri-Chinchwad"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Not sure which service mix fits your organization?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Tell us about your business and objectives. We can review your current digital presence and discuss a suitable scope of work, timeline and next steps."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Still have questions?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Tell us about your business and we will point you in the right direction."
+                }
+              }
+            ]
+          }
+        ],
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "Which Digital Marketing Agency Pune Businesses Trust?",
+        "description": "Compare SEO, performance marketing, social media and web services from a Pune-based team. See how we plan each engagement, then get in touch to start.",
+        "_file": "src/app/(site)/services/layout.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/services/layout.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-26T09:44:21.078151+00:00",
+      "verified_at": null
+    },
+    {
+      "url": "https://codigix.co/medical-content-marketing",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "title": "Medical Marketing Companies: Content for Clinics",
+        "description": "Find how a medical marketing company in Pimpri-Chinchwad can build accurate, trust-building content that educates patients and helps your clinic get found online.",
+        "focus_keyword": "medical marketing companies",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Have a specific healthcare area in mind?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "We plan the work for your area and review it against the rules that apply to it."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Ready to Discuss Healthcare Communication?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Connect with our team to discuss your requirements and the review process."
+                }
+              }
+            ]
+          }
+        ],
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "Medical Marketing Companies: Content Support for Clinics",
+        "description": "Our medical content marketing workflow checks claims, patient information and permissions before anything goes live. Contact Codigix to talk through your healthcare communication needs.",
+        "_file": "src/app/(site)/medical-content-marketing/layout.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/medical-content-marketing/layout.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-26T09:44:22.939538+00:00",
+      "verified_at": null
+    },
+    {
+      "url": "https://codigix.co/ai-search-optimization",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "title": "AI Search Optimization for Pune Businesses",
+        "description": "Get your business cited in ChatGPT, Gemini and Google AI Overviews. Codigix Infotech in Pimpri-Chinchwad optimizes your content and listings for AI-driven search results.",
+        "focus_keyword": "ai search optimization",
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "AI Search Optimization for Pune Businesses | Codigix",
+        "description": "Get your business cited in ChatGPT, Gemini and Google AI Overviews. Codigix Infotech in Pimpri-Chinchwad optimizes your content and listings for AI-driven search results.",
+        "_file": "src/app/(site)/ai-search-optimization/page.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/ai-search-optimization/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-26T09:35:25.313597+00:00",
+      "verified_at": null
+    },
+    {
+      "url": "https://codigix.co/about-us",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "title": "SEO Agency Near Me? Learn About Codigix Infotech",
+        "description": "Discover the team behind Codigix Infotech and our approach to SEO and digital marketing for local businesses. Reach out today to discuss your goals.",
+        "focus_keyword": "digital marketing agency pimpri chinchwad",
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "Digital Marketing Agency in Pimpri-Chinchwad: Who We Are at Codigix Infotech",
+        "description": "From SEO and Google Business Profile management to Google Ads and website development, Codigix Infotech Pvt. Ltd. brings marketing and technology together. Explore our story and reach out for a practical plan.",
+        "_file": "src/app/(site)/about-us/page.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/about-us/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-26T09:44:26.913837+00:00",
+      "verified_at": null
+    },
+    {
+      "url": "https://codigix.co/best-seo-services-in-pcmc",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "title": "SEO Optimization Companies in Pimpri-Chinchwad",
+        "description": "Compare SEO optimization companies in Pimpri-Chinchwad. See our technical audits, keyword research, on-page and local SEO work, then contact us to discuss your goals.",
+        "focus_keyword": "seo services in pcmc",
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "SEO Services | Search Visibility & Local SEO | Codigix Infotech",
+        "description": "Explore our SEO services in PCMC, including technical audits, keyword research, on-page work and local SEO to help your website get found. Contact us to discuss your goals.",
+        "_file": "src/app/(site)/best-seo-services-in-pcmc/layout.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/best-seo-services-in-pcmc/layout.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-26T09:44:30.554147+00:00",
       "verified_at": null
     }
   ]
