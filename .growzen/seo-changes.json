@@ -201,25 +201,6 @@
       "verified_at": null
     },
     {
-      "url": "https://preview.codigix.co/video-production",
-      "status": "applied",
-      "method": "git",
-      "fields": {
-        "title": "Video Production Company in Pimpri-Chinchwad",
-        "description": "Looking for a video production company in Pimpri-Chinchwad? Get concept development, scripting, editing and publishing advice for your business content. Get in touch.",
-        "focus_keyword": "video production company in pimpri chinchwad",
-        "analytics_id": "G-VNLKRRX8F5"
-      },
-      "before": {
-        "title": "Video Production & Marketing Content | Codigix Infotech",
-        "description": "We plan and produce platform-appropriate video content to explain products, introduce services, document events and communicate business updates.",
-        "_file": "src/app/(site)/video-production/page.tsx"
-      },
-      "note": "Edited the metadata in src/app/(site)/video-production/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-25T19:27:11.838635+00:00",
-      "verified_at": null
-    },
-    {
       "url": "https://preview.codigix.co/work",
       "status": "applied",
       "method": "git",
@@ -1151,6 +1132,25 @@
         "title": "E-commerce Marketing & Online Store Solutions | Codigix Infotech",
         "description": "Improve storefront presentation and plan marketing around your catalogue and customers, from product pages and SEO to campaigns and analytics.",
         "_file": "src/app/(site)/ecommerce-marketing/layout.tsx"
+      },
+      "note": "Put back what the page had before.",
+      "applied_at": null,
+      "verified_at": null
+    },
+    {
+      "url": "https://preview.codigix.co/video-production",
+      "status": "reverted",
+      "method": "git",
+      "fields": {
+        "title": "Video Production Company in Pimpri-Chinchwad",
+        "description": "Looking for a video production company in Pimpri-Chinchwad? Get concept development, scripting, editing and publishing advice for your business content. Get in touch.",
+        "focus_keyword": "video production company in pimpri chinchwad",
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "Video Production & Marketing Content | Codigix Infotech",
+        "description": "We plan and produce platform-appropriate video content to explain products, introduce services, document events and communicate business updates.",
+        "_file": "src/app/(site)/video-production/page.tsx"
       },
       "note": "Put back what the page had before.",
       "applied_at": null,
