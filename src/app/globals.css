@@ -200,12 +200,8 @@
   --tw-blur: blur(28px) !important;
 }
 
-/* Skip layout/paint (and the animations inside) for sections that are off-screen.
-   `auto` remembers each section's real height once rendered, so the scrollbar stays stable. */
-.site-main section:not(section section) {
-  content-visibility: auto;
-  contain-intrinsic-size: auto 900px;
-}
+/* No content-visibility on sections: with smooth (Lenis) scrolling, sections that render in
+   mid-scroll change the page height and cause visible jumps and dropped frames. */
 
 /* Phones: sections use 80–128px of vertical padding sized for desktop, which stacks into
    ~200px blank gaps between sections. Tighten the rhythm below 640px (sections only —
