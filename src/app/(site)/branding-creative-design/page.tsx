@@ -2,7 +2,7 @@ import ServicePageTemplate, { type ServiceItem } from '@/components/services/Ser
 import { pageMetadata, serviceJsonLd } from '@/lib/page-seo';
 
 const PATH = '/branding-creative-design';
-const TITLE = 'Branding, Creative Design & Content Services | Codigix Infotech';
+const TITLE = 'Branding & Creative Design in Pimpri-Chinchwad | Codigix Infotech';
 const DESCRIPTION = 'We support visual and written brand communication across digital touchpoints, from brand direction to campaign creative and content.';
 
 export const generateMetadata = () => pageMetadata({ title: TITLE, description: DESCRIPTION, path: PATH });
@@ -22,7 +22,7 @@ export default function Page() {
   return (
     <ServicePageTemplate
       eyebrow="Branding, Creative Design & Content"
-      headline="Give Your Brand a Clear, Consistent Voice with Codigix Infotech Pvt. Ltd."
+      headline="Give Your Brand a Clear, Consistent Voice with Codigix Infotech"
       accent="Clear, Consistent Voice"
       intro="A consistent brand experience helps customers recognise and understand a business. We support visual and written communication across digital touchpoints, using the brand's positioning, audience and objectives as the starting point."
       badges={[
@@ -38,7 +38,7 @@ export default function Page() {
         badge: 'Brand Consistency',
         title: 'More Than a Logo —',
         accent: 'A Consistent Brand Experience',
-        lead: 'A brand should be recognisable and clear at every touchpoint, whether you are in Pimpri-Chinchwad or Pune:',
+        lead: 'A brand should be recognisable and clear at every touchpoint for businesses in Pimpri-Chinchwad and Pune:',
         points: [
           { big: 'Clear', small: 'A defined audience, offer and message' },
           { big: 'Consistent', small: 'Matching visual and written style across channels' },

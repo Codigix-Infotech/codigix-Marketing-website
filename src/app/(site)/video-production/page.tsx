@@ -2,7 +2,7 @@ import ServicePageTemplate, { type ServiceItem } from '@/components/services/Ser
 import { pageMetadata, serviceJsonLd } from '@/lib/page-seo';
 
 const PATH = '/video-production';
-const TITLE = 'Video Production & Marketing Content | Codigix Infotech';
+const TITLE = 'Video Production Services in Pune | Codigix Infotech';
 const DESCRIPTION = 'We plan and produce platform-appropriate video content to explain products, introduce services, document events and communicate business updates.';
 
 export const generateMetadata = () => pageMetadata({ title: TITLE, description: DESCRIPTION, path: PATH });
@@ -17,13 +17,13 @@ const items: ServiceItem[] = [
 ];
 
 export default function Page() {
-  const schema = serviceJsonLd({ name: 'Video Production & Marketing Content', serviceType: 'Video production for businesses in Pune and Pimpri-Chinchwad', description: DESCRIPTION, path: PATH });
+  const schema = serviceJsonLd({ name: 'Video Production & Marketing Content', serviceType: 'Digital marketing video production for businesses in Pune and Pimpri-Chinchwad', description: DESCRIPTION, path: PATH });
   return (
     <ServicePageTemplate
       eyebrow="Video Production & Marketing Content"
       headline="Explain Your Business Through Engaging Video"
       accent="Engaging Video"
-      intro="Video can help explain a product, introduce a service, document an event or communicate a business update. We support planning and production of platform-appropriate video content."
+      intro="Video can help explain a product, introduce a service, document an event or communicate a business update. As a digital marketing company in Pune, Codigix Infotech supports planning and production of platform-appropriate video content."
       badges={[
         { icon: 'sparkles', label: 'Planning', value: 'Concept & Script' },
         { icon: 'camera', label: 'Production', value: 'Brand & Event Video' },

@@ -7,7 +7,7 @@ export const generateMetadata = () =>
   pageMetadata({
     title: 'Industries We Serve | Codigix Infotech Digital Marketing Agency in Pimpri-Chinchwad',
     description:
-      'See how our digital marketing company in Pune plans SEO, Google Business Profile, paid ads and websites around the way customers in your industry search and enquire. Talk to our Pimpri-Chinchwad team.',
+      'See how Codigix Infotech, a digital marketing agency in Pune and Pimpri-Chinchwad, plans SEO, Google Business Profile, paid ads and websites around the way customers in your industry search and enquire.',
     path: '/industries',
   });
 
