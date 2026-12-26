@@ -11,7 +11,7 @@ export const generateMetadata = () =>
   pageMetadata({
     title: 'Digital Marketing Agency in Pimpri-Chinchwad | Codigix Infotech',
     description:
-      'Looking for a digital marketing company in Pimpri-Chinchwad? Send us a short enquiry and our team will review it and suggest a next step for SEO, Google Ads, social media marketing or website development.',
+      'Looking for a digital marketing agency in Pimpri-Chinchwad? Send us a short enquiry and our Pune-based team will review it and suggest a next step.',
     path: '/contact-us',
   });
 
