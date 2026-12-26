@@ -16,8 +16,8 @@ import { pageMetadata } from "@/lib/page-seo";
 export async function generateMetadata() {
   const { seo } = await getSettings();
   return pageMetadata({
-    title: "Digital Marketing Agency for Small Businesses in Pimpri-Chinchwad",
-    description: "Looking for a digital marketing partner for your small business in Pimpri-Chinchwad? See how Codigix Infotech combines SEO, Google Ads, websites and content to drive calls and enquiries. Get in touch.",
+    title: "Healthcare Digital Marketing Agency Pune",
+    description: "Grow your practice with healthcare SEO, Google Ads and local visibility from a Pune-based team. Request a consultation and see how we can help.",
     path: "/",
   });
 }
