@@ -15,9 +15,9 @@ import { pageMetadata } from '@/lib/page-seo';
 
 export const generateMetadata = () =>
   pageMetadata({
-    title: 'Digital Marketing Jobs in Pimpri-Chinchwad | Codigix Infotech',
+    title: 'Careers | Build, Create and Grow with Codigix Infotech',
     description:
-      'Explore digital marketing jobs at Codigix Infotech Pvt. Ltd. in Pimpri-Chinchwad, from SEO Executive to SEO Manager. Review each role and apply online.',
+      'Explore opportunities at Codigix Infotech, a Pune-based digital marketing and technology company, and find out how your skills could contribute to our marketing and technology work.',
     path: '/careers',
   });
 
