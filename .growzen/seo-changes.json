@@ -103,25 +103,6 @@
       "verified_at": null
     },
     {
-      "url": "https://preview.codigix.co/ai-search-optimization",
-      "status": "applied",
-      "method": "git",
-      "fields": {
-        "title": "AI Search Optimization: ChatGPT, Gemini & AI Overviews",
-        "description": "Answer Engine Optimization, GEO, AIO and SXO work together to help AI tools recommend your business. No guaranteed rankings or citations. Get in touch to start.",
-        "focus_keyword": "ai search optimization",
-        "analytics_id": "G-VNLKRRX8F5"
-      },
-      "before": {
-        "title": "AI Search Optimization: ChatGPT, Gemini & AI Overviews | Codigix Infotech",
-        "description": "Improve your brand's visibility across ChatGPT, Gemini and Google AI Overviews through structured data, clear content architecture and authoritative business information. No guaranteed rankings or citations.",
-        "_file": "src/app/(site)/ai-search-optimization/page.tsx"
-      },
-      "note": "Edited the metadata in src/app/(site)/ai-search-optimization/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-25T19:27:06.507859+00:00",
-      "verified_at": null
-    },
-    {
       "url": "https://preview.codigix.co/about-us",
       "status": "applied",
       "method": "git",
@@ -1151,6 +1132,25 @@
         "title": "Branding, Creative Design & Content Services | Codigix Infotech",
         "description": "We support visual and written brand communication across digital touchpoints, from brand direction to campaign creative and content.",
         "_file": "src/app/(site)/branding-creative-design/page.tsx"
+      },
+      "note": "Put back what the page had before.",
+      "applied_at": null,
+      "verified_at": null
+    },
+    {
+      "url": "https://preview.codigix.co/ai-search-optimization",
+      "status": "reverted",
+      "method": "git",
+      "fields": {
+        "title": "AI Search Optimization: ChatGPT, Gemini & AI Overviews",
+        "description": "Answer Engine Optimization, GEO, AIO and SXO work together to help AI tools recommend your business. No guaranteed rankings or citations. Get in touch to start.",
+        "focus_keyword": "ai search optimization",
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "AI Search Optimization: ChatGPT, Gemini & AI Overviews | Codigix Infotech",
+        "description": "Improve your brand's visibility across ChatGPT, Gemini and Google AI Overviews through structured data, clear content architecture and authoritative business information. No guaranteed rankings or citations.",
+        "_file": "src/app/(site)/ai-search-optimization/page.tsx"
       },
       "note": "Put back what the page had before.",
       "applied_at": null,
