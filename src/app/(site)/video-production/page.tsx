@@ -2,8 +2,8 @@ import ServicePageTemplate, { type ServiceItem } from '@/components/services/Ser
 import { pageMetadata, serviceJsonLd } from '@/lib/page-seo';
 
 const PATH = '/video-production';
-const TITLE = 'Video Production Services in Pimpri-Chinchwad';
-const DESCRIPTION = 'Looking for video production in Pimpri-Chinchwad? Get concept development, scripting, editing and publishing advice for your business content from Codigix Infotech. Get in touch.';
+const TITLE = 'Video Production & Marketing Content | Codigix Infotech';
+const DESCRIPTION = 'We plan and produce platform-appropriate video content to explain products, introduce services, document events and communicate business updates.';
 
 export const generateMetadata = () => pageMetadata({ title: TITLE, description: DESCRIPTION, path: PATH });
 
