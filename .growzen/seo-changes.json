@@ -1194,6 +1194,25 @@
       "note": "Edited the metadata in src/app/(site)/branding-creative-design/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
       "applied_at": "2026-12-26T17:22:32.312843+00:00",
       "verified_at": null
+    },
+    {
+      "url": "https://codigix.co/video-production",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "title": "Video Production & Marketing Content",
+        "description": "Plan and produce video that explains your product, introduces your service or documents an event. Start with a discussion of your goals.",
+        "focus_keyword": "video production services",
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "Video Production & Marketing Content | Codigix Infotech",
+        "description": "We plan and produce platform-appropriate video content to explain products, introduce services, document events and communicate business updates.",
+        "_file": "src/app/(site)/video-production/page.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/video-production/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-26T17:22:41.068722+00:00",
+      "verified_at": null
     }
   ]
 }
