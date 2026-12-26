@@ -1155,6 +1155,65 @@
       "note": "Put back what the page had before.",
       "applied_at": null,
       "verified_at": null
+    },
+    {
+      "url": "https://codigix.co/social-media-marketing",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "title": "Social Media Marketing Services in Pimpri-Chinchwad",
+        "description": "See how Codigix Infotech plans, creates and runs social media marketing services for Pimpri-Chinchwad brands, aimed at measurable reach, leads and steady growth.",
+        "focus_keyword": "social media marketing services",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What Is Included In Our Social Media Services?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Planning, creative, publishing and community support shaped around your brand and audience."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Want a social media content plan?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "We review your current profiles and outline a practical content direction for your business."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Still have questions?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Tell us about your business and we will point you in the right direction."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Ready to Plan Your Social Media Content?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Tell us about your business and we will discuss a suitable content plan."
+                }
+              }
+            ]
+          }
+        ],
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "Social Media Marketing Services for Pimpri-Chinchwad Brands",
+        "description": "From Instagram marketing to community guidelines, our social media services keep your brand relevant and consistent. Book a call to explore options.",
+        "_file": "src/app/(site)/social-media-marketing/layout.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/social-media-marketing/layout.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-26T09:35:00.172080+00:00",
+      "verified_at": null
     }
   ]
 }
