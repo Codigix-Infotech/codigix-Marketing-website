@@ -603,12 +603,12 @@
         "analytics_id": "G-VNLKRRX8F5"
       },
       "before": {
-        "title": "Digital Marketing Agency in Pimpri-Chinchwad | Codigix Infotech",
-        "description": "Looking for a digital marketing company in Pimpri-Chinchwad? Send us a short enquiry and our team will review it and suggest a next step for SEO, Google Ads, social media marketing or website development.",
+        "title": "Digital Marketing Agency in Pimpri-Chinchwad, Pune",
+        "description": "Looking for a digital marketing agency near me in Pimpri-Chinchwad? Send us a short enquiry and the Codigix Infotech team will review it and suggest a next step.",
         "_file": "src/app/(site)/contact-us/page.tsx"
       },
       "note": "Edited the metadata in src/app/(site)/contact-us/page.tsx (description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-26T02:39:37.820047+00:00",
+      "applied_at": "2026-12-26T04:34:41.564620+00:00",
       "verified_at": null
     }
   ]
