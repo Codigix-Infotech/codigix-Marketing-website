@@ -15,9 +15,9 @@ import { pageMetadata } from '@/lib/page-seo';
 
 export const generateMetadata = () =>
   pageMetadata({
-    title: 'Careers | Build, Create and Grow with Codigix Infotech',
+    title: 'Careers | Build, Create and Grow at Codigix Infotech',
     description:
-      'Looking for a marketing career in Pune? Explore SEO and social media roles at Codigix, with clear experience levels, then apply or send your profile.',
+      'Looking for a digital marketing career in Pimpri-Chinchwad? Explore SEO and social media roles at Codigix Infotech, with clear experience levels, then apply or send your profile.',
     path: '/careers',
   });
 

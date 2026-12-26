@@ -1,6 +1,6 @@
 {
   "/": {
-    "answer": "Codigix Infotech Pvt. Ltd. is a digital marketing agency in Pimpri-Chinchwad offering SEO, local SEO, Google Business Profile management, Google Ads, Meta Ads, social media marketing and website design for businesses across industries. It is aimed at business owners and decision-makers in Pune and PCMC who want their online presence to drive growth.",
+    "answer": "Codigix Infotech is a digital marketing agency in Pimpri-Chinchwad, offering SEO, local SEO, Google Ads, social media marketing and website services. It serves businesses across industries in Pune and Pimpri-Chinchwad, including healthcare providers such as hospitals, clinics and dentists.",
     "faq": [
       {
         "a": "Codigix Infotech offers SEO, local SEO, Google Business Profile management, performance marketing, Google Ads, Meta Ads, social media marketing, content marketing, website design and development, and online reputation management.",
@@ -24,7 +24,28 @@
       }
     ],
     "page_sha": "29bea429f640",
-    "updated": "2026-12-25"
+    "push_at": "2026-12-26T17:56:12.828878+00:00",
+    "push_keyword": "healthcare digital marketing agency pune",
+    "pushes": 1,
+    "related": [
+      {
+        "href": "/blog",
+        "label": "Digital Marketing Insights for Pune and Pimpri-Chinchwad Businesses"
+      },
+      {
+        "href": "/social-media-marketing",
+        "label": "Social Media Marketing Services in Pimpri-Chinchwad"
+      },
+      {
+        "href": "/medical-content-marketing",
+        "label": "Medical Content Marketing for Healthcare Organisations"
+      },
+      {
+        "href": "/services",
+        "label": "Digital Marketing and Technology Services in Pimpri-Chinchwad"
+      }
+    ],
+    "updated": "2026-12-26"
   },
   "/about-us": {
     "answer": "This page introduces Codigix Infotech Pvt. Ltd., a Pune-based digital marketing and technology company in Pimpri-Chinchwad. It explains the company's values, approach and mission for businesses seeking practical online visibility, websites and campaigns.",

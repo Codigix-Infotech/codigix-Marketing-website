@@ -8,9 +8,9 @@ import { pageMetadata } from '@/lib/page-seo';
 
 export const generateMetadata = () =>
   pageMetadata({
-    title: 'SEO Company in Pimpri-Chinchwad | Codigix Infotech',
+    title: 'SEO Agency Built Around Local Business Growth in Pimpri-Chinchwad',
     description:
-      'Discover the team behind Codigix Infotech Pvt. Ltd. and our approach to SEO, Google Business Profile management and digital marketing for businesses in Pimpri-Chinchwad and Pune. Reach out today to discuss your goals.',
+      'Meet the Pimpri-Chinchwad team behind Codigix Infotech, our values and how we combine digital marketing with technology. Get in touch to discuss your SEO needs today.',
     path: '/about-us',
   });
 

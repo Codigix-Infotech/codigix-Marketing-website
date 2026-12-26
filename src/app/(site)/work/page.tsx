@@ -5,9 +5,9 @@ import { pageMetadata } from '@/lib/page-seo';
 
 export const generateMetadata = () =>
   pageMetadata({
-    title: 'Our Work | Codigix Infotech',
+    title: 'Digital Marketing Agency Pune: Scope, Work and Results',
     description:
-      'How Codigix Infotech documents websites, campaigns, content and digital projects: business context, work delivered and measurement approach, without overstating the agency\'s contribution.',
+      'Wondering how a digital marketing agency in Pune works? Review real projects with stated baselines and periods, then request a conversation about your goals.',
     path: '/work',
   });
 

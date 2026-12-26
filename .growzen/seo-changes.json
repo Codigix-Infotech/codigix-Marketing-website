@@ -281,70 +281,6 @@
       "verified_at": null
     },
     {
-      "url": "https://codigix.co/web-design-development",
-      "status": "applied",
-      "method": "git",
-      "fields": {
-        "title": "Website Design and Development in Pune by Codigix",
-        "description": "Codigix builds fast, mobile-friendly websites for Pune and Pimpri-Chinchwad businesses, with SEO-ready structure and a design that turns visitors into enquiries.",
-        "focus_keyword": "website design and development pune",
-        "canonical": "https://codigix.co/web-design-development/",
-        "og_title": "Website Design and Development in Pune by Codigix",
-        "og_description": "Codigix builds fast, mobile-friendly websites for Pune and Pimpri-Chinchwad businesses, with SEO-ready structure and a design that turns visitors into enquiries.",
-        "og_type": "website",
-        "og_url": "https://codigix.co/web-design-development/",
-        "og_site_name": "Codigix Infotech Pvt. Ltd.",
-        "twitter_card": "summary",
-        "twitter_title": "Website Design and Development in Pune by Codigix",
-        "twitter_description": "Codigix builds fast, mobile-friendly websites for Pune and Pimpri-Chinchwad businesses, with SEO-ready structure and a design that turns visitors into enquiries.",
-        "jsonld": [
-          {
-            "@context": "https://schema.org",
-            "@type": "Service",
-            "name": "Website Design and Development in Pune by Codigix",
-            "url": "https://codigix.co/web-design-development",
-            "provider": {
-              "@type": "LocalBusiness",
-              "name": "Codigix Infotech Pvt. Ltd.",
-              "url": "https://codigix.co/"
-            },
-            "description": "Codigix builds fast, mobile-friendly websites for Pune and Pimpri-Chinchwad businesses, with SEO-ready structure and a design that turns visitors into enquiries.",
-            "areaServed": {
-              "@type": "City",
-              "name": "Pimpri-Chinchwad"
-            }
-          },
-          {
-            "@context": "https://schema.org",
-            "@type": "BreadcrumbList",
-            "itemListElement": [
-              {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Home",
-                "item": "https://codigix.co/"
-              },
-              {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "Website Design and Development in Pune by Codigix",
-                "item": "https://codigix.co/web-design-development/"
-              }
-            ]
-          }
-        ],
-        "analytics_id": "G-VNLKRRX8F5"
-      },
-      "before": {
-        "title": "",
-        "description": "",
-        "_file": "src/app/(site)/web-design-development/layout.tsx"
-      },
-      "note": "Edited the metadata in src/app/(site)/web-design-development/layout.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-26T09:35:01.868131+00:00",
-      "verified_at": null
-    },
-    {
       "url": "https://codigix.co/technology-automation",
       "status": "applied",
       "method": "git",
@@ -468,25 +404,6 @@
       },
       "note": "Edited the metadata in src/app/(site)/ai-search-optimization/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
       "applied_at": "2026-12-26T09:35:25.313597+00:00",
-      "verified_at": null
-    },
-    {
-      "url": "https://codigix.co/about-us",
-      "status": "applied",
-      "method": "git",
-      "fields": {
-        "title": "SEO Agency Near Me? Learn About Codigix Infotech",
-        "description": "Discover the team behind Codigix Infotech and our approach to SEO and digital marketing for local businesses. Reach out today to discuss your goals.",
-        "focus_keyword": "digital marketing agency pimpri chinchwad",
-        "analytics_id": "G-VNLKRRX8F5"
-      },
-      "before": {
-        "title": "Digital Marketing Agency in Pimpri-Chinchwad: Who We Are at Codigix Infotech",
-        "description": "From SEO and Google Business Profile management to Google Ads and website development, Codigix Infotech Pvt. Ltd. brings marketing and technology together. Explore our story and reach out for a practical plan.",
-        "_file": "src/app/(site)/about-us/page.tsx"
-      },
-      "note": "Edited the metadata in src/app/(site)/about-us/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-26T09:44:26.913837+00:00",
       "verified_at": null
     },
     {
@@ -1186,6 +1103,82 @@
       },
       "note": "Edited the metadata in src/app/(site)/industries/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
       "applied_at": "2026-12-26T17:23:00.282257+00:00",
+      "verified_at": null
+    },
+    {
+      "url": "https://codigix.co/web-design-development",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "title": "Website Design & Development Services",
+        "description": "Responsive, user-focused websites planned around usability, content structure, performance, maintainability and appropriate privacy practices.",
+        "focus_keyword": "website design and development services",
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "Website Design & Development Services | Codigix Infotech",
+        "description": "Responsive, user-focused websites planned around usability, content structure, performance, maintainability and appropriate privacy practices.",
+        "_file": "src/app/(site)/web-design-development/layout.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/web-design-development/layout.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-26T17:55:25.597692+00:00",
+      "verified_at": null
+    },
+    {
+      "url": "https://codigix.co/about-us",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "title": "Agency for SEO Built Around Local Business Growth",
+        "description": "Meet the Pune-based team behind Codigix, our values and how we combine marketing with technology. Get in touch to discuss your SEO needs today.",
+        "focus_keyword": "digital marketing agency pune",
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "SEO Company in Pimpri-Chinchwad | Codigix Infotech",
+        "description": "Discover the team behind Codigix Infotech Pvt. Ltd. and our approach to SEO, Google Business Profile management and digital marketing for businesses in Pimpri-Chinchwad and Pune. Reach out today to discuss your goals.",
+        "_file": "src/app/(site)/about-us/page.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/about-us/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-26T17:55:26.910923+00:00",
+      "verified_at": null
+    },
+    {
+      "url": "https://codigix.co/work",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "title": "Digital Marketing Agency Pune: Scope, Work and Results",
+        "description": "Wondering how a digital marketing agency in Pune works? Review real projects with stated baselines and periods, then request a conversation about your goals.",
+        "focus_keyword": "digital marketing agency pune",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "name": "Digital Marketing Agency Pune: Scope, Work and Results",
+            "url": "https://codigix.co/work",
+            "provider": {
+              "@type": "LocalBusiness",
+              "name": "Codigix Infotech Pvt. Ltd.",
+              "url": "https://codigix.co/"
+            },
+            "description": "Wondering how a digital marketing agency in Pune works? Review real projects with stated baselines and periods, then request a conversation about your goals.",
+            "image": "https://codigix.co/logo.webp",
+            "areaServed": {
+              "@type": "City",
+              "name": "Pimpri-Chinchwad"
+            }
+          }
+        ],
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "Our Work | Codigix Infotech",
+        "description": "How Codigix Infotech documents websites, campaigns, content and digital projects: business context, work delivered and measurement approach, without overstating the agency's contribution.",
+        "_file": "src/app/(site)/work/page.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/work/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-26T17:55:31.703935+00:00",
       "verified_at": null
     }
   ]
