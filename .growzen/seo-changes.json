@@ -201,49 +201,6 @@
       "verified_at": null
     },
     {
-      "url": "https://preview.codigix.co/ecommerce-marketing",
-      "status": "applied",
-      "method": "git",
-      "fields": {
-        "title": "Ecommerce Marketing Agency in Pune for Online Stores",
-        "description": "Improve storefront presentation and plan marketing around your catalogue and customers, from product pages and SEO to campaigns and analytics.",
-        "focus_keyword": "ecommerce marketing agency in pune",
-        "jsonld": [
-          {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "Need a Store Review?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "We review your product listings, checkout experience, and catalog structure and suggest next steps."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Still have questions?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Tell us about your business and we will point you in the right direction."
-                }
-              }
-            ]
-          }
-        ],
-        "analytics_id": "G-VNLKRRX8F5"
-      },
-      "before": {
-        "title": "E-commerce Marketing & Online Store Solutions | Codigix Infotech",
-        "description": "Improve storefront presentation and plan marketing around your catalogue and customers, from product pages and SEO to campaigns and analytics.",
-        "_file": "src/app/(site)/ecommerce-marketing/layout.tsx"
-      },
-      "note": "Edited the metadata in src/app/(site)/ecommerce-marketing/layout.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-25T19:27:10.953088+00:00",
-      "verified_at": null
-    },
-    {
       "url": "https://preview.codigix.co/video-production",
       "status": "applied",
       "method": "git",
@@ -1151,6 +1108,49 @@
         "title": "AI Search Optimization: ChatGPT, Gemini & AI Overviews | Codigix Infotech",
         "description": "Improve your brand's visibility across ChatGPT, Gemini and Google AI Overviews through structured data, clear content architecture and authoritative business information. No guaranteed rankings or citations.",
         "_file": "src/app/(site)/ai-search-optimization/page.tsx"
+      },
+      "note": "Put back what the page had before.",
+      "applied_at": null,
+      "verified_at": null
+    },
+    {
+      "url": "https://preview.codigix.co/ecommerce-marketing",
+      "status": "reverted",
+      "method": "git",
+      "fields": {
+        "title": "Ecommerce Marketing Agency in Pune for Online Stores",
+        "description": "Improve storefront presentation and plan marketing around your catalogue and customers, from product pages and SEO to campaigns and analytics.",
+        "focus_keyword": "ecommerce marketing agency in pune",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Need a Store Review?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "We review your product listings, checkout experience, and catalog structure and suggest next steps."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Still have questions?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Tell us about your business and we will point you in the right direction."
+                }
+              }
+            ]
+          }
+        ],
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "E-commerce Marketing & Online Store Solutions | Codigix Infotech",
+        "description": "Improve storefront presentation and plan marketing around your catalogue and customers, from product pages and SEO to campaigns and analytics.",
+        "_file": "src/app/(site)/ecommerce-marketing/layout.tsx"
       },
       "note": "Put back what the page had before.",
       "applied_at": null,
