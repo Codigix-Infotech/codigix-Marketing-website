@@ -201,66 +201,6 @@
       "verified_at": null
     },
     {
-      "url": "https://preview.codigix.co/careers",
-      "status": "applied",
-      "method": "git",
-      "fields": {
-        "title": "Digital Marketing Jobs in Pune: Open Roles at Codigix",
-        "description": "Explore digital marketing jobs at Codigix in Pune, from SEO Executive to SEO Manager. Review each role and apply online in minutes.",
-        "focus_keyword": "digital marketing jobs in pune",
-        "jsonld": [
-          {
-            "@context": "https://schema.org",
-            "@type": "Service",
-            "name": "Digital Marketing Jobs in Pune: Open Roles at Codigix",
-            "url": "https://preview.codigix.co/careers",
-            "provider": {
-              "@type": "LocalBusiness",
-              "name": "Codigix Infotech Pvt. Ltd.",
-              "url": "https://preview.codigix.co/"
-            },
-            "description": "Explore digital marketing jobs at Codigix in Pune, from SEO Executive to SEO Manager. Review each role and apply online in minutes.",
-            "image": "https://preview.codigix.co/logo.webp",
-            "areaServed": {
-              "@type": "City",
-              "name": "Pimpri-Chinchwad"
-            }
-          },
-          {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "Interested in Working With Us?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Send us your resume and examples of your work. We only publish verified, open vacancies, but we are glad to hear from people whose skills match our work."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Didn't find your answer?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Write to us and the team will get back to you about your application."
-                }
-              }
-            ]
-          }
-        ],
-        "analytics_id": "G-VNLKRRX8F5"
-      },
-      "before": {
-        "title": "Careers | Build, Create and Grow with Codigix Infotech",
-        "description": "Explore opportunities at Codigix Infotech, a Pune-based digital marketing and technology company, and find out how your skills could contribute to our marketing and technology work.",
-        "_file": "src/app/(site)/careers/page.tsx"
-      },
-      "note": "Edited the metadata in src/app/(site)/careers/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-25T19:27:18.594296+00:00",
-      "verified_at": null
-    },
-    {
       "url": "https://preview.codigix.co/best-seo-services-in-pcmc",
       "status": "applied",
       "method": "git",
@@ -1151,6 +1091,66 @@
         "title": "Our Work | Codigix Infotech",
         "description": "How Codigix Infotech documents websites, campaigns, content and digital projects: business context, work delivered and measurement approach, without overstating the agency's contribution.",
         "_file": "src/app/(site)/work/page.tsx"
+      },
+      "note": "Put back what the page had before.",
+      "applied_at": null,
+      "verified_at": null
+    },
+    {
+      "url": "https://preview.codigix.co/careers",
+      "status": "reverted",
+      "method": "git",
+      "fields": {
+        "title": "Digital Marketing Jobs in Pune: Open Roles at Codigix",
+        "description": "Explore digital marketing jobs at Codigix in Pune, from SEO Executive to SEO Manager. Review each role and apply online in minutes.",
+        "focus_keyword": "digital marketing jobs in pune",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "name": "Digital Marketing Jobs in Pune: Open Roles at Codigix",
+            "url": "https://preview.codigix.co/careers",
+            "provider": {
+              "@type": "LocalBusiness",
+              "name": "Codigix Infotech Pvt. Ltd.",
+              "url": "https://preview.codigix.co/"
+            },
+            "description": "Explore digital marketing jobs at Codigix in Pune, from SEO Executive to SEO Manager. Review each role and apply online in minutes.",
+            "image": "https://preview.codigix.co/logo.webp",
+            "areaServed": {
+              "@type": "City",
+              "name": "Pimpri-Chinchwad"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Interested in Working With Us?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Send us your resume and examples of your work. We only publish verified, open vacancies, but we are glad to hear from people whose skills match our work."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Didn't find your answer?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Write to us and the team will get back to you about your application."
+                }
+              }
+            ]
+          }
+        ],
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "Careers | Build, Create and Grow with Codigix Infotech",
+        "description": "Explore opportunities at Codigix Infotech, a Pune-based digital marketing and technology company, and find out how your skills could contribute to our marketing and technology work.",
+        "_file": "src/app/(site)/careers/page.tsx"
       },
       "note": "Put back what the page had before.",
       "applied_at": null,
