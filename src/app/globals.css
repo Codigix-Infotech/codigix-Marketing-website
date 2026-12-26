@@ -191,6 +191,15 @@
   backdrop-filter: none !important;
 }
 
+/* Big decorative blurred blobs (blur-3xl = 64px radius) are the most expensive thing on the
+   page to paint. A smaller radius looks the same on a soft blob and is several times cheaper. */
+.site-main .blur-3xl,
+.site-main [class*="blur-[100px]"],
+.site-main [class*="blur-[120px]"],
+.site-main [class*="blur-[80px]"] {
+  --tw-blur: blur(28px) !important;
+}
+
 /* Skip layout/paint (and the animations inside) for sections that are off-screen.
    `auto` remembers each section's real height once rendered, so the scrollbar stays stable. */
 .site-main section:not(section section) {
