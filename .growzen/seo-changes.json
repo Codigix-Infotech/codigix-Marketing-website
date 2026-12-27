@@ -1084,25 +1084,6 @@
       "verified_at": null
     },
     {
-      "url": "https://codigix.co/",
-      "status": "applied",
-      "method": "git",
-      "fields": {
-        "title": "Media Agency in Pimpri-Chinchwad for Growing Brands",
-        "description": "Build visibility, generate enquiries and report clearly on results. Book a free discussion with our Pune and PCMC marketing team now.",
-        "focus_keyword": "healthcare digital marketing agency pimpri-chinchwad",
-        "analytics_id": "G-VNLKRRX8F5"
-      },
-      "before": {
-        "title": "Healthcare Digital Marketing Agency in Pimpri-Chinchwad",
-        "description": "Grow your practice with healthcare SEO, Google Ads and local visibility from the Codigix Infotech team in Pimpri-Chinchwad. Request a consultation and see how we can help.",
-        "_file": "src/app/(site)/page.tsx"
-      },
-      "note": "Edited the metadata in src/app/(site)/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-26T19:08:11.621715+00:00",
-      "verified_at": null
-    },
-    {
       "url": "https://codigix.co/about-us",
       "status": "applied",
       "method": "git",
@@ -1195,6 +1176,25 @@
       },
       "note": "Edited the metadata in src/app/(site)/privacy/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
       "applied_at": "2026-12-27T17:34:51.508184+00:00",
+      "verified_at": null
+    },
+    {
+      "url": "https://codigix.co/",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "title": "Media Agency Services: Strategy, Creative and Clear Reporting",
+        "description": "Looking for a media agency in Pune? Codigix offers SEO, Google Ads, social media and video with transparent reporting. Book a call today.",
+        "focus_keyword": "digital marketing agency pimpri chinchwad",
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "Digital Marketing Agency in Pimpri-Chinchwad for Growing Brands",
+        "description": "Build visibility, generate enquiries and report clearly on results. Talk to the Codigix Infotech digital marketing team in Pimpri-Chinchwad and Pune today.",
+        "_file": "src/app/(site)/page.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-27T17:34:51.518768+00:00",
       "verified_at": null
     }
   ]
