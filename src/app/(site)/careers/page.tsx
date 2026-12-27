@@ -15,9 +15,9 @@ import { pageMetadata } from '@/lib/page-seo';
 
 export const generateMetadata = () =>
   pageMetadata({
-    title: 'Careers | Build, Create and Grow at Codigix Infotech',
+    title: 'Digital Marketing Jobs in Pimpri-Chinchwad: Open Roles',
     description:
-      'Looking for a digital marketing career in Pimpri-Chinchwad? Explore SEO and social media roles at Codigix Infotech, with clear experience levels, then apply or send your profile.',
+      'Browse current digital marketing jobs at Codigix Infotech in Pimpri-Chinchwad, including SEO, social media and HR roles with stated experience levels. Apply or send your profile today.',
     path: '/careers',
   });
 
@@ -86,7 +86,7 @@ export default async function CareersPage() {
                     className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-50 hover:bg-emerald-100 text-xs font-semibold text-emerald-800 border border-emerald-200/60 transition-colors"
                   >
                     <MessageSquare size={14} className="text-emerald-600" />
-                    <span>Chat with Talent Scout on WhatsApp</span>
+                    <span>Chat with Codigix Infotech on WhatsApp</span>
                   </a>
                 )}
               </div>

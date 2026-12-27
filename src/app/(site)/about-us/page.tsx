@@ -8,9 +8,9 @@ import { pageMetadata } from '@/lib/page-seo';
 
 export const generateMetadata = () =>
   pageMetadata({
-    title: 'SEO Agency Built Around Local Business Growth in Pimpri-Chinchwad',
+    title: 'What Brand Marketing Means for Your Business in Pimpri-Chinchwad Today',
     description:
-      'Meet the Pimpri-Chinchwad team behind Codigix Infotech, our values and how we combine digital marketing with technology. Get in touch to discuss your SEO needs today.',
+      'Meet the team behind our brand marketing work, our values and how we pair digital marketing with technology. Get in touch to discuss your next step.',
     path: '/about-us',
   });
 

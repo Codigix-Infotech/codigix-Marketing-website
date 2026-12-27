@@ -817,66 +817,6 @@
       "verified_at": null
     },
     {
-      "url": "https://codigix.co/careers",
-      "status": "applied",
-      "method": "git",
-      "fields": {
-        "title": "Careers | Build, Create and Grow with Codigix Infotech",
-        "description": "Looking for a marketing career in Pune? Explore SEO and social media roles at Codigix, with clear experience levels, then apply or send your profile.",
-        "focus_keyword": "codigix infotech careers",
-        "jsonld": [
-          {
-            "@context": "https://schema.org",
-            "@type": "Service",
-            "name": "Careers | Build, Create and Grow with Codigix Infotech",
-            "url": "https://codigix.co/careers",
-            "provider": {
-              "@type": "LocalBusiness",
-              "name": "Codigix Infotech Pvt. Ltd.",
-              "url": "https://codigix.co/"
-            },
-            "description": "Looking for a marketing career in Pune? Explore SEO and social media roles at Codigix, with clear experience levels, then apply or send your profile.",
-            "image": "https://codigix.co/logo.webp",
-            "areaServed": {
-              "@type": "City",
-              "name": "Pimpri-Chinchwad"
-            }
-          },
-          {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "Interested in Working With Us?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Send us your resume and examples of your work. We only publish verified, open vacancies, but we are glad to hear from people whose skills match our work."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Didn't find your answer?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Write to us and the team will get back to you about your application."
-                }
-              }
-            ]
-          }
-        ],
-        "analytics_id": "G-VNLKRRX8F5"
-      },
-      "before": {
-        "title": "Careers | Build, Create and Grow with Codigix Infotech",
-        "description": "Explore opportunities at Codigix Infotech, a Pune-based digital marketing and technology company, and find out how your skills could contribute to our marketing and technology work.",
-        "_file": "src/app/(site)/careers/page.tsx"
-      },
-      "note": "Edited the metadata in src/app/(site)/careers/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-26T17:21:42.908277+00:00",
-      "verified_at": null
-    },
-    {
       "url": "https://codigix.co/ecommerce-marketing",
       "status": "applied",
       "method": "git",
@@ -1030,25 +970,6 @@
       "verified_at": null
     },
     {
-      "url": "https://codigix.co/branding-creative-design",
-      "status": "applied",
-      "method": "git",
-      "fields": {
-        "title": "Branding, Creative Design & Content Services",
-        "description": "Explore branding, brand identity, social media creative and content services built around your audience and goals. Request a consultation today.",
-        "focus_keyword": "branding and creative design services",
-        "analytics_id": "G-VNLKRRX8F5"
-      },
-      "before": {
-        "title": "Branding, Creative Design & Content Services | Codigix Infotech",
-        "description": "We support visual and written brand communication across digital touchpoints, from brand direction to campaign creative and content.",
-        "_file": "src/app/(site)/branding-creative-design/page.tsx"
-      },
-      "note": "Edited the metadata in src/app/(site)/branding-creative-design/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-26T17:22:32.312843+00:00",
-      "verified_at": null
-    },
-    {
       "url": "https://codigix.co/video-production",
       "status": "applied",
       "method": "git",
@@ -1125,25 +1046,6 @@
       "verified_at": null
     },
     {
-      "url": "https://codigix.co/about-us",
-      "status": "applied",
-      "method": "git",
-      "fields": {
-        "title": "Agency for SEO Built Around Local Business Growth",
-        "description": "Meet the Pune-based team behind Codigix, our values and how we combine marketing with technology. Get in touch to discuss your SEO needs today.",
-        "focus_keyword": "digital marketing agency pune",
-        "analytics_id": "G-VNLKRRX8F5"
-      },
-      "before": {
-        "title": "SEO Company in Pimpri-Chinchwad | Codigix Infotech",
-        "description": "Discover the team behind Codigix Infotech Pvt. Ltd. and our approach to SEO, Google Business Profile management and digital marketing for businesses in Pimpri-Chinchwad and Pune. Reach out today to discuss your goals.",
-        "_file": "src/app/(site)/about-us/page.tsx"
-      },
-      "note": "Edited the metadata in src/app/(site)/about-us/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-26T17:55:26.910923+00:00",
-      "verified_at": null
-    },
-    {
       "url": "https://codigix.co/work",
       "status": "applied",
       "method": "git",
@@ -1186,18 +1088,113 @@
       "status": "applied",
       "method": "git",
       "fields": {
-        "title": "Healthcare Digital Marketing Agency Pune",
-        "description": "Grow your practice with healthcare SEO, Google Ads and local visibility from a Pune-based team. Request a consultation and see how we can help.",
-        "focus_keyword": "healthcare digital marketing agency pune",
+        "title": "Media Agency in Pimpri-Chinchwad for Growing Brands",
+        "description": "Build visibility, generate enquiries and report clearly on results. Book a free discussion with our Pune and PCMC marketing team now.",
+        "focus_keyword": "healthcare digital marketing agency pimpri-chinchwad",
         "analytics_id": "G-VNLKRRX8F5"
       },
       "before": {
         "title": "Healthcare Digital Marketing Agency in Pimpri-Chinchwad",
-        "description": "Grow your practice with healthcare SEO, Google Ads and local visibility from a Pimpri-Chinchwad-based team at Codigix Infotech. Request a consultation and see how we can help.",
+        "description": "Grow your practice with healthcare SEO, Google Ads and local visibility from the Codigix Infotech team in Pimpri-Chinchwad. Request a consultation and see how we can help.",
         "_file": "src/app/(site)/page.tsx"
       },
       "note": "Edited the metadata in src/app/(site)/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-26T17:22:10.668451+00:00",
+      "applied_at": "2026-12-26T19:08:11.621715+00:00",
+      "verified_at": null
+    },
+    {
+      "url": "https://codigix.co/about-us",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "title": "What Brand Marketing Means for Your Business Today",
+        "description": "Meet the team behind our brand marketing work, our values and how we pair digital marketing with technology. Get in touch to discuss your next step.",
+        "focus_keyword": "digital marketing agency in pimpri chinchwad",
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "SEO Agency Built Around Local Business Growth in Pimpri-Chinchwad",
+        "description": "Meet the Pimpri-Chinchwad team behind Codigix Infotech, our values and how we combine digital marketing with technology. Get in touch to discuss your SEO needs today.",
+        "_file": "src/app/(site)/about-us/page.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/about-us/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-26T17:55:32.801561+00:00",
+      "verified_at": null
+    },
+    {
+      "url": "https://codigix.co/branding-creative-design",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "title": "Branding Agency in Pune | Creative & Content Services",
+        "description": "Explore branding, social media creative, catalogues and content calendars built around your goals. Contact our Pimpri-Chinchwad team to start.",
+        "focus_keyword": "branding agency in pune",
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "Branding, Creative Design & Content Services",
+        "description": "Explore branding, brand identity, social media creative and content services built around your audience and goals in Pimpri-Chinchwad and Pune, from Codigix Infotech.",
+        "_file": "src/app/(site)/branding-creative-design/page.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/branding-creative-design/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-26T17:22:37.014921+00:00",
+      "verified_at": null
+    },
+    {
+      "url": "https://codigix.co/careers",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "title": "Digital Marketing Jobs in Pune: Open Roles",
+        "description": "Browse current digital marketing jobs in Pune, including SEO, social media and HR roles with stated experience levels. Apply or send your profile today.",
+        "focus_keyword": "digital marketing jobs in pune",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "name": "Digital Marketing Jobs in Pune: Open Roles",
+            "url": "https://codigix.co/careers",
+            "provider": {
+              "@type": "LocalBusiness",
+              "name": "Codigix Infotech Pvt. Ltd.",
+              "url": "https://codigix.co/"
+            },
+            "description": "Browse current digital marketing jobs in Pune, including SEO, social media and HR roles with stated experience levels. Apply or send your profile today.",
+            "image": "https://codigix.co/logo.webp",
+            "areaServed": {
+              "@type": "City",
+              "name": "Pimpri-Chinchwad"
+            }
+          }
+        ],
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "Careers | Build, Create and Grow at Codigix Infotech",
+        "description": "Looking for a digital marketing career in Pimpri-Chinchwad? Explore SEO and social media roles at Codigix Infotech, with clear experience levels, then apply or send your profile.",
+        "_file": "src/app/(site)/careers/page.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/careers/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-26T17:21:47.464556+00:00",
+      "verified_at": null
+    },
+    {
+      "url": "https://codigix.co/privacy",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "title": "Codigix Infotech Privacy Policy: How We Handle Your Data",
+        "description": "Our privacy policy explains what happens to your name, email and phone number after you contact us, plus cookies and your rights as a user.",
+        "focus_keyword": "privacy policy codigix infotech",
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "Privacy Policy | Codigix Infotech",
+        "description": "How Codigix Infotech in Pimpri-Chinchwad collects, uses and protects personal information collected through this website, with reference to applicable Indian law.",
+        "_file": "src/app/(site)/privacy/page.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/privacy/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-27T17:34:51.508184+00:00",
       "verified_at": null
     }
   ]
