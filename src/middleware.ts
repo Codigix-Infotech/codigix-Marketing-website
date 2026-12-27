@@ -8,7 +8,7 @@ const SITE = "https://codigix.co";
 export function middleware(req: NextRequest) {
   const res = NextResponse.next();
   const url = req.nextUrl;
-  if ([...url.searchParams.keys()].some((k) => FILTERS.includes(k.toLowerCase()))) {
+  if (Array.from(url.searchParams.keys()).some((k) => FILTERS.includes(k.toLowerCase()))) {
     res.headers.set("Link", `<${SITE}${url.pathname}>; rel="canonical"`);
   }
   return res;
