@@ -1183,18 +1183,18 @@
       "status": "applied",
       "method": "git",
       "fields": {
-        "title": "Media Agency Services: Strategy, Creative and Clear Reporting",
-        "description": "Looking for a media agency in Pune? Codigix offers SEO, Google Ads, social media and video with transparent reporting. Book a call today.",
+        "title": "Media Agency in Pimpri-Chinchwad for SEO, Ads and Social",
+        "description": "Looking for a media agency in Pune? Codigix Infotech plans SEO, Google and Meta ads, and platform-ready content around your business objectives. Book a discussion.",
         "focus_keyword": "digital marketing agency pimpri chinchwad",
         "analytics_id": "G-VNLKRRX8F5"
       },
       "before": {
-        "title": "Digital Marketing Agency in Pimpri-Chinchwad for Growing Brands",
-        "description": "Build visibility, generate enquiries and report clearly on results. Talk to the Codigix Infotech digital marketing team in Pimpri-Chinchwad and Pune today.",
+        "title": "Digital Marketing Services in Pimpri-Chinchwad: SEO, Google Ads and Social Media",
+        "description": "Looking for a digital marketing company in Pune? Codigix Infotech offers SEO, local SEO, Google Business Profile management, Google Ads and social media marketing from Pimpri-Chinchwad. Call +91 7066556768 to get started.",
         "_file": "src/app/(site)/page.tsx"
       },
       "note": "Edited the metadata in src/app/(site)/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-27T17:34:51.518768+00:00",
+      "applied_at": "2026-12-27T18:36:08.820006+00:00",
       "verified_at": null
     }
   ]
