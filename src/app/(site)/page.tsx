@@ -17,7 +17,7 @@ export async function generateMetadata() {
   const { seo } = await getSettings();
   return pageMetadata({
     title: "Digital Marketing Agency in Pimpri-Chinchwad for Growing Brands",
-    description: "Find out how a digital marketing agency in Pimpri-Chinchwad can build visibility and generate enquiries. Book a conversation with our Pune team.",
+    description: "Plan, create and measure your digital marketing with a Pimpri-Chinchwad team. Explore SEO, Google Ads, social media marketing and website design, then talk to Codigix Infotech today.",
     path: "/",
   });
 }
