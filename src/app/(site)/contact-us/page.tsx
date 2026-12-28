@@ -10,11 +10,7 @@ import { jsonLd } from '@/lib/seo';
 
 export const generateMetadata = () =>
   pageMetadata({
-<<<<<<< Updated upstream
-    title: 'Digital Marketing Company in Pune and Pimpri-Chinchwad',
-=======
     title: 'Contact Codigix Infotech | Digital Marketing Agency',
->>>>>>> Stashed changes
     description:
       'Looking for a digital marketing agency near you in Pimpri-Chinchwad? Send a short enquiry, call us on +91 7066556768 or chat on WhatsApp to discuss your SEO and ad goals.',
     path: '/contact-us',
