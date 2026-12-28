@@ -894,44 +894,6 @@
       "verified_at": null
     },
     {
-      "url": "https://codigix.co/work",
-      "status": "applied",
-      "method": "git",
-      "fields": {
-        "title": "Digital Marketing Agency Pune: Scope, Work and Results",
-        "description": "Wondering how a digital marketing agency in Pune works? Review real projects with stated baselines and periods, then request a conversation about your goals.",
-        "focus_keyword": "digital marketing agency pune",
-        "jsonld": [
-          {
-            "@context": "https://schema.org",
-            "@type": "Service",
-            "name": "Digital Marketing Agency Pune: Scope, Work and Results",
-            "url": "https://codigix.co/work",
-            "provider": {
-              "@type": "LocalBusiness",
-              "name": "Codigix Infotech Pvt. Ltd.",
-              "url": "https://codigix.co/"
-            },
-            "description": "Wondering how a digital marketing agency in Pune works? Review real projects with stated baselines and periods, then request a conversation about your goals.",
-            "image": "https://codigix.co/logo.webp",
-            "areaServed": {
-              "@type": "City",
-              "name": "Pimpri-Chinchwad"
-            }
-          }
-        ],
-        "analytics_id": "G-VNLKRRX8F5"
-      },
-      "before": {
-        "title": "Our Work | Codigix Infotech",
-        "description": "How Codigix Infotech documents websites, campaigns, content and digital projects: business context, work delivered and measurement approach, without overstating the agency's contribution.",
-        "_file": "src/app/(site)/work/page.tsx"
-      },
-      "note": "Edited the metadata in src/app/(site)/work/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-26T17:55:31.703935+00:00",
-      "verified_at": null
-    },
-    {
       "url": "https://codigix.co/branding-creative-design",
       "status": "applied",
       "method": "git",
@@ -1137,6 +1099,44 @@
       },
       "note": "Edited the metadata in src/app/(site)/about-us/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
       "applied_at": "2026-12-28T14:52:47.962861+00:00",
+      "verified_at": null
+    },
+    {
+      "url": "https://codigix.co/work",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "title": "Digital Marketing Agency Pune: Scope, Work and Results",
+        "description": "Wondering how a digital marketing agency in Pune works? Review real projects with stated baselines and periods, then request a conversation about your goals.",
+        "focus_keyword": "digital marketing agency pune",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "name": "Digital Marketing Agency Pune: Scope, Work and Results",
+            "url": "https://codigix.co/work",
+            "provider": {
+              "@type": "LocalBusiness",
+              "name": "Codigix Infotech Pvt. Ltd.",
+              "url": "https://codigix.co/"
+            },
+            "description": "Wondering how a digital marketing agency in Pune works? Review real projects with stated baselines and periods, then request a conversation about your goals.",
+            "image": "https://codigix.co/logo.webp",
+            "areaServed": {
+              "@type": "City",
+              "name": "Pimpri-Chinchwad"
+            }
+          }
+        ],
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "Our Work | Codigix Infotech",
+        "description": "How Codigix Infotech documents websites, campaigns, content and digital projects: business context, work delivered and measurement approach, without overstating the agency's contribution.",
+        "_file": "src/app/(site)/work/page.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/work/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-28T14:53:11.037347+00:00",
       "verified_at": null
     }
   ]
