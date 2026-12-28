@@ -1,5 +1,5 @@
 "use client";
-import PageAnswers from "@/components/growzen/PageAnswers";
+import PageAnswers from "@/components/seo/PageAnswers";
 import FaqAccordion from '@/components/ui/FaqAccordion';
 
 import React, { useState, useEffect, useRef } from 'react';

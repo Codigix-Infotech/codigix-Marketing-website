@@ -19,7 +19,7 @@ const HAS_OWN_FAQ = new Set([
 
 /* Designed version of the SEO autopilot's "quick answer + FAQ" block.
    The text still comes from src/content/growzen-answers.json (written by the autopilot), but this file is
-   NOT written by it. tsconfig.json maps "@/components/growzen/PageAnswers" to this file, so the autopilot's
+   NOT written by it. tsconfig.json maps "@/components/seo/PageAnswers" to this file, so the autopilot's
    own plain-text component can be overwritten as often as it likes without changing the design. */
 export default function PageAnswers({ path }: { path: string }) {
   const all = data as unknown as Record<string, Entry>;

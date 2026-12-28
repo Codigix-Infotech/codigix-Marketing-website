@@ -1,4 +1,4 @@
-import PageAnswers from "@/components/growzen/PageAnswers";
+import PageAnswers from "@/components/seo/PageAnswers";
 import React from 'react';
 import AboutHero from '@/components/about/AboutHero';
 import WhoWeAre from '@/components/about/WhoWeAre';

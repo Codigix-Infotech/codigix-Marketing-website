@@ -1,4 +1,4 @@
-import PageAnswers from "@/components/growzen/PageAnswers";
+import PageAnswers from "@/components/seo/PageAnswers";
 import WorkHero from '@/components/work/WorkHero';
 import ClientShowcaseSection from '@/components/services/ClientShowcaseSection';
 import { pageMetadata } from '@/lib/page-seo';

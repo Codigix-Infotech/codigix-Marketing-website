@@ -1,4 +1,4 @@
-import PageAnswers from "@/components/growzen/PageAnswers";
+import PageAnswers from "@/components/seo/PageAnswers";
 import React from 'react';
 import { getClients, getSettings } from '@/lib/api';
 import ContactMapSplit from '@/components/contact/ContactMapSplit';

@@ -1,4 +1,4 @@
-import PageAnswers from "@/components/growzen/PageAnswers";
+import PageAnswers from "@/components/seo/PageAnswers";
 import React from 'react';
 import { Mail, MessageSquare, Sparkles, ArrowDown } from 'lucide-react';
 import CareersHero from '@/components/careers/CareersHero';

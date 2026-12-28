@@ -1,4 +1,4 @@
-import PageAnswers from "@/components/growzen/PageAnswers";
+import PageAnswers from "@/components/seo/PageAnswers";
 import type { Metadata } from 'next';
 import BlogHero from '@/components/blog/BlogHero';
 import CtaSection from '@/components/home/CtaSection';
