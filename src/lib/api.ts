@@ -116,23 +116,29 @@ export const getClients = () =>
 
 // Featured on the home video carousel, shown first, whatever the CMS list holds.
 const FEATURED_VIDEOS: Video[] = [
-  { id: 9007, youtube_id: '3vDgxXlpAms', category: 'Video', title: 'Codigix Infotech', subtitle: 'Short 1', description: 'A short video from Codigix Infotech.', duration: null },
+  { id: 9011, youtube_id: 'YJeua-y3j-o', category: 'Creative Video', title: 'Codigix Infotech Creativity', subtitle: 'Where Ideas Take Shape', description: 'Codigix Infotech creativity brings your brand story to life in a short, scroll-friendly video.', duration: null },
+  { id: 9007, youtube_id: '3vDgxXlpAms', category: 'Creative Video', title: 'Codigix Infotech Creativity', subtitle: 'Creativity in Motion', description: 'Codigix Infotech creativity turns an idea into a short video made to hold attention.', duration: null },
   { id: 9001, youtube_id: 'KYnZkQZXyx0', category: 'Client Testimonial', title: 'Client Testimonial', subtitle: 'In Their Own Words', description: 'A client shares their experience of working with Codigix Infotech.', duration: null },
   { id: 9002, youtube_id: 'gPN2Y-ujxcY', category: 'Client Testimonial', title: 'Client Testimonial', subtitle: 'Client Experience', description: 'Another client shares their experience of working with Codigix Infotech.', duration: null },
-  { id: 9003, youtube_id: 'IHRSE75LEAI', category: 'Video', title: 'Codigix Infotech', subtitle: 'Short 2', description: 'A short video from Codigix Infotech.', duration: null },
-  { id: 9004, youtube_id: 'sfZ0Ne8wlBc', category: 'Video', title: 'Codigix Infotech', subtitle: 'Short 3', description: 'A short video from Codigix Infotech.', duration: null },
-  { id: 9005, youtube_id: 'kNmgcz2e8VY', category: 'Video', title: 'Codigix Infotech', subtitle: 'Short 4', description: 'A short video from Codigix Infotech.', duration: null },
-  { id: 9006, youtube_id: 'IbOtlJQ30SU', category: 'Video', title: 'Codigix Infotech', subtitle: 'Short 5', description: 'A short video from Codigix Infotech.', duration: null },
-  { id: 9008, youtube_id: 'hwrveOm4oJU', category: 'Video', title: 'Codigix Infotech', subtitle: 'Short 6', description: 'A short video from Codigix Infotech.', duration: null },
-  { id: 9009, youtube_id: 'jLnRbo7tjFI', category: 'Video', title: 'Codigix Infotech', subtitle: 'Short 7', description: 'A short video from Codigix Infotech.', duration: null },
-  { id: 9010, youtube_id: '4hVw8BSBNdU', category: 'Video', title: 'Codigix Infotech', subtitle: 'Short 8', description: 'A short video from Codigix Infotech.', duration: null },
+  { id: 9003, youtube_id: 'IHRSE75LEAI', category: 'Creative Video', title: 'Codigix Infotech Creativity', subtitle: 'Ideas, Framed Well', description: 'See how Codigix Infotech creativity shapes a message into clear, engaging visuals.', duration: null },
+  { id: 9004, youtube_id: 'sfZ0Ne8wlBc', category: 'Creative Video', title: 'Codigix Infotech Creativity', subtitle: 'A Story in Seconds', description: 'Short-form storytelling where Codigix Infotech creativity meets your brand voice.', duration: null },
+  { id: 9005, youtube_id: 'kNmgcz2e8VY', category: 'Creative Video', title: 'Codigix Infotech Creativity', subtitle: 'Detail You Can See', description: 'The styling, framing and finishing touches Codigix Infotech creativity brings to every shoot.', duration: null },
+  { id: 9006, youtube_id: 'IbOtlJQ30SU', category: 'Creative Video', title: 'Codigix Infotech Creativity', subtitle: 'Made to Be Noticed', description: 'Scroll-friendly video from Codigix Infotech, designed around your brand and audience.', duration: null },
+  { id: 9008, youtube_id: 'hwrveOm4oJU', category: 'Creative Video', title: 'Codigix Infotech Creativity', subtitle: 'Your Brand, Brought to Life', description: 'Codigix Infotech creativity gives your products, events and people a visual identity.', duration: null },
+  { id: 9009, youtube_id: 'jLnRbo7tjFI', category: 'Creative Video', title: 'Codigix Infotech Creativity', subtitle: 'From Concept to Camera', description: 'A short look at how Codigix Infotech creativity moves from the first idea to the final cut.', duration: null },
+  { id: 9010, youtube_id: '4hVw8BSBNdU', category: 'Creative Video', title: 'Codigix Infotech Creativity', subtitle: 'Creative in Every Frame', description: 'Planned, shot and edited with Codigix Infotech creativity, for the platforms your customers use.', duration: null },
 ];
 
+// Temporarily hidden from the site (kept in FEATURED_VIDEOS above). Remove an id from this list to show it again.
+const HIDDEN_YOUTUBE_IDS = new Set(['KYnZkQZXyx0', 'gPN2Y-ujxcY']);
+
 export const getVideos = () =>
-  safe(async () => (await get<{ data: Video[] }>('/videos', ['videos'])).data, defaultVideos, 'videos').then((list) => [
-    ...FEATURED_VIDEOS,
-    ...list.filter((v) => !FEATURED_VIDEOS.some((f) => ((f.youtube_id && f.youtube_id === v.youtube_id) || (f.instagram_id && f.instagram_id === v.instagram_id)))),
-  ]);
+  safe(async () => (await get<{ data: Video[] }>('/videos', ['videos'])).data, defaultVideos, 'videos').then((list) =>
+    [
+      ...FEATURED_VIDEOS,
+      ...list.filter((v) => !FEATURED_VIDEOS.some((f) => ((f.youtube_id && f.youtube_id === v.youtube_id) || (f.instagram_id && f.instagram_id === v.instagram_id)))),
+    ].filter((v) => !(v.youtube_id && HIDDEN_YOUTUBE_IDS.has(v.youtube_id))),
+  );
 
 export const getTestimonials = () =>
   safe(async () => (await get<{ data: Testimonial[] }>('/testimonials', ['testimonials'])).data, [], 'testimonials');

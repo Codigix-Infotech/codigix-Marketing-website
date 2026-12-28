@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { ArrowLeft, ArrowRight, ArrowUpRight, CalendarDays, ChevronDown, ChevronRight, Clock, ListOrdered, Plus, RefreshCw, ShieldCheck, Star, Tag } from 'lucide-react';
+import { ArrowLeft, ArrowRight, ArrowUpRight, CalendarDays, ChevronDown, ChevronRight, Clock, HelpCircle, ListOrdered, Plus, RefreshCw, ShieldCheck, Star, Tag } from 'lucide-react';
 import BlogCard from '@/components/blog/BlogCard';
 import { ReadingProgress, ShareButtons, TableOfContents, ViewTracker } from '@/components/blog/ArticleWidgets';
 import CtaSection from '@/components/home/CtaSection';
@@ -315,21 +315,34 @@ export default async function BlogPostPage({ params }: Props) {
               dangerouslySetInnerHTML={{ __html: post.content }}
             />
 
-            {/* FAQs */}
+            {/* FAQs — same look as the site's FAQ section (numbered cards, gradient accent, red plus) */}
             {post.faqs?.length > 0 && (
               <section aria-labelledby="faq-heading" className="mt-16">
-                <p className="text-xs font-bold uppercase tracking-widest text-[#e20b27] mb-2">Quick answers</p>
-                <h2 id="faq-heading" className="text-2xl md:text-[1.75rem] font-bold text-[#1a1053] mb-6">Frequently asked questions</h2>
-                <div className="divide-y divide-slate-200 rounded-2xl border border-slate-200 overflow-hidden">
+                <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-indigo-200 bg-indigo-50 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-indigo-700">
+                  <HelpCircle size={14} aria-hidden="true" /> Quick answers
+                </div>
+                <h2 id="faq-heading" className="mb-6 text-2xl font-extrabold tracking-tight text-[#1a1053] md:text-[1.9rem]">
+                  Frequently Asked{' '}
+                  <span className="bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27] bg-clip-text text-transparent">Questions</span>
+                </h2>
+                <div className="space-y-3">
                   {post.faqs.map((f, i) => (
-                    <details key={i} className="group bg-white open:bg-[#fafbfe] [&_summary::-webkit-details-marker]:hidden" open={i === 0}>
-                      <summary className="flex items-start justify-between gap-4 cursor-pointer list-none px-6 py-5 font-semibold text-[17px] text-slate-900">
-                        {f.question}
-                        <span className="mt-0.5 w-7 h-7 shrink-0 rounded-full border border-slate-200 bg-white flex items-center justify-center text-slate-500 group-open:rotate-45 group-open:border-[#e20b27] group-open:text-[#e20b27] transition-all">
-                          <Plus size={15} />
+                    <details
+                      key={i}
+                      className="group relative overflow-hidden rounded-2xl border border-slate-200/90 bg-white/80 transition-all duration-300 hover:border-slate-300 hover:bg-white open:border-indigo-300 open:bg-white open:shadow-[0_10px_30px_rgba(79,70,229,0.10)] [&_summary::-webkit-details-marker]:hidden"
+                      open={i === 0}
+                    >
+                      <span className="absolute inset-y-0 left-0 w-1 bg-gradient-to-b from-blue-600 via-indigo-600 to-[#e20b27] opacity-0 transition-opacity group-open:opacity-100" />
+                      <summary className="flex cursor-pointer list-none items-center gap-4 p-5 sm:p-6">
+                        <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-slate-100 text-xs font-bold text-slate-500 transition-colors group-open:bg-[#1a1053] group-open:text-white">
+                          {String(i + 1).padStart(2, '0')}
+                        </span>
+                        <span className="flex-1 text-sm font-bold leading-snug text-[#1a1053] sm:text-base">{f.question}</span>
+                        <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-slate-100 text-slate-500 transition-all duration-300 group-open:rotate-45 group-open:bg-[#e20b27] group-open:text-white">
+                          <Plus size={16} />
                         </span>
                       </summary>
-                      <p className="px-6 pb-6 -mt-1 text-slate-600 leading-relaxed">{f.answer}</p>
+                      <p className="px-5 pb-6 text-sm leading-relaxed text-slate-600 sm:pl-[4.75rem] sm:pr-8">{f.answer}</p>
                     </details>
                   ))}
                 </div>
