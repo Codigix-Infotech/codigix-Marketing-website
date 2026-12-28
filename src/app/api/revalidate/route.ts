@@ -18,7 +18,12 @@ export async function POST(request: NextRequest) {
   valid.forEach((tag) => revalidateTag(tag));
 
   // Settings feed the shared layout (navbar/footer), so refresh every page.
-  if (valid.includes('settings')) revalidatePath('/', 'layout');
+  if (valid.includes('settings') || valid.includes('all')) revalidatePath('/', 'layout');
+
+  // "Clear all cache" (admin button): also drop the generated text files, feed and sitemap.
+  if (valid.includes('all')) {
+    ['/llms.txt', '/llms-full.txt', '/AGENTS.md', '/feed.xml', '/sitemap.xml', '/security.txt', '/.well-known/security.txt'].forEach((p) => revalidatePath(p));
+  }
 
   return NextResponse.json({ revalidated: valid, now: Date.now() });
 }

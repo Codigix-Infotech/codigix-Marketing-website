@@ -196,8 +196,9 @@ router.delete('/media/:id', async (req, res) => {
 
 /* ---------------- Cache ---------------- */
 router.post('/revalidate', async (_req, res) => {
-  revalidate('blogs', 'clients', 'videos', 'testimonials', 'faqs', 'jobs', 'settings', 'dashboard');
-  res.json({ ok: true });
+  // "all" makes the website drop every cached page, the sitemap, feed and the llms/AGENTS text files.
+  const ok = await revalidate('all', 'blogs', 'clients', 'videos', 'testimonials', 'faqs', 'jobs', 'settings', 'dashboard');
+  res.json({ ok });
 });
 
 export default router;

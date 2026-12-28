@@ -6,9 +6,9 @@ import env from '../config/env.js';
  * pages still refresh on their normal ISR interval.
  */
 export async function revalidate(...tags) {
-  if (!env.revalidateSecret) return;
+  if (!env.revalidateSecret) return false;
   const tagList = [...new Set(tags.flat())];
-  if (tagList.length === 0) return;
+  if (tagList.length === 0) return false;
   const body = JSON.stringify({ tags: tagList });
 
   const candidateUrls = [
@@ -31,10 +31,11 @@ export async function revalidate(...tags) {
       });
       if (res.ok) {
         console.log(`[revalidate] Synced [${tagList.join(', ')}] with frontend on ${url}`);
-        return;
+        return true;
       }
     } catch {
       // Continue to next port if this one is not currently running
     }
   }
+  return false;
 }

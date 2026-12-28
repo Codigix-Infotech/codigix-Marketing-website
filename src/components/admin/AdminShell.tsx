@@ -6,12 +6,12 @@ import { usePathname } from 'next/navigation';
 import {
   BarChart3, Briefcase, CalendarCheck, ChevronDown, ExternalLink, FileText, FolderTree, Gauge, HelpCircle, ImageIcon, Inbox, LayoutDashboard,
   LogOut, Mail, Menu, MessageSquareQuote, PlaySquare, Settings, UserCircle, Users, UsersRound, X, Building2, UserCheck,
-  Send,
+  Send, Trash2,
   type LucideIcon,
 } from 'lucide-react';
 import { api } from '@/lib/admin/api';
 import { AuthProvider, useAuth } from './AuthProvider';
-import { cx, FeedbackProvider, Spinner } from './ui';
+import { cx, FeedbackProvider, Spinner, useToast } from './ui';
 
 type NavItem = { href: string; label: string; icon: LucideIcon; badge?: string; adminOnly?: boolean };
 
@@ -167,6 +167,37 @@ function UserMenu() {
   );
 }
 
+/** Header button: makes the live website forget every cached page, so removed or outdated content disappears. */
+function ClearCacheButton() {
+  const toast = useToast();
+  const [busy, setBusy] = useState(false);
+  async function clear() {
+    if (busy) return;
+    if (!window.confirm('Clear the whole website cache? Pages are rebuilt fresh on the next visit, so this can make the first visits a little slower.')) return;
+    setBusy(true);
+    try {
+      const r = await api<{ ok?: boolean }>('/admin/revalidate', { method: 'POST' });
+      if (r && r.ok === false) toast('The cache request could not reach the website. Check REVALIDATE_SECRET and the site address in the server settings.', 'error');
+      else toast('Website cache cleared. Reload the site to see the latest content.', 'success');
+    } catch (err) {
+      toast((err as Error).message, 'error');
+    } finally {
+      setBusy(false);
+    }
+  }
+  return (
+    <button
+      type="button"
+      onClick={clear}
+      disabled={busy}
+      title="Clear the whole website cache"
+      className="inline-flex items-center gap-1.5 h-9 px-3 rounded-lg border border-slate-200 bg-white text-sm font-semibold text-slate-700 hover:bg-slate-50 disabled:opacity-60"
+    >
+      <Trash2 size={15} /> <span className="hidden sm:inline">{busy ? 'Clearing…' : 'Clear cache'}</span>
+    </button>
+  );
+}
+
 function Shell({ children }: { children: React.ReactNode }) {
   const { user, loading } = useAuth();
   const pathname = usePathname();
@@ -195,6 +226,7 @@ function Shell({ children }: { children: React.ReactNode }) {
             <BarChart3 size={14} /> Changes publish to the live website instantly.
           </div>
           <div className="flex items-center gap-3">
+            <ClearCacheButton />
             <Link href="/admin/blogs/new" className="hidden sm:inline-flex items-center gap-1.5 h-9 px-3.5 rounded-lg bg-[#1a1053] text-white text-sm font-semibold hover:bg-[#2b1f7a]">
               + New post
             </Link>
