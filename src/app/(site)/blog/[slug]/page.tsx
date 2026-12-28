@@ -315,7 +315,7 @@ export default async function BlogPostPage({ params }: Props) {
               dangerouslySetInnerHTML={{ __html: post.content }}
             />
 
-            {/* FAQs — same look as the site's FAQ section (numbered cards, gradient accent, red plus) */}
+            {/* FAQs - same look as the site's FAQ section (numbered cards, gradient accent, red plus) */}
             {post.faqs?.length > 0 && (
               <section aria-labelledby="faq-heading" className="mt-16">
                 <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-indigo-200 bg-indigo-50 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-wider text-indigo-700">
