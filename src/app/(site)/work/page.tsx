@@ -5,7 +5,7 @@ import { pageMetadata } from '@/lib/page-seo';
 
 export const generateMetadata = () =>
   pageMetadata({
-    title: 'Digital Marketing Agency in Pimpri-Chinchwad: Our Work',
+    title: 'Digital Marketing Agency in Pimpri-Chinchwad: Our Work at Codigix Infotech',
     description:
       'Wondering how a digital marketing agency in Pune works? Review real projects with stated baselines and periods, then request a conversation about your goals.',
     path: '/work',
@@ -29,7 +29,7 @@ export default function WorkPage() {
       <ClientShowcaseSection
         badgeText="Selected Work, Shown with Client Permission"
         headingPrefix="Businesses Across Industries"
-        headingGradient="Work With Codigix Infotech"
+        headingGradient="Work With Codigix Infotech for Digital Marketing in Pimpri-Chinchwad"
         strategicAdvantageTitle="How We Work"
       />
 
