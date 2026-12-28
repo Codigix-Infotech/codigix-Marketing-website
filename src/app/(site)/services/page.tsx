@@ -94,9 +94,9 @@ const servicesData: ServiceItem[] = [
     id: "seo",
     category: "organic",
     number: "01",
-    title: "Search Engine Optimization (SEO) for Businesses",
+    title: "SEO Optimization Services for Businesses in Pimpri-Chinchwad",
     subtitle: "Technical SEO, Content & Local Search",
-    desc: "Improve the structure, relevance and discoverability of your website through technical SEO, content planning and accurate local business information.",
+    desc: "Improve the structure, relevance and discoverability of your website through technical SEO, content planning and accurate Google Business Profile information.",
     href: "/best-seo-services-in-pcmc",
     icon: Search,
     gradient: "from-emerald-500 to-teal-600",
@@ -114,7 +114,7 @@ const servicesData: ServiceItem[] = [
     number: "02",
     title: "Paid Advertising / PPC",
     subtitle: "Google Ads & Meta Ads Management",
-    desc: "Plan and manage Google and Meta campaigns with defined objectives, clear budgets, relevant audiences and transparent reporting.",
+    desc: "Plan and manage Google and Meta campaigns from our Pimpri-Chinchwad office with defined objectives, clear budgets, relevant audiences and transparent reporting.",
     href: "/paid-advertisements-ppc",
     icon: Zap,
     gradient: "from-amber-500 to-orange-600",
@@ -549,7 +549,7 @@ export default function ServicesPage() {
                   href="#services-grid"
                   className="inline-flex items-center gap-2 px-6 py-4 rounded-full bg-white hover:bg-slate-50 text-[#1a1053] border border-slate-200 font-semibold text-sm shadow-xs transition-all"
                 >
-                  <span>Explore Our Digital Marketing Services</span>
+                  <span>Explore Our Digital Marketing Services in Pimpri-Chinchwad</span>
                   <ChevronDown className="w-4 h-4" />
                 </a>
               </div>
