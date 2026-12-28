@@ -932,25 +932,6 @@
       "verified_at": null
     },
     {
-      "url": "https://codigix.co/about-us",
-      "status": "applied",
-      "method": "git",
-      "fields": {
-        "title": "What Brand Marketing Means for Your Business Today",
-        "description": "Meet the team behind our brand marketing work, our values and how we pair digital marketing with technology. Get in touch to discuss your next step.",
-        "focus_keyword": "digital marketing agency in pimpri chinchwad",
-        "analytics_id": "G-VNLKRRX8F5"
-      },
-      "before": {
-        "title": "SEO Agency Built Around Local Business Growth in Pimpri-Chinchwad",
-        "description": "Meet the Pimpri-Chinchwad team behind Codigix Infotech, our values and how we combine digital marketing with technology. Get in touch to discuss your SEO needs today.",
-        "_file": "src/app/(site)/about-us/page.tsx"
-      },
-      "note": "Edited the metadata in src/app/(site)/about-us/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-26T17:55:32.801561+00:00",
-      "verified_at": null
-    },
-    {
       "url": "https://codigix.co/branding-creative-design",
       "status": "applied",
       "method": "git",
@@ -1137,6 +1118,25 @@
       },
       "note": "Edited the metadata in src/app/(site)/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
       "applied_at": "2026-12-28T08:48:58.088738+00:00",
+      "verified_at": null
+    },
+    {
+      "url": "https://codigix.co/about-us",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "title": "Agency for SEO Built Around Local Business Growth",
+        "description": "Meet the Pune-based team behind Codigix, our values and how we combine marketing with technology. Get in touch to discuss your SEO needs today.",
+        "focus_keyword": "digital marketing agency pune",
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "SEO Company in Pimpri-Chinchwad | Codigix Infotech",
+        "description": "Discover the team behind Codigix Infotech Pvt. Ltd. and our approach to SEO, Google Business Profile management and digital marketing for businesses in Pimpri-Chinchwad and Pune. Reach out today to discuss your goals.",
+        "_file": "src/app/(site)/about-us/page.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/about-us/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-28T14:52:47.962861+00:00",
       "verified_at": null
     }
   ]
