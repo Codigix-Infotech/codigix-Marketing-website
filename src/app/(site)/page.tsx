@@ -16,8 +16,8 @@ import { pageMetadata } from "@/lib/page-seo";
 export async function generateMetadata() {
   const { seo } = await getSettings();
   return pageMetadata({
-    title: "Digital Marketing Agency in Pimpri-Chinchwad, Pune",
-    description: "Codigix Infotech Pvt. Ltd. offers SEO, Google Business Profile management, Google Ads, Meta Ads and social media marketing for businesses in Pimpri-Chinchwad. Contact us to discuss your goals.",
+    title: "Digital Marketing Agency in Pimpri-Chinchwad for Growing Brands",
+    description: "Wondering how customers find you online? Explore SEO, Google Ads, social media and reputation management from a Pune digital marketing agency. Get in touch.",
     path: "/",
   });
 }
