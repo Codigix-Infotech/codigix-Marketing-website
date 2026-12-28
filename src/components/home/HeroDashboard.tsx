@@ -735,7 +735,7 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
                 </div>
                 <span className="font-mono text-[#1a1053] font-bold tracking-wider text-[7.5px] sm:text-[8.5px] uppercase flex items-center gap-1.5 ml-1">
                   <Activity size={10} className="text-emerald-600 animate-pulse" />
-                  <span>Codigix Infotech Performance Dashboard</span>
+                  <span>Codigix Infotech Digital Marketing Performance Dashboard</span>
                 </span>
               </div>
               <div className="flex items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-50 border border-emerald-300/80 text-emerald-800 text-[7px] font-mono font-semibold">
@@ -758,7 +758,7 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
 
               <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white border border-slate-200 text-blue-700 text-[8px] font-mono font-semibold uppercase mb-1">
                 <Zap size={9} className="text-amber-500" />
-                <span>Illustrative Sample Data</span>
+                <span>Illustrative Sample Data for Pimpri-Chinchwad Businesses</span>
               </div>
 
               <h2 className="text-base sm:text-xl font-black text-[#1a1053] tracking-tight">
@@ -1120,7 +1120,7 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
                   <div className={`${CARD} p-1.5 flex items-center gap-1.5`}>
                     <RadialGauge value={94.2} color="#10b981" display="94%" size="w-11 h-11 sm:w-14 sm:h-14" />
                     <div className="min-w-0">
-                      <div className="text-[7.5px] text-slate-400 font-medium">Local Visibility (Illustrative)</div>
+                      <div className="text-[7.5px] text-slate-400 font-medium">Local Visibility in Pimpri-Chinchwad (Illustrative)</div>
                       <div className="text-[10.25px] sm:text-[11px] font-black text-slate-900">Illustrative</div>
                     </div>
                   </div>

@@ -177,7 +177,7 @@ export default function HeroSection({ dashboard }: { dashboard?: HeroDashboardDa
 
                   {/* Main Headline with Animated Categories - Stable Height & No Layout Jump */}
                   <h1 className="text-3xl sm:text-4xl lg:text-[2.4rem] xl:text-[2.6rem] leading-[1.18] text-[#1a1053] tracking-tight mb-4">
-                     <span className="sr-only">Codigix Infotech: </span>Build Your Business with Smarter Digital Marketing and Technology for <br />
+                     <span className="sr-only">Codigix Infotech Pvt. Ltd.: </span>Build Your Business with Smarter Digital Marketing in Pimpri-Chinchwad for <br />
                      <span className="relative inline-flex items-center h-[1.24em] overflow-hidden align-middle">
                         <AnimatePresence mode="popLayout">
                            <motion.span
@@ -218,7 +218,7 @@ export default function HeroSection({ dashboard }: { dashboard?: HeroDashboardDa
                            <Play size={16} className="fill-current ml-0.5" />
                         </span>
                         <span className="flex flex-col items-start leading-tight">
-                           <span>Explore Our Digital Marketing Services</span>
+                           <span>Explore Our Digital Marketing Services in Pune and Pimpri-Chinchwad</span>
                         </span>
                      </a>
                   </div>
@@ -252,7 +252,7 @@ export default function HeroSection({ dashboard }: { dashboard?: HeroDashboardDa
                         <Link2 size={14} />
                      </div>
                      <div className="leading-tight">
-                        <div className="text-[13px] font-extrabold text-[#1a1053]">SEO and Local SEO Visibility</div>
+                        <div className="text-[13px] font-extrabold text-[#1a1053]">SEO and Local SEO Visibility for Pimpri-Chinchwad Businesses</div>
                         <div className="text-[9.5px] font-medium text-slate-500">SEO &amp; local business information</div>
                      </div>
                   </motion.div>

@@ -115,7 +115,7 @@ export default function IndustriesSection() {
 
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#1a1053] tracking-tight leading-[1.15] mb-4">
               Digital Solutions for <br className="hidden md:block" />
-              Different <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Business Needs.</span>
+              Different <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Business Needs in Pimpri-Chinchwad.</span>
             </h2>
 
             <p className="text-slate-600 font-light text-base sm:text-lg leading-relaxed max-w-lg">
@@ -251,7 +251,7 @@ export default function IndustriesSection() {
                 <div className="inline-block bg-white/10 text-white/80 text-[11px] font-medium uppercase tracking-wider py-1 px-3 rounded-full border border-white/15 mb-3">
                   Cross-Industry Work
                 </div>
-                <h3 className="text-2xl font-semibold text-white leading-tight">Digital Marketing and Technology for Businesses</h3>
+                <h3 className="text-2xl font-semibold text-white leading-tight">Digital Marketing and Technology for Businesses in Pimpri-Chinchwad and Pune</h3>
                 <p className="mt-2 text-sm font-light text-slate-300 leading-relaxed">
                   Have a specialised business? Tell us about your audience and objectives and we will suggest a suitable mix of services.
                 </p>

@@ -33,7 +33,7 @@ const healthcareCaseStudies: CaseStudy[] = [
       { area: "Content", before: "Thin, scattered pages", after: "Useful, organised content" },
       { area: "Enquiries", before: "No clear next step", after: "Clear next steps for visitors" }
     ],
-    title: "Website & Content",
+    title: "Website Design & Development",
     location: "Maharashtra, India",
     category: "Website",
     speciality: "Website Design & Development",
@@ -62,7 +62,7 @@ const healthcareCaseStudies: CaseStudy[] = [
     title: "SEO & Local Visibility",
     location: "Maharashtra, India",
     category: "Search",
-    speciality: "SEO & Local SEO",
+    speciality: "SEO Services & Local SEO in Pimpri-Chinchwad",
     afterStats: {
       rank: "Illustrative scope",
       traffic: "Technical SEO, content planning and accurate business information",
@@ -245,7 +245,7 @@ const WebsiteVisual = ({ a }: { a: boolean }) => a ? (
 ) : (
   <div className="overflow-hidden rounded-lg border border-slate-300 bg-slate-50">
     <div className="flex gap-1.5 border-b border-slate-300 bg-slate-200 px-2.5 py-1.5">{[28, 18, 34, 16, 26, 20, 30].map((w, i) => <span key={i} className="h-1.5 rounded bg-slate-400/70" style={{ width: w }} />)}</div>
-    <div className="space-y-1 p-2.5"><p className="text-[7.5px] leading-snug text-slate-500">Welcome to Codigix Infotech! We are a digital marketing agency offering SEO, local SEO, Google Ads, social media marketing and website development. Contact us for more information.</p>{[100, 92, 100, 70, 96].map((w, i) => <span key={i} className="block h-1 rounded bg-slate-300" style={{ width: `${w}%` }} />)}</div>
+    <div className="space-y-1 p-2.5"><p className="text-[7.5px] leading-snug text-slate-500">Welcome to Codigix Infotech, a digital marketing agency in Pimpri-Chinchwad offering SEO, local SEO, Google Business Profile management, Google Ads, social media marketing and website development. Contact us for more information.</p>{[100, 92, 100, 70, 96].map((w, i) => <span key={i} className="block h-1 rounded bg-slate-300" style={{ width: `${w}%` }} />)}</div>
     <div className="flex gap-1.5 px-2.5 pb-2.5"><div className="h-[38px] flex-1 rounded bg-slate-300" /><div className="h-[38px] flex-1 rounded bg-slate-300/70" /><div className="h-[38px] flex-1 rounded bg-slate-300/50" /></div>
   </div>
 );
@@ -267,11 +267,11 @@ const SearchVisual = ({ a }: { a: boolean }) => {
       </div>
       {a ? (
         <>
-          <div className="flex items-center gap-2 rounded-lg border border-slate-200 bg-white p-1.5 shadow-sm"><div className="relative grid h-10 w-14 place-items-center overflow-hidden rounded bg-emerald-100"><span className="absolute inset-0 opacity-60" style={{ backgroundImage: 'linear-gradient(#bbf7d0 1px,transparent 1px),linear-gradient(90deg,#bbf7d0 1px,transparent 1px)', backgroundSize: '9px 9px' }} /><MapPin size={16} className="relative text-[#e20b27]" /></div><div className="min-w-0"><p className="text-[10px] font-bold text-[#1a1053]">Codigix Infotech Pvt Ltd</p><p className="text-[8.5px] text-slate-500">Digital marketing agency</p><p className="text-[8.5px] font-semibold text-indigo-700"><span className="text-blue-600">Directions</span> · <span className="text-emerald-600">Call</span> · <span className="text-violet-600">Website</span></p></div></div>
+          <div className="flex items-center gap-2 rounded-lg border border-slate-200 bg-white p-1.5 shadow-sm"><div className="relative grid h-10 w-14 place-items-center overflow-hidden rounded bg-emerald-100"><span className="absolute inset-0 opacity-60" style={{ backgroundImage: 'linear-gradient(#bbf7d0 1px,transparent 1px),linear-gradient(90deg,#bbf7d0 1px,transparent 1px)', backgroundSize: '9px 9px' }} /><MapPin size={16} className="relative text-[#e20b27]" /></div><div className="min-w-0"><p className="text-[10px] font-bold text-[#1a1053]">Codigix Infotech Pvt Ltd</p><p className="text-[8.5px] text-slate-500">Digital marketing agency in Pimpri-Chinchwad</p><p className="text-[8.5px] font-semibold text-indigo-700"><span className="text-blue-600">Directions</span> · <span className="text-emerald-600">Call</span> · <span className="text-violet-600">Website</span></p></div></div>
           <Res me t="Codigix Infotech – Digital Marketing" /><Res t="Other listing – generic title" />
         </>
       ) : (
-        <><Res t="Other listing – generic title" /><Res t="Another listing – generic title" /><p className="px-1 text-[9px] font-semibold text-slate-400">Codigix Infotech is not visible on page 1</p></>
+        <><Res t="Other listing – generic title" /><Res t="Another listing – generic title" /><p className="px-1 text-[9px] font-semibold text-slate-400">Codigix Infotech is not visible on page 1 of search results</p></>
       )}
     </div>
   );
@@ -374,7 +374,7 @@ const AiSearchVisual = ({ a }: { a: boolean }) => (
           <div className="flex gap-1"><span className="rounded-md border border-emerald-200 bg-emerald-50 px-1.5 py-0.5 text-[8px] font-bold text-emerald-700">1 codigixinfotech.com</span><span className="rounded-md border border-slate-200 px-1.5 py-0.5 text-[8px] font-semibold text-slate-500">2 Business profile</span></div>
         </div>
       ) : (
-        <div className="space-y-1"><p className="text-[10px] leading-snug text-slate-500">There are many agencies. Compare services, reviews and pricing before choosing one…</p>{[100, 85].map((w) => <span key={w} className="block h-1 rounded bg-slate-300" style={{ width: `${w}%` }} />)}<p className="pt-1 text-[9px] font-semibold text-slate-400">Codigix Infotech is not mentioned</p></div>
+        <div className="space-y-1"><p className="text-[10px] leading-snug text-slate-500">There are many agencies. Compare services, reviews and pricing before choosing one…</p>{[100, 85].map((w) => <span key={w} className="block h-1 rounded bg-slate-300" style={{ width: `${w}%` }} />)}<p className="pt-1 text-[9px] font-semibold text-slate-400">Codigix Infotech is not mentioned in search answers</p></div>
       )}
     </div>
   </div>

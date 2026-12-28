@@ -17,8 +17,8 @@ import { pageMetadata } from "@/lib/page-seo";
 export async function generateMetadata() {
   const { seo } = await getSettings();
   return pageMetadata({
-    title: "Codigix Infotech | Digital Marketing Agency in Pimpri-Chinchwad",
-    description: "Looking for a digital marketing agency in Pimpri-Chinchwad? Codigix Infotech handles local SEO, Google Business Profile management and performance marketing. Talk to us.",
+    title: "Codigix Infotech | Digital Marketing in Pimpri-Chinchwad",
+    description: "Codigix Infotech is a digital marketing agency in Pimpri-Chinchwad offering SEO, local SEO, Google Business Profile management, Google Ads and social media marketing. Get in touch with us today.",
     path: "/",
   });
 }
