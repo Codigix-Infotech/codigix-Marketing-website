@@ -53,7 +53,7 @@ export default function Page() {
         { q: 'Can you guarantee we will appear in ChatGPT, Gemini or AI Overviews?', a: 'No. These tools decide what to show, and answers can differ between runs. We improve clarity, structure and trust signals and report honestly.' },
         { q: 'Do we need all four approaches?', a: 'Not necessarily. After a review we recommend what fits your goals and budget.' },
         { q: 'Are the dashboard numbers real client results?', a: 'No. The dashboard uses sample data to explain how each measure is calculated.' },
-        { q: 'What do you need from us?', a: 'Access to your website or content system, your main services and locations, and where available analytics and Search Console. Scope and responsibilities are agreed first.' },
+        { q: 'What do you need from us?', a: 'Access to your website or content system, your main services and locations, and where available analytics and Search Console. Scope and responsibilities are agreed first with our Pimpri-Chinchwad team.' },
       ]}
       related={[
         { href: '/best-seo-services-in-pcmc', label: 'SEO Services' },
@@ -72,7 +72,7 @@ export default function Page() {
               <div className="mx-auto mb-10 max-w-2xl text-center">
                 <p className="text-xs font-bold uppercase tracking-widest text-[#e20b27]">Sample dashboard</p>
                 <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-[#1a1053] sm:text-4xl">What the tracking looks like</h2>
-                <p className="mt-3 text-slate-600">Explore the sample dashboard from Codigix Infotech Pvt. Ltd., a digital marketing agency, to see prompts, citations and competitors.</p>
+                <p className="mt-3 text-slate-600">Explore the sample dashboard from Codigix Infotech Pvt. Ltd., a digital marketing agency in Pimpri-Chinchwad, to see prompts, citations and competitors.</p>
               </div>
               <AiVisibilityDashboard />
               <p className="mt-3 text-center text-xs text-slate-500">Sample data for illustration only. Not a client result and not a promise of future performance.</p>

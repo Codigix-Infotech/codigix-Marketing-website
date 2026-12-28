@@ -605,7 +605,7 @@ export default function BestSeoServicesPage() {
               href="#what-we-do"
               className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white border border-slate-200 hover:bg-slate-50 text-[#1a1053] rounded-full font-semibold text-base shadow-xs transition-all"
             >
-              <span>Explore Deliverables</span>
+              <span>Explore Our Digital Marketing Deliverables</span>
               <ChevronDown size={18} />
             </a>
           </div>
@@ -705,7 +705,7 @@ export default function BestSeoServicesPage() {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-blue-600"></span>
               </span>
-              <span>Four Areas of Search Visibility</span>
+              <span>Four Areas of SEO and Search Visibility</span>
             </div>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#1a1053] leading-[1.15] tracking-tight mb-4">
               Making Information Findable Across <br />
@@ -922,7 +922,7 @@ export default function BestSeoServicesPage() {
 
                 {/* Bottom Marketing Deliverables */}
                 <div className="pt-4 border-t border-slate-100 flex items-center justify-between text-xs">
-                  <span className="text-[11px] text-slate-500 font-medium">Accurate Details • Citations</span>
+                  <span className="text-[11px] text-slate-500 font-medium">Accurate Details • Local SEO Citations</span>
                   <span className="font-bold text-emerald-600 text-xs">Factual Listing Details</span>
                 </div>
               </motion.div>
@@ -1110,7 +1110,7 @@ export default function BestSeoServicesPage() {
               {/* Strategic Pill */}
               <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-50 border border-blue-200/80 text-xs font-bold text-blue-700 tracking-wider uppercase w-fit mb-4">
                 <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-                <span>Our Approach • Accuracy-First SEO</span>
+                <span>Our Approach • Accuracy-First SEO from Pimpri-Chinchwad</span>
               </div>
 
               {/* Headline */}
@@ -1889,7 +1889,7 @@ export default function BestSeoServicesPage() {
                                   G
                                 </div>
                                 <div className="truncate">
-                                  <div className="text-[8px] font-bold text-slate-400 uppercase tracking-wider">Work Delivered</div>
+                                  <div className="text-[8px] font-bold text-slate-400 uppercase tracking-wider">Digital Marketing Work Delivered</div>
                                   <div className="text-[11px] font-bold text-slate-800 truncate">{client.rankKeyword}</div>
                                 </div>
                               </div>

@@ -61,7 +61,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 /** Images pasted into the editor often have no width/height. Add a 16:9 hint plus lazy loading so the page doesn't jump while they load (CSS keeps height:auto, so the real ratio wins). */
 function withImageSizes(html: string): string {
-  return html.replace(/<img\b[^>]*>/gi, (tag) => {
+  return html.replace(/<img loading="lazy" decoding="async"\b[^>]*>/gi, (tag) => {
     let t = tag;
     if (!/\swidth\s*=/i.test(t)) t = t.replace(/<img\b/i, '<img width="1200"');
     if (!/\sheight\s*=/i.test(t)) t = t.replace(/<img\b/i, '<img height="675"');
@@ -452,7 +452,7 @@ export default async function BlogPostPage({ params }: Props) {
               <section className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-[#1a1053] to-[#2d1d8a] p-6 text-white">
                 <div aria-hidden="true" className="absolute -right-10 -top-10 w-36 h-36 rounded-full bg-[#e20b27]/25 blur-2xl" />
                 <p className="relative text-[11px] font-bold uppercase tracking-widest text-white/60 mb-3">Editorial standards</p>
-                <p className="relative text-xl font-bold leading-snug text-white mb-2">Questions about this article? Contact Codigix Infotech.</p>
+                <p className="relative text-xl font-bold leading-snug text-white mb-2">Questions about this article? Contact Codigix Infotech in Pimpri-Chinchwad.</p>
                 <p className="relative text-sm text-white/75 leading-relaxed mb-5">Our content is for general information only. We cite sources and disclose AI assistance and commercial relationships where required. Get in touch with Codigix Infotech to discuss your SEO, Google Business Profile and digital marketing priorities.</p>
                 <Link href="/contact-us" className="relative inline-flex w-full items-center justify-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-semibold text-[#1a1053] hover:bg-[#e20b27] hover:text-white transition-colors">
                   Contact our team <ArrowRight size={15} />
