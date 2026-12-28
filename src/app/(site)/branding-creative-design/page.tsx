@@ -2,8 +2,8 @@ import ServicePageTemplate, { type ServiceItem } from '@/components/services/Ser
 import { pageMetadata, serviceJsonLd } from '@/lib/page-seo';
 
 const PATH = '/branding-creative-design';
-const TITLE = 'Branding & Creative Design Pimpri-Chinchwad | Codigix Infotech';
-const DESCRIPTION = 'Explore branding, social media creative, catalogues and content calendars built around your goals. Talk to Codigix Infotech Pvt. Ltd. in Pimpri-Chinchwad.';
+const TITLE = 'Branding & Creative Design in Pune';
+const DESCRIPTION = 'Explore branding, social media creative, catalogues and content calendars built around your goals. Talk to Codigix Infotech Pvt. Ltd. in Pune.';
 
 export const generateMetadata = () => pageMetadata({ title: TITLE, description: DESCRIPTION, path: PATH });
 

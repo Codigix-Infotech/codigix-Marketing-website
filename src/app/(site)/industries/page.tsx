@@ -5,7 +5,7 @@ import { pageMetadata } from '@/lib/page-seo';
 
 export const generateMetadata = () =>
   pageMetadata({
-    title: 'Digital Marketing Agency for Industry-Specific Campaigns in Pune',
+    title: 'Digital Marketing for Industry-Specific Campaigns in Pune',
     description:
       'Find the paid advertising agency approach that fits your industry, from healthcare and retail to real estate and B2B. Explore sector solutions and talk to our team.',
     path: '/industries',

@@ -694,65 +694,6 @@
       "verified_at": null
     },
     {
-      "url": "https://codigix.co/social-media-marketing",
-      "status": "applied",
-      "method": "git",
-      "fields": {
-        "title": "Social Media Marketing Services in Pimpri-Chinchwad",
-        "description": "See how Codigix Infotech plans, creates and runs social media marketing services for Pimpri-Chinchwad brands, aimed at measurable reach, leads and steady growth.",
-        "focus_keyword": "social media marketing services",
-        "jsonld": [
-          {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "What Is Included In Our Social Media Services?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Planning, creative, publishing and community support shaped around your brand and audience."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Want a social media content plan?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "We review your current profiles and outline a practical content direction for your business."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Still have questions?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Tell us about your business and we will point you in the right direction."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Ready to Plan Your Social Media Content?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Tell us about your business and we will discuss a suitable content plan."
-                }
-              }
-            ]
-          }
-        ],
-        "analytics_id": "G-VNLKRRX8F5"
-      },
-      "before": {
-        "title": "Social Media Marketing Services for Pimpri-Chinchwad Brands",
-        "description": "From Instagram marketing to community guidelines, our social media services keep your brand relevant and consistent. Book a call to explore options.",
-        "_file": "src/app/(site)/social-media-marketing/layout.tsx"
-      },
-      "note": "Edited the metadata in src/app/(site)/social-media-marketing/layout.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-26T09:35:00.172080+00:00",
-      "verified_at": null
-    },
-    {
       "url": "https://codigix.co/ecommerce-marketing",
       "status": "applied",
       "method": "git",
@@ -894,25 +835,6 @@
       "verified_at": null
     },
     {
-      "url": "https://codigix.co/branding-creative-design",
-      "status": "applied",
-      "method": "git",
-      "fields": {
-        "title": "Branding Agency in Pune | Creative & Content Services",
-        "description": "Explore branding, social media creative, catalogues and content calendars built around your goals. Contact our Pimpri-Chinchwad team to start.",
-        "focus_keyword": "branding agency in pune",
-        "analytics_id": "G-VNLKRRX8F5"
-      },
-      "before": {
-        "title": "Branding, Creative Design & Content Services",
-        "description": "Explore branding, brand identity, social media creative and content services built around your audience and goals in Pimpri-Chinchwad and Pune, from Codigix Infotech.",
-        "_file": "src/app/(site)/branding-creative-design/page.tsx"
-      },
-      "note": "Edited the metadata in src/app/(site)/branding-creative-design/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-26T17:22:37.014921+00:00",
-      "verified_at": null
-    },
-    {
       "url": "https://codigix.co/careers",
       "status": "applied",
       "method": "git",
@@ -970,21 +892,100 @@
       "verified_at": null
     },
     {
-      "url": "https://codigix.co/paid-advertisements-ppc",
+      "url": "https://codigix.co/",
       "status": "applied",
       "method": "git",
       "fields": {
-        "description": "Our paid advertising services cover Meta Ads on Facebook and Instagram, with clear audience settings and landing pages built for your campaigns. Contact us to start.",
-        "focus_keyword": "paid advertising services",
+        "title": "Digital Marketing Agency in Pune for Small Business",
+        "description": "Codigix Infotech is a digital marketing agency in Pune offering SEO, Google Business Profile management, Google Ads and social media. Book a consultation.",
+        "focus_keyword": "digital marketing agency in pimpri chinchwad",
         "analytics_id": "G-VNLKRRX8F5"
       },
       "before": {
-        "title": "Paid Advertising in Pimpri-Chinchwad for Google & Meta",
-        "description": "Our paid advertising services cover Meta Ads on Facebook and Instagram, with clear audience settings and landing pages built for your campaigns.",
-        "_file": "src/app/(site)/paid-advertisements-ppc/layout.tsx"
+        "title": "Digital Marketing Agency in Pimpri-Chinchwad, Pune",
+        "description": "Codigix Infotech Pvt. Ltd. is a digital marketing agency in Pimpri-Chinchwad offering SEO, Google Business Profile management, Google Ads and social media marketing. Contact us on +91 7066556768 to get started.",
+        "_file": "src/app/(site)/page.tsx"
       },
-      "note": "Edited the metadata in src/app/(site)/paid-advertisements-ppc/layout.tsx (description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-26T17:22:28.138519+00:00",
+      "note": "Edited the metadata in src/app/(site)/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-28T17:24:50.924609+00:00",
+      "verified_at": null
+    },
+    {
+      "url": "https://codigix.co/social-media-marketing",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "title": "Social Media Marketing Services in Pune",
+        "description": "See how we plan, create and publish social media content for Pune businesses, with monthly reviews to track reach and leads.",
+        "focus_keyword": "social media marketing services",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What Is Included In Our Social Media Services?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Planning, creative, publishing and community support shaped around your brand and audience."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Want a social media content plan?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "We review your current profiles and outline a practical content direction for your business."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Still have questions?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Tell us about your business and we will point you in the right direction."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Ready to Plan Your Social Media Content?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Tell us about your business and we will discuss a suitable content plan."
+                }
+              }
+            ]
+          }
+        ],
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "Social Media Marketing Services in Pimpri-Chinchwad",
+        "description": "See how Codigix Infotech plans, creates and runs social media marketing for Pimpri-Chinchwad brands, aimed at steady reach, leads and growth.",
+        "_file": "src/app/(site)/social-media-marketing/layout.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/social-media-marketing/layout.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-28T17:25:01.519138+00:00",
+      "verified_at": null
+    },
+    {
+      "url": "https://codigix.co/about-us",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "title": "About Codigix Infotech | Digital Marketing Agency in Pune",
+        "description": "Meet the team behind our brand marketing work, our values and how we pair digital marketing with technology. Get in touch to discuss your next step.",
+        "focus_keyword": "digital marketing agency in pimpri chinchwad",
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "What Brand Marketing Means for Your Business in Pimpri-Chinchwad Today",
+        "description": "Meet the team behind our brand marketing work, our values and how we pair digital marketing with technology. Get in touch to discuss your next step.",
+        "_file": "src/app/(site)/about-us/page.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/about-us/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-28T17:25:04.543312+00:00",
       "verified_at": null
     },
     {
@@ -992,18 +993,107 @@
       "status": "applied",
       "method": "git",
       "fields": {
-        "title": "Digital Marketing Agency in Pune and Pimpri-Chinchwad",
-        "description": "Looking for a digital marketing agency in Pimpri-Chinchwad? Send a short enquiry, call us or chat on WhatsApp to discuss your SEO and ad goals.",
+        "title": "Contact Codigix Infotech | Digital Marketing in Pune",
+        "description": "Looking for a digital marketing agency in Pune? Send a short enquiry, call us on +91 7066556768 or chat on WhatsApp to discuss your SEO and ad goals.",
         "focus_keyword": "digital marketing agency in pimpri chinchwad",
         "analytics_id": "G-VNLKRRX8F5"
       },
       "before": {
-        "title": "Digital Marketing Agency in Pune and Pimpri-Chinchwad",
-        "description": "Looking for a digital marketing agency near you in Pimpri-Chinchwad? Send us a short enquiry and our team will review it and suggest a next step for your SEO, Google Ads and social media goals.",
+        "title": "Contact Codigix Infotech | Digital Marketing Pimpri-Chinchwad",
+        "description": "Looking for a digital marketing agency in Pimpri-Chinchwad? Send a short enquiry, call us on +91 7066556768 or chat on WhatsApp to discuss your SEO and ad goals.",
         "_file": "src/app/(site)/contact-us/page.tsx"
       },
       "note": "Edited the metadata in src/app/(site)/contact-us/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-26T17:21:37.921170+00:00",
+      "applied_at": "2026-12-28T17:25:05.817832+00:00",
+      "verified_at": null
+    },
+    {
+      "url": "https://codigix.co/paid-advertisements-ppc",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "title": "Paid Advertising in Pune for Google & Meta",
+        "description": "Our paid advertising services cover Meta Ads on Facebook and Instagram, with clear audience settings and landing pages built for your campaigns. Contact us to start.",
+        "focus_keyword": "paid advertising services",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What Is Included In Our Paid Campaign Services?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "From search ads on Google to awareness campaigns on Facebook & Instagram, each is built around accurate, non-promotional information."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Still have questions?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Tell us about your business and we will point you in the right direction."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Ready to Plan Policy-Compliant Paid Campaigns?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Connect with our team to discuss clear, truthful, policy-compliant search and social campaigns for your organization."
+                }
+              }
+            ]
+          }
+        ],
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "Paid Advertising in Pimpri-Chinchwad for Google & Meta",
+        "description": "Our paid advertising services cover Meta Ads on Facebook and Instagram, with clear audience settings and landing pages built for your campaigns. Contact us to start.",
+        "_file": "src/app/(site)/paid-advertisements-ppc/layout.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/paid-advertisements-ppc/layout.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-28T17:25:07.690407+00:00",
+      "verified_at": null
+    },
+    {
+      "url": "https://codigix.co/branding-creative-design",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "title": "Branding & Creative Design in Pune",
+        "description": "Explore branding, social media creative, catalogues and content calendars built around your goals. Talk to Codigix Infotech Pvt. Ltd. in Pune.",
+        "focus_keyword": "branding agency in pune",
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "Branding & Creative Design Pimpri-Chinchwad | Codigix Infotech",
+        "description": "Explore branding, social media creative, catalogues and content calendars built around your goals. Talk to Codigix Infotech Pvt. Ltd. in Pimpri-Chinchwad.",
+        "_file": "src/app/(site)/branding-creative-design/page.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/branding-creative-design/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-28T17:25:12.635481+00:00",
+      "verified_at": null
+    },
+    {
+      "url": "https://codigix.co/technology-automation",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "title": "Workflow Automation Services in Pune for Growing Businesses",
+        "description": "Find out where your workflows lose time and which website integrations and automations fit your scope. Talk to the Codigix Infotech team in Pimpri-Chinchwad today.",
+        "focus_keyword": "workflow automation services pimpri-chinchwad",
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "Workflow Automation Services in Pimpri-Chinchwad for Growing Businesses",
+        "description": "Find out where your workflows lose time and which website integrations and automations fit your scope. Talk to the Codigix Infotech team in Pimpri-Chinchwad today.",
+        "_file": "src/app/(site)/technology-automation/page.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/technology-automation/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-28T17:25:13.796098+00:00",
       "verified_at": null
     },
     {
@@ -1011,14 +1101,14 @@
       "status": "applied",
       "method": "git",
       "fields": {
-        "title": "Paid Advertising Agency for Industry-Specific Campaigns",
+        "title": "Digital Marketing for Industry-Specific Campaigns in Pune",
         "description": "Find the paid advertising agency approach that fits your industry, from healthcare and retail to real estate and B2B. Explore sector solutions and talk to our team.",
         "focus_keyword": "digital marketing agency for industries pimpri-chinchwad",
         "jsonld": [
           {
             "@context": "https://schema.org",
             "@type": "Service",
-            "name": "Paid Advertising Agency for Industry-Specific Campaigns",
+            "name": "Digital Marketing for Industry-Specific Campaigns in Pune",
             "url": "https://codigix.co/industries",
             "provider": {
               "@type": "LocalBusiness",
@@ -1036,12 +1126,12 @@
         "analytics_id": "G-VNLKRRX8F5"
       },
       "before": {
-        "title": "Which Industries Our Digital Marketing Agency in Pimpri-Chinchwad Serves",
-        "description": "Get digital marketing and Google Ads built around your industry in Pimpri-Chinchwad and Pune. Browse sector solutions and talk to the Codigix Infotech team.",
+        "title": "Digital Marketing Agency for Industry-Specific Campaigns in Pune",
+        "description": "Find the paid advertising agency approach that fits your industry, from healthcare and retail to real estate and B2B. Explore sector solutions and talk to our team.",
         "_file": "src/app/(site)/industries/page.tsx"
       },
       "note": "Edited the metadata in src/app/(site)/industries/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-26T17:23:05.092139+00:00",
+      "applied_at": "2026-12-28T17:25:15.173181+00:00",
       "verified_at": null
     },
     {
@@ -1049,14 +1139,14 @@
       "status": "applied",
       "method": "git",
       "fields": {
-        "title": "Digital Marketing Agency Pune: Scope, Work and Results",
+        "title": "Digital Marketing Agency in Pune: Scope and Work",
         "description": "Wondering how a digital marketing agency in Pune works? Review real projects with stated baselines and periods, then request a conversation about your goals.",
         "focus_keyword": "digital marketing agency pune",
         "jsonld": [
           {
             "@context": "https://schema.org",
             "@type": "Service",
-            "name": "Digital Marketing Agency Pune: Scope, Work and Results",
+            "name": "Digital Marketing Agency in Pune: Scope and Work",
             "url": "https://codigix.co/work",
             "provider": {
               "@type": "LocalBusiness",
@@ -1074,69 +1164,12 @@
         "analytics_id": "G-VNLKRRX8F5"
       },
       "before": {
-        "title": "Our Work | Codigix Infotech",
-        "description": "How Codigix Infotech documents websites, campaigns, content and digital projects: business context, work delivered and measurement approach, without overstating the agency's contribution.",
+        "title": "Digital Marketing Agency in Pimpri-Chinchwad: Scope and Work",
+        "description": "Wondering how a digital marketing agency in Pune works? Review real projects with stated baselines and periods, then request a conversation about your goals.",
         "_file": "src/app/(site)/work/page.tsx"
       },
       "note": "Edited the metadata in src/app/(site)/work/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-28T14:53:11.037347+00:00",
-      "verified_at": null
-    },
-    {
-      "url": "https://codigix.co/about-us",
-      "status": "applied",
-      "method": "git",
-      "fields": {
-        "title": "What Brand Marketing Means for Your Business Today",
-        "description": "Meet the team behind our brand marketing work, our values and how we pair digital marketing with technology. Get in touch to discuss your next step.",
-        "focus_keyword": "digital marketing agency in pimpri chinchwad",
-        "analytics_id": "G-VNLKRRX8F5"
-      },
-      "before": {
-        "title": "Agency for SEO Built Around Local Business Growth",
-        "description": "Meet the Pune-based team behind Codigix, our values and how we combine marketing with technology. Get in touch to discuss your SEO needs today.",
-        "_file": "src/app/(site)/about-us/page.tsx"
-      },
-      "note": "Edited the metadata in src/app/(site)/about-us/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-27T17:34:51.692904+00:00",
-      "verified_at": null
-    },
-    {
-      "url": "https://codigix.co/",
-      "status": "applied",
-      "method": "git",
-      "fields": {
-        "title": "Marketing Agency for Small Business in Pimpri-Chinchwad",
-        "description": "Codigix Infotech is a marketing agency for small business in Pimpri-Chinchwad offering SEO, Google Ads and social media. Book a consultation today.",
-        "focus_keyword": "digital marketing agency in pimpri chinchwad",
-        "analytics_id": "G-VNLKRRX8F5"
-      },
-      "before": {
-        "title": "Codigix Infotech | Digital Marketing in Pimpri-Chinchwad",
-        "description": "Codigix Infotech is a digital marketing agency in Pimpri-Chinchwad offering SEO, local SEO, Google Business Profile management, Google Ads and social media marketing. Get in touch with us today.",
-        "_file": "src/app/(site)/page.tsx"
-      },
-      "note": "Edited the metadata in src/app/(site)/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-28T14:49:09.040691+00:00",
-      "verified_at": null
-    },
-    {
-      "url": "https://codigix.co/technology-automation",
-      "status": "applied",
-      "method": "git",
-      "fields": {
-        "title": "Workflow Automation Services Pune for Growing Businesses",
-        "description": "Find out where your workflows lose time and which website integrations and automations fit your scope. Talk to the Codigix Infotech team in Pimpri-Chinchwad today.",
-        "focus_keyword": "workflow automation services pimpri-chinchwad",
-        "analytics_id": "G-VNLKRRX8F5"
-      },
-      "before": {
-        "title": "Workflow Automation Services in Pimpri-Chinchwad by Codigix Infotech",
-        "description": "Find out where your workflows lose time and which website integrations and automations fit your scope. Talk to the Codigix Infotech team in Pimpri-Chinchwad today.",
-        "_file": "src/app/(site)/technology-automation/page.tsx"
-      },
-      "note": "Edited the metadata in src/app/(site)/technology-automation/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-28T13:44:29.151033+00:00",
+      "applied_at": "2026-12-28T17:25:16.594562+00:00",
       "verified_at": null
     }
   ]
