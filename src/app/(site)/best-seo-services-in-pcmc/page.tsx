@@ -42,7 +42,7 @@ import {
 const whatWeDoList = [
   {
     num: "01",
-    title: "Google Business Profile management & listing accuracy",
+    title: "Google Business Profile SEO & listing accuracy",
     desc: "Accurate location, hours, and service details across the areas you serve so people can find correct information.",
     icon: MapPin,
     color: "from-blue-600 to-indigo-600",
@@ -705,7 +705,7 @@ export default function BestSeoServicesPage() {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-blue-600"></span>
               </span>
-              <span>Four Areas of SEO and Search Visibility</span>
+              <span>Four Areas of SEO and Search Visibility for Pimpri-Chinchwad Businesses</span>
             </div>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#1a1053] leading-[1.15] tracking-tight mb-4">
               Making Information Findable Across <br />
@@ -1110,7 +1110,7 @@ export default function BestSeoServicesPage() {
               {/* Strategic Pill */}
               <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-50 border border-blue-200/80 text-xs font-bold text-blue-700 tracking-wider uppercase w-fit mb-4">
                 <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-                <span>Our Approach • Accuracy-First SEO from Pimpri-Chinchwad</span>
+                <span>Our Approach • Accuracy-First SEO from Codigix Infotech, Pimpri-Chinchwad</span>
               </div>
 
               {/* Headline */}
@@ -1223,7 +1223,7 @@ export default function BestSeoServicesPage() {
                   <div className="grid grid-cols-2 gap-3 mb-5 p-1.5 rounded-xl bg-slate-50 border border-slate-200/70 text-xs">
                     <div className="p-2.5 rounded-lg bg-white text-slate-500 text-center border border-slate-200/50">
                       <span className="block font-bold text-rose-600 mb-0.5">What We Avoid</span>
-                      <span className="text-[11px]">Ranking Promises</span>
+                      <span className="text-[11px]">Ranking Guarantees</span>
                     </div>
                     <div className="p-2.5 rounded-lg bg-emerald-50 text-emerald-800 text-center border border-emerald-200 font-semibold">
                       <span className="block font-bold text-emerald-700 mb-0.5">What We Do</span>
