@@ -141,7 +141,7 @@ export default function ClientLogos({ clients = defaultClients }: { clients?: Cl
           {/* Central Codigix Node - Exactly at center (50%, 50%) */}
           <Link
             href="/"
-            title="Codigix Infotech Headquarters"
+            title="Codigix Infotech Pvt. Ltd. Office, Pimpri-Chinchwad"
             className="absolute z-20 flex flex-col items-center group cursor-pointer"
             style={{ left: '50%', top: '50%', transform: 'translate(-50%, -50%)' }}
           >

@@ -26,7 +26,7 @@ export default function FaqSection() {
   return (
     <FaqAccordion
       faqs={faqs.map((f) => ({ q: f.question, a: f.answer }))}
-      subtitle="Everything you need to know about partnering with Codigix Infotech, a digital marketing agency."
+      subtitle="Everything you need to know about partnering with Codigix Infotech Pvt. Ltd., a digital marketing agency in Pimpri-Chinchwad offering SEO and Google Business Profile services."
     />
   );
 }
