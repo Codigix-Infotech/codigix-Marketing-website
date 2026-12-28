@@ -1183,9 +1183,9 @@
       "status": "applied",
       "method": "git",
       "fields": {
-        "title": "Codigix Infotech: A Media Agency Built for Growth",
-        "description": "Plan, run and report on SEO, paid ads and video with a media agency based in Pimpri-Chinchwad. Talk to our team about your business goals today.",
-        "focus_keyword": "digital marketing agency pimpri chinchwad",
+        "title": "Media Agency in Pimpri-Chinchwad for Digital Growth",
+        "description": "Plan, run and report your media strategy with Codigix Infotech in Pimpri-Chinchwad. Talk to our team about your goals and get a clear plan.",
+        "focus_keyword": "digital marketing agency in pimpri chinchwad",
         "analytics_id": "G-VNLKRRX8F5"
       },
       "before": {
@@ -1194,7 +1194,7 @@
         "_file": "src/app/(site)/page.tsx"
       },
       "note": "Edited the metadata in src/app/(site)/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-28T01:49:05.408153+00:00",
+      "applied_at": "2026-12-28T02:59:09.383666+00:00",
       "verified_at": null
     }
   ]
