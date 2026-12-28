@@ -74,7 +74,7 @@ export default function Footer({ settings }: { settings: PublicSettings }) {
               <Mail size={20} />
             </span>
             <div>
-              <h3 className="text-lg sm:text-xl text-white font-semibold leading-tight">{site.newsletter_title || 'Ideas for Better Digital Business in Pimpri-Chinchwad'}</h3>
+              <h3 className="text-lg sm:text-xl text-white font-semibold leading-tight">{site.newsletter_title || 'Ideas for Better Digital Business'}</h3>
               <p className="text-slate-300 text-[13px] font-light leading-relaxed mt-1.5">
                 {site.newsletter_text}
               </p>

@@ -73,7 +73,7 @@ export default function WhoWeAre() {
 
               <div className="text-slate-600 text-sm sm:text-base font-light leading-relaxed mb-8 space-y-3.5">
                 <p>
-                  Codigix Infotech is a Pune-based digital marketing and technology company supporting businesses with online visibility, brand communication, websites, campaigns and digital solutions. We believe effective digital work starts with understanding the business, not simply choosing a platform or posting content.
+                  Codigix Infotech is a digital marketing and technology company supporting businesses with online visibility, brand communication, websites, campaigns and digital solutions. We believe effective digital work starts with understanding the business, not simply choosing a platform or posting content.
                 </p>
                 <p>
                   Our approach combines research, planning, creative execution and practical measurement. We work with each client to identify relevant opportunities, define realistic priorities and build a digital plan around its audience and business requirements.

@@ -43,7 +43,7 @@ const whatWeDoList = [
   {
     num: "01",
     title: "Google Business Profile management & listing accuracy",
-    desc: "Accurate location, hours, and service details across the areas you serve in Pimpri-Chinchwad and Pune so people can find correct information.",
+    desc: "Accurate location, hours, and service details across the areas you serve so people can find correct information.",
     icon: MapPin,
     color: "from-blue-600 to-indigo-600",
     bg: "bg-blue-50 text-blue-600 border-blue-200"
@@ -163,7 +163,7 @@ const clientShowcase = [
   {
     name: "Healthcare Practice",
     tag: "Healthcare (compliance-reviewed)",
-    location: "Pune",
+    location: "Maharashtra, India",
     duration: "Ongoing engagement",
     services: "Website development, technical SEO, factual service pages",
     result: "Website & Information Architecture",
@@ -172,7 +172,7 @@ const clientShowcase = [
   {
     name: "Specialty Care Provider",
     tag: "Specialty Care (compliance-reviewed)",
-    location: "Baner, Pune",
+    location: "Baner",
     duration: "Ongoing engagement",
     services: "Website development, accurate local listings",
     result: "Website & Content Work",
@@ -181,7 +181,7 @@ const clientShowcase = [
   {
     name: "Professional Services Firm",
     tag: "Professional Services & B2B",
-    location: "Bavdhan, Pune",
+    location: "Bavdhan",
     duration: "Ongoing engagement",
     services: "Web development, content writing, technical SEO",
     result: "Structured Web Content",
@@ -190,7 +190,7 @@ const clientShowcase = [
   {
     name: "Hospitality Business",
     tag: "Hospitality & Events",
-    location: "Pune Metro",
+    location: "Metro area",
     duration: "Ongoing engagement",
     services: "Web pages, accurate local listings",
     result: "Responsive Website Refresh",
@@ -215,8 +215,8 @@ const whyChoosePoints = [
     icon: BarChart3
   },
   {
-    title: "Pune-Based Team",
-    desc: "A Pune-based team working with businesses across industries and locations.",
+    title: "Our Team",
+    desc: "A Our team working with businesses across industries and locations.",
     icon: MapPin
   },
   {
@@ -729,7 +729,7 @@ export default function BestSeoServicesPage() {
               </div>
               <div className="flex items-center gap-3">
                 <span className="hidden sm:inline-block px-3 py-1 rounded-full bg-slate-100 font-medium text-slate-600 text-[11px]">
-                  Coverage: Pune & beyond
+                  Coverage: Across India
                 </span>
                 <span className="px-3 py-1 rounded-full bg-blue-50 text-blue-700 font-bold text-[11px] border border-blue-200">
                   Accuracy First
@@ -777,11 +777,11 @@ export default function BestSeoServicesPage() {
                       <div>
                         <div className="flex items-center gap-2 mb-2 pb-2 border-b border-slate-100 text-[11px] text-slate-500 font-mono">
                           <span className="w-2 h-2 rounded-full bg-emerald-500" />
-                          <span className="truncate">google.com/search?q=services+in+pcmc</span>
+                          <span className="truncate">google.com/search?q=services+near+me</span>
                         </div>
                         <div className="flex items-center gap-1.5 text-xs text-slate-500 mb-1">
                           <span className="w-3.5 h-3.5 rounded-full bg-blue-600 text-white flex items-center justify-center text-[8px] font-bold">G</span>
-                          <span className="font-mono text-[10px] text-slate-400">yourbrand.com › pcmc</span>
+                          <span className="font-mono text-[10px] text-slate-400">yourbrand.com</span>
                           <span className="px-1.5 py-0.2 rounded bg-emerald-50 text-emerald-700 font-bold text-[9px] border border-emerald-200">
                             Example
                           </span>

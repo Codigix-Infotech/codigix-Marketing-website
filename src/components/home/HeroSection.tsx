@@ -168,7 +168,7 @@ export default function HeroSection({ dashboard }: { dashboard?: HeroDashboardDa
                            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-75"></span>
                            <span className="relative inline-flex rounded-full h-1.5 w-1.5 bg-white"></span>
                         </span>
-                        PUNE
+                        INDIA
                      </span>
                      <span className="text-[11px] sm:text-xs  text-[#1a1053]  ">
                         DIGITAL MARKETING + TECHNOLOGY
@@ -218,7 +218,7 @@ export default function HeroSection({ dashboard }: { dashboard?: HeroDashboardDa
                            <Play size={16} className="fill-current ml-0.5" />
                         </span>
                         <span className="flex flex-col items-start leading-tight">
-                           <span>Explore Our Digital Marketing Services in Pimpri-Chinchwad</span>
+                           <span>Explore Our Digital Marketing Services</span>
                         </span>
                      </a>
                   </div>

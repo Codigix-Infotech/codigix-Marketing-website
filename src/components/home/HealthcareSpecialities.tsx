@@ -116,7 +116,7 @@ export default function HealthcareSpecialities() {
 
             <motion.h2 variants={{ hidden: { opacity: 0, transform: "translate(0px, 15px)" }, visible: { opacity: 1, transform: "translate(0px, 0px)" } }} className="text-4xl lg:text-5xl font-semibold text-[#1a1053] leading-[1.18] tracking-tight mb-6">
               Digital Systems & Information <br />
-              for Every <span className="font-semibold text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Healthcare Digital Marketing in Pimpri-Chinchwad</span>
+              for Every <span className="font-semibold text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Healthcare Digital Marketing</span>
             </motion.h2>
 
             <motion.p variants={{ hidden: { opacity: 0, transform: "translate(0px, 15px)" }, visible: { opacity: 1, transform: "translate(0px, 0px)" } }} className="text-[15px] text-slate-500 max-w-lg font-light leading-relaxed">

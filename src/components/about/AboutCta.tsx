@@ -56,7 +56,7 @@ export default function AboutCta() {
                 </div>
                 <div className="flex items-center gap-1.5">
                   <CheckCircle2 size={14} className="text-emerald-400" />
-                  <span>Pune-Based Team</span>
+                  <span>Our Team</span>
                 </div>
               </div>
             </div>

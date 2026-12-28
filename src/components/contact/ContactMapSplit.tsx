@@ -74,7 +74,7 @@ export default function ContactMapSplit({ contact }: ContactMapSplitProps) {
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-600" />
             </span>
-            Pune office open Mon–Sat, 9:30 AM – 6:30 PM
+            Our office open Mon–Sat, 9:30 AM – 6:30 PM
           </span>
           <h1 className="mb-4 font-serif text-3xl leading-[1.15] tracking-tight text-[#1a1053] sm:text-4xl lg:text-[2.6rem]">
             Let&apos;s Talk About Your{' '}
@@ -96,7 +96,7 @@ export default function ContactMapSplit({ contact }: ContactMapSplitProps) {
                 <div className="mb-6 flex flex-wrap items-center gap-2 text-[11px] font-medium text-slate-600">
                   <span className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1"><Clock size={12} className="text-emerald-600" /> Prompt response</span>
                   <span className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1"><ShieldCheck size={12} className="text-blue-600" /> Privacy-aware handling</span>
-                  <span className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1"><Award size={12} className="text-purple-600" /> Pune-based team</span>
+                  <span className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1"><Award size={12} className="text-purple-600" /> Our team</span>
                 </div>
                 <ContactForm services={contact.services} />
               </div>

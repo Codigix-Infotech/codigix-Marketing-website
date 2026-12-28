@@ -55,7 +55,7 @@ export default function AboutSection() {
             <span className="text-gradient">Codigix Infotech</span>
           </h2>
           <p className="text-base md:text-lg text-secondary-text font-light leading-relaxed text-balance">
-            Codigix Infotech is a technology and digital communication firm based in Pune, working across healthcare institutions, enterprises, and commercial businesses. Our work centers on dependable web engineering, structured information design, search discoverability, and clear educational communication.
+            Codigix Infotech is a technology and digital communication firm working across healthcare institutions, enterprises, and commercial businesses. Our work centers on dependable web engineering, structured information design, search discoverability, and clear educational communication.
           </p>
           <ul className="flex flex-col gap-3.5 mt-2">
             {[

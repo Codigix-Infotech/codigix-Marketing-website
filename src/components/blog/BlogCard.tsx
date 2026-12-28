@@ -115,7 +115,7 @@ export default function BlogCard({ post, priority = false }: { post: BlogSummary
         <div className="mt-auto pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
           <div className="flex items-center gap-2.5 min-w-0">
             {post.author_avatar ? (
-              <img loading="lazy" decoding="async"
+              <img width={36} height={36} loading="lazy" decoding="async"
                 src={mediaUrl(post.author_avatar)}
                 alt={post.author_name || 'Author'}
                 className="w-9 h-9 rounded-full object-cover ring-2 ring-slate-100 shrink-0"

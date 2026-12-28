@@ -44,7 +44,7 @@ transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
             viewport={{ once: true }}
             className="text-4xl md:text-5xl font-bold text-primary-text mb-6"
           >
-            Why Healthcare Organizations <span className="text-gradient">Why Choose Codigix Infotech in Pimpri-Chinchwad</span>
+            Why Healthcare Organizations <span className="text-gradient">Why Choose Codigix Infotech</span>
           </motion.h2>
           <motion.p 
             initial={{ opacity: 0, transform: "translate(0px, 30px)" }}

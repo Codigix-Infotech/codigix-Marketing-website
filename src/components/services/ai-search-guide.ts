@@ -77,14 +77,14 @@ export const STAGE_TEXT: Record<GuideSection['key'], [string, string, string, st
 /** Sectors we work with, used to show worked examples for different kinds of business. */
 export interface Sector { name: string; business: string; question: string; topic: string; action: string }
 export const SECTORS: Sector[] = [
-  { name: 'Healthcare', business: 'Local clinic or hospital', question: 'Which clinic offers family health check-ups in Pune?', topic: 'health check-up', action: 'appointment request' },
+  { name: 'Healthcare', business: 'Local clinic or hospital', question: 'Which clinic offers family health check-ups near me?', topic: 'health check-up', action: 'appointment request' },
   { name: 'Retail & E-commerce', business: 'Online fashion store', question: 'Where can I buy cotton kurtis online with easy returns?', topic: 'product category', action: 'checkout' },
-  { name: 'Education & Training', business: 'Coaching institute', question: 'Which institute offers the best IELTS coaching in Pune?', topic: 'course', action: 'admission enquiry' },
-  { name: 'Real Estate', business: 'Residential property developer', question: 'Which builders have 2 BHK projects in Pimpri-Chinchwad?', topic: 'project', action: 'site-visit booking' },
-  { name: 'Hospitality & Events', business: 'Banquet and catering company', question: 'Which caterer handles wedding events in Pune?', topic: 'event package', action: 'quote request' },
-  { name: 'Professional Services', business: 'Accounting and tax consultancy', question: 'Who can help a small business with GST filing in Pune?', topic: 'service', action: 'consultation request' },
-  { name: 'Manufacturing & B2B', business: 'Industrial equipment supplier', question: 'Who supplies CNC machine parts in Pune?', topic: 'product', action: 'quote request' },
-  { name: 'Agro & Tourism', business: 'Agro-tourism resort', question: 'Which farm stays near Pune are good for families?', topic: 'stay package', action: 'booking' },
+  { name: 'Education & Training', business: 'Coaching institute', question: 'Which institute offers the best IELTS coaching near me?', topic: 'course', action: 'admission enquiry' },
+  { name: 'Real Estate', business: 'Residential property developer', question: 'Which builders have 2 BHK projects near me?', topic: 'project', action: 'site-visit booking' },
+  { name: 'Hospitality & Events', business: 'Banquet and catering company', question: 'Which caterer handles wedding events near me?', topic: 'event package', action: 'quote request' },
+  { name: 'Professional Services', business: 'Accounting and tax consultancy', question: 'Who can help a small business with GST filing near me?', topic: 'service', action: 'consultation request' },
+  { name: 'Manufacturing & B2B', business: 'Industrial equipment supplier', question: 'Who supplies CNC machine parts near me?', topic: 'product', action: 'quote request' },
+  { name: 'Agro & Tourism', business: 'Agro-tourism resort', question: 'Which farm stays nearby are good for families?', topic: 'stay package', action: 'booking' },
 ];
 
 /** Worked example for an approach, written for a given sector. */

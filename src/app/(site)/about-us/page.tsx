@@ -8,7 +8,7 @@ import { pageMetadata } from '@/lib/page-seo';
 
 export const generateMetadata = () =>
   pageMetadata({
-    title: 'What Brand Marketing Means for Your Business in Pimpri-Chinchwad Today',
+    title: 'About Codigix Infotech: Brand Marketing in Pimpri-Chinchwad',
     description:
       'Meet the team behind our brand marketing work, our values and how we pair digital marketing with technology. Get in touch to discuss your next step.',
     path: '/about-us',

@@ -23,7 +23,7 @@ export default function Page() {
       eyebrow="Video Production & Marketing Content"
       headline="Explain Your Business Through Engaging Video"
       accent="Engaging Video"
-      intro="Video can help explain a product, introduce a service, document an event or communicate a business update. As a digital marketing company in Pune, Codigix Infotech supports planning and production of platform-appropriate video content."
+      intro="Video can help explain a product, introduce a service, document an event or communicate a business update. As a digital marketing company, Codigix Infotech supports planning and production of platform-appropriate video content."
       badges={[
         { icon: 'sparkles', label: 'Planning', value: 'Concept & Script' },
         { icon: 'camera', label: 'Production', value: 'Brand & Event Video' },

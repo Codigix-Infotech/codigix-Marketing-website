@@ -42,7 +42,7 @@ export default function AboutHero() {
 
             <div className="max-w-[640px] lg:pb-2">
               <p className="text-slate-600 font-light text-sm sm:text-base leading-relaxed">
-                Codigix Infotech is a Pune-based digital marketing and technology company supporting businesses with online visibility, brand communication, websites, campaigns and digital solutions. We bring digital marketing and technology together to help businesses move forward with clarity.
+                Codigix Infotech is a digital marketing and technology company supporting businesses with online visibility, brand communication, websites, campaigns and digital solutions. We bring digital marketing and technology together to help businesses move forward with clarity.
               </p>
             </div>
           </motion.div>
@@ -185,7 +185,7 @@ export default function AboutHero() {
                       </div>
                     </div>
                     <div className="text-right">
-                      <div className="text-base font-extrabold text-[#1a1053] tracking-tight">Pune-Based</div>
+                      <div className="text-base font-extrabold text-[#1a1053] tracking-tight">Our Team</div>
                       <div className="text-[10px] font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600 uppercase tracking-widest mt-0.5">Marketing + Tech</div>
                     </div>
                   </div>

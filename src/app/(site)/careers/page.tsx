@@ -17,7 +17,7 @@ export const generateMetadata = () =>
   pageMetadata({
     title: 'Digital Marketing Jobs in Pimpri-Chinchwad: Open Roles',
     description:
-      'Browse current digital marketing jobs at Codigix Infotech in Pimpri-Chinchwad, including SEO, social media and HR roles with stated experience levels. Apply or send your profile today.',
+      'Browse digital marketing jobs at Codigix Infotech in Pimpri-Chinchwad, including SEO, social media and HR roles. Apply or send your profile today.',
     path: '/careers',
   });
 

@@ -23,7 +23,7 @@ const FALLBACK_SERVICES = [
   'Healthcare Marketing',
 ];
 const TIMES = ['9:30 AM', '10:30 AM', '11:30 AM', '12:30 PM', '1:30 PM', '2:30 PM', '3:30 PM', '4:30 PM', '5:30 PM'];
-const MODES = ['Online (Google Meet)', 'Phone call', 'In person (Pune office)'];
+const MODES = ['Online (Google Meet)', 'Phone call', 'In person (our office)'];
 
 const inputCls =
   'w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-[13px] text-slate-800 outline-none transition focus:border-indigo-400 focus:ring-2 focus:ring-indigo-100';

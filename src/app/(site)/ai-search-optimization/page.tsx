@@ -27,7 +27,7 @@ export default function Page() {
   return (
     <ServicePageTemplate
       eyebrow="New · AI Search Optimization"
-      headline="Be Visible in ChatGPT, Gemini and AI Overviews from Pimpri-Chinchwad"
+      headline="Be Visible in ChatGPT, Gemini and AI Overviews"
       accent="ChatGPT, Gemini and AI Overviews"
       intro="Improve your brand's visibility across ChatGPT, Gemini and Google AI Overviews through structured data, clear content architecture and authoritative business information."
       badges={[
@@ -37,7 +37,7 @@ export default function Page() {
         { icon: 'chart', label: 'Reporting', value: 'Visibility Tracking' },
       ]}
       whatWeDoTitle="Four Approaches to AI Search"
-      whatWeDoIntro="People now find businesses through AI assistants and answer engines as well as search engines. Codigix Infotech, a digital marketing company in Pimpri-Chinchwad, approaches this in four ways. Each has a different objective, and together they make a business discoverable, understandable, trustworthy and able to convert visitors."
+      whatWeDoIntro="People now find businesses through AI assistants and answer engines as well as search engines. Codigix Infotech, a digital marketing company, approaches this in four ways. Each has a different objective, and together they make a business discoverable, understandable, trustworthy and able to convert visitors."
       items={items}
       stageFocus={[
         'Review how your business appears in AI tools and search today.',
@@ -72,7 +72,7 @@ export default function Page() {
               <div className="mx-auto mb-10 max-w-2xl text-center">
                 <p className="text-xs font-bold uppercase tracking-widest text-[#e20b27]">Sample dashboard</p>
                 <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-[#1a1053] sm:text-4xl">What the tracking looks like</h2>
-                <p className="mt-3 text-slate-600">Explore the sample dashboard from Codigix Infotech Pvt. Ltd., a digital marketing agency in Pimpri-Chinchwad, to see prompts, citations and competitors.</p>
+                <p className="mt-3 text-slate-600">Explore the sample dashboard from Codigix Infotech Pvt. Ltd., a digital marketing agency, to see prompts, citations and competitors.</p>
               </div>
               <AiVisibilityDashboard />
               <p className="mt-3 text-center text-xs text-slate-500">Sample data for illustration only. Not a client result and not a promise of future performance.</p>

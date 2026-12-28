@@ -155,7 +155,7 @@ export default function ClientLogos({ clients = defaultClients }: { clients?: Cl
             </div>
             {/* Location Tag */}
             <div className="absolute top-[110%] bg-[#1a1053] group-hover:bg-blue-600 transition-colors text-white text-[9px] font-bold px-2.5 py-1 rounded-full shadow-md whitespace-nowrap">
-              Pune HQ
+              Our HQ
             </div>
           </Link>
 

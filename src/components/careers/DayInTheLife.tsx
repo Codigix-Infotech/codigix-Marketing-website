@@ -52,7 +52,7 @@ export default function DayInTheLife() {
             </span>
           </h2>
           <p className="text-slate-500 text-base sm:text-lg leading-relaxed">
-            Here is what a typical day can look like inside our Pune team.
+            Here is what a typical day can look like inside our team.
           </p>
         </div>
 

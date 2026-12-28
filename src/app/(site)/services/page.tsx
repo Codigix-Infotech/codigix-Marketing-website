@@ -94,7 +94,7 @@ const servicesData: ServiceItem[] = [
     id: "seo",
     category: "organic",
     number: "01",
-    title: "Search Engine Optimization (SEO) for Pimpri-Chinchwad Businesses",
+    title: "Search Engine Optimization (SEO) for Businesses",
     subtitle: "Technical SEO, Content & Local Search",
     desc: "Improve the structure, relevance and discoverability of your website through technical SEO, content planning and accurate local business information.",
     href: "/best-seo-services-in-pcmc",
@@ -501,7 +501,7 @@ export default function ServicesPage() {
                   <span className="relative inline-flex rounded-full h-2 w-2 bg-[#e20b27]"></span>
                 </span>
                 <span className="text-xs sm:text-sm font-semibold text-[#1a1053] tracking-wide">
-                  Pune | Digital Marketing + Technology
+                  Digital Marketing + Technology
                 </span>
               </div>
 
@@ -567,7 +567,7 @@ export default function ServicesPage() {
                   <div className="flex items-center gap-1 text-slate-800">
                     <span className="text-xs font-bold">Strategy-led. Transparent. Built around your business.</span>
                   </div>
-                  <p className="text-xs text-slate-500 font-light">Pimpri-Chinchwad digital marketing and technology team</p>
+                  <p className="text-xs text-slate-500 font-light">Digital marketing and technology team</p>
                 </div>
               </div>
 
@@ -751,7 +751,7 @@ export default function ServicesPage() {
               </div>
               <div className="flex items-center gap-1.5 px-3 py-1 rounded-full bg-white border border-slate-200/80 shadow-2xs hover:border-rose-300 transition-colors">
                 <MapPin className="w-3.5 h-3.5 text-[#e20b27]" />
-                <span>Pune Based</span>
+                <span>Our Team</span>
               </div>
             </motion.div>
           </motion.div>

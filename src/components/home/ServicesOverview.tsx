@@ -18,7 +18,7 @@ export default function ServicesOverview() {
   const services = [
     {
       title: "AI Search Optimization",
-      description: "Improve your brand's visibility across ChatGPT, Gemini and Google AI Overviews through structured data, clear content architecture and authoritative business information from Codigix Infotech in Pimpri-Chinchwad.",
+      description: "Improve your brand's visibility across ChatGPT, Gemini and Google AI Overviews through structured data, clear content architecture and authoritative business information from Codigix Infotech.",
       icon: <Bot strokeWidth={1.8} />,
       accentColor: "from-blue-600 to-[#e20b27]",
       badge: "New",
@@ -27,7 +27,7 @@ export default function ServicesOverview() {
     },
     {
       title: "SEO & Local SEO",
-      description: "Improve the structure, relevance and discoverability of your website through technical SEO, content planning, local SEO and Google Business Profile management in Pune and Pimpri-Chinchwad.",
+      description: "Improve the structure, relevance and discoverability of your website through technical SEO, content planning, local SEO and Google Business Profile management.",
       icon: <Search strokeWidth={1.8} />,
       accentColor: "from-emerald-600 to-teal-600",
       badge: "Search",

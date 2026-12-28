@@ -22,6 +22,7 @@ export default function Logo({ className = '', size = 'md', src = '/logo.webp' }
         src={src}
         alt="Codigix Infotech"
         width={sizeMap[size]}
+        height={Math.round((sizeMap[size] * 135) / 400)}
         style={{ width: sizeMap[size], height: 'auto' }}
         className="object-contain"
         onError={(e) => {

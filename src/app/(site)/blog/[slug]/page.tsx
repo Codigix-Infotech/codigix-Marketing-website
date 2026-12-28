@@ -59,6 +59,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
+/** Images pasted into the editor often have no width/height. Add a 16:9 hint plus lazy loading so the page doesn't jump while they load (CSS keeps height:auto, so the real ratio wins). */
+function withImageSizes(html: string): string {
+  return html.replace(/<img\b[^>]*>/gi, (tag) => {
+    let t = tag;
+    if (!/\swidth\s*=/i.test(t)) t = t.replace(/<img\b/i, '<img width="1200"');
+    if (!/\sheight\s*=/i.test(t)) t = t.replace(/<img\b/i, '<img height="675"');
+    if (!/\sloading\s*=/i.test(t)) t = t.replace(/<img\b/i, '<img loading="lazy"');
+    return t;
+  });
+}
+
 export default async function BlogPostPage({ params }: Props) {
   const [res, { site }] = await Promise.all([getBlog(params.slug), getSettings()]);
   if (!res) notFound();
@@ -154,7 +165,7 @@ export default async function BlogPostPage({ params }: Props) {
 
   const Avatar = ({ size }: { size: 'sm' | 'lg' }) =>
     post.author_avatar ? (
-      <img loading="lazy" decoding="async"
+      <img width={size === 'sm' ? 48 : 64} height={size === 'sm' ? 48 : 64} loading="lazy" decoding="async"
         src={mediaUrl(post.author_avatar)}
         alt={authorName}
         className={`${size === 'sm' ? 'w-12 h-12' : 'w-16 h-16'} rounded-full object-cover ring-2 ring-white shadow-sm shrink-0`}
@@ -312,7 +323,7 @@ export default async function BlogPostPage({ params }: Props) {
                 prose-strong:text-slate-900
                 prose-li:my-1.5 prose-li:text-slate-700 prose-li:marker:text-[#e20b27]
                 prose-code:text-[#1a1053] prose-code:bg-slate-100 prose-code:px-1.5 prose-code:py-0.5 prose-code:rounded-md prose-code:font-medium prose-code:before:content-none prose-code:after:content-none"
-              dangerouslySetInnerHTML={{ __html: post.content }}
+              dangerouslySetInnerHTML={{ __html: withImageSizes(post.content) }}
             />
 
             {/* FAQs - same look as the site's FAQ section (numbered cards, gradient accent, red plus) */}
@@ -441,8 +452,8 @@ export default async function BlogPostPage({ params }: Props) {
               <section className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-[#1a1053] to-[#2d1d8a] p-6 text-white">
                 <div aria-hidden="true" className="absolute -right-10 -top-10 w-36 h-36 rounded-full bg-[#e20b27]/25 blur-2xl" />
                 <p className="relative text-[11px] font-bold uppercase tracking-widest text-white/60 mb-3">Editorial standards</p>
-                <p className="relative text-xl font-bold leading-snug text-white mb-2">Questions about this article? Contact Codigix Infotech in Pimpri-Chinchwad.</p>
-                <p className="relative text-sm text-white/75 leading-relaxed mb-5">Our content is for general information only. We cite sources and disclose AI assistance and commercial relationships where required. Get in touch with Codigix Infotech in Pimpri-Chinchwad to discuss your SEO, Google Business Profile and digital marketing priorities.</p>
+                <p className="relative text-xl font-bold leading-snug text-white mb-2">Questions about this article? Contact Codigix Infotech.</p>
+                <p className="relative text-sm text-white/75 leading-relaxed mb-5">Our content is for general information only. We cite sources and disclose AI assistance and commercial relationships where required. Get in touch with Codigix Infotech to discuss your SEO, Google Business Profile and digital marketing priorities.</p>
                 <Link href="/contact-us" className="relative inline-flex w-full items-center justify-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-semibold text-[#1a1053] hover:bg-[#e20b27] hover:text-white transition-colors">
                   Contact our team <ArrowRight size={15} />
                 </Link>

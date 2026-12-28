@@ -44,7 +44,7 @@ const serviceItems = [
     color: "text-violet-600 bg-violet-50 border-violet-200/60"
   },
   {
-    title: "Search Engine Optimization (SEO) Services in Pimpri-Chinchwad",
+    title: "Search Engine Optimization (SEO) Services",
     href: "/best-seo-services-in-pcmc",
     icon: Search,
     color: "text-emerald-600 bg-emerald-50 border-emerald-200/60"
@@ -68,7 +68,7 @@ const serviceItems = [
     color: "text-rose-600 bg-rose-50 border-rose-200/60"
   },
   {
-    title: "Website Design & Development in Pune",
+    title: "Website Design & Development",
     href: "/web-design-development",
     icon: Code2,
     color: "text-indigo-600 bg-indigo-50 border-indigo-200/60"
@@ -417,7 +417,7 @@ export default function Navbar() {
                   <span>Book a Business Meeting</span>
                 </button>
                 <p className="text-center text-[11px] text-slate-400 font-light">
-                  Pune, Maharashtra • Digital Marketing + Technology for Business Growth
+                  Digital Marketing + Technology for Business Growth
                 </p>
               </div>
 

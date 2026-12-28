@@ -17,8 +17,8 @@ export const CURRENT_JOBS: Job[] = [
     "slug": "hr-executive-pune",
     "department": "Human Resources",
     "experience": "1+ years",
-    "summary": "Support recruitment, onboarding and day-to-day HR operations for our Pune digital marketing and technology team.",
-    "description": "<p>Codigix Infotech is a Pune-based digital marketing and technology company. We are looking for an HR Executive with 1+ years of experience to help us hire the right people, welcome them well and keep everyday HR work organised.</p><h2>About the role</h2><p>You will work with team leads to understand open roles, source and screen candidates, coordinate interviews and look after the employee experience from offer to onboarding. You will also keep HR records, attendance and leave information accurate and up to date.</p>",
+    "summary": "Support recruitment, onboarding and day-to-day HR operations for our digital marketing and technology team.",
+    "description": "<p>Codigix Infotech is a digital marketing and technology company. We are looking for an HR Executive with 1+ years of experience to help us hire the right people, welcome them well and keep everyday HR work organised.</p><h2>About the role</h2><p>You will work with team leads to understand open roles, source and screen candidates, coordinate interviews and look after the employee experience from offer to onboarding. You will also keep HR records, attendance and leave information accurate and up to date.</p>",
     "responsibilities": [
       "Source candidates through job portals, LinkedIn, referrals and our careers page for marketing, SEO, creative and technology roles.",
       "Screen resumes, run first-round conversations and coordinate interviews with team leads.",
@@ -34,12 +34,12 @@ export const CURRENT_JOBS: Job[] = [
       "Good written and spoken communication, and a professional, approachable manner.",
       "Good organisation skills, with attention to detail in records and documentation.",
       "Working knowledge of MS Office or Google Workspace, and basic HR record keeping.",
-      "Understanding of the Pune job market and of digital marketing or IT roles is an advantage."
+      "Understanding of the local job market and of digital marketing or IT roles is an advantage."
     ],
     "benefits": [
       "Work closely with leadership on hiring and team growth.",
       "Clear role expectations and regular feedback.",
-      "A learning-focused team in Pune."
+      "A learning-focused team."
     ],
     "meta_title": "HR Executive Job in Pune (1+ Years) | Codigix Infotech",
     "meta_description": "Apply for an HR Executive job in Pune at Codigix Infotech. 1+ years of experience in recruitment, onboarding and HR operations for a digital marketing and technology team."
@@ -124,7 +124,7 @@ export const CURRENT_JOBS: Job[] = [
     "benefits": [
       "A leadership role with real ownership of SEO delivery.",
       "Professional tools and room to shape our SEO processes.",
-      "A collaborative team in Pune."
+      "A collaborative team."
     ],
     "meta_title": "SEO Manager Job in Pune (4+ Years) | Codigix Infotech",
     "meta_description": "SEO Manager job in Pune at Codigix Infotech. 4+ years of experience leading technical, on-page and local SEO strategy, content planning and client reporting for a growing agency team."

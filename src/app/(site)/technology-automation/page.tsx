@@ -30,7 +30,7 @@ export default function Page() {
         { icon: 'bell', label: 'Automation', value: 'Routine Workflows' },
         { icon: 'chart', label: 'Reporting', value: 'Analytics Setup' },
       ]}
-      whatWeDoTitle="Digital Workflow Solutions for Businesses in Pimpri-Chinchwad"
+      whatWeDoTitle="Digital Workflow Solutions for Businesses"
       items={items}
       stageFocus={[
         'Map the current workflow and what the business needs from it.',

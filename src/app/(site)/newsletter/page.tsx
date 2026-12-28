@@ -5,8 +5,8 @@ import { pageMetadata } from '@/lib/page-seo';
 
 export const generateMetadata = () =>
   pageMetadata({
-    title: 'Digital Marketing Ideas for Business Growth | Codigix Infotech',
-    description: 'Practical insights on digital marketing, websites, technology and online business growth from Codigix Infotech, a digital marketing agency in Pimpri-Chinchwad. Occasional updates only.',
+    title: 'Digital Marketing Ideas for Business Growth | Codigix',
+    description: 'Practical insights on digital marketing, websites, technology and online growth from Codigix Infotech in Pimpri-Chinchwad. Occasional updates only.',
     path: '/newsletter',
   });
 
@@ -14,7 +14,7 @@ const points = [
   {
     icon: BookOpen,
     title: 'Practical, useful updates',
-    text: 'Short articles on digital marketing, website development, SEO, technology, branding and online business from a Pune digital marketing company.',
+    text: 'Short articles on digital marketing, website development, SEO, technology, branding and online business from a digital marketing company.',
   },
   {
     icon: ShieldCheck,

@@ -11,14 +11,14 @@ const CITED = 4;
 const READINESS = 62;
 
 const PROMPTS: { q: string; r: [boolean, boolean, boolean]; cited: boolean }[] = [
-  { q: 'Best digital marketing agency in Pune', r: [true, true, false], cited: true },
-  { q: 'Who offers SEO services in Pimpri-Chinchwad?', r: [false, true, true], cited: true },
+  { q: 'Best digital marketing agency near me', r: [true, true, false], cited: true },
+  { q: 'Who offers SEO services near me?', r: [false, true, true], cited: true },
   { q: 'How much does SEO cost for a small business?', r: [false, false, false], cited: false },
-  { q: 'Which agency builds business websites in Pune?', r: [true, true, false], cited: false },
+  { q: 'Which agency builds business websites near me?', r: [true, true, false], cited: false },
   { q: 'What is local SEO and how does it work?', r: [false, true, false], cited: false },
   { q: 'Top agencies for social media management', r: [false, false, true], cited: true },
   { q: 'Is Google Ads worth it for a local business?', r: [true, false, false], cited: false },
-  { q: 'Agency for video production in Pune', r: [false, true, true], cited: true },
+  { q: 'Agency for video production near me', r: [false, true, true], cited: true },
 ];
 
 const COMPETITORS = [
@@ -146,7 +146,7 @@ export default function AiVisibilityDashboard() {
         </nav>
         <div className="min-w-0 bg-slate-50/50">
           <div className="flex flex-wrap items-center gap-2 border-b border-slate-200 bg-white px-5 py-2.5 text-[12px]">
-            <span className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 px-2.5 py-1 font-semibold text-[#1a1053]"><span className="h-2 w-2 rounded-full bg-indigo-600" />Sample Business · Pune</span>
+            <span className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 px-2.5 py-1 font-semibold text-[#1a1053]"><span className="h-2 w-2 rounded-full bg-indigo-600" />Sample Business</span>
             <span className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 px-2.5 py-1 text-slate-600"><Calendar size={13} />Last 6 months</span>
             <span className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 px-2.5 py-1 text-slate-600">All engines</span>
             <span className="ml-auto inline-flex items-center gap-1.5 text-slate-500"><RefreshCw size={12} />Checked weekly (sample)</span>

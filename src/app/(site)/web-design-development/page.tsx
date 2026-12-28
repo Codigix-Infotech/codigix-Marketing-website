@@ -255,8 +255,8 @@ const whyChooseUs = [
     icon: Lock
   },
   {
-    title: "Pune-Based Team",
-    desc: "A Pune-based team working with businesses across industries.",
+    title: "Our Team",
+    desc: "A Our team working with businesses across industries.",
     icon: Globe
   }
 ];
@@ -286,7 +286,7 @@ const clientShowcase = [
   {
     name: "Dr. Sheetal's Glow Clinic",
     tag: "Dermatology (NMC scope)",
-    location: "Kothrud, Pune",
+    location: "Kothrud",
     duration: "Ongoing engagement",
     services: "Website development, technical SEO, factual service pages",
     result: "Website & Information Architecture",
@@ -295,7 +295,7 @@ const clientShowcase = [
   {
     name: "Canopy Dental Care",
     tag: "Dental (NDC scope)",
-    location: "Baner, Pune",
+    location: "Baner",
     duration: "Ongoing engagement",
     services: "Website development, accurate local listings",
     result: "Website & Accessibility Work",
@@ -304,7 +304,7 @@ const clientShowcase = [
   {
     name: "CorpLegal Solutions & Co",
     tag: "Corporate Law & B2B (non-medical)",
-    location: "Bavdhan, Pune",
+    location: "Bavdhan",
     duration: "Ongoing engagement",
     services: "Web development, content writing, technical SEO",
     result: "Structured Web Content",
@@ -313,7 +313,7 @@ const clientShowcase = [
   {
     name: "Bakul Hospitality & Catering",
     tag: "Hospitality & Events (non-medical)",
-    location: "Pune Metro",
+    location: "Metro area",
     duration: "Ongoing engagement",
     services: "Web pages, accurate local listings",
     result: "Responsive Website Refresh",
@@ -1157,7 +1157,7 @@ export default function WebDesignDevelopmentPage() {
                   Why Choose Codigix Infotech
                 </h2>
                 <p className="text-base leading-relaxed !text-slate-200">
-                  A Pune-based team building clear, usable websites for businesses across industries.
+                  A Our team building clear, usable websites for businesses across industries.
                 </p>
               </div>
               <a

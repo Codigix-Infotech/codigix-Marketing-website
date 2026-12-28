@@ -102,7 +102,7 @@ export default function ContactMapAccordion({ contact }: { contact: ContactSetti
           </span>
           <h2 className="mb-3 font-serif text-3xl text-[#1a1053] lg:text-5xl">
             Visit Our{' '}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Pune Office</span>
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">Our Office</span>
           </h2>
           <p className="text-lg text-slate-500">Find the office on the map, get directions in your preferred app, or check when we are available.</p>
         </div>

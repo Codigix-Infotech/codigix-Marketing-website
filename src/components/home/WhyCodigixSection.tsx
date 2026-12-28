@@ -120,7 +120,7 @@ export default function WhyCodigixSection() {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-blue-600"></span>
               </span>
-              <span>Why Partner With Codigix Infotech in Pimpri-Chinchwad</span>
+              <span>Why Partner With Codigix Infotech</span>
             </div>
             <motion.h2
               initial={{ opacity: 0, transform: "translate(0px, 20px)" }}
@@ -185,7 +185,7 @@ export default function WhyCodigixSection() {
             >
               <div className="w-18 h-18 bg-white rounded-full flex flex-col items-center justify-center shadow-inner overflow-hidden relative">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img loading="lazy" decoding="async" src="/apple-touch-icon.png" alt="Codigix" className="w-12 h-12 object-contain" />
+                <img width={48} height={48} loading="lazy" decoding="async" src="/apple-touch-icon.png" alt="Codigix" className="w-12 h-12 object-contain" />
               </div>
 
               {/* Status Badge */}

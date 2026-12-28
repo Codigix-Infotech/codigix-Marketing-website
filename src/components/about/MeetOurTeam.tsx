@@ -141,7 +141,7 @@ export default function MeetOurTeam() {
             >
               <Zap size={13} className="text-[#e20b27] animate-pulse" />
               <span className="text-xs font-semibold text-[#1a1053] tracking-wide">
-                Pune-Based Digital Team
+                Our Digital Team
               </span>
             </motion.div>
 
@@ -166,7 +166,7 @@ export default function MeetOurTeam() {
               transition={{ delay: 0.15, duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
               className="text-slate-600 font-light text-base sm:text-lg mt-3.5 leading-relaxed"
             >
-              A Pune-based team of content reviewers, technical SEO specialists, campaign planners, and UI engineers working to factual, privacy-aware and ethical communication standards.
+              A Our team of content reviewers, technical SEO specialists, campaign planners, and UI engineers working to factual, privacy-aware and ethical communication standards.
             </motion.p>
           </div>
 
@@ -183,7 +183,7 @@ export default function MeetOurTeam() {
                 HQ
               </div>
               <div>
-                <p className="text-xs font-semibold text-[#1a1053]">Pune Headquarters Squad</p>
+                <p className="text-xs font-semibold text-[#1a1053]">Headquarters Squad</p>
                 <p className="text-[11px] font-light text-slate-500">Web, Content & Compliance Leads</p>
               </div>
             </div>

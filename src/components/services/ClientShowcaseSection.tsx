@@ -55,8 +55,8 @@ const defaultAdvantages: AdvantageItem[] = [
     icon: BarChart3
   },
   {
-    title: "Pune-Based Team",
-    desc: "A Pune-based team working with businesses across industries and locations.",
+    title: "Our Team",
+    desc: "A Our team working with businesses across industries and locations.",
     icon: MapPin
   }
 ];

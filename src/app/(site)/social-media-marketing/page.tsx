@@ -323,8 +323,8 @@ const whyChooseCodigix = [
     icon: Award
   },
   {
-    title: "Pune-Based Team",
-    desc: "A Pune-based team working with businesses across industries.",
+    title: "Our Team",
+    desc: "A Our team working with businesses across industries.",
     icon: Globe
   }
 ];
@@ -333,7 +333,7 @@ const clientShowcase = [
   {
     name: "Dr. Sheetal's Glow Clinic",
     tag: "Dermatology (NMC scope)",
-    location: "Kothrud, Pune",
+    location: "Kothrud",
     duration: "Ongoing engagement",
     services: "Website development, technical SEO, factual service pages",
     result: "Website & Information Architecture",
@@ -342,7 +342,7 @@ const clientShowcase = [
   {
     name: "Canopy Dental Care",
     tag: "Dental (NDC scope)",
-    location: "Baner, Pune",
+    location: "Baner",
     duration: "Ongoing engagement",
     services: "Website development, accurate local listings",
     result: "Website & Accessibility Work",
@@ -351,7 +351,7 @@ const clientShowcase = [
   {
     name: "CorpLegal Solutions & Co",
     tag: "Corporate Law & B2B (non-medical)",
-    location: "Bavdhan, Pune",
+    location: "Bavdhan",
     duration: "Ongoing engagement",
     services: "Web development, content writing, technical SEO",
     result: "Structured Web Content",
@@ -360,7 +360,7 @@ const clientShowcase = [
   {
     name: "Bakul Hospitality & Catering",
     tag: "Hospitality & Events (non-medical)",
-    location: "Pune Metro",
+    location: "Metro area",
     duration: "Ongoing engagement",
     services: "Social content, web pages, accurate local listings",
     result: "Responsive Website Refresh",
@@ -715,7 +715,7 @@ export default function SocialMediaMarketingPage() {
 
                 <p className="text-slate-600 text-base sm:text-lg leading-relaxed">
                   Good social content needs a plan. <br className="hidden sm:inline" />
-                  <strong className="text-[#1a1053] font-bold">We treat it as a channel for useful, relevant and consistent communication with businesses in Pimpri-Chinchwad and Pune.</strong>
+                  <strong className="text-[#1a1053] font-bold">We treat it as a channel for useful, relevant and consistent communication with businesses.</strong>
                 </p>
 
                 <div className="p-4 rounded-xl bg-pink-50 border-l-4 border-pink-500 text-pink-950 text-sm font-semibold">

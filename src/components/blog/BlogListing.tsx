@@ -270,7 +270,7 @@ export default function BlogListing({
                 <div className="pt-6 border-t border-slate-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                   <div className="flex items-center gap-3">
                     {featured.author_avatar ? (
-                      <img loading="lazy" decoding="async"
+                      <img width={40} height={40} loading="lazy" decoding="async"
                         src={mediaUrl(featured.author_avatar)}
                         alt={featured.author_name || 'Author'}
                         className="w-10 h-10 rounded-full object-cover ring-2 ring-slate-100 shrink-0"

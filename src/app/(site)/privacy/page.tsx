@@ -7,7 +7,7 @@ import { pageMetadata } from '@/lib/page-seo';
 export const generateMetadata = () =>
   pageMetadata({
     title: 'Codigix Infotech Privacy Policy: How We Handle Your Data',
-    description: 'Our privacy policy explains what happens to your name, email and phone number after you contact us, plus cookies and your rights as a user. As a digital marketing agency in Pimpri-Chinchwad, we handle your enquiries with care.',
+    description: 'Our privacy policy explains what happens to your name, email and phone number after you contact us, plus cookies and your rights as a user.',
     path: '/privacy',
   });
 

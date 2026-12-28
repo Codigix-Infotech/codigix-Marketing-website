@@ -1053,7 +1053,7 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
                             </div>
                             <div className="flex -space-x-1 items-center shrink-0 w-10 sm:w-12 justify-end">
                               {f.logos.slice(0, 3).map((logo, logoIdx) => (
-                                <img
+                                <img width={20} height={20}
                                   key={logoIdx}
                                   src={`/clients/${logo}`}
                                   alt="Client"
@@ -1186,7 +1186,7 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
                           <div key={idx} className="flex items-center gap-1">
                             <div className="w-[46%] flex items-center gap-1 min-w-0">
                               {row.logo && (
-                                <img
+                                <img width={20} height={20}
                                   src={`/clients/${row.logo}`}
                                   alt={row.client}
                                   className="w-4 h-4 sm:w-5 sm:h-5 rounded-full object-contain bg-white border border-slate-200 shrink-0"
@@ -1697,7 +1697,7 @@ function HeroDashboard({ data }: { data?: HeroDashboardData }) {
           </span>
         </div>
         <div className="shrink-0 font-mono text-[6.5px] text-slate-500 hidden sm:block">
-          SAMPLE DATA • PUNE & PCMC
+          SAMPLE DATA
         </div>
       </div>
 
