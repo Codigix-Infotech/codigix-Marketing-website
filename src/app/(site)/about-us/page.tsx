@@ -8,9 +8,9 @@ import { pageMetadata } from '@/lib/page-seo';
 
 export const generateMetadata = () =>
   pageMetadata({
-    title: 'Agency for SEO Built Around Local Business Growth',
+    title: 'What Brand Marketing Means for Your Business Today',
     description:
-      'Meet the Pune-based team behind Codigix, our values and how we combine marketing with technology. Get in touch to discuss your SEO needs today.',
+      'Meet the team behind our brand marketing work, our values and how we pair digital marketing with technology. Get in touch to discuss your next step.',
     path: '/about-us',
   });
 
