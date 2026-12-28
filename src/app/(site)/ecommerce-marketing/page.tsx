@@ -704,7 +704,7 @@ export default function EcommerceMarketingPage() {
 
                 <p className="text-slate-600 text-base sm:text-lg leading-relaxed">
                   Many stores focus only on traffic. <br className="hidden sm:inline" />
-                  <strong className="text-[#1a1053] font-bold">We focus on catalogue accuracy, storefront experience and clear customer communication.</strong>
+                  <strong className="text-[#1a1053] font-bold">We focus on catalogue accuracy, storefront experience and clear customer communication for businesses in Pimpri-Chinchwad and Pune.</strong>
                 </p>
 
                 <div className="p-4 rounded-xl bg-amber-50 border-l-4 border-amber-500 text-amber-950 text-sm font-semibold">
@@ -1115,7 +1115,7 @@ export default function EcommerceMarketingPage() {
                   <Sparkles className="w-3.5 h-3.5" /> E-Commerce Discovery Call
                 </span>
                 <h3 className="text-lg font-bold text-white">Need a Store Review?</h3>
-                <p className="text-xs text-slate-300">We review your product listings, checkout experience and catalogue structure, then suggest next steps for your business.</p>
+                <p className="text-xs text-slate-300">We review your product listings, checkout experience and catalogue structure, then suggest next steps for your digital marketing and online growth.</p>
               </div>
               <div className="pt-4">
                 <Link

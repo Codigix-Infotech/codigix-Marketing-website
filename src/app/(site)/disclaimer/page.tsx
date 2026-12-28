@@ -5,8 +5,8 @@ import { pageMetadata } from '@/lib/page-seo';
 // Template disclaimer — have it reviewed by qualified counsel before relying on it.
 export const generateMetadata = () =>
   pageMetadata({
-    title: 'Disclaimer | Codigix Infotech Digital Marketing',
-    description: 'Important information about the scope of Codigix Infotech digital marketing services in Pimpri-Chinchwad, informational content and results.',
+    title: 'Disclaimer | Codigix Infotech Digital Marketing Pune',
+    description: 'Important information about the scope of Codigix Infotech digital marketing services in Pimpri-Chinchwad, including SEO, Google Business Profile management and social media marketing, plus informational content and results.',
     path: '/disclaimer',
   });
 

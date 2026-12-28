@@ -1164,6 +1164,25 @@
       "note": "Edited the metadata in src/app/(site)/paid-advertisements-ppc/layout.tsx (description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
       "applied_at": "2026-12-26T17:22:28.138519+00:00",
       "verified_at": null
+    },
+    {
+      "url": "https://codigix.co/contact-us",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "title": "Digital Marketing Agency in Pune and Pimpri-Chinchwad",
+        "description": "Looking for a digital marketing agency in Pimpri-Chinchwad? Send a short enquiry, call us or chat on WhatsApp to discuss your SEO and ad goals.",
+        "focus_keyword": "digital marketing agency in pimpri chinchwad",
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "Digital Marketing Agency in Pune and Pimpri-Chinchwad",
+        "description": "Looking for a digital marketing agency near you in Pimpri-Chinchwad? Send us a short enquiry and our team will review it and suggest a next step for your SEO, Google Ads and social media goals.",
+        "_file": "src/app/(site)/contact-us/page.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/contact-us/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-26T17:21:37.921170+00:00",
+      "verified_at": null
     }
   ]
 }
