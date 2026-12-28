@@ -46,7 +46,7 @@ const whatWeDoList = [
   {
     num: "01",
     title: "Google Ads Search & Display Campaigns",
-    desc: "Policy-compliant search and display campaigns with clear, truthful messaging that describes your services and offerings factually, from Codigix Infotech.",
+    desc: "Policy-compliant search and display campaigns with clear, truthful messaging that describes your services and offerings factually, from Codigix Infotech Pvt. Ltd. in Pimpri-Chinchwad.",
     icon: Search,
     color: "from-blue-600 to-indigo-600",
     bg: "bg-blue-50 text-blue-600 border-blue-200"
@@ -115,7 +115,7 @@ const whatYouGetCards = [
   {
     icon: DollarSign,
     title: "Clear Budget Reporting",
-    desc: "Transparent reporting on every rupee of ad spend, with fees that are service-based and agreed in advance.",
+    desc: "Transparent reporting on every rupee of ad spend, with fees that are service-based and agreed in advance with Codigix Infotech.",
     stat: "Service-Based",
     statLabel: "Fee Model",
     color: "from-purple-600 to-pink-600",
@@ -136,7 +136,7 @@ const ppcAdTypes = [
   {
     title: "Google Search Ads",
     subtitle: "Search Engine Optimization (SEO) and Google Business Profile Visibility",
-    desc: "Factual search ads that present accurate business and location details to people already searching for digital marketing services.",
+    desc: "Factual search ads that present accurate business and location details to people already searching for digital marketing agency services in Pune.",
     icon: Search,
     color: "text-blue-600 bg-blue-50 border-blue-200/70",
     pill: "Search",
@@ -1115,7 +1115,7 @@ export default function PaidAdvertisementsPage() {
                 <span className="text-xs font-bold text-amber-400 uppercase tracking-wider flex items-center gap-1.5">
                   <Sparkles className="w-3.5 h-3.5" /> Campaign Discovery Call
                 </span>
-                <h3 className="text-lg font-bold text-white">Need a Google Ads policy review? Codigix Infotech can help.</h3>
+                <h3 className="text-lg font-bold text-white">Need a Google Ads policy review? Codigix Infotech can help, from our Pimpri-Chinchwad office.</h3>
                 <p className="text-xs text-slate-300">We review your messaging, audience settings, and landing pages for accuracy and policy alignment.</p>
               </div>
               <div className="pt-4">

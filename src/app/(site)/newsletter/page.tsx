@@ -14,7 +14,7 @@ const points = [
   {
     icon: BookOpen,
     title: 'Practical, useful updates',
-    text: 'Short articles on digital marketing, website development, SEO, technology, branding and online business from a digital marketing company.',
+    text: 'Short articles on digital marketing, website development, SEO, technology, branding and online business from Codigix Infotech, a digital marketing agency in Pimpri-Chinchwad.',
   },
   {
     icon: ShieldCheck,
