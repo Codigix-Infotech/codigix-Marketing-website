@@ -1183,18 +1183,18 @@
       "status": "applied",
       "method": "git",
       "fields": {
-        "title": "Media Agency in Pimpri-Chinchwad for Growing Brands",
-        "description": "Get clear, transparent reporting on paid campaigns, local visibility and video content from a media agency based in Pimpri-Chinchwad. Start a conversation now.",
-        "focus_keyword": "digital marketing agency in pimpri-chinchwad",
+        "title": "Pimpri-Chinchwad Media Agency Built Around Your Goals",
+        "description": "Find out how a media agency in Pimpri-Chinchwad can lift local visibility, paid campaigns and social content. Talk to us about your next step.",
+        "focus_keyword": "digital marketing agency in pimpri chinchwad",
         "analytics_id": "G-VNLKRRX8F5"
       },
       "before": {
-        "title": "Looking for a Digital Marketing Agency in Pimpri-Chinchwad? Start Here",
-        "description": "See how Codigix Infotech, a digital marketing company in Pimpri-Chinchwad, can improve Google Business Profile reach, paid campaigns and social content. Talk to us about your goals.",
+        "title": "Digital Marketing Agency in Pimpri-Chinchwad for Growing Brands",
+        "description": "Get clear, transparent reporting on Google Ads, local SEO, Google Business Profile management and social media marketing from Codigix Infotech, a digital marketing agency in Pimpri-Chinchwad. Start a conversation now.",
         "_file": "src/app/(site)/page.tsx"
       },
       "note": "Edited the metadata in src/app/(site)/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-28T07:09:33.019393+00:00",
+      "applied_at": "2026-12-28T07:49:26.261829+00:00",
       "verified_at": null
     }
   ]
