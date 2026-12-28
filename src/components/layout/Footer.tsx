@@ -114,7 +114,7 @@ export default function Footer({ settings }: { settings: PublicSettings }) {
           {/* Brand Column */}
           <div className="lg:col-span-4 flex flex-col items-start pr-0 lg:pr-8">
             <Link href="/" className="">
-              <Logo size="lg" />
+              <Logo size="lg" lazy />
             </Link>
             <p className="text-sm text-secondary-text font-light mb-8 leading-relaxed">
               Codigix Infotech brings digital marketing and technology together to help businesses strengthen their online presence, communicate clearly and build better digital experiences. Our work spans multiple industries, with specialist review processes for regulated sectors such as healthcare.

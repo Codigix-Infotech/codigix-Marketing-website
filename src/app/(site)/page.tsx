@@ -1,3 +1,4 @@
+import { localBusinessJson } from "@/lib/local-business-ld";
 import PageAnswers from "@/components/seo/PageAnswers";
 import HeroSection from "@/components/home/HeroSection";
 import ServicesOverview from "@/components/home/ServicesOverview";
@@ -16,7 +17,7 @@ import { pageMetadata } from "@/lib/page-seo";
 export async function generateMetadata() {
   const { seo } = await getSettings();
   return pageMetadata({
-    title: "Digital Marketing Agency in Pimpri-Chinchwad for Brands",
+    title: "Codigix Infotech | Digital Marketing Agency in PCMC",
     description: "Looking for a digital marketing agency in Pimpri-Chinchwad? Codigix Infotech handles local SEO, Google Business Profile and performance marketing. Talk to us.",
     path: "/",
   });
@@ -32,6 +33,7 @@ export default async function Home() {
 
   return (
     <div className="flex flex-col min-h-screen">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: localBusinessJson }} />
       <HeroSection dashboard={dashboard} />
       <ClientVisuals videos={videos} />
       <section className="bg-white relative overflow-hidden border-t border-slate-100">

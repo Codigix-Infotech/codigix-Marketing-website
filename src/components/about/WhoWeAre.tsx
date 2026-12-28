@@ -78,6 +78,9 @@ export default function WhoWeAre() {
                 <p>
                   Our approach combines research, planning, creative execution and practical measurement. We work with each client to identify relevant opportunities, define realistic priorities and build a digital plan around its audience and business requirements.
                 </p>
+                <p>
+                  Codigix Infotech Pvt. Ltd. develops marketing strategies around each client&apos;s business objectives, target audiences and market requirements. Our experience spans healthcare, fitness, hospitality, travel and other business sectors.
+                </p>
               </div>
 
               {/* Healthcare Ethics & Compliance Commitments */}

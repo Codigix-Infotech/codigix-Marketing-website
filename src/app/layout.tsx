@@ -107,7 +107,9 @@ export default async function RootLayout({
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="alternate" type="application/rss+xml" title="Codigix Infotech Insights" href="/feed.xml" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..800&family=Plus+Jakarta+Sans:wght@500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap" rel="stylesheet" />
+        {/* Fonts load without blocking the first paint; "Inter Fallback" (globals.css) keeps text from shifting when they arrive. */}
+        <script dangerouslySetInnerHTML={{ __html: `(function(){var l=document.createElement("link");l.rel="stylesheet";l.href="https://fonts.googleapis.com/css2?family=Inter:wght@300..800&family=Plus+Jakarta+Sans:wght@500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap";document.head.appendChild(l);})();` }} />
+        <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..800&family=Plus+Jakarta+Sans:wght@500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap" rel="stylesheet" /></noscript>
         {/* eslint-disable-next-line @next/next/no-script-component */}
         <script
           type="application/ld+json"
@@ -115,7 +117,7 @@ export default async function RootLayout({
         />
       </head>
       <body className="font-sans">{children}
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Codigix Infotech Pvt. Ltd.", "url": "https://preview.codigix.co/", "telephone": "+91 7066556768", "address": {"@type": "PostalAddress", "streetAddress": "Office No: 514, 5th Floor, JRG3+PQG Brahma Sky Uzuri, MIDC, Pimpri Colony,, Pimpri-Chinchwad, Pune,, Pimpri-Chinchwad, 411018", "addressLocality": "Pimpri-Chinchwad"}, "description": "Codigix Infotech Pvt. Ltd. is a digital marketing agency in PCMC, providing digital marketing services in Pune and Pimpri-Chinchwad to businesses across industries. Our services include search engine optimization (SEO), local SEO, Google Business Profile management, performance marketing, Google Ads"}) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Codigix Infotech", "url": "https://preview.codigix.co/", "telephone": "+91 7066556768", "address": {"@type": "PostalAddress", "streetAddress": "Office No: 514, 5th Floor, JRG3+PQG Brahma Sky Uzuri, MIDC, Pimpri Colony,, Pimpri-Chinchwad, Pune,, Pimpri-Chinchwad, 411018", "addressLocality": "Pimpri-Chinchwad"}, "description": "Codigix Infotech Pvt. Ltd. is a digital marketing agency in PCMC, providing digital marketing services in Pune and Pimpri-Chinchwad to businesses across industries. Our services include search engine optimization (SEO), local SEO, Google Business Profile management, performance marketing, Google Ads"}) }} />
       </body>
     </html>
   );

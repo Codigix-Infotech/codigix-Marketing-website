@@ -11,6 +11,13 @@
     "api:seed": "npm --prefix backend run seed",
     "api:install": "npm --prefix backend install"
   },
+  "browserslist": [
+    "chrome >= 100",
+    "edge >= 100",
+    "firefox >= 100",
+    "safari >= 15.4",
+    "ios_saf >= 15.4"
+  ],
   "dependencies": {
     "@tailwindcss/typography": "^0.5.20",
     "@tiptap/extension-highlight": "^3.31.3",

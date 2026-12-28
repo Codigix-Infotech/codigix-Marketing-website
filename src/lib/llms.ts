@@ -67,3 +67,41 @@ export async function buildLlmsFullTxt(): Promise<string> {
   lines.push('', `Sitemap: ${SITE_URL}/sitemap.xml`, '');
   return lines.join('\n');
 }
+
+/* /AGENTS.md: what the site offers and how an automated agent should use it. */
+export async function buildAgentsMd(): Promise<string> {
+  const co = await company();
+  const lines = [
+    `# ${co.name}: guide for AI agents`,
+    '',
+    `${co.name} is a digital marketing and technology agency in Pimpri-Chinchwad, Pune, India. This site is a public marketing website: it describes the services and lets visitors send an enquiry. It has no login, shop or booking API for agents.`,
+    '',
+    '## What the site offers',
+    '',
+    ...PAGES.map((p) => `- ${p.title} (${SITE_URL}${p.path === '/' ? '' : p.path}): ${p.about}`),
+    '',
+    '## How to use it',
+    '',
+    `- Read ${SITE_URL}/llms.txt for a short index, or ${SITE_URL}/llms-full.txt for contact details and every blog article.`,
+    `- Use ${SITE_URL}/sitemap.xml to list all pages and ${SITE_URL}/feed.xml for new articles.`,
+    '- Pages are server-rendered HTML with JSON-LD structured data (Organization, LocalBusiness, FAQPage, BreadcrumbList), so no JavaScript is needed to read them.',
+    '- Quote facts from the page you are citing and link to it. Blog articles show an author and a date.',
+    '',
+    '## Contact and enquiries',
+    '',
+    ...(co.address ? [`- Address: ${co.address}`] : []),
+    ...(co.phone ? [`- Phone: ${co.phone}`] : []),
+    ...(co.email ? [`- Email: ${co.email}`] : []),
+    ...(co.hours ? [`- Working hours: ${co.hours}`] : []),
+    `- To start a conversation, send the form at ${SITE_URL}/contact-us. Do not submit it on a person's behalf without their consent.`,
+    '',
+    '## Rules',
+    '',
+    '- Do not state or imply guaranteed rankings, traffic, leads or other results. The company does not promise them.',
+    '- Healthcare work follows a separate compliance review. Do not present marketing content as medical, legal or financial advice.',
+    '- Client names, logos and results appear only with written permission. Do not infer or invent clients, reviews or case-study figures.',
+    '- Crawl politely: no bulk or parallel scraping, and follow /robots.txt.',
+    '',
+  ];
+  return lines.join('\n');
+}

@@ -17,14 +17,22 @@ export default function FitWidth({ minWidth = 520, children }: { minWidth?: numb
     const el = outer.current;
     const content = inner.current;
     if (!el || !content) return;
-    const update = () => {
-      const w = el.clientWidth;
+    // Sizes come from ResizeObserver entries, so nothing is read from the layout directly (no forced reflow),
+    // and the first observation is delivered before the first paint (no visible jump).
+    let w = 0;
+    let h = 0;
+    const apply = () => {
       const s = w > 0 && w < minWidth ? w / minWidth : 1;
       setScale(s);
-      setHeight(s < 1 ? content.offsetHeight * s : undefined);
+      setHeight(s < 1 ? h * s : undefined);
     };
-    update();
-    const ro = new ResizeObserver(update);
+    const ro = new ResizeObserver((entries) => {
+      for (const entry of entries) {
+        if (entry.target === el) w = entry.contentRect.width;
+        else h = entry.contentRect.height;
+      }
+      apply();
+    });
     ro.observe(el);
     ro.observe(content);
     return () => ro.disconnect();

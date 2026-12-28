@@ -24,9 +24,9 @@ const config: Config = {
       },
       fontFamily: {
         // Free lookalikes of claude.ai's licensed faces: Inter ≈ Styrene (UI/body), Source Serif 4 ≈ Tiempos (titles)
-        sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-        heading: ['"Plus Jakarta Sans"', 'Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-        serif: ['"Plus Jakarta Sans"', 'Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        sans: ['Inter', '"Inter Fallback"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        heading: ['"Plus Jakarta Sans"', 'Inter', '"Inter Fallback"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        serif: ['"Plus Jakarta Sans"', 'Inter', '"Inter Fallback"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
       },
       backgroundImage: {
         'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',

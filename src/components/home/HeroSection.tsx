@@ -177,7 +177,7 @@ export default function HeroSection({ dashboard }: { dashboard?: HeroDashboardDa
 
                   {/* Main Headline with Animated Categories - Stable Height & No Layout Jump */}
                   <h1 className="text-3xl sm:text-4xl lg:text-[2.4rem] xl:text-[2.6rem] leading-[1.18] text-[#1a1053] tracking-tight mb-4">
-                     Build Your Business with Smarter Digital Marketing and Technology for <br />
+                     <span className="sr-only">Codigix Infotech: </span>Build Your Business with Smarter Digital Marketing and Technology for <br />
                      <span className="relative inline-flex items-center h-[1.24em] overflow-hidden align-middle">
                         <AnimatePresence mode="popLayout">
                            <motion.span

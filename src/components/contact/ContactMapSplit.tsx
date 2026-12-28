@@ -77,7 +77,7 @@ export default function ContactMapSplit({ contact }: ContactMapSplitProps) {
             Our office open Mon–Sat, 9:30 AM – 6:30 PM
           </span>
           <h1 className="mb-4 font-serif text-3xl leading-[1.15] tracking-tight text-[#1a1053] sm:text-4xl lg:text-[2.6rem]">
-            Let&apos;s Talk About Your{' '}
+            <span className="sr-only">Codigix Infotech: </span>Let&apos;s Talk About Your{' '}
             <span className="block text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">
               Business Goals.
             </span>
