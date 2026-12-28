@@ -8,9 +8,9 @@ import { pageMetadata } from '@/lib/page-seo';
 
 export const generateMetadata = () =>
   pageMetadata({
-    title: 'About Codigix Infotech: Digital Marketing Company in Pimpri-Chinchwad',
+    title: 'Agency for SEO Built Around Local Business Growth',
     description:
-      'Meet the team behind our digital marketing work in Pune and Pimpri-Chinchwad, our values and how we pair digital marketing with website development and technology. Get in touch to discuss your next step.',
+      'Meet the Pune-based team behind Codigix, our values and how we combine marketing with technology. Get in touch to discuss your SEO needs today.',
     path: '/about-us',
   });
 
