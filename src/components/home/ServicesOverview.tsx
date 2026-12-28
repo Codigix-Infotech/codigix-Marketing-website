@@ -27,7 +27,7 @@ export default function ServicesOverview() {
     },
     {
       title: "SEO & Local SEO",
-      description: "Improve the structure, relevance and discoverability of your website through technical SEO, content planning, local SEO and Google Business Profile management.",
+      description: "Improve the structure, relevance and discoverability of your website through technical SEO, content planning, local SEO and Google Business Profile management from Codigix Infotech in Pimpri-Chinchwad.",
       icon: <Search strokeWidth={1.8} />,
       accentColor: "from-emerald-600 to-teal-600",
       badge: "Search",
@@ -36,7 +36,7 @@ export default function ServicesOverview() {
     },
     {
       title: "Paid Advertising",
-      description: "Plan and manage Google Ads and Meta Ads campaigns with defined objectives, clear budgets, relevant audiences and transparent reporting.",
+      description: "Plan and manage Google Ads and Meta Ads campaigns with defined objectives, clear budgets, relevant audiences and transparent reporting, delivered by our digital marketing agency in Pimpri-Chinchwad.",
       icon: <Zap strokeWidth={1.8} />,
       accentColor: "from-amber-600 to-orange-600",
       badge: "Campaigns",
@@ -187,7 +187,7 @@ export default function ServicesOverview() {
                   <span className="text-lg font-semibold text-[#1a1053] leading-none">Marketing + Technology</span>
                   <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
                 </div>
-                <p className="text-[10px] font-medium text-slate-500 mt-1 uppercase tracking-wider">Local profile information</p>
+                <p className="text-[10px] font-medium text-slate-500 mt-1 uppercase tracking-wider">Google Business Profile management</p>
               </div>
             </motion.div>
 

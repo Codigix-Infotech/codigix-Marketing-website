@@ -16,11 +16,11 @@ export default function Testimonials() {
     },
     {
       title: "Authenticity & AI Transparency",
-      text: "We do not use fabricated reviews or deceptive synthetic personas, and we apply clear source disclosures whenever AI tools assist in content or media creation at Codigix Infotech.",
+      text: "We do not use fabricated reviews or deceptive synthetic personas, and we apply clear source disclosures whenever AI tools assist in content or media creation at Codigix Infotech Pvt. Ltd.",
     },
     {
       title: "Data Protection First",
-      text: "We design digital touchpoints with data minimization and security in mind, aligned with the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023 (and 2025 Rules).",
+      text: "We design digital touchpoints with data minimization and security in mind, aligned with the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023 (and 2025 Rules), for businesses in Pimpri-Chinchwad and Pune.",
     }
   ];
 
