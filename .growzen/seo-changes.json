@@ -281,49 +281,6 @@
       "verified_at": null
     },
     {
-      "url": "https://codigix.co/medical-content-marketing",
-      "status": "applied",
-      "method": "git",
-      "fields": {
-        "title": "Medical Marketing Companies: Content for Clinics",
-        "description": "Find how a medical marketing company in Pimpri-Chinchwad can build accurate, trust-building content that educates patients and helps your clinic get found online.",
-        "focus_keyword": "medical marketing companies",
-        "jsonld": [
-          {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "Have a specific healthcare area in mind?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "We plan the work for your area and review it against the rules that apply to it."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Ready to Discuss Healthcare Communication?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Connect with our team to discuss your requirements and the review process."
-                }
-              }
-            ]
-          }
-        ],
-        "analytics_id": "G-VNLKRRX8F5"
-      },
-      "before": {
-        "title": "Medical Marketing Companies: Content Support for Clinics",
-        "description": "Our medical content marketing workflow checks claims, patient information and permissions before anything goes live. Contact Codigix to talk through your healthcare communication needs.",
-        "_file": "src/app/(site)/medical-content-marketing/layout.tsx"
-      },
-      "note": "Edited the metadata in src/app/(site)/medical-content-marketing/layout.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-26T09:44:22.939538+00:00",
-      "verified_at": null
-    },
-    {
       "url": "https://codigix.co/ai-search-optimization",
       "status": "applied",
       "method": "git",
@@ -835,44 +792,6 @@
       "verified_at": null
     },
     {
-      "url": "https://codigix.co/careers",
-      "status": "applied",
-      "method": "git",
-      "fields": {
-        "title": "Digital Marketing Jobs in Pune: Open Roles",
-        "description": "Browse current digital marketing jobs in Pune, including SEO, social media and HR roles with stated experience levels. Apply or send your profile today.",
-        "focus_keyword": "digital marketing jobs in pune",
-        "jsonld": [
-          {
-            "@context": "https://schema.org",
-            "@type": "Service",
-            "name": "Digital Marketing Jobs in Pune: Open Roles",
-            "url": "https://codigix.co/careers",
-            "provider": {
-              "@type": "LocalBusiness",
-              "name": "Codigix Infotech Pvt. Ltd.",
-              "url": "https://codigix.co/"
-            },
-            "description": "Browse current digital marketing jobs in Pune, including SEO, social media and HR roles with stated experience levels. Apply or send your profile today.",
-            "image": "https://codigix.co/logo.webp",
-            "areaServed": {
-              "@type": "City",
-              "name": "Pimpri-Chinchwad"
-            }
-          }
-        ],
-        "analytics_id": "G-VNLKRRX8F5"
-      },
-      "before": {
-        "title": "Careers | Build, Create and Grow at Codigix Infotech",
-        "description": "Looking for a digital marketing career in Pimpri-Chinchwad? Explore SEO and social media roles at Codigix Infotech, with clear experience levels, then apply or send your profile.",
-        "_file": "src/app/(site)/careers/page.tsx"
-      },
-      "note": "Edited the metadata in src/app/(site)/careers/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
-      "applied_at": "2026-12-26T17:21:47.464556+00:00",
-      "verified_at": null
-    },
-    {
       "url": "https://codigix.co/privacy",
       "status": "applied",
       "method": "git",
@@ -1170,6 +1089,109 @@
       },
       "note": "Edited the metadata in src/app/(site)/work/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
       "applied_at": "2026-12-28T17:25:16.594562+00:00",
+      "verified_at": null
+    },
+    {
+      "url": "https://codigix.co/careers",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "title": "Digital Marketing Jobs in Pune: Open Roles",
+        "description": "Browse digital marketing jobs at Codigix Infotech in Pune, including SEO, social media and HR roles. Apply or send your profile today.",
+        "focus_keyword": "digital marketing jobs in pune",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "name": "Digital Marketing Jobs in Pune: Open Roles",
+            "url": "https://codigix.co/careers",
+            "provider": {
+              "@type": "LocalBusiness",
+              "name": "Codigix Infotech Pvt. Ltd.",
+              "url": "https://codigix.co/"
+            },
+            "description": "Browse digital marketing jobs at Codigix Infotech in Pune, including SEO, social media and HR roles. Apply or send your profile today.",
+            "image": "https://codigix.co/logo.webp",
+            "areaServed": {
+              "@type": "City",
+              "name": "Pimpri-Chinchwad"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Interested in Working With Us?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Send us your resume and examples of your work. We only publish verified, open vacancies, but we are glad to hear from people whose skills match our work."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Didn't find your answer?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Write to us and the team will get back to you about your application."
+                }
+              }
+            ]
+          }
+        ],
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "Digital Marketing Jobs in Pimpri-Chinchwad: Open Roles",
+        "description": "Browse digital marketing jobs at Codigix Infotech in Pimpri-Chinchwad, including SEO, social media and HR roles. Apply or send your profile today.",
+        "_file": "src/app/(site)/careers/page.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/careers/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-29T11:46:28.682160+00:00",
+      "verified_at": null
+    },
+    {
+      "url": "https://codigix.co/medical-content-marketing",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "title": "Medical Marketing Companies: Content for Clinics",
+        "description": "How a medical marketing company in Pune builds accurate, trust-building content that educates patients and helps clinics get found online.",
+        "focus_keyword": "medical content marketing for clinics",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Have a specific healthcare area in mind?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "We plan the work for your area and review it against the rules that apply to it."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Ready to Discuss Healthcare Communication?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Connect with our team to discuss your requirements and the review process."
+                }
+              }
+            ]
+          }
+        ],
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "Medical Marketing Companies: Content for Clinics",
+        "description": "How a medical marketing company in Pimpri-Chinchwad builds accurate, trust-building content that educates patients and helps clinics get found online.",
+        "_file": "src/app/(site)/medical-content-marketing/layout.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/medical-content-marketing/layout.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-29T11:46:31.695509+00:00",
       "verified_at": null
     }
   ]

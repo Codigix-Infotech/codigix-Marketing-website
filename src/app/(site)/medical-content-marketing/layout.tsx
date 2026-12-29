@@ -4,7 +4,7 @@ import { pageMetadata, serviceJsonLd } from '@/lib/page-seo';
 // Its metadata and structured data live here.
 const PATH = '/medical-content-marketing';
 const TITLE = 'Medical Marketing Companies: Content for Clinics';
-const DESCRIPTION = "How a medical marketing company in Pimpri-Chinchwad builds accurate, trust-building content that educates patients and helps clinics get found online.";
+const DESCRIPTION = "How a medical marketing company in Pune builds accurate, trust-building content that educates patients and helps clinics get found online.";
 
 export const generateMetadata = () =>
   pageMetadata({ title: TITLE, description: DESCRIPTION, path: PATH, keywords: ["healthcare website support","healthcare communication","healthcare website design"] });
