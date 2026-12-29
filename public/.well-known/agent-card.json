@@ -1,0 +1,93 @@
+{
+  "name": "Codigix Infotech Pvt. Ltd.",
+  "description": "Codigix Infotech Pvt. Ltd. is a digital marketing agency in PCMC, providing digital marketing services in Pune and Pimpri-Chinchwad to businesses across industries. Our services include search engine optimization (SEO), local SEO, Google Business Profile management, performance marketing, Google Ads, Meta Ads, social media marketing, content marketing, website design and development, and online re",
+  "url": "https://codigix.co",
+  "version": "1.0.0",
+  "provider": {
+    "organization": "Codigix Infotech Pvt. Ltd.",
+    "url": "https://codigix.co"
+  },
+  "capabilities": {
+    "streaming": false
+  },
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/plain"
+  ],
+  "skills": [
+    {
+      "id": "digital-marketing",
+      "name": "Digital marketing",
+      "description": "Digital marketing from Codigix Infotech Pvt. Ltd..",
+      "tags": []
+    },
+    {
+      "id": "social-media-marketing",
+      "name": "Social media marketing",
+      "description": "Social media marketing from Codigix Infotech Pvt. Ltd..",
+      "tags": []
+    },
+    {
+      "id": "healthcare-digital-marketing",
+      "name": "Healthcare Digital Marketing",
+      "description": "Codigix Infotech provides healthcare digital marketing services in Pune and PCMC, including SEO, Google Business Profile management, social media marketing and performance marketing for hospitals, clinics and healthcare practices.",
+      "tags": []
+    },
+    {
+      "id": "doctor-digital-marketing",
+      "name": "Doctor Digital Marketing",
+      "description": "Codigix Infotech offers digital marketing services for doctors in Pune and PCMC, focusing on local SEO, Google Business Profile management, professional branding and educational social media content that supports online visibility.",
+      "tags": []
+    },
+    {
+      "id": "hospital-digital-marketing",
+      "name": "Hospital Digital Marketing",
+      "description": "Codigix Infotech provides hospital digital marketing services in Pune and PCMC, helping hospitals strengthen their online presence through SEO, website optimization, Google Business Profile management and patient awareness campaigns.",
+      "tags": []
+    },
+    {
+      "id": "clinic-digital-marketing",
+      "name": "Clinic Digital Marketing",
+      "description": "Codigix Infotech offers clinic digital marketing services in Pune and PCMC, helping clinics improve local search visibility through local SEO, Google Maps optimization, website management and educational social media content.",
+      "tags": []
+    },
+    {
+      "id": "healthcare-marketing-strategy",
+      "name": "Healthcare Marketing Strategy",
+      "description": "Codigix Infotech develops healthcare marketing strategies for hospitals, clinics and doctors in Pune and PCMC, combining audience research, brand positioning, SEO and content planning to support patient awareness and long-term digital growt",
+      "tags": []
+    },
+    {
+      "id": "healthcare-brand-marketing",
+      "name": "Healthcare Brand Marketing",
+      "description": "Codigix Infotech offers healthcare brand marketing services in Pune and PCMC, helping hospitals and clinics build a consistent brand identity through brand positioning, visual communication, educational content and online reputation managem",
+      "tags": []
+    },
+    {
+      "id": "search-engine-optimization-seo",
+      "name": "Search Engine Optimization (SEO)",
+      "description": "Codigix Infotech provides SEO services in Pune and PCMC, including on-page SEO, off-page SEO and technical SEO to improve website visibility, search engine rankings and organic traffic for businesses across industries.",
+      "tags": []
+    },
+    {
+      "id": "healthcare-seo",
+      "name": "Healthcare SEO",
+      "description": "Codigix Infotech provides Healthcare SEO services for hospitals, clinics and doctors, including On-Page, Off-Page, Technical and Local SEO to improve search rankings, online visibility, organic traffic and patient reach.",
+      "tags": []
+    },
+    {
+      "id": "doctor-seo",
+      "name": "Doctor SEO",
+      "description": "Codigix Infotech provides Doctor SEO services, including On-Page, Off-Page, Technical and Local SEO, to help doctors and medical specialists improve search rankings, strengthen online credibility and increase patient discoverability.",
+      "tags": []
+    },
+    {
+      "id": "clinic-seo",
+      "name": "Clinic SEO",
+      "description": "Codigix Infotech offers Clinic SEO services, including On-Page, Off-Page, Technical and Local SEO, to improve clinic search rankings, Google visibility, organic website traffic and reach patients searching for relevant healthcare services.",
+      "tags": []
+    }
+  ]
+}
