@@ -1193,6 +1193,44 @@
       "note": "Edited the metadata in src/app/(site)/medical-content-marketing/layout.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
       "applied_at": "2026-12-29T11:46:31.695509+00:00",
       "verified_at": null
+    },
+    {
+      "url": "https://codigix.co/disclaimer",
+      "status": "applied",
+      "method": "git",
+      "fields": {
+        "title": "Scope of Our Digital Marketing Services in Pimpri-Chinchwad",
+        "description": "Important information about the scope of Codigix Infotech digital marketing services in Pimpri-Chinchwad, informational content and results.",
+        "focus_keyword": "digital marketing agency pimpri chinchwad",
+        "jsonld": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "name": "Scope of Our Digital Marketing Services in Pimpri-Chinchwad",
+            "url": "https://codigix.co/disclaimer",
+            "provider": {
+              "@type": "LocalBusiness",
+              "name": "Codigix Infotech Pvt. Ltd.",
+              "url": "https://codigix.co/"
+            },
+            "description": "Important information about the scope of Codigix Infotech digital marketing services in Pimpri-Chinchwad, informational content and results.",
+            "image": "https://codigix.co/logo.webp",
+            "areaServed": {
+              "@type": "City",
+              "name": "Pimpri-Chinchwad"
+            }
+          }
+        ],
+        "analytics_id": "G-VNLKRRX8F5"
+      },
+      "before": {
+        "title": "Disclaimer | Codigix Infotech Digital Marketing Pune",
+        "description": "Important information about the scope of Codigix Infotech digital marketing services in Pimpri-Chinchwad, including SEO, Google Business Profile management and social media marketing, plus informational content and results.",
+        "_file": "src/app/(site)/disclaimer/page.tsx"
+      },
+      "note": "Edited the metadata in src/app/(site)/disclaimer/page.tsx (title and description). The site's own page settings already add the canonical address and share tags from the title and description. The host rebuilds the site: the page changes after the deploy (a few minutes).",
+      "applied_at": "2026-12-29T12:01:12.655680+00:00",
+      "verified_at": null
     }
   ]
 }
