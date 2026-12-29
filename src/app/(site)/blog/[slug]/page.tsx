@@ -366,9 +366,9 @@ export default async function BlogPostPage({ params }: Props) {
                 <div className="flex flex-wrap items-center gap-2">
                   <Tag size={15} className="text-slate-400 mr-1" aria-hidden="true" />
                   {tags.map((t) => (
-                    <Link key={t} href={`/blog?tag=${encodeURIComponent(t)}`} className="px-3 py-1.5 rounded-full bg-slate-100 text-[13px] font-medium text-slate-600 hover:bg-[#1a1053] hover:text-white transition-colors">
+                    <span key={t} className="px-3 py-1.5 rounded-full bg-slate-100 text-[13px] font-medium text-slate-600">
                       #{t}
-                    </Link>
+                    </span>
                   ))}
                 </div>
               ) : <span />}

@@ -193,31 +193,6 @@ export default function BlogHero({
               </button>
             </div>
           </motion.form>
-
-          {/* Quick Filter Topic Chips */}
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 0.5, delay: 0.3 }}
-            className="flex flex-wrap items-center justify-center gap-2 mb-10"
-          >
-            <span className="text-xs text-indigo-200/60 font-semibold mr-1">
-              Popular Topics:
-            </span>
-            {focusTopics.map((topic) => {
-              const Icon = topic.icon;
-              return (
-                <Link
-                  key={topic.name}
-                  href={`/blog?tag=${encodeURIComponent(topic.tag)}`}
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-xs text-indigo-100 hover:text-white border border-white/15 backdrop-blur-sm transition-all duration-200"
-                >
-                  <Icon size={12} className="text-[#ff7582]" />
-                  <span>{topic.name}</span>
-                </Link>
-              );
-            })}
-          </motion.div>
         </div>
 
         {/* Bottom Trust & Editorial Metrics Strip */}

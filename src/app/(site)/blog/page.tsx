@@ -1,5 +1,6 @@
 import PageAnswers from "@/components/seo/PageAnswers";
 import type { Metadata } from 'next';
+import { permanentRedirect } from 'next/navigation';
 import BlogHero from '@/components/blog/BlogHero';
 import CtaSection from '@/components/home/CtaSection';
 import BlogListing from '@/components/blog/BlogListing';
@@ -30,6 +31,8 @@ export async function generateMetadata({ searchParams }: { searchParams: SearchP
 }
 
 export default async function BlogPage({ searchParams }: { searchParams: SearchParams }) {
+  // Tag filter addresses (/blog?tag=...) are not used: send them to the main blog page.
+  if (searchParams.tag) permanentRedirect('/blog');
   const page = Math.max(1, Number(searchParams.page) || 1);
   const [{ data: posts, meta }, categories, tags, { site, seo }] = await Promise.all([
     getBlogs({ page, limit: 10, tag: searchParams.tag, search: searchParams.q }),

@@ -415,43 +415,6 @@ export default function BlogListing({
             ) : null}
           </nav>
         )}
-
-        {/* Redesigned Popular Topics Tag Cloud */}
-        {tags.length > 0 && (
-          <div className="mt-20 pt-10 border-t border-slate-200/80">
-            <div className="flex items-center justify-between mb-5">
-              <h2 className="text-xs font-extrabold uppercase tracking-wider text-slate-500">
-                Explore Popular Topics
-              </h2>
-              <span className="text-xs text-slate-400 font-medium">
-                {tags.length} Topics
-              </span>
-            </div>
-            <div className="flex flex-wrap gap-2.5">
-              {tags.slice(0, 20).map((t) => {
-                const isActive = activeTag === t.name;
-                return (
-                  <Link
-                    key={t.name}
-                    href={`/blog?tag=${encodeURIComponent(t.name)}`}
-                    className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold border transition-all duration-200 ${isActive
-                      ? 'bg-[#1a1053] border-[#1a1053] text-white shadow-sm'
-                      : 'bg-white border-slate-200/90 text-slate-600 hover:border-[#1a1053] hover:text-[#1a1053] hover:bg-slate-50'
-                      }`}
-                  >
-                    <span>#{t.name}</span>
-                    <span
-                      className={`text-[10px] px-1.5 py-0.2 rounded-full font-medium ${isActive ? 'bg-white/20 text-white' : 'bg-slate-100 text-slate-400'
-                        }`}
-                    >
-                      {t.count}
-                    </span>
-                  </Link>
-                );
-              })}
-            </div>
-          </div>
-        )}
       </div>
     </section>
   );
