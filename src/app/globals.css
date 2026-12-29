@@ -524,3 +524,6 @@ h1 .bg-clip-text:not(.inline-block),
 h2 .bg-clip-text:not(.inline-block) {
   padding-bottom: 0.08em;
 }
+
+/* growzen: reserve picture space */
+img[width][height], video[width][height] { height: auto; }

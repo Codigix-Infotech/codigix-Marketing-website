@@ -7,6 +7,7 @@ import { getJob, getJobs, getSettings } from '@/lib/api';
 import { absoluteUrl, SITE_URL } from '@/lib/config';
 import { formatDate, jsonLd, withTemplate } from '@/lib/seo';
 import type { Job } from '@/lib/types';
+import { fitTitle, fitDesc } from "../../../../lib/growzen-seo";
 
 // Only vacancies published (and verified) in the admin panel get a detail page.
 const FALLBACK_JOBS: Record<string, Job> = {};
@@ -22,7 +23,7 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const [remoteJob, { seo }] = await Promise.all([getJob(params.slug), getSettings()]);
   const job = remoteJob || FALLBACK_JOBS[params.slug];
-  if (!job) return { title: 'Job not found', robots: { index: false } };
+  if (!job) return { title: fitTitle('Job not found'), robots: { index: false } };
   const title = job.meta_title || `${job.title}${job.location ? ` – ${job.location}` : ''}`;
   const description = job.meta_description || job.summary || `Apply for ${job.title} at Codigix Infotech.`;
   const image = absoluteUrl(seo.default_og_image || '/logo.png');
@@ -67,7 +68,7 @@ export default async function JobPage({ params }: Props) {
     '@context': 'https://schema.org',
     '@type': 'JobPosting',
     title: job.title,
-    description: job.description || job.summary || job.title,
+    description: fitDesc(job.description || job.summary || job.title, "Codigix Infotech Pvt."),
     datePosted: job.created_at,
     validThrough: job.deadline || undefined,
     employmentType: EMPLOYMENT[(job.employment_type || '').toLowerCase()] || undefined,

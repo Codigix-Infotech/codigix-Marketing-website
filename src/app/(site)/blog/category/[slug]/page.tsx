@@ -6,6 +6,7 @@ import BlogListing from '@/components/blog/BlogListing';
 import { getBlogCategories, getBlogs, getBlogTags, getSettings } from '@/lib/api';
 import { absoluteUrl, SITE_URL } from '@/lib/config';
 import { jsonLd, withTemplate } from '@/lib/seo';
+import { fitTitle, fitDesc } from "../../../../../lib/growzen-seo";
 
 type Props = { params: { slug: string }; searchParams: { page?: string } };
 
@@ -16,7 +17,7 @@ async function findCategory(slug: string) {
 
 export async function generateMetadata({ params, searchParams }: Props): Promise<Metadata> {
   const [{ category }, { seo }] = await Promise.all([findCategory(params.slug), getSettings()]);
-  if (!category) return { title: 'Digital marketing services in Pimpri-Chinchwad', robots: { index: false } };
+  if (!category) return { title: fitTitle('Digital marketing services in Pimpri-Chinchwad'), robots: { index: false } };
   const page = Number(searchParams.page) || 1;
   const title = (category.meta_title || `${category.name} Articles`) + (page > 1 ? ` – Page ${page}` : '');
   const description = category.meta_description || category.description || `Latest ${category.name} insights from Codigix.`;

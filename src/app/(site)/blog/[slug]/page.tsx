@@ -8,6 +8,7 @@ import CtaSection from '@/components/home/CtaSection';
 import { getBlog, getBlogSitemap, getSettings } from '@/lib/api';
 import { absoluteUrl, mediaUrl, SITE_URL, INDEXABLE } from '@/lib/config';
 import { formatDate, jsonLd, withTemplate } from '@/lib/seo';
+import { fitTitle, fitDesc } from "../../../../lib/growzen-seo";
 
 type Props = { params: { slug: string } };
 
@@ -19,7 +20,7 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const [res, { seo }] = await Promise.all([getBlog(params.slug), getSettings()]);
-  if (!res) return { title: 'Article not found', robots: { index: false } };
+  if (!res) return { title: fitTitle('Article not found'), robots: { index: false } };
   const post = res.data;
   const title = post.meta_title || post.title;
   const description = post.meta_description || post.excerpt || '';
@@ -42,7 +43,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       type: 'article',
       url,
       title: post.og_title || title,
-      description: post.og_description || description,
+      description: fitDesc(post.og_description || description, "Codigix Infotech Pvt."),
       images: image ? [{ url: image, alt: post.cover_image_alt || post.title }] : undefined,
       publishedTime: post.published_at,
       modifiedTime: post.updated_at,
