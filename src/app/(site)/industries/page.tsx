@@ -7,7 +7,7 @@ export const generateMetadata = () =>
   pageMetadata({
     title: 'Digital Marketing for Industry-Specific Campaigns in Pune',
     description:
-      'Find the paid advertising agency approach that fits your industry, from healthcare and retail to real estate and B2B. Explore sector solutions and talk to our team.',
+      'Find the digital marketing agency approach that fits your industry, from healthcare and retail to real estate and B2B. Explore sector solutions and talk to our team.',
     path: '/industries',
   });
 
@@ -168,7 +168,7 @@ export default function IndustriesPage() {
               8 Sector Groups
             </span>
             <h2 className="font-serif tracking-tight text-3xl text-[#1a1053] lg:text-5xl">
-              Where we <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">support businesses across industries with digital marketing services in Pimpri-Chinchwad and Pune, from SEO and Google Business Profile to Google Ads and social media</span>
+              Where we <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">support businesses across industries with digital marketing services in Pimpri-Chinchwad and Pune, from SEO and Google Business Profile management to Google Ads and social media marketing</span>
             </h2>
             <p className="mt-3 text-lg text-slate-700">Find your sector to see how Codigix Infotech plans digital marketing, SEO, website and enquiry journeys around your customers.</p>
           </div>
