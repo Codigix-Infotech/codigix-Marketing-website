@@ -55,7 +55,7 @@ export default function ClientLogos({ clients = defaultClients }: { clients?: Cl
       if (c.name === "Regain") logo = '/clients/regain.webp';
       if (c.name && c.name.startsWith("Shushrut")) logo = '/clients/shushrut.webp';
       if (c.name === "Viranjany") logo = '/clients/viranjany.webp';
-      
+
       return { ...c, logo: mediaUrl(logo), isHealthcare: c.is_healthcare };
     });
   const nodePositions = clientLogos.map((c, i) =>
@@ -189,10 +189,10 @@ export default function ClientLogos({ clients = defaultClients }: { clients?: Cl
                 >
                   <div className={`relative rounded-xl flex items-center justify-center transition-all duration-500 overflow-hidden ${logo.isHealthcare ? 'w-auto max-w-[160px] sm:max-w-[200px] h-16 sm:h-20 px-5 py-3 border-2' : 'w-auto max-w-[120px] sm:max-w-[160px] h-12 sm:h-16 px-4 py-2 border'} ${isActive ? 'bg-white shadow-[0_15px_30px_rgba(59,130,246,0.4)] border-blue-400 scale-110 z-20' : 'bg-white/90 backdrop-blur-sm border-slate-200 shadow-md group-hover:border-blue-300'}`}>
                     {logo.logo ? (
-                      <img width="800" height="1000"
+                      <img width={logo.isHealthcare ? 200 : 160} height={logo.isHealthcare ? 80 : 64}
                         src={logo.logo}
                         alt={logo.name}
-                        className="w-full h-full object-contain transition-all duration-500"
+                        className={`block w-auto max-w-full object-contain transition-all duration-500 ${logo.isHealthcare ? 'h-10 sm:h-14' : 'h-8 sm:h-12'}`}
                         onError={(e) => {
                           const img = e.currentTarget;
                           // If remote uploads failed, try direct local public webp

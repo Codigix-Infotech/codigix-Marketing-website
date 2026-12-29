@@ -41,7 +41,7 @@ const teamMembers: TeamMember[] = [
     metricLabel: "Digital Systems",
     department: "Digital Strategy",
     bio: "Leads digital strategy and web systems planning, with engagements that are service-based and never tied to patient procurement or referral incentives.",
-    image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=600",
+    image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=600&h=750",
     accentColor: "#2563eb",
     badge: "Founder",
     certification: "Digital Strategy",
@@ -59,7 +59,7 @@ const teamMembers: TeamMember[] = [
     metricLabel: "Accuracy & Ethics",
     department: "Content Accuracy",
     bio: "Reviews public-health and institutional content for factual accuracy, source references, practitioner credential and registration disclosures, and AI labelling before publication.",
-    image: "https://images.unsplash.com/photo-1594824813537-4384b656b825?auto=format&fit=crop&q=80&w=600",
+    image: "https://images.unsplash.com/photo-1594824813537-4384b656b825?auto=format&fit=crop&q=80&w=600&h=750",
     accentColor: "#059669",
     badge: "Content Review",
     certification: "Content Review & Ethics",
@@ -77,7 +77,7 @@ const teamMembers: TeamMember[] = [
     metricLabel: "Site Health",
     department: "Search Visibility",
     bio: "Handles technical site optimization, structured metadata and schema, and accurate management of business listing details such as address, hours, departments and services, without ranking manipulation.",
-    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=600",
+    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=600&h=750",
     accentColor: "#7c3aed",
     badge: "Technical SEO",
     certification: "Structured Data & Listings",
@@ -95,7 +95,7 @@ const teamMembers: TeamMember[] = [
     metricLabel: "Truthful Messaging",
     department: "Paid Campaigns",
     bio: "Plans policy-compliant search and social campaigns built around clear, truthful messaging and transparent audience disclosures, without inducements or cure promises.",
-    image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=600",
+    image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=600&h=750",
     accentColor: "#e20b27",
     badge: "Campaigns",
     certification: "Policy-Compliant Campaigns",
@@ -216,7 +216,7 @@ export default function MeetOurTeam() {
                 >
                   {member.name.replace(/^Dr\.?\s+/i, '').split(/\s+/).map((w) => w[0]).slice(0, 2).join('')}
                 </div>
-                <img width="800" height="1000"
+                <img width="600" height="750"
                   src={member.image}
                   alt={member.name}
                   loading="lazy"

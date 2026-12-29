@@ -20,7 +20,7 @@ export default function AiProcess() {
   return (
     <section className="border-y border-slate-200/70 bg-gradient-to-b from-[#f4f7fc] to-white py-20 lg:py-24">
       <div className="container mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="mx-auto mb-12 max-w-2xl text-center">
+        <div className="mx-auto mb-12 max-w-5xl text-center">
           <p className="text-xs font-bold uppercase tracking-widest text-[#e20b27]">Our process</p>
           <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-[#1a1053] sm:text-4xl lg:text-5xl">How we work</h2>
           <p className="mt-3 text-slate-600">One connected flow: each stage hands its result to the next, and the last feeds the first.</p>

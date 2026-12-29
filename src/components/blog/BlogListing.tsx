@@ -178,7 +178,7 @@ export default function BlogListing({
                 aria-hidden="true"
               >
                 {featured.cover_image ? (
-                  <img width="800" height="1000" loading="lazy" decoding="async"
+                  <img width="1600" height="893" loading="lazy" decoding="async"
                     src={mediaUrl(featured.cover_image)}
                     alt={featured.cover_image_alt || featured.title}
                     className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"

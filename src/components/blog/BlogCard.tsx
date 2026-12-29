@@ -28,7 +28,7 @@ export default function BlogCard({ post, priority = false }: { post: BlogSummary
         aria-hidden="true"
       >
         {post.cover_image ? (
-          <img width="800" height="1000"
+          <img width="1600" height="893"
             src={mediaUrl(post.cover_image)}
             alt={post.cover_image_alt || post.title}
             loading={priority ? 'eager' : 'lazy'}

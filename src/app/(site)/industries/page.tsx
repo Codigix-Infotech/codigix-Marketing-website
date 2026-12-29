@@ -162,12 +162,12 @@ export default function IndustriesPage() {
       {/* Industry cards */}
       <section className="pt-10 pb-16 lg:pb-24">
         <div className="container mx-auto max-w-6xl px-4 sm:px-6">
-          <div className="mx-auto mb-12 max-w-2xl text-center">
+          <div className="mx-auto mb-12 max-w-5xl text-center">
             <span className="mb-4 inline-flex items-center gap-2 rounded-full border border-indigo-200 bg-indigo-50 px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider text-indigo-700">
               <span className="h-2 w-2 rounded-full bg-[#e20b27]" />
               8 Sector Groups
             </span>
-            <h2 className="font-serif tracking-tight text-3xl text-[#1a1053] lg:text-5xl">
+            <h2 className="font-serif tracking-tight text-xl text-[#1a1053] lg:text-3xl">
               Where we <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">support businesses across industries with digital marketing services in Pimpri-Chinchwad and Pune, from SEO and Google Business Profile management to Google Ads and social media marketing</span>
             </h2>
             <p className="mt-3 text-lg text-slate-700">Find your sector to see how Codigix Infotech plans digital marketing, SEO, website and enquiry journeys around your customers.</p>

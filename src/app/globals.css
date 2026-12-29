@@ -526,4 +526,5 @@ h2 .bg-clip-text:not(.inline-block) {
 }
 
 /* growzen: reserve picture space */
-img[width][height], video[width][height] { height: auto; }
+/* :where() keeps this at zero specificity, so a Tailwind height class (h-full, h-12 ...) on an image still wins. */
+:where(img[width][height], video[width][height]) { height: auto; }

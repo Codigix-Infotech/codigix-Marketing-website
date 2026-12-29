@@ -629,7 +629,7 @@ export default function BestSeoServicesPage() {
               </span>
               <span>Our Execution Blueprint</span>
             </div>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#1a1053] leading-[1.15] tracking-tight mb-4">
+            <h2 className="text-3xl sm:text-4xl lg:text-4xl font-extrabold text-[#1a1053] leading-[1.15] tracking-tight mb-4">
               Comprehensive <br className="hidden sm:block" />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">
                 SEO & Local Profile Services
@@ -707,7 +707,7 @@ export default function BestSeoServicesPage() {
               </span>
               <span>Four Areas of SEO and Search Visibility for Pimpri-Chinchwad Businesses</span>
             </div>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#1a1053] leading-[1.15] tracking-tight mb-4">
+            <h2 className="text-3xl sm:text-4xl lg:text-4xl font-extrabold text-[#1a1053] leading-[1.15] tracking-tight mb-4">
               Making Information Findable Across <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">
                 The 4 Areas of Search: SEO, GEO, GMB & AEO
@@ -1322,7 +1322,7 @@ export default function BestSeoServicesPage() {
               </span>
               <span>Deliverables & Our Process</span>
             </div>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#1a1053] leading-[1.15] tracking-tight mb-4">
+            <h2 className="text-3xl sm:text-4xl lg:text-4xl font-extrabold text-[#1a1053] leading-[1.15] tracking-tight mb-4">
               What You Get & How We Execute : <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">
                 The 6-Phase Roadmap
@@ -1578,7 +1578,7 @@ export default function BestSeoServicesPage() {
               </span>
               <span>Selected Work by Regulatory Scope</span>
             </div>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#1a1053] leading-[1.15] tracking-tight mb-4">
+            <h2 className="text-3xl sm:text-4xl lg:text-4xl font-extrabold text-[#1a1053] leading-[1.15] tracking-tight mb-4">
               Sectors We Work With <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">
                 Work With Codigix Infotech
@@ -1719,7 +1719,7 @@ export default function BestSeoServicesPage() {
                       tagColor: "bg-emerald-50 text-emerald-700 border-emerald-200/80",
                       avatarBg: "bg-emerald-50 text-emerald-600 border-emerald-200",
                       logo: "/clients/placeholder.webp",
-                      coverImage: "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&q=80&w=800",
+                      coverImage: "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&q=80&w=800&h=600",
                       icon: Stethoscope,
                       duration: "Ongoing engagement",
                       result: "Website & Information Architecture",
@@ -1735,7 +1735,7 @@ export default function BestSeoServicesPage() {
                       tagColor: "bg-blue-50 text-blue-700 border-blue-200/80",
                       avatarBg: "bg-blue-50 text-blue-600 border-blue-200",
                       logo: "/clients/placeholder.webp",
-                      coverImage: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=800",
+                      coverImage: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=800&h=600",
                       icon: Building2,
                       duration: "Ongoing engagement",
                       result: "Structured Web Content",
@@ -1751,7 +1751,7 @@ export default function BestSeoServicesPage() {
                       tagColor: "bg-amber-50 text-amber-800 border-amber-200/80",
                       avatarBg: "bg-amber-50 text-amber-600 border-amber-200",
                       logo: "/clients/placeholder.webp",
-                      coverImage: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=800",
+                      coverImage: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=800&h=600",
                       icon: Factory,
                       duration: "Ongoing engagement",
                       result: "Catalog & Enquiry Workflows",
@@ -1767,7 +1767,7 @@ export default function BestSeoServicesPage() {
                       tagColor: "bg-purple-50 text-purple-700 border-purple-200/80",
                       avatarBg: "bg-purple-50 text-purple-600 border-purple-200",
                       logo: "/clients/placeholder.webp",
-                      coverImage: "https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&q=80&w=800",
+                      coverImage: "https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&q=80&w=800&h=600",
                       icon: UtensilsCrossed,
                       duration: "Ongoing engagement",
                       result: "Responsive Website Refresh",
@@ -1783,7 +1783,7 @@ export default function BestSeoServicesPage() {
                       tagColor: "bg-cyan-50 text-cyan-700 border-cyan-200/80",
                       avatarBg: "bg-cyan-50 text-cyan-600 border-cyan-200",
                       logo: "/clients/placeholder.webp",
-                      coverImage: "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&q=80&w=800",
+                      coverImage: "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&q=80&w=800&h=600",
                       icon: Activity,
                       duration: "Ongoing engagement",
                       result: "Website & Content Work",
@@ -1799,7 +1799,7 @@ export default function BestSeoServicesPage() {
                       tagColor: "bg-rose-50 text-rose-700 border-rose-200/80",
                       avatarBg: "bg-rose-50 text-rose-600 border-rose-200",
                       logo: "/clients/placeholder.webp",
-                      coverImage: "https://images.unsplash.com/photo-1500651230702-0e2d8a49d4ad?auto=format&fit=crop&q=80&w=800",
+                      coverImage: "https://images.unsplash.com/photo-1500651230702-0e2d8a49d4ad?auto=format&fit=crop&q=80&w=800&h=600",
                       icon: Globe,
                       duration: "Ongoing engagement",
                       result: "Responsive Website & Listings",
@@ -1823,7 +1823,7 @@ export default function BestSeoServicesPage() {
                       >
                         {/* Visual Photography Header with Big, Full Image */}
                         <div className="relative h-48 sm:h-52 w-full overflow-hidden bg-slate-100">
-                          <img width="800" height="1000" loading="lazy" decoding="async"
+                          <img width="800" height="600" loading="lazy" decoding="async"
                             src={client.coverImage}
                             alt={client.name}
                             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
@@ -1860,7 +1860,7 @@ export default function BestSeoServicesPage() {
                             {/* Client Identity: Real Logo & Name */}
                             <div className="flex items-center gap-2.5 mb-2.5">
                               <div className="w-10 h-10 rounded-xl bg-white border border-slate-200/90 shadow-2xs p-1 flex items-center justify-center shrink-0 overflow-hidden relative group-hover:scale-105 group-hover:shadow-sm transition-all duration-300">
-                                <img width="800" height="1000"
+                                <img width="400" height="400"
                                   src={client.logo}
                                   alt={client.name}
                                   className="w-full h-full object-contain relative z-10"

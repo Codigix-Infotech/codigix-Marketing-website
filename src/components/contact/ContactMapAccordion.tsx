@@ -96,7 +96,7 @@ export default function ContactMapAccordion({ contact }: { contact: ContactSetti
   return (
     <section id="find-us" className="bg-white py-16 lg:py-24 border-t border-slate-200/70 scroll-mt-0">
       <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto mb-12 max-w-2xl text-center">
+        <div className="mx-auto mb-12 max-w-5xl text-center">
           <span className="mb-4 inline-flex items-center gap-2 rounded-full border border-blue-200/80 bg-blue-50 px-4 py-1.5 text-xs font-bold tracking-wide text-blue-700">
             <MapPin size={13} /> Find Us
           </span>

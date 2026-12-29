@@ -68,7 +68,7 @@ export const clientShowcaseList = [
     tagColor: "bg-emerald-50 text-emerald-700 border-emerald-200/80",
     avatarBg: "bg-emerald-50 text-emerald-600 border-emerald-200",
     logo: "/clients/placeholder.webp",
-    coverImage: "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&q=80&w=800",
+    coverImage: "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&q=80&w=800&h=600",
     icon: Stethoscope,
     duration: "Ongoing engagement",
     result: "Website & Information Architecture",
@@ -84,7 +84,7 @@ export const clientShowcaseList = [
     tagColor: "bg-cyan-50 text-cyan-700 border-cyan-200/80",
     avatarBg: "bg-cyan-50 text-cyan-600 border-cyan-200",
     logo: "/clients/placeholder.webp",
-    coverImage: "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&q=80&w=800",
+    coverImage: "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&q=80&w=800&h=600",
     icon: Activity,
     duration: "Ongoing engagement",
     result: "Website & Content Work",
@@ -100,7 +100,7 @@ export const clientShowcaseList = [
     tagColor: "bg-blue-50 text-blue-700 border-blue-200/80",
     avatarBg: "bg-blue-50 text-blue-600 border-blue-200",
     logo: "/clients/placeholder.webp",
-    coverImage: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=800",
+    coverImage: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=800&h=600",
     icon: Building2,
     duration: "Ongoing engagement",
     result: "Structured Web Content",
@@ -116,7 +116,7 @@ export const clientShowcaseList = [
     tagColor: "bg-amber-50 text-amber-800 border-amber-200/80",
     avatarBg: "bg-amber-50 text-amber-600 border-amber-200",
     logo: "/clients/placeholder.webp",
-    coverImage: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=800",
+    coverImage: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=800&h=600",
     icon: Factory,
     duration: "Ongoing engagement",
     result: "Catalog & Enquiry Workflows",
@@ -132,7 +132,7 @@ export const clientShowcaseList = [
     tagColor: "bg-purple-50 text-purple-700 border-purple-200/80",
     avatarBg: "bg-purple-50 text-purple-600 border-purple-200",
     logo: "/clients/placeholder.webp",
-    coverImage: "https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&q=80&w=800",
+    coverImage: "https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&q=80&w=800&h=600",
     icon: UtensilsCrossed,
     duration: "Ongoing engagement",
     result: "Responsive Website Refresh",
@@ -148,7 +148,7 @@ export const clientShowcaseList = [
     tagColor: "bg-rose-50 text-rose-700 border-rose-200/80",
     avatarBg: "bg-rose-50 text-rose-600 border-rose-200",
     logo: "/clients/placeholder.webp",
-    coverImage: "https://images.unsplash.com/photo-1500651230702-0e2d8a49d4ad?auto=format&fit=crop&q=80&w=800",
+    coverImage: "https://images.unsplash.com/photo-1500651230702-0e2d8a49d4ad?auto=format&fit=crop&q=80&w=800&h=600",
     icon: Globe,
     duration: "Ongoing engagement",
     result: "Responsive Website & Listings",
@@ -183,7 +183,7 @@ export function ClientShowcaseSection({
       >
         {/* Visual Photography Header */}
         <div className="relative h-48 sm:h-52 w-full overflow-hidden bg-slate-100">
-          <img width="800" height="1000" loading="lazy" decoding="async"
+          <img width="800" height="600" loading="lazy" decoding="async"
             src={client.coverImage}
             alt={client.name}
             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
@@ -219,7 +219,7 @@ export function ClientShowcaseSection({
             {/* Client Identity */}
             <div className="flex items-center gap-2.5 mb-2.5">
               <div className="w-10 h-10 rounded-xl bg-white border border-slate-200/90 shadow-2xs p-1 flex items-center justify-center shrink-0 overflow-hidden relative group-hover:scale-105 group-hover:shadow-sm transition-all duration-300">
-                <img width="800" height="1000"
+                <img width="400" height="400"
                   src={client.logo}
                   alt={client.name}
                   className="w-full h-full object-contain relative z-10"
@@ -253,7 +253,7 @@ export function ClientShowcaseSection({
                 </div>
               </div>
               <div className="shrink-0 flex flex-col items-end">
-                
+
               </div>
             </div>
           </div>
@@ -292,7 +292,7 @@ export function ClientShowcaseSection({
             </span>
             <span>{badgeText}</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#1a1053] leading-[1.15] tracking-tight mb-4">
+          <h2 className="text-3xl sm:text-4xl lg:text-4xl font-extrabold text-[#1a1053] leading-[1.15] tracking-tight mb-4">
             {headingPrefix} <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-[#e20b27]">
               {headingGradient}
